@@ -167,8 +167,8 @@
       "anterior": 176799.84,
       "minimo": 175898.8,
       "maximo": 183625.66,
-      "hora": "28/11 10h04",
-      "ts": 1795871083796
+      "hora": "28/11 17h57",
+      "ts": 1795899457381
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -1.99
       }
     ],
-    "acoesTs": 1795871083796,
-    "moedasTs": 1795871083796,
+    "acoesTs": 1795899457381,
+    "moedasTs": 1795899457380,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "É golpe: Falsas pesquisas de satisfação prometem recompensas de até R$ 2 mil por participação",
-      "fonte": "Extra online",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEhHMFQ0QW5LRnduVl8wdk9qeUktdnRzT244SnlCYkhEZktEdUo2d0Y5cDhSNTRtdkFMOGhETmgxd2gwdk0xWTdjeDRlNHVEcUNpVVJoX293MmFTalhHeWRFaUV2Zkk0azJVSDM3d1VZM05jMmFpS3R0b18zd3FlcUN4MVZnZ240bUlMZlJqbDMzck95YkNWM05pSU5ITEpYWklPU2YtY0ZzR1pHWm9MTVhhS3k4Q1F6TjI2Q2RCQXFtV0lQZS1PcU01TklQVjR6Mmt4TGVmMDA2dXo3MkdN0gHuAUFVX3lxTE9TRmNEa2VpRjVpUTNPMlAxY0lkTXdhQW1PbmktQlBIS2Y1MUdGQlNRekNlMl80dHR0M3F4X2JzWnBoWXBYM1hHU2FXNTRTQUZIQTRBQXZqN3U2LUEzczNHWHFaYjRDLUJGV1dPbjR2dE80WHk5UjQtc2FBaUsxN2RkWmZFSGxwdS1FOEJJMmRBT29YVUo1N2pfUi1BYzliMUZLUDRnU2NqZDV5VngwcGFDclRyZ1RTZDBKeGpPVFVfOXdYTHR5TlYxQ1J4MkFCUmZqRTF5Tm1yYWRtYmJiUVcxa21JdUdINjJTRk5MNXc?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "BTG cria fundo de investimentos para comprar até R$ 1,5 bilhão em créditos consignados do BRB",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVURnaFJhLWlYbFl6Ykc2a2tCbTJ3OVBTalNncnhoZDhfRFZINml2ajBaV2FMa20xOUhlR0o0ZmVJRHhxaHdnRk5uOUZnMTlnakVrOXNmOTJQT1BHQ1pZMFFHcEFhcHFSWjRzUHd3a09zTWRwMGdRcGJnNVRvaWhaeTJNWGNhZ2FlbDY0cEF4S3B6b3RqUXBJZzI4UW54bmMxNGF4elpUdzN3Z25HYUtSd08zc3Nabmxibi16dExpOHdWRTZDR3lrbGZjbXg5YlkweTZCUUdqZEhkNzhPeWp5RXNKaldtcE5QUThIadIB-wFBVV95cUxNMWpXVE1wN25aYmNTVGJ4T29ucF96dl9FaThobUhoWWZ0bFlwMnd6c1NWTjRUMDM3ZHVQRkE4N0l2cUlUZ3NkUnBwZk9mLWJ0NzA3SVBPNTBwdmNPVVJRN3ppRXFYcVhRaWwtVnU4MEROMUY3OVZkZHVhd1dRckdVWEhYdFpfeUZJSk9HVU8tNXNHVmZhc3l2Q3VpT2NfQWpLNFl6Mk5ZV2Q2MjNYYjJHNDU4TVlwVlBPdmZHZXZUVG13T25YaXdvRmw3cV9YamdhUFl1SmRUTjJYZ0hvdl9DSm1aVWhlZkJHUjJrRWc4SURFQWVtdGNmT0lHcw?oc=5"
-    },
-    {
-      "cat": "economia",
       "titulo": "Mega-Sena: quanto R$ 82 milhões rendem todo mês na poupança e no Tesouro",
       "fonte": "UOL Economia",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3haUVctVFZkTmRZZ3drUXpGZHR2RVVaRllOWWNVRF9ad3hXUzdVem9MVGhIU0ZzQWIzWVVfSC1ZR3dtV0dJdGx4MTZwOElKSlM0Zk9yQVdySHhLS1ZpY0FwZnBqeWRFR2h1RDZsaHBLZXQtd0JuQUV1UTdETHo1QWRRY1lxRklkS3R1UklSa1B4a2dBdmlIUlRuakQzTlhjbWx5cVg4clAwZVVrYVdEWlJ6NEdoNEhUdDVqSF9GZ0lnQzRPc3h5QVdnUW43anpp?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Expectativa de vida dos brasileiros chega a quase 77 anos",
+      "cat": "economia",
+      "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWRNNktid1FPd1diend1dE9FUzZsdnFDallXUlc1T0xrcHNiM0FzMUxCd2plSEIyelgzU0cyWHBFci1oaU02VUlUQmVsT1FjZjVzY3p0NlJBbzlzd05UeUtKWGN0S0dxcndMMmg2X3NZQmJwMVVNd3IxaFVFdTVPS2JJa1dCZnlUWnRTdVlkYjRRU3JGM3VPSG1qVlZneUpEZkE5bkRMYVhlZXVjQ3FqS2hybzQ3OWk0b05FNTBHUTEwWXRHRnc?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Governo prorroga subvenção ao diesel por mais 30 dias",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNndINl83Qkl1R1RLWmh0NU91MWVmTTQ5QWt1OGlVSDZ2SnozMEwxY2YzRG56YllQTnVhQVNoWWJuMjBzSkJFSjQ1Y0I2ZWl4ZHhqT1FCT1ZnYjN3T2ZwZVdKUl9XaWJFb0dMTXBFYkhFOWxEQ3p4X3V6ajhBU3dHYlFMUWxieENLMW1Kb0IybHF0bklTUUs4WFNOU2lEUk5yWk5TOTZoS2JyUm81M25SbkN3dFdmMFdqT05F0gHKAUFVX3lxTE1BRXR3dElkWWZxTTg4Z2M2VjRhaURvZHcwT2NEcmE5NUFFXzV2TExKQnE3b3FzcXlMRC1OenF4UXZyVm8xNGVFaktGT1ZFOVI2UmU4dm5KcVlMbDE5MU9yclE5YmVKTTlWQmw0eDB6dmJIQmUzbTZYaHBUdnhRcjVGNW5Vb1E2VnJvNlFMNVIyNDVYNkc1U0FzOTVmZkVQWEdGMnRMbUN6eTZJcVpkak96cXJDek9admk4RVQxbG5SWnQyUUo2TWtRT0E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaTZ1M1piU181UWlScTEtd2VoWjA3MGdWRjBRby00UU1oRHVxVTU2SFk4RXhRUnc0VXhMWFd2ck14bVhSVTRGaUR0Q3JEU2l0elVUNjVjM3RxMUlXZDRGNHBOY0ExazMwWUdyUnNNcndpbHRBNENCNFctSWdkbXUwbEhBRG16aWM1VVctMld5R2cxMi0zdi1SQmdQRUotdWFJV1VDajd1UFBsaFh40gG7AUFVX3lxTFBuLS1tZ1hFNGZpTDM5czNzdVI3LWtuOTduWS14LXpmTkRBVkZvMU9kMGlQQUlJSGhGQTBDZEoxUkRmTGJ5WjJGRnNESERET0pCZ3BEQ2lNZTJad2VURXV6c2JnT09YcC1majQ2TGZQb3RvNUJvaUMyTXNjVzBJQmtLNEpvQ0M0RVZNMEMzaFFCdHB1NEE0VTN1OFVmS1hheXBnMEM5NkxkNkplb2lIeURDcDlpSjQydy00bVE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Ao agradecer a estudantes, Lula garante verba para a educação e defende gasto correto",
-      "fonte": "Partido dos Trabalhadores",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeXQ5SmpSaGdZRVFtaHRrMDljTXRoRFNoT1RZMmU4bXhoWVN3QmdFRXh5OGlxc2lGYlJHY29Pb1EyaDQzR3R6dWhSWjZXTnU3V2hxckpIQ01zYXNGU3hNRGJSejIteHFFOW9LUlJlQmZUMlplbm12bVBXUlpTMWN1Zm9weEFOQWZRYl9vMFliUC1uV3hpaU1IaFhSM1R1elVGRDdJ0gGrAUFVX3lxTE9aa0tMX2RFOW9hWUdrc3dxS3VwSTNsVE1nVm93YS1sZjVHOGZreWJQOWctR0xBLVZoaDE3T3RHcUliNjRrYlExOFRYcWV1UjNpYmhNcXdZR0dHS3VHZ3ZfU1ZRaGRSa0NrSTdnZ3pWSzdRRXEwTjBvYkx1UVpFTFB6YXg2c2Z6RGtRekVnUWlhODg2OVE1Z3AtUF94aUFTalVlMmluUVdZeHdCUQ?oc=5"
+      "titulo": "Nomeação de Trabuco comprova estelionato de Lula, diz Renan Santos",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVFva2M3dXIyUnBlb2hxSDlRM3JMUm5RWUFIUFhmWVEwQmlBWmt3aklOOXFoY0JpT1ZnQ2NkOGk3enJwcFNPV3Z4UVpSemR3Y1VWcG51UWNTR0lfeUN3T3phOVhEejIzMTUxUktrYTZLTUp6MnJ0YkUxS0xjN09HSmF4VlBlak9BeG1ucEFTeklFUjZfcndUSi04SVlHN2NpQ1FKa0I5UHMwS2hs?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Adolescente morto a tiros pelo pai tentou defender mãe durante discussão em prédio de Fortaleza",
+      "titulo": "Lula se desculpa por fala sobre estado de saúde de FHC: 'Cometi uma gafe muito ruim'",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaElFNllXcWxVajVHQXJtVkFTOTBwXzQ5QTdIbDNHOWI3ZUJkQ2V5X2tqY0s4bi1XcmlBWEYzTjZrTGlNa01aNWpFNVhNZUFuaGhMX2ZYY2JlSXdNMlZwb0w5SkdoaTNrMmJqaUJyOF85NkNyRmZTN1hLQTVkOWVoaFBNeGw1dk0zNGFDbHJDY3E0cUpWVkpuNmRJNWlnZks2S3NfWTh2UFUxc0VCNWhpeF90RFhnZGVpQjZ4SW9RbnZZTVlySXBFZUVnZFhhbzM4R0JxV05JR2xMWGN5NHBVcVZrekHSAfMBQVVfeXFMUHdfWmhDYldEODFleVZiMVZsbHNYRGx4akVCeHpYVks2VkhIaHlLUklmU3IwZF9LdGRiazJTYnNKRFJWN2JYQ3k0NS1JaVB4WFZySUJ2LVFZUTRVN2RDRVlZWEQyblljSVRrMVRZM1phM2ZQRmZ6WDNwQ3Z1ellNU25yTjV5a1dTc20yOC02WEVSZjJWXzhiT1VtYlBTbWNSZHBSUUNYOFREenVtTldjb1JSQmhXNl9OREtLc2tYZTFnemEtd01IdC1UbWtpRjNUTnhfVnY5TFpmdDZLMWw1bXBqRXZ0UWFtSVJUbHM5am9IdFBF?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWFTT3NtN3VScVJnQ1FxN0VkNWxIdjZXUWZ1TzJMTUtNNXI0SVNlNHJLeU9tRWFUREFZRnZZWUZOSzBVbVRNNG9IR292N29oT3pTYXhKd1JYTVRJemdZVzEtU3pBTXJvOURaV0UyNEE5MnYxY2lvZllpWHVhODJkRFgxbmJlUFhOVTd6ZEx1dFRDdFdtZjVnc2FzOWZ6SHNmY0FRazhDakZrNWc2bU4zX2c2SW5JbXlt0gHHAUFVX3lxTE1VUDN3VnVnVG5oYi1OZHVHeWIzOEo3cjRsU3NodW41MXFvWWwwbWdtYkZFTy1pWUYxY1UtV1pGbEVtMDZ4SzNxQ3RMREY4cWNlelVVSkxCNFlPZTFrSHB1THFJbEVpelZaWmxXZlNuVzhjQ1ExbWdTbkVRcWluT01OdjQ1YWRMb25RMnV6ZDZoemtEX194NUlMN2NZdGNHb1BDcTNpZWh3NmhveGNIOEMtam1WeGo5YVdnM2h5YUN1RjRMMXdWdkU?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Milei volta a chamar Lula de \"ladrão\" e diz não querer convite para posse",
+      "fonte": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdG9sUWJlWGxKQU5BamVta0VjWk55ZE1kOWxvRHBJUk5PM1YxanA3djBtOUFsdlhiOVI5SmRGSjA1TkNndGlTeXEyT2NsQnJxbHF0LS0wSWRPV1BUWV9CYjluSnQ3d05BN2gtYWI3Y2otLUdBOUc3UE1HMHJKOXZqQ0hIdlhEeGJDRmFJWjRnMHU4em9fck53RFA4dUQ3RVN6MDZfOE5VYw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Emendas limitam políticas públicas de longo prazo, diz cientista política",
+      "titulo": "Força do Congresso e emendas desafiam governabilidade, diz Carlos Melo",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkxocmdOVHlJMjZ1b2p2V3RoWlBhaFpaVnJGZWRpeGkzS1Y1Y1FvSGRtT2Zad1JkWVN1N0hlZ0ZlQ0duMElUTmFweGd3SXowT21COFRuR0Q0cGwzZVpRTXU0QncwYncxZkt1cmh2ZGJBWUIxSGJKSGQ2ZjFVejV4SHp3aVNNLXdza3REY2RaR1ZDaU5GZFBTQ0NraDl4d1lKcXhjbU5lVlVvUXJ3c3BocQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOakVWX0ZmMTRCUDVJTkRZZmFIOGR3ZTVuLU1qWXRySERENC11R21GX3l4dzU2TjdjY29RYWVEVzNiS3F6bmhTLTJEdS1YV0FBWVYta1ZqejJOLVpUUTNyMUdRM2xGQ2pwMzg0TTIyQmMyamx2NDNOYklxR0VjaW1OUjBWVTdFVU1oX0ZfcExrYjY3d0VnSlVUSklsNDJHb08tYUg3ZHdIelozOEM2?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Benedita da Silva encerra trajetória de 40 anos no Congresso após abrir caminhos para mulheres negras na política brasileira",
+      "fonte": "Jornal Grande Bahia",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSmhKVlNEeFRTV2Utb1A3NFBmOWo5N0E1b1ZrRUQxS2hLTTJYcnNkZFB1bk45WlVIaUJsYUJwUmtTS2NLNXlJSXhVbG1samRPTGRNUzZCYzhla2dQLVM1d0E4eDdnd2poeEtPdHlCZmxBZGt0dFV4em5ydDlwaVc2Rmc3b0UxeG42Zzh6a0JEREFSelcwRkdjcS1WV0kzX2kzX1VwZ25IR01qTHA0Vmk4cTZ5VjF3RmxUdkFRaVRseGFpTjRoZEJpbGNJSHdPRTh6cTVON0dJVFBPMUlqelRxdFdFZU9xQzFYQnVMMUZiVzU0aHFVb0l4VFBB?oc=5"
     },
     {
       "cat": "politica",
       "titulo": "Fios clandestinos terão prazo para ser regularizados; entenda regras aprovadas pelo Congresso sobre compartilhamento de postes",
       "fonte": "G1",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOT2Eyb0hYQ1JjYUk2aXhNRXlYZXVZcU1PTS0zLUZ2YnU4ektETW1tSk5fQ3pLN1MwelVrWklWaU1fck1EQndyVEc3U0pPZlNvLTNaT25WY21EUmxYSmoxbEN3QTRBUjVJOHdUc0p4ZWlCZ0EtNUdnd2R1dFpNZzNKUjFWZllxUFd4X3pGWnMyYTlkbzNQZnpTQjluTEpyemc3VG15Q2VvU0YwXzJVcTZzUVNmWEpBQzlOWlZOVmJDRjZBSWg5R2Z1Y1JtYnpPVjE4Y3d4WnRTWDM3YWFrZnFNZVNyNmQ2d2x0ZWxjSDJlMjRZWVZzcXNKbkFoSXVHZkxnY1hYV0NQYzF6cVhl0gGbAkFVX3lxTFB1MUV6YnlqM2Jsd1N4SXF0NnlIbklSbGswODNyRFAxdV9WN1RlRGRrQXNJWTV4T3N4SGRtUGN5d0Mydkx1bExjaXRrTC1GTFFvb2Q4NFdYM0ZWVjdJdjA4V245S3FueDZvbm5uN1NfQjJnTTJrQnBVSDVsN0JKWWJ4dnhSYkdzd0VwZkwwQnBqcFBDdXRHVFZLT1VuWTNjbFRXeGNINHhaeEVvVFgtdHNTRTZfZkFLZnpZRmZpRndZc1pqZXQtZUY1M2pFRUEzUDE0X0FOXzFCVXFUczFzOWRTdFVrMEhITHVHRndldlRiSk1OaTBXbDk2ZGI5UzlyQ1JBaExtSFYyMzZNYl8xVEFjOElYNkhGb3dJdmc?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Trabuco tem o atual Congresso a favor, mas há dúvida sobre o próximo e a sua autonomia",
-      "fonte": "NeoFeed",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc01uOUY2NFpRUUI2TFdkM0hfZHlfNndBYV9vbjFsVnE1OGkwbDFBYmtTRExHUEtjaV95Y2dqc3JkYmVya2VJc09UQ2NUZjROTHlkc29HYjJkSTdCeVhOYnZzdTRFVmp5V1JZWnQxZ2xqUWlHS1lCcmtaRG8wRFdFNWFCSXpTU0dfbmgyQjdvUUd0ZWwwaTIyLVk1bWhmS3RKQ2Y3am5fckl5QVFETTJOVFZfeHpTUQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Dino cobra explicações do Senado sobre situação de Flávio Bolsonaro, foragido nos EUA",
-      "fonte": "Brasil de Fato",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbVRjSTZoWFRBREtJVExzRmtDSnBibXpiOHhZdU9mc2pDRHpNU2tYUm91SkVQS3VMR2dBdFFGWnp2QmtCODdYbV9DN2dQVFhlMENBSm9uTWh0RlRKVVBubWtJRmNtUzdmVnBSYUp3eTdmd1hZQnIzaWV1aVJDZkdVdi1LWjBCV2JTc3JFcmtTOVJUb193d0tUbHU1T3RtNmlHWTktaWl5UV8wQmFhNTVNVEM0WFBFbWJQOVpZRGNfWHgxN3RHejVB?oc=5"
-    },
-    {
-      "cat": "eleicoes",
       "titulo": "Trabuco participou de encontros para aproximar Jair e Flávio Bolsonaro da elite financeira",
       "fonte": "ICL Notícias",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91NmNuMXZKUlhKZzE1TVVzcGp3YTczYi1DWW5xSjZwTlBCbHdEdkl6NXl1a1B0amVCT01kVUZhMVZkMkNmaTlIQlY1LWJmWEI2RUxPQVNvZ3ZaSXhwNVZIenlqTWdScGNZRGxYeml4SHZNaUd2ckhz?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Flávio ironiza escolha de Trabuco: \"Lula assumindo que é Faria Limer\"",
+      "fonte": "Congresso em Foco",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0pTN0xEVW9LLVRqRG1Ib2t1SUx4ZlVBbGItb0YwMzJFYjVBWEE5djg1Nzg5YzdQLVFjZ1ZPdVprUWxHVXotcWs5X2FlZFdraF9QM0luVUZ6N1JMbTB6V01ieVN5S1NoRVM1NER5ZVFzN0hoTHY2YmtQRUdERWd3VHpOUFhpdTZLeXNxbEhzaDJjSUliNjVsS19hTU9BeC1uOGVmaWpzNmprcGlDa2ZndlBTLXJTbDZV?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,14 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-11-28T10:04:45-03:00",
+    "atualizadoEm": "2026-11-28T17:57:39-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
