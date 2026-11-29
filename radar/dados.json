@@ -164,11 +164,11 @@
     "ibov": {
       "pontos": 176573.34,
       "var": -0.13,
-      "anterior": 176799.84,
-      "minimo": 175898.8,
-      "maximo": 183625.66,
-      "hora": "29/11 07h29",
-      "ts": 1795948163787
+      "anterior": 176800.0,
+      "minimo": 176573.34,
+      "maximo": 176573.34,
+      "hora": "29/11 16h17",
+      "ts": 1795979876550
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -1.99
       }
     ],
-    "acoesTs": 1795948163787,
-    "moedasTs": 1795948163787,
+    "acoesTs": 1795979876550,
+    "moedasTs": 1795979876550,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,75 +305,75 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
+      "titulo": "Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3FyMFo3U2s0SjUxaXppdDVDNjhOWnF4SnU5RnJkODMxU09TLXNNOXFXRnlVRnRiTVZ4X0NpamFRMy1qMHJwQzVNbnJkV0V4b1BuMTF4bXZuLTI4TzBOdjlIOVg1Q0M4eFI5Wmc2RC1VeWhZZFBqRzBJRXVoeVB4enEyOG9rcndZMnJuZzV4SEFLSWJVb0ZQVnM5ak9JSUM5UFBMTW5NUzE2c0xYbWtsejQ4WHJmU1840gHHAUFVX3lxTFBpM3VUaGpxcXR2dExxOXlNOGhibndZQU8yWThYSGljOWNHalNKaW82Tkl1eHp3VW9Bc0xLTHN3c1JnaVlhcnNKSjBQR3l0STVsNDFSc1NqT2M0WkVVSzhSeEp1TDBYT1F4X0Y2bzAyQ1ViR3pwVVpsUE9hOE5La0Q1bTRBWVM1SHJnVmVoVVIzbnJWbE1PRHJZY1VqTDR3emRFTmE0STBmWlZqSG5SeXJfRXNkcjFtUEUza2E4aWVHd01wX2laNWM?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Pendências da reforma tributária geram pedido de adiamento e colocam ajuste fiscal em risco",
       "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZHVJOTRncE11cnlMMmNEVzFhU3NEWUhhNkl1VTUtdjBXckdHZG9nVXRzZm9manRDM1FIRm1HYW1sOTdmU0l2ZmQ5RlVtR1JwNDNQU0hSOVlPVnVrTGV1Nzhib1VKbWstMWhORFNwQWVXTFc0WjVjQkVvZXF5akNsR3F0OGI5MmdodE5rcGlUam11c2xCeVRMZDBuSW12TEg0SDk5TXpHdzdGc0Zycm0zUmpSXy1aM0VSTmxEN0FNeDlmeW51M3Zj?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcnZNZXFDbG1yTVhNVUZVZTNsZGxsQUU1elVVYm9TZE9neGxCSkRYMmFxcEJlNm5vcm5jZjBzWUZISGpmWklBd25mbDl3UjliZTYwVjN0dXgzV0Z1d3JERTdIWFVIQkNpci1zR0JXTnFZdnlJLUJYQmJPVU95WTd0b0F3TDJmQlp4WWlad0R3YmlIYnR3b2pIazJtZ1F3aUlDN0RpYkpSYlVRTThORjdlS3gzbHVidjQxTUlLbV9BbktkbWg2N1l0S1UwYTBJUFhrTHRzSEJkQ0FrbXc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWRNNktid1FPd1diend1dE9FUzZsdnFDallXUlc1T0xrcHNiM0FzMUxCd2plSEIyelgzU0cyWHBFci1oaU02VUlUQmVsT1FjZjVzY3p0NlJBbzlzd05UeUtKWGN0S0dxcndMMmg2X3NZQmJwMVVNd3IxaFVFdTVPS2JJa1dCZnlUWnRTdVlkYjRRU3JGM3VPSG1qVlZneUpEZkE5bkRMYVhlZXVjQ3FqS2hybzQ3OWk0b05FNTBHUTEwWXRHRnc?oc=5"
+      "titulo": "Pesquisa lista golpes mais comuns contra servidores. Veja quais são e como se prevenir",
+      "fonte": "Extra online",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTUNnZWFYVjVEcWhNWHdHNXB1Q1pZNUhEQ0FJMWd0TEZtb0xPUVBPanZxTXB5cHhSSF9nSlpUOGt1SGU1M3dGSWdoWjZSajBGaGI3NU5VZWZZVGs1VndsTXVZQnZZYkNIV3Z6Zl90Q0VaX3JTTlVNbWdYMFF4d21QT0hGWVFTTXlsLWE0YXREaUV3WUtMaEhpZFViX2ZVeEdLQWxZM25jVkFrSGFXZDBwUWlTRjFFc2xhd3BlRUU2c1p0UjAweEY0VUhYZU1aRDY0V0oxdkdpZ2Q2cy00ZDZwb2FfdTlyZXA2N0ozN1dB0gH8AUFVX3lxTFBrdU1UOTBQaE5JMTdtZnVERjIzQ3RrRDZwenRJLWxtdjFxYS1GbjY1ei1LSVBoZHlnSzhmbm5iU2JZRlZpYWNmZDNZczQzbElWLWJkQTA5ajktelF1LUdHcXVUUWdDTmhKSkRuMmJBZzVYUzhacy1LOEx4NW5HaWlhNWdyeHU1amtiaXA4dXVEcS1XYXkyS1hxTE1mSF80NDRvaFpYQWhrZ1FtbV9Td3pyWkEwOE1Nb1NTUEJzajlidUhQcWctWUlZcnZpZXlrYjFjS3lsSGoyMTQtMmthUlRLdGV5VWFZWE90V21vZnowYmxnSmwzODhjYnVoZg?oc=5"
     },
     {
-      "cat": "economia",
-      "titulo": "Governo prorroga subvenção ao diesel por mais 30 dias",
+      "cat": "brasil",
+      "titulo": "Fachin diz que considera inadequado indicar nomes para STF a Lula e que Senado deve analisar escolhas",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVkpxTzBxUmxua3VPQm5HUjRrT1dMVW9MbVk4eGpHY0tRUDItWXk5NzhTZUZPRlROdnhsU1pIRzJ1bkxHZ1lYSlRDRVNlbVpTaGd6QXhUcnRZNXRkX2VuS3lIb2xmam1Ja1hHODdBT08zdlIwWVZrYmRLOEhuSjZKaTkyQnFzUWxJWXlzQWNKcF9heTdldkVxdEhlT2ZhbHZwT0NranZybHV4b3NSdEVZaFoxQkJ2cmhoMllIVTlVcVdWTW1ySFZabnFLRTBOejNQUmo1cXRKb1lPYTlQRHNIN0g3WjN2NzlqbWJtWUpzTno1UdIBgAJBVV95cUxPYkwzaXV1WjFxTnM4aUpONjh5RmttWlp4ZGNmSU5YU3FjbzkwRElOcDZGREE3UTB2RUYwMURwNnZJZGFIMHU1UUw4TGNHbHdtemJRd19mZlhlS1lIOWprR3MzeTl1Nl9XOHFOR3d4cFpYVVpZdFRISDNLcW5ScHAxV0VWWlNCczhXUjZJZ0hlM2ZyeENfZDFSZGdWcHo1ZUlCdEpTNjFHZ3JoVlBOZ2l1Q3BBSlhsZVRvR3o5NnVnOVh4RzJYYTM5NDhLZlpnTVhlcjJqV0FfWkMtSTNLSGNEcmtGX0lGbF9rbEJrYkdLZDBURkF5UFpXMl83dXlCY1RS?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Debaixo d’água, Matias Barbosa decreta situação de emergência; VÍDEO",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaTZ1M1piU181UWlScTEtd2VoWjA3MGdWRjBRby00UU1oRHVxVTU2SFk4RXhRUnc0VXhMWFd2ck14bVhSVTRGaUR0Q3JEU2l0elVUNjVjM3RxMUlXZDRGNHBOY0ExazMwWUdyUnNNcndpbHRBNENCNFctSWdkbXUwbEhBRG16aWM1VVctMld5R2cxMi0zdi1SQmdQRUotdWFJV1VDajd1UFBsaFh40gG7AUFVX3lxTFBuLS1tZ1hFNGZpTDM5czNzdVI3LWtuOTduWS14LXpmTkRBVkZvMU9kMGlQQUlJSGhGQTBDZEoxUkRmTGJ5WjJGRnNESERET0pCZ3BEQ2lNZTJad2VURXV6c2JnT09YcC1majQ2TGZQb3RvNUJvaUMyTXNjVzBJQmtLNEpvQ0M0RVZNMEMzaFFCdHB1NEE0VTN1OFVmS1hheXBnMEM5NkxkNkplb2lIeURDcDlpSjQydy00bVE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0xTSjA2blQ5S2x5MHZWZTFRM3Z1T0RxTmJGSjI5MnBJSXdMWVZHMUNmVEFXTjFaM09GZ1BLVGh0bG5MQ2VjT2c1QlhPLVZRNE4yZzhRZ2E3ODRqQS1kQ2RnY3pQX1pITkg0SkdXSGdtb3JpZkx4eGoyU2otZkdWTmVWek1KMUJFSTJsZ3h2VGxkeGx0MjZtckQwTmFhTER5eGpaaUZEM21QRTQtYnJzTXFuOUVPUGtid1h1VlJmel8wTWYzR2fSAdQBQVVfeXFMTl82SXlRaHJSSUtDUlBlQ0ViYi1nOXl0aElGUWhybnRwaUR4TGxpYUw2czM4LU1sSlNlaHlGZkNfTU0wRE1XcWVJeUpMU1RIT2Mybi04enpHU2NQR0dhMzI1Wl9aOGx0SF9GckhldkVCTUFYRy1uR21fbS1mSXB4cmlOZ0VxLUdIbFBaSG9Qa1V4aTVHNHR6cE40SUh6eEtXUml1MnhQcmtLWFl4SkZfT0c0eElyeHh2OGVXaG5LN2tyX0h5ZEQzNE5vTXJlZ2ctNnVVUm8?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula diz que escolheu Trabuco para a Fazenda por relação de confiança e experiência no mercado financeiro",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeVo4SmIzYUtZX2F0OE9LOHdjVDg0dkl0cEdZVHk0NWR4RXhiM3JSTVZnOTUtOU92RGR4d3k2cmx5N2Z1aEtpZ3dDdXFMaDBWR3BidGxoakkxN1JnTzlXTUp5MHl5RnZGaURJVnFFd3VFRzAzeXc4Yk14WEduOEpaczQ2TmJ6UHNnNjBRcGRWZmdUZS12aUNGd3J2ZGI3NzVlLUdObXc5MVREcS13YVJSNTc0LWdxTERVODVVZ0E0bEpLZnkzSDJUMFVabFQzNElZNDVlRUN3aEJGZ1doNGpJV0VuNFVjVzBVdWRvdmZUUU54SFBGZ01pWkVZb9IBigJBVV95cUxQWTRVXzVWNjNHVWFVNWlabTJLMm5keEpva01YMFFva3luNU5RNU5mQjRRLTFnZGpOQ3NndU5ocS16TFo0dVJyYTVkUzF6bEp6bExQckpRWW1DcjY2SGtZRXJ2VTdHMmk1Y2RWMGtzbllqblcydEs2UUtLbno4VzEtWHVVdVAzdWdIVE9WaHBSMm1MSHFCazJwZjl4QmdDcU5qLVlMdFZ1Q3BWejlmV1Z1WnhTa1pVWXN2bm16NEVfMzZibkpSWUt4X3pydkdoOXI0M0dTbkl2cmw2NmpacDM0RnVkbmd1TnA2aUplaUtXbUI0Q1d1b2owMnZweDd4UGpsU0lHMFBuN255Zw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "\"Conversa com Lula será sobre anistia\", diz Valdemar",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXJtU1ZBR0VNTWlISUJ0MldDeHRmdUluMnJtb2I4NzJ0aVNJYjhuaEoxTWRaamZQZGllQUVwRHQ3MG5CNTlNcWRBMFpmMGpwQkNRMF9oeFg2Z19DRTBLdndmMzNVTjFlVHNuTUpySkg3RE1HRG1DSlkwbzVnN3cwVXpzaldRREEtWTVtZFBmWVkxTVEwT0lNYUt4Sk1TMzJjNHpuZXRB?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "‘Figura especial’: Lula elogia Cleitinho e promete parceria com Minas Gerais",
-      "fonte": "R7",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWVVY0RTUHlMZTduZnE0MkMwNkpERHpiQkI0ZGJHVHMtZWFmZ1J4Q3JLd1JSN3dPS3hhc0Q5QXRJdm9SaE9WSXU0YWdQcVhiUno0UFFVU1JnZ1hIT0dmTXFsRlI4amhiMFhnZzc1RWNJb3prNlprTTdjVVUtNFJUd3lYY0RJSnF1NmNlMTNpQVZ0b3BSbUQ1MDZXMFdPc3dNS1JxcU1WSkZrRDkxelpRaEpKMGRfZXM?oc=5"
+      "titulo": "Valdemar está disposto a levar mais de 30 parlamentares do PL para a base de Lula, diz Edinho",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdnJhd2NMZVRnTzdONC1kdGllUUdDN0s0dVQ2SFBlTUItUkozNTg1Wk9aYUJHTmQ1ZnozODZuQ2oxUU10aFNYN3Q2amh2X3hYUkxMZkRpVW5CZFdSc2hTTGlfbENReVJCMmlKdUh0Z0ZPZDZ5TzhValpQV0Q4dXN4bVlLNnRyUmV4MEpVLU5ITHhYUnFVV2draEV5ZGgtT05zSUFlQjZ2a2VSVmpkVmRHbVJGTGZwMGJTM1VTN2p6Z2Z5VE9Sc1JHak1wZU5QLXhxZHBtT2p4bnk2dDdTU29jQmhvN0N3eUxkNnlCbk1VNNIB_gFBVV95cUxPa2h6Wm4wbkJIanNhV0tkZU1YdjZCVFZ6TzI2M3hCa1Z4VWpDVTlKTlM2R2FLeG54NDB3OEY0d3dwbTlpcnlTNkMyZXotZF9SUTNlUTAwbzRseTBJc0VzS2NZX1pxbmVkdDFQQnFYcWdUeGgxSFpqM1JjS2djVGNPcldGYkpPOHBmZHl2ZkhweEc4YmtoT3RaQWJvRFlWaXRwdEVmVDFLLTVlYTQxSG94YmhuRURldjdmV3hJTU5HS3B1VDhDSDdCWFNNcmhNVERmM3VKeFJMUTRVWm5ZMDhFWEYtTHdoUUlrZlg1Rzc1ekl4aXBvY1N2azFKbFhxZw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Benedita da Silva encerra trajetória de 40 anos no Congresso após abrir caminhos para mulheres negras na política brasileira",
-      "fonte": "Jornal Grande Bahia",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSmhKVlNEeFRTV2Utb1A3NFBmOWo5N0E1b1ZrRUQxS2hLTTJYcnNkZFB1bk45WlVIaUJsYUJwUmtTS2NLNXlJSXhVbG1samRPTGRNUzZCYzhla2dQLVM1d0E4eDdnd2poeEtPdHlCZmxBZGt0dFV4em5ydDlwaVc2Rmc3b0UxeG42Zzh6a0JEREFSelcwRkdjcS1WV0kzX2kzX1VwZ25IR01qTHA0Vmk4cTZ5VjF3RmxUdkFRaVRseGFpTjRoZEJpbGNJSHdPRTh6cTVON0dJVFBPMUlqelRxdFdFZU9xQzFYQnVMMUZiVzU0aHFVb0l4VFBB?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Força do Congresso e emendas desafiam governabilidade, diz Carlos Melo",
+      "titulo": "Planalto foca em aprovar pautas econômicas a um mês do recesso do Congresso",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOakVWX0ZmMTRCUDVJTkRZZmFIOGR3ZTVuLU1qWXRySERENC11R21GX3l4dzU2TjdjY29RYWVEVzNiS3F6bmhTLTJEdS1YV0FBWVYta1ZqejJOLVpUUTNyMUdRM2xGQ2pwMzg0TTIyQmMyamx2NDNOYklxR0VjaW1OUjBWVTdFVU1oX0ZfcExrYjY3d0VnSlVUSklsNDJHb08tYUg3ZHdIelozOEM2?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2xrc0xzN0hCUWJEY1JNNVNrcTFHTl9FU0p3b3FpWUVsUksxRTJ5WGI4S1hUWGsxV3dSRnFPOEJDVUZJVXkwRnRaQm9vMUdJQ2xuN0pDZzJMWWIzZDAwd05feE00NHZROTM3cUhDY1JOSHZfYzltdFZ0d1BJT0ZfUUg2eXlENmc0cHhIWGd5Yl9DdHRjaGdpcUY5X0NHeEUtTWVYeUhDaTFSLS1RenRzaVA3UnM?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Governo e Congresso articulam drible à Lei das Estatais para acomodar derrotados nas urnas",
-      "fonte": "Jornal de Brasília",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZkt3MFBndllEQk5iT2lmYjlRbU56a2JJN3piN2hpaENzckVCdUFOQVRiRFlBbmExdW9OOGo5LXFpUHlxQ0xmZ1N5bk9qOHBXSjVTUHh5YncxYXo1cTRjaGEzcDJYRHNUOTFoeFNYVm5aZE5yZUR3a1QxVUVuVVFGLU1HMFBGZnppcVBPdWtWN0hXVm5YT3dMS09jbVR5NG4tYkpnbTFUUnR3VnBpRUpka25EczlzWU5NaGF1WlhFRXk0bFhJdzRVQ0xFTFJTNUo2aThwcE5yd29VVWJJU09rRzBNMA?oc=5"
+      "titulo": "Avanço do Congresso sobre orçamento dificulta planejamento de políticas públicas, diz professor",
+      "fonte": "Canal MyNews",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUluckpiWUUzSEVSNHRyTXJ3dkFuZmI3eWhXcjQzQWdIM3pRUExic3h5U1N2ZGtJeEN4elBmN2hOUzhiNzFJd2VxajFtcUZJMlR5WVV3OWRqOTkyV1E2ckR2QXB2QzhxSWk3Rjc1SE1feGVrVXFzbmFqbGw2UUtTQVctcEVlQ2Nab2lKNUJ1NlNpUVZ3d081Qm95VWNXWWlTRWNCTndoMTN5VXpsOXpYejc4U3pLTFBUSDM0TzlfdzljT1lZOFByekhmdw?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Maioridade penal: Congresso já teve mais de 50 propostas sobre o tema desde 1988",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSEdIbE5MVXF0eGg2ZTdpc3J1ZGxBQ050UHBRTzB6SDJQczR4WjdvWGQ4R1BPZ1hJOVh6QnlEdHc2RnZHcVJZQjJjeW93S3ZBZWhXbVpzZUxFUUFHcEpuay1SR3BlNjZPMk5nVDlDbFZWSllJWHZFeDJNN1ltbndLaFd5UlR2T1BEN29ZTkdGTTNBRlNSeTRNWExNWHlLU0dnU3hGR2FOTXVmQ1RJb3RfNnNoZDNMcU9yWHZfNTd1ZG9sWXhJWi1TOTZSVXZVRVHSAd4BQVVfeXFMUFNNcUlQaEFkVmZaSVFJZUM3c1pzN0NZazBPMF9qaHlBSUJGTGpZT0hzTkgyeFVxODZsUk1tNjNUZFpoeU1abm9fcURldUIxM3d5c3Y5ZjdzR2hjSVF0QjB6X3JJOGdrcUduS1hOdHpPckFFMV9zdUxVXzNGbDhQRHJXYmJjTjctN1gyQW45V2t4eGltaC1NeWs1SGtvVzdkY1UzOXRqRUpRSUtmRmtfa0ZUMkMtYjI1YTFMakdwbW0tb2hTc0w0c0NpX2dxall0U2Y3bVRIcjAyZmV6NjRn?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Em fuga nos EUA, Flávio Bolsonaro ataca Dino por suspender suas emendas",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0o2UVFjVlpmdE1ROGNuUlpwZ2dPUENXNl9vSTRhM1NuQ3FHZjNwc0VqUHhfdk5Ubm02T1lGT2tBaW1KVGU3T3o1eDhCNlZnS3gtOGxkLWJEcWJxcVBwYlRJWWJ4UGJxVy1SN210bTNoTmJBRDNwWVdFeFA3SzJ4QlNta1RFZHdZY2ROR1BYWUxDSHpFUzJGZUNPSHdxZ0VJLTIxQ2gydXBTNExCLVkzSldB?oc=5"
+      "titulo": "Carlos Bolsonaro quer herdar gabinete do irmão Flávio no Senado",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlRRMldSbmpoT291RElLdDZCTGtycDc0dmsyWFZIWFc3TjdyeGtqTFZEZWlhcFFmYm04YUdLaXBTa01WMGdhZWFZVWQxckswRjNyQTMya3hTdVBVSFFWbFpkZU1MQXRFVjEwSVlEeTZtVkFqN2VoOTNMMVJYbVZqdUt2WWVzUFZCQkhTRXZzVE4yQkJlWFZLZEhXbDF2TTlQTlZJMmFzd216d0FHVTk0b1FGeE9qdllyMXfSAb8BQVVfeXFMT0pralMzbGcyVV9TWVBDalpRdUhXTXBuNmFrNnN6aGpEeVBNdmxTTjA1ZjI0UE5TRDM2N25ObGxISUpGZERxS2g1MXlNRnJPVlhSSEFyNk52d1JNbTIyWnhzcTdGMDBoNy1XdW1XUENuemt2RnJQVEdKNV9TcUR4bzFGMWZOa0IxdDRXVkhnOUdkRWg1Mmxjb1dYdVB2cVpkUlVKa1VkeHRTQmtyc045aUlMOHlDVGZWc0FzQ05kOWM?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Trabuco participou de encontros para aproximar Jair e Flávio Bolsonaro da elite financeira",
-      "fonte": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91NmNuMXZKUlhKZzE1TVVzcGp3YTczYi1DWW5xSjZwTlBCbHdEdkl6NXl1a1B0amVCT01kVUZhMVZkMkNmaTlIQlY1LWJmWEI2RUxPQVNvZ3ZaSXhwNVZIenlqTWdScGNZRGxYeml4SHZNaUd2ckhz?oc=5"
+      "titulo": "Como Lula virou o 2º turno sem converter o eleitor de Flávio",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzNwS1ZZNldJRXpadXdxRkZ2X1hWYmVHT0NhcHdSelozUTEzam02YzhLU3RxLVhxWU44OU5EaXhQQlpKa1I3TVdOU2RBSkVCRDROLVVValJjYnZPcHRRS3N4dmc5dVhXTjFWeFQ0a1JwN2h3SVhDTUg4bmNIN1MxU1hGemRXdTVkTkNPTzB3cC1iaE9jVGZJbDh5RjlSRjFjSUhmVnlET3VKUjI1TUREV2h4VnlIaThaTWtn?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio ironiza escolha de Trabuco: \"Lula assumindo que é Faria Limer\"",
-      "fonte": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0pTN0xEVW9LLVRqRG1Ib2t1SUx4ZlVBbGItb0YwMzJFYjVBWEE5djg1Nzg5YzdQLVFjZ1ZPdVprUWxHVXotcWs5X2FlZFdraF9QM0luVUZ6N1JMbTB6V01ieVN5S1NoRVM1NER5ZVFzN0hoTHY2YmtQRUdERWd3VHpOUFhpdTZLeXNxbEhzaDJjSUliNjVsS19hTU9BeC1uOGVmaWpzNmprcGlDa2ZndlBTLXJTbDZV?oc=5"
+      "titulo": "Exposição de jornais reúne bastidores da política no Ceará e 30 anos de eleições no Brasil",
+      "fonte": "O POVO",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOFhEUkFoNkFVLUc3amppLVRoSHpyWDBHcEZlTFZROVQ5NHpOam1NTWJVSU1fTE9hUlFlN1ZtVlFLeEhHdm01aG9WdlVMLV96MW9VQTlnNjROTHNTVW5iU3YyUHJmaFRDekZ4NW9aQkppWThwdHczRFd6U21SRjBHaENTWmZrWktXRjVobWJscVlHNXZZTlVXaVdPdmtxb1JuakJaLS1kd2NBZ2RveXlqbHNCcEJlMkwybGV3U0FvZDAwZw?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,26 +1536,22 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-11-29T07:30:21-03:00",
+    "atualizadoEm": "2026-11-29T16:17:58-03:00",
     "ok": [
       "BC selic",
+      "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
-      "8 de 8 ações"
+      "8 de 8 ações",
+      "12 notícias"
     ],
     "falhas": [
-      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
       "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "notícias economia: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&…: HTTP Error 503: Service Unavailable",
-      "notícias brasil: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl…: HTTP Error 503: Service Unavailable",
-      "notícias politica: https://news.google.com/rss/search?q=pol%C3%ADtica%20Bras%C3%ADlia%20C…: HTTP Error 503: Service Unavailable",
-      "notícias eleicoes: https://news.google.com/rss/search?q=Lula%20Fl%C3%A1vio%20Bolsonaro%20…: HTTP Error 503: Service Unavailable",
-      "poucas notícias novas, mantidas as anteriores"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
