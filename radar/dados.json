@@ -167,8 +167,8 @@
       "anterior": 176799.84,
       "minimo": 175898.8,
       "maximo": 183625.66,
-      "hora": "28/11 17h57",
-      "ts": 1795899457381
+      "hora": "28/11 23h08",
+      "ts": 1795918093285
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -1.99
       }
     ],
-    "acoesTs": 1795899457381,
-    "moedasTs": 1795899457380,
+    "acoesTs": 1795918093285,
+    "moedasTs": 1795918093285,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,9 +305,9 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Mega-Sena: quanto R$ 82 milhões rendem todo mês na poupança e no Tesouro",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3haUVctVFZkTmRZZ3drUXpGZHR2RVVaRllOWWNVRF9ad3hXUzdVem9MVGhIU0ZzQWIzWVVfSC1ZR3dtV0dJdGx4MTZwOElKSlM0Zk9yQVdySHhLS1ZpY0FwZnBqeWRFR2h1RDZsaHBLZXQtd0JuQUV1UTdETHo1QWRRY1lxRklkS3R1UklSa1B4a2dBdmlIUlRuakQzTlhjbWx5cVg4clAwZVVrYVdEWlJ6NEdoNEhUdDVqSF9GZ0lnQzRPc3h5QVdnUW43anpp?oc=5"
+      "titulo": "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZHVJOTRncE11cnlMMmNEVzFhU3NEWUhhNkl1VTUtdjBXckdHZG9nVXRzZm9manRDM1FIRm1HYW1sOTdmU0l2ZmQ5RlVtR1JwNDNQU0hSOVlPVnVrTGV1Nzhib1VKbWstMWhORFNwQWVXTFc0WjVjQkVvZXF5akNsR3F0OGI5MmdodE5rcGlUam11c2xCeVRMZDBuSW12TEg0SDk5TXpHdzdGc0Zycm0zUmpSXy1aM0VSTmxEN0FNeDlmeW51M3Zj?oc=5"
     },
     {
       "cat": "economia",
@@ -323,27 +323,21 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Nomeação de Trabuco comprova estelionato de Lula, diz Renan Santos",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVFva2M3dXIyUnBlb2hxSDlRM3JMUm5RWUFIUFhmWVEwQmlBWmt3aklOOXFoY0JpT1ZnQ2NkOGk3enJwcFNPV3Z4UVpSemR3Y1VWcG51UWNTR0lfeUN3T3phOVhEejIzMTUxUktrYTZLTUp6MnJ0YkUxS0xjN09HSmF4VlBlak9BeG1ucEFTeklFUjZfcndUSi04SVlHN2NpQ1FKa0I5UHMwS2hs?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Lula se desculpa por fala sobre estado de saúde de FHC: 'Cometi uma gafe muito ruim'",
+      "titulo": "Lula diz que escolheu Trabuco para a Fazenda por relação de confiança e experiência no mercado financeiro",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWFTT3NtN3VScVJnQ1FxN0VkNWxIdjZXUWZ1TzJMTUtNNXI0SVNlNHJLeU9tRWFUREFZRnZZWUZOSzBVbVRNNG9IR292N29oT3pTYXhKd1JYTVRJemdZVzEtU3pBTXJvOURaV0UyNEE5MnYxY2lvZllpWHVhODJkRFgxbmJlUFhOVTd6ZEx1dFRDdFdtZjVnc2FzOWZ6SHNmY0FRazhDakZrNWc2bU4zX2c2SW5JbXlt0gHHAUFVX3lxTE1VUDN3VnVnVG5oYi1OZHVHeWIzOEo3cjRsU3NodW41MXFvWWwwbWdtYkZFTy1pWUYxY1UtV1pGbEVtMDZ4SzNxQ3RMREY4cWNlelVVSkxCNFlPZTFrSHB1THFJbEVpelZaWmxXZlNuVzhjQ1ExbWdTbkVRcWluT01OdjQ1YWRMb25RMnV6ZDZoemtEX194NUlMN2NZdGNHb1BDcTNpZWh3NmhveGNIOEMtam1WeGo5YVdnM2h5YUN1RjRMMXdWdkU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeVo4SmIzYUtZX2F0OE9LOHdjVDg0dkl0cEdZVHk0NWR4RXhiM3JSTVZnOTUtOU92RGR4d3k2cmx5N2Z1aEtpZ3dDdXFMaDBWR3BidGxoakkxN1JnTzlXTUp5MHl5RnZGaURJVnFFd3VFRzAzeXc4Yk14WEduOEpaczQ2TmJ6UHNnNjBRcGRWZmdUZS12aUNGd3J2ZGI3NzVlLUdObXc5MVREcS13YVJSNTc0LWdxTERVODVVZ0E0bEpLZnkzSDJUMFVabFQzNElZNDVlRUN3aEJGZ1doNGpJV0VuNFVjVzBVdWRvdmZUUU54SFBGZ01pWkVZb9IBigJBVV95cUxQWTRVXzVWNjNHVWFVNWlabTJLMm5keEpva01YMFFva3luNU5RNU5mQjRRLTFnZGpOQ3NndU5ocS16TFo0dVJyYTVkUzF6bEp6bExQckpRWW1DcjY2SGtZRXJ2VTdHMmk1Y2RWMGtzbllqblcydEs2UUtLbno4VzEtWHVVdVAzdWdIVE9WaHBSMm1MSHFCazJwZjl4QmdDcU5qLVlMdFZ1Q3BWejlmV1Z1WnhTa1pVWXN2bm16NEVfMzZibkpSWUt4X3pydkdoOXI0M0dTbkl2cmw2NmpacDM0RnVkbmd1TnA2aUplaUtXbUI0Q1d1b2owMnZweDd4UGpsU0lHMFBuN255Zw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Milei volta a chamar Lula de \"ladrão\" e diz não querer convite para posse",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdG9sUWJlWGxKQU5BamVta0VjWk55ZE1kOWxvRHBJUk5PM1YxanA3djBtOUFsdlhiOVI5SmRGSjA1TkNndGlTeXEyT2NsQnJxbHF0LS0wSWRPV1BUWV9CYjluSnQ3d05BN2gtYWI3Y2otLUdBOUc3UE1HMHJKOXZqQ0hIdlhEeGJDRmFJWjRnMHU4em9fck53RFA4dUQ3RVN6MDZfOE5VYw?oc=5"
+      "titulo": "\"Conversa com Lula será sobre anistia\", diz Valdemar",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXJtU1ZBR0VNTWlISUJ0MldDeHRmdUluMnJtb2I4NzJ0aVNJYjhuaEoxTWRaamZQZGllQUVwRHQ3MG5CNTlNcWRBMFpmMGpwQkNRMF9oeFg2Z19DRTBLdndmMzNVTjFlVHNuTUpySkg3RE1HRG1DSlkwbzVnN3cwVXpzaldRREEtWTVtZFBmWVkxTVEwT0lNYUt4Sk1TMzJjNHpuZXRB?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Força do Congresso e emendas desafiam governabilidade, diz Carlos Melo",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOakVWX0ZmMTRCUDVJTkRZZmFIOGR3ZTVuLU1qWXRySERENC11R21GX3l4dzU2TjdjY29RYWVEVzNiS3F6bmhTLTJEdS1YV0FBWVYta1ZqejJOLVpUUTNyMUdRM2xGQ2pwMzg0TTIyQmMyamx2NDNOYklxR0VjaW1OUjBWVTdFVU1oX0ZfcExrYjY3d0VnSlVUSklsNDJHb08tYUg3ZHdIelozOEM2?oc=5"
+      "cat": "brasil",
+      "titulo": "‘Figura especial’: Lula elogia Cleitinho e promete parceria com Minas Gerais",
+      "fonte": "R7",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWVVY0RTUHlMZTduZnE0MkMwNkpERHpiQkI0ZGJHVHMtZWFmZ1J4Q3JLd1JSN3dPS3hhc0Q5QXRJdm9SaE9WSXU0YWdQcVhiUno0UFFVU1JnZ1hIT0dmTXFsRlI4amhiMFhnZzc1RWNJb3prNlprTTdjVVUtNFJUd3lYY0RJSnF1NmNlMTNpQVZ0b3BSbUQ1MDZXMFdPc3dNS1JxcU1WSkZrRDkxelpRaEpKMGRfZXM?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +347,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Fios clandestinos terão prazo para ser regularizados; entenda regras aprovadas pelo Congresso sobre compartilhamento de postes",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOT2Eyb0hYQ1JjYUk2aXhNRXlYZXVZcU1PTS0zLUZ2YnU4ektETW1tSk5fQ3pLN1MwelVrWklWaU1fck1EQndyVEc3U0pPZlNvLTNaT25WY21EUmxYSmoxbEN3QTRBUjVJOHdUc0p4ZWlCZ0EtNUdnd2R1dFpNZzNKUjFWZllxUFd4X3pGWnMyYTlkbzNQZnpTQjluTEpyemc3VG15Q2VvU0YwXzJVcTZzUVNmWEpBQzlOWlZOVmJDRjZBSWg5R2Z1Y1JtYnpPVjE4Y3d4WnRTWDM3YWFrZnFNZVNyNmQ2d2x0ZWxjSDJlMjRZWVZzcXNKbkFoSXVHZkxnY1hYV0NQYzF6cVhl0gGbAkFVX3lxTFB1MUV6YnlqM2Jsd1N4SXF0NnlIbklSbGswODNyRFAxdV9WN1RlRGRrQXNJWTV4T3N4SGRtUGN5d0Mydkx1bExjaXRrTC1GTFFvb2Q4NFdYM0ZWVjdJdjA4V245S3FueDZvbm5uN1NfQjJnTTJrQnBVSDVsN0JKWWJ4dnhSYkdzd0VwZkwwQnBqcFBDdXRHVFZLT1VuWTNjbFRXeGNINHhaeEVvVFgtdHNTRTZfZkFLZnpZRmZpRndZc1pqZXQtZUY1M2pFRUEzUDE0X0FOXzFCVXFUczFzOWRTdFVrMEhITHVHRndldlRiSk1OaTBXbDk2ZGI5UzlyQ1JBaExtSFYyMzZNYl8xVEFjOElYNkhGb3dJdmc?oc=5"
+      "titulo": "Força do Congresso e emendas desafiam governabilidade, diz Carlos Melo",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOakVWX0ZmMTRCUDVJTkRZZmFIOGR3ZTVuLU1qWXRySERENC11R21GX3l4dzU2TjdjY29RYWVEVzNiS3F6bmhTLTJEdS1YV0FBWVYta1ZqejJOLVpUUTNyMUdRM2xGQ2pwMzg0TTIyQmMyamx2NDNOYklxR0VjaW1OUjBWVTdFVU1oX0ZfcExrYjY3d0VnSlVUSklsNDJHb08tYUg3ZHdIelozOEM2?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Governo e Congresso articulam drible à Lei das Estatais para acomodar derrotados nas urnas",
+      "fonte": "Jornal de Brasília",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZkt3MFBndllEQk5iT2lmYjlRbU56a2JJN3piN2hpaENzckVCdUFOQVRiRFlBbmExdW9OOGo5LXFpUHlxQ0xmZ1N5bk9qOHBXSjVTUHh5YncxYXo1cTRjaGEzcDJYRHNUOTFoeFNYVm5aZE5yZUR3a1QxVUVuVVFGLU1HMFBGZnppcVBPdWtWN0hXVm5YT3dMS09jbVR5NG4tYkpnbTFUUnR3VnBpRUpka25EczlzWU5NaGF1WlhFRXk0bFhJdzRVQ0xFTFJTNUo2aThwcE5yd29VVWJJU09rRzBNMA?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,13 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-11-28T17:57:39-03:00",
+    "atualizadoEm": "2026-11-28T23:08:17-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
