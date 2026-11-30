@@ -167,8 +167,8 @@
       "anterior": 176800.0,
       "minimo": 176573.34,
       "maximo": 176573.34,
-      "hora": "29/11 16h17",
-      "ts": 1795979876550
+      "hora": "29/11 22h56",
+      "ts": 1796003810199
     },
     "acoes": [
       {
@@ -244,17 +244,17 @@
         "sigla": "USD",
         "nome": "Dólar Americano",
         "valor": 5.5582,
-        "var": -1.65
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
         "valor": 6.0775,
-        "var": -1.99
+        "var": 0.0
       }
     ],
-    "acoesTs": 1795979876550,
-    "moedasTs": 1795979876550,
+    "acoesTs": 1796003810199,
+    "moedasTs": 1796003810199,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,9 +305,15 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados",
+      "titulo": "Pluxee cancela cartões virtuais após acesso indevido a dados de usuários; entenda",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3FyMFo3U2s0SjUxaXppdDVDNjhOWnF4SnU5RnJkODMxU09TLXNNOXFXRnlVRnRiTVZ4X0NpamFRMy1qMHJwQzVNbnJkV0V4b1BuMTF4bXZuLTI4TzBOdjlIOVg1Q0M4eFI5Wmc2RC1VeWhZZFBqRzBJRXVoeVB4enEyOG9rcndZMnJuZzV4SEFLSWJVb0ZQVnM5ak9JSUM5UFBMTW5NUzE2c0xYbWtsejQ4WHJmU1840gHHAUFVX3lxTFBpM3VUaGpxcXR2dExxOXlNOGhibndZQU8yWThYSGljOWNHalNKaW82Tkl1eHp3VW9Bc0xLTHN3c1JnaVlhcnNKSjBQR3l0STVsNDFSc1NqT2M0WkVVSzhSeEp1TDBYT1F4X0Y2bzAyQ1ViR3pwVVpsUE9hOE5La0Q1bTRBWVM1SHJnVmVoVVIzbnJWbE1PRHJZY1VqTDR3emRFTmE0STBmWlZqSG5SeXJfRXNkcjFtUEUza2E4aWVHd01wX2laNWM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTFVPdnVWVkwtbmY4VkFFcUFKZDhvX2NTT2Q1cnJDdEV1WmxVeldLUHZKVWdMcjgzZFp3eHZXelZWcEdEdnEzbWJaNy1fQjgzLVNUXzlrT1V2MHBQZnlkcGFXSW9qa2RHcXFDLXd5dnQ2ekFfLXlqWG8tVk1KMjY2TTNuWExLM011N2ZxZ1RqQXJ3emPSAaIBQVVfeXFMTUVjc2RCQW44ZFlvUms3c0pweWFwR2JTTmxaOE9XSGZNV2Y1el9FVHJDYnc5MFd2Z18wZG0wSE80X1hhbktqdDN5WC1aWUNfdFo0c1ZKa0tnNkN0WTF1WnVQQkh2UUd1T3A1eVpHRlNQT3cwcXFEU0Flcm96NVNlWVJmdnZuNF9ZX0dZMU9rTEZ5Z0ZGV18wZEYxSmZsNFd3Q2tR?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Mega-Sena acumula e prêmio do próximo sorteio vai a R$ 88 milhões",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlNFNFl5aHB2eVFHNUZWV1FaRGV1ZERjMEhFY0dfa19EQS1kc0dFUTJBVkkyRWtzZ0ZBVXBkSU9rV2YyUmZldHFUemFOdHdvOWowWG4wSF80eG1tdVJzb1VOMGthYUthR2NGclZha1dtd2tMTXlNMVFnLXJZZnNYa2pNNzZRSHFiWGxjaDJQekFLajVQbldXMVlteUdJaEw2MnZlYdIBqgFBVV95cUxQQjVSVDFONWNyV1lpME1rdFZjOS1HUU85YWgzLWI1VjF2dmIxQzV6a2dkMFJZdXA3bmpKeHJlT3FYdnVCaWd5UzdvRW01ejdzOWNnNldtZXdhOThjU1lEMFpUWHU2ZTRDc1dYS1VPUkNRSjEwZ2RjTjZoMmZVcUtXX01sM3RiMTZZU0RJREdnUFdOQXpGZmI5empQZmVFNWxDbWJrbVdLczFLdw?oc=5"
     },
     {
       "cat": "economia",
@@ -316,46 +322,40 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcnZNZXFDbG1yTVhNVUZVZTNsZGxsQUU1elVVYm9TZE9neGxCSkRYMmFxcEJlNm5vcm5jZjBzWUZISGpmWklBd25mbDl3UjliZTYwVjN0dXgzV0Z1d3JERTdIWFVIQkNpci1zR0JXTnFZdnlJLUJYQmJPVU95WTd0b0F3TDJmQlp4WWlad0R3YmlIYnR3b2pIazJtZ1F3aUlDN0RpYkpSYlVRTThORjdlS3gzbHVidjQxTUlLbV9BbktkbWg2N1l0S1UwYTBJUFhrTHRzSEJkQ0FrbXc?oc=5"
     },
     {
-      "cat": "economia",
-      "titulo": "Pesquisa lista golpes mais comuns contra servidores. Veja quais são e como se prevenir",
-      "fonte": "Extra online",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTUNnZWFYVjVEcWhNWHdHNXB1Q1pZNUhEQ0FJMWd0TEZtb0xPUVBPanZxTXB5cHhSSF9nSlpUOGt1SGU1M3dGSWdoWjZSajBGaGI3NU5VZWZZVGs1VndsTXVZQnZZYkNIV3Z6Zl90Q0VaX3JTTlVNbWdYMFF4d21QT0hGWVFTTXlsLWE0YXREaUV3WUtMaEhpZFViX2ZVeEdLQWxZM25jVkFrSGFXZDBwUWlTRjFFc2xhd3BlRUU2c1p0UjAweEY0VUhYZU1aRDY0V0oxdkdpZ2Q2cy00ZDZwb2FfdTlyZXA2N0ozN1dB0gH8AUFVX3lxTFBrdU1UOTBQaE5JMTdtZnVERjIzQ3RrRDZwenRJLWxtdjFxYS1GbjY1ei1LSVBoZHlnSzhmbm5iU2JZRlZpYWNmZDNZczQzbElWLWJkQTA5ajktelF1LUdHcXVUUWdDTmhKSkRuMmJBZzVYUzhacy1LOEx4NW5HaWlhNWdyeHU1amtiaXA4dXVEcS1XYXkyS1hxTE1mSF80NDRvaFpYQWhrZ1FtbV9Td3pyWkEwOE1Nb1NTUEJzajlidUhQcWctWUlZcnZpZXlrYjFjS3lsSGoyMTQtMmthUlRLdGV5VWFZWE90V21vZnowYmxnSmwzODhjYnVoZg?oc=5"
-    },
-    {
       "cat": "brasil",
-      "titulo": "Fachin diz que considera inadequado indicar nomes para STF a Lula e que Senado deve analisar escolhas",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVkpxTzBxUmxua3VPQm5HUjRrT1dMVW9MbVk4eGpHY0tRUDItWXk5NzhTZUZPRlROdnhsU1pIRzJ1bkxHZ1lYSlRDRVNlbVpTaGd6QXhUcnRZNXRkX2VuS3lIb2xmam1Ja1hHODdBT08zdlIwWVZrYmRLOEhuSjZKaTkyQnFzUWxJWXlzQWNKcF9heTdldkVxdEhlT2ZhbHZwT0NranZybHV4b3NSdEVZaFoxQkJ2cmhoMllIVTlVcVdWTW1ySFZabnFLRTBOejNQUmo1cXRKb1lPYTlQRHNIN0g3WjN2NzlqbWJtWUpzTno1UdIBgAJBVV95cUxPYkwzaXV1WjFxTnM4aUpONjh5RmttWlp4ZGNmSU5YU3FjbzkwRElOcDZGREE3UTB2RUYwMURwNnZJZGFIMHU1UUw4TGNHbHdtemJRd19mZlhlS1lIOWprR3MzeTl1Nl9XOHFOR3d4cFpYVVpZdFRISDNLcW5ScHAxV0VWWlNCczhXUjZJZ0hlM2ZyeENfZDFSZGdWcHo1ZUlCdEpTNjFHZ3JoVlBOZ2l1Q3BBSlhsZVRvR3o5NnVnOVh4RzJYYTM5NDhLZlpnTVhlcjJqV0FfWkMtSTNLSGNEcmtGX0lGbF9rbEJrYkdLZDBURkF5UFpXMl83dXlCY1RS?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Debaixo d’água, Matias Barbosa decreta situação de emergência; VÍDEO",
+      "titulo": "Eunício Oliveira, deputado federal e ex-presidente do Senado, morre aos 74 anos",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0xTSjA2blQ5S2x5MHZWZTFRM3Z1T0RxTmJGSjI5MnBJSXdMWVZHMUNmVEFXTjFaM09GZ1BLVGh0bG5MQ2VjT2c1QlhPLVZRNE4yZzhRZ2E3ODRqQS1kQ2RnY3pQX1pITkg0SkdXSGdtb3JpZkx4eGoyU2otZkdWTmVWek1KMUJFSTJsZ3h2VGxkeGx0MjZtckQwTmFhTER5eGpaaUZEM21QRTQtYnJzTXFuOUVPUGtid1h1VlJmel8wTWYzR2fSAdQBQVVfeXFMTl82SXlRaHJSSUtDUlBlQ0ViYi1nOXl0aElGUWhybnRwaUR4TGxpYUw2czM4LU1sSlNlaHlGZkNfTU0wRE1XcWVJeUpMU1RIT2Mybi04enpHU2NQR0dhMzI1Wl9aOGx0SF9GckhldkVCTUFYRy1uR21fbS1mSXB4cmlOZ0VxLUdIbFBaSG9Qa1V4aTVHNHR6cE40SUh6eEtXUml1MnhQcmtLWFl4SkZfT0c0eElyeHh2OGVXaG5LN2tyX0h5ZEQzNE5vTXJlZ2ctNnVVUm8?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtaVGVwdmtYOUgwZk5rakFSNC0wUnpPWE9HUGppckR3UVpRczV6NTRocV9LS2szS1FQaWxaZHBxRnp4QldZVGJRNGp2SU5IbHpwRW9kWDhMN19rV0FvSjZ2ampUdGdLeFNoUUQxUFF5b1dBZ04xVEM3UjRWTU5qZEdrdWU0Q0l0UnJwNzhSLUVRclpwa0NZd1ZHd1A1Z2txRDZZTkY4N2FoNUcyRTBQNkMwTDhMTzB4ZVE4MtIBywFBVV95cUxOeGRRejZ6NHJacnRJZkUxVVpBVEhSaHA3UjJtTU1jc3hSZ2NreUtxdXdVQ2pXVDkyRHpjNTQ5a3pWOTl1TGZheTM4aW5SYTBBeFRaUm5JQ3dwRGs1cjc2N2JzR3ZzWVVxb29UblhTaGl6RVdKUmNDQ3JjOVFac3lmLVlaTWFNMTJJUWgxOEVBLVpiLWh1WGg0SVNXQ3ZOZmVoYWlGMzRRNV9VY3lrREt1TTJ4b2JlOWlQdldsanAzNFVWaERVTnE0QWM0aw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Valdemar está disposto a levar mais de 30 parlamentares do PL para a base de Lula, diz Edinho",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdnJhd2NMZVRnTzdONC1kdGllUUdDN0s0dVQ2SFBlTUItUkozNTg1Wk9aYUJHTmQ1ZnozODZuQ2oxUU10aFNYN3Q2amh2X3hYUkxMZkRpVW5CZFdSc2hTTGlfbENReVJCMmlKdUh0Z0ZPZDZ5TzhValpQV0Q4dXN4bVlLNnRyUmV4MEpVLU5ITHhYUnFVV2draEV5ZGgtT05zSUFlQjZ2a2VSVmpkVmRHbVJGTGZwMGJTM1VTN2p6Z2Z5VE9Sc1JHak1wZU5QLXhxZHBtT2p4bnk2dDdTU29jQmhvN0N3eUxkNnlCbk1VNNIB_gFBVV95cUxPa2h6Wm4wbkJIanNhV0tkZU1YdjZCVFZ6TzI2M3hCa1Z4VWpDVTlKTlM2R2FLeG54NDB3OEY0d3dwbTlpcnlTNkMyZXotZF9SUTNlUTAwbzRseTBJc0VzS2NZX1pxbmVkdDFQQnFYcWdUeGgxSFpqM1JjS2djVGNPcldGYkpPOHBmZHl2ZkhweEc4YmtoT3RaQWJvRFlWaXRwdEVmVDFLLTVlYTQxSG94YmhuRURldjdmV3hJTU5HS3B1VDhDSDdCWFNNcmhNVERmM3VKeFJMUTRVWm5ZMDhFWEYtTHdoUUlrZlg1Rzc1ekl4aXBvY1N2azFKbFhxZw?oc=5"
+      "titulo": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHhhblFUS0NuaEtxRWNUOEdmdGJOVW9sbkIzZFh6dDhEcmRqX01iYlhIRXM1aTRWUm1ES1pyN3ktekcxS3dzXzVtcEJ4LUdSYnVlMlhVVWZ4YkMyaFZOOW16aVpzYnlfd21GZnA3RmhSMnVtTW1nZjlqaThpV3dSZ3lRY05Cc2lyZmw2UmRFQm1qVldBSkFUWE02T0txUVBVUWRvaHFEVXgxeVht?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "‘Fez questão’: mesmo com bala alojada no pescoço, mãe de jovem morto pelo pai deve ir ao velório",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS1VuYkdrajdJX0NyM0E0OVRtSnlILWJ5eVUyTGJTX3l4c3hLOEU1bmlYR1JkMDE4WEVlU1BEcm5Ia1hSVUlIc213bkVMQmJfSTlBQUk5N3A4SUdxYTQ3UVIxT2pZbWJhYmN1bjRYNzd4RXRxTVZ1SlI5aHd2YlhCelNkN01FMkpWazFtRk43VmpubVJqM3hSenRfWFd4Mm9IblY1Z1RvMDB1bFRJaDU3Z0cxSFZmUjJqZU5ERng4U0FPWDlxcU9NQldoTGlScmFQWEwwX2YyQ295Tmx1LWprcGY0QjZQSlp5T3J3eg?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Planalto foca em aprovar pautas econômicas a um mês do recesso do Congresso",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2xrc0xzN0hCUWJEY1JNNVNrcTFHTl9FU0p3b3FpWUVsUksxRTJ5WGI4S1hUWGsxV3dSRnFPOEJDVUZJVXkwRnRaQm9vMUdJQ2xuN0pDZzJMWWIzZDAwd05feE00NHZROTM3cUhDY1JOSHZfYzltdFZ0d1BJT0ZfUUg2eXlENmc0cHhIWGd5Yl9DdHRjaGdpcUY5X0NHeEUtTWVYeUhDaTFSLS1RenRzaVA3UnM?oc=5"
+      "titulo": "O ex-presidente do Senado Federal e atual deputado federal Eunício Oliveira (MDB-CE) morreu neste domingo (29) aos 74 anos. O presidente do Senado, Davi Alcolumbre (União Brasil-AP), decretou luto oficial de três dias. O corpo do parlamentar será vela",
+      "fonte": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUcVlIMk1WOHlwWTJRMXUyX1pKUUdNNzVUc1F2TWVoTjAxeVNGMHFUZ0l3MFNzZXd3TmlyS0ZURWktaF9fYjJiblp5dWpGY2ZKWFE?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Avanço do Congresso sobre orçamento dificulta planejamento de políticas públicas, diz professor",
-      "fonte": "Canal MyNews",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUluckpiWUUzSEVSNHRyTXJ3dkFuZmI3eWhXcjQzQWdIM3pRUExic3h5U1N2ZGtJeEN4elBmN2hOUzhiNzFJd2VxajFtcUZJMlR5WVV3OWRqOTkyV1E2ckR2QXB2QzhxSWk3Rjc1SE1feGVrVXFzbmFqbGw2UUtTQVctcEVlQ2Nab2lKNUJ1NlNpUVZ3d081Qm95VWNXWWlTRWNCTndoMTN5VXpsOXpYejc4U3pLTFBUSDM0TzlfdzljT1lZOFByekhmdw?oc=5"
+      "titulo": "Eunício Oliveira morre aos 74; velório será na terça no Salão Negro do Congresso",
+      "fonte": "Espaço do Povo",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeTFXZzl4LTkxRzk3TERleDNZMkp2TFlmU3N6OENwelVLUkJPeEFTQ3V3cEpDb2FMU19VempEeWFoeXRxc1phR25NVHZLNk9uU2loZUNHdEdZV1ZBVHVPTE5FdE5WQ29hdzB4cEZiZGQwTjdjYmVRdm9vS0k0eWZxQjBXVQ?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Maioridade penal: Congresso já teve mais de 50 propostas sobre o tema desde 1988",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSEdIbE5MVXF0eGg2ZTdpc3J1ZGxBQ050UHBRTzB6SDJQczR4WjdvWGQ4R1BPZ1hJOVh6QnlEdHc2RnZHcVJZQjJjeW93S3ZBZWhXbVpzZUxFUUFHcEpuay1SR3BlNjZPMk5nVDlDbFZWSllJWHZFeDJNN1ltbndLaFd5UlR2T1BEN29ZTkdGTTNBRlNSeTRNWExNWHlLU0dnU3hGR2FOTXVmQ1RJb3RfNnNoZDNMcU9yWHZfNTd1ZG9sWXhJWi1TOTZSVXZVRVHSAd4BQVVfeXFMUFNNcUlQaEFkVmZaSVFJZUM3c1pzN0NZazBPMF9qaHlBSUJGTGpZT0hzTkgyeFVxODZsUk1tNjNUZFpoeU1abm9fcURldUIxM3d5c3Y5ZjdzR2hjSVF0QjB6X3JJOGdrcUduS1hOdHpPckFFMV9zdUxVXzNGbDhQRHJXYmJjTjctN1gyQW45V2t4eGltaC1NeWs1SGtvVzdkY1UzOXRqRUpRSUtmRmtfa0ZUMkMtYjI1YTFMakdwbW0tb2hTc0w0c0NpX2dxall0U2Y3bVRIcjAyZmV6NjRn?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Com 51,79% dos votos, Lula é reeleito presidente do Brasil",
+      "fonte": "Portal A12",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM25sRVU5XzJVampVbW9JaXoyeWpTdGZFalFlekxMbUVMSk56X2g5Znhrb0M0akJiVmlIWk9Bb2lSbGZrSEkxQWhkWWZjMVB3NFp0WElFWGpSUEpsUFZtNlF0UXZkWmhiNXRVRnAzemwtWE5OWGZtUzQ3QjhoVlg5OQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Como Lula virou o 2º turno sem converter o eleitor de Flávio",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzNwS1ZZNldJRXpadXdxRkZ2X1hWYmVHT0NhcHdSelozUTEzam02YzhLU3RxLVhxWU44OU5EaXhQQlpKa1I3TVdOU2RBSkVCRDROLVVValJjYnZPcHRRS3N4dmc5dVhXTjFWeFQ0a1JwN2h3SVhDTUg4bmNIN1MxU1hGemRXdTVkTkNPTzB3cC1iaE9jVGZJbDh5RjlSRjFjSUhmVnlET3VKUjI1TUREV2h4VnlIaThaTWtn?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Exposição de jornais reúne bastidores da política no Ceará e 30 anos de eleições no Brasil",
-      "fonte": "O POVO",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOFhEUkFoNkFVLUc3amppLVRoSHpyWDBHcEZlTFZROVQ5NHpOam1NTWJVSU1fTE9hUlFlN1ZtVlFLeEhHdm01aG9WdlVMLV96MW9VQTlnNjROTHNTVW5iU3YyUHJmaFRDekZ4NW9aQkppWThwdHczRFd6U21SRjBHaENTWmZrWktXRjVobWJscVlHNXZZTlVXaVdPdmtxb1JuakJaLS1kd2NBZ2RveXlqbHNCcEJlMkwybGV3U0FvZDAwZw?oc=5"
+      "titulo": "Valdemar da Costa Neto afirma que vai se reunir com Lula para discutir anistia a golpistas",
+      "fonte": "CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ19mLXZtamNyR2JYQ1Q3aWRwMHViUXIydlBHWWlUcGFkRVNjbVRJOExrVERDamJKUXZNbmFJRlhhWVI0endlSGVxUERZMVF6TTRRVDh4dTRmYzB3dnNTaW1zRUkydEpPd2dJWV9rbThLMHR1eU5QOHhoYUI1VmpsXy1ybVpFQ09nYVRwMGE4cWdHc0tVamZjVmJlM1pJOFRRcmt0UU5PbG9OaEI3SzdnTHFLNlhrQy1KbENscEJ4bXpPMVk3NUhHU2NJcUE?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,21 +1530,21 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-11-29T16:17:58-03:00",
+    "atualizadoEm": "2026-11-29T22:56:54-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "12 notícias"
+      "11 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
