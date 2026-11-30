@@ -167,8 +167,8 @@
       "anterior": 176800.0,
       "minimo": 176573.34,
       "maximo": 176573.34,
-      "hora": "29/11 22h56",
-      "ts": 1796003810199
+      "hora": "30/11 08h42",
+      "ts": 1796038925760
     },
     "acoes": [
       {
@@ -249,12 +249,12 @@
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0775,
-        "var": 0.0
+        "valor": 6.0697,
+        "var": -0.13
       }
     ],
-    "acoesTs": 1796003810199,
-    "moedasTs": 1796003810199,
+    "acoesTs": 1796038925760,
+    "moedasTs": 1796038925760,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,27 +305,33 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Pluxee cancela cartões virtuais após acesso indevido a dados de usuários; entenda",
+      "titulo": "Ações de IA caem, e gestoras divergem sobre potencial de alta",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDlvWlhEclVvalAwTWZCSlVQYTFMUmZxT0xlZmI0SkxwSkhrM18ybTV2YWZyMnhnbGF2ZFRJREtWQ1MtVFJYQmZCek5haXREM1RWQnVFTXZUV043dzVXb0Q0SGNrT2F0UGlRbjZzNlZjRVRoYVQtUHZfS0l2MldiNjlYLWdzSkRVOFp0MU9TemNsVUpDWTN3R0VUR2RxdjRLbnJ1cnFqaUkxclVqMk5LYTY4Sjk0V3BYeDlWTg?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Mega-Sena: apostas simples feitas no Paraná pagam R$ 6, acertam quina e levam R$ 40 mil",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTFVPdnVWVkwtbmY4VkFFcUFKZDhvX2NTT2Q1cnJDdEV1WmxVeldLUHZKVWdMcjgzZFp3eHZXelZWcEdEdnEzbWJaNy1fQjgzLVNUXzlrT1V2MHBQZnlkcGFXSW9qa2RHcXFDLXd5dnQ2ekFfLXlqWG8tVk1KMjY2TTNuWExLM011N2ZxZ1RqQXJ3emPSAaIBQVVfeXFMTUVjc2RCQW44ZFlvUms3c0pweWFwR2JTTmxaOE9XSGZNV2Y1el9FVHJDYnc5MFd2Z18wZG0wSE80X1hhbktqdDN5WC1aWUNfdFo0c1ZKa0tnNkN0WTF1WnVQQkh2UUd1T3A1eVpHRlNQT3cwcXFEU0Flcm96NVNlWVJmdnZuNF9ZX0dZMU9rTEZ5Z0ZGV18wZEYxSmZsNFd3Q2tR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzFSS2puekhMS2taMGhDY3ZjeWtWSmVFbXFIcy02R0pOem42Y1F2NkJPZnhTZE50RDNXLWhLbVpHczBUTHktZDN3cjRUSTBHSzViYThPSlRYOVhwMExQSTN5VHhjSEwweExTeDhxSnpwajRudGc1cEdfQ1NSZGlNZjVKQTFXNXR2Tlc0eC1GTUJhZ9IBoAFBVV95cUxPWnptWVNiNV9weXZsT2NIQlF2UlZoX2FtcndOTVFWa25KVHoxdl9vQ0tSb3VrcklXMy1xZEFITkVqWGtuQkVKa3ZscGRzbGpXd21GNUg3emNUR3pRU0prVEkwbFJNTndhdDkwcy1uamYxWlpIMzhOOWxEVFh0TDRuRzYtVjEtZlNDSjZqbWUxVHpIVzJGX041R0R6ZGoxQjRY?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Mega-Sena acumula e prêmio do próximo sorteio vai a R$ 88 milhões",
+      "titulo": "Lotofácil hoje, concurso 3841: confira o resultado sorteado neste domingo (29)",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlNFNFl5aHB2eVFHNUZWV1FaRGV1ZERjMEhFY0dfa19EQS1kc0dFUTJBVkkyRWtzZ0ZBVXBkSU9rV2YyUmZldHFUemFOdHdvOWowWG4wSF80eG1tdVJzb1VOMGthYUthR2NGclZha1dtd2tMTXlNMVFnLXJZZnNYa2pNNzZRSHFiWGxjaDJQekFLajVQbldXMVlteUdJaEw2MnZlYdIBqgFBVV95cUxQQjVSVDFONWNyV1lpME1rdFZjOS1HUU85YWgzLWI1VjF2dmIxQzV6a2dkMFJZdXA3bmpKeHJlT3FYdnVCaWd5UzdvRW01ejdzOWNnNldtZXdhOThjU1lEMFpUWHU2ZTRDc1dYS1VPUkNRSjEwZ2RjTjZoMmZVcUtXX01sM3RiMTZZU0RJREdnUFdOQXpGZmI5empQZmVFNWxDbWJrbVdLczFLdw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Pendências da reforma tributária geram pedido de adiamento e colocam ajuste fiscal em risco",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcnZNZXFDbG1yTVhNVUZVZTNsZGxsQUU1elVVYm9TZE9neGxCSkRYMmFxcEJlNm5vcm5jZjBzWUZISGpmWklBd25mbDl3UjliZTYwVjN0dXgzV0Z1d3JERTdIWFVIQkNpci1zR0JXTnFZdnlJLUJYQmJPVU95WTd0b0F3TDJmQlp4WWlad0R3YmlIYnR3b2pIazJtZ1F3aUlDN0RpYkpSYlVRTThORjdlS3gzbHVidjQxTUlLbV9BbktkbWg2N1l0S1UwYTBJUFhrTHRzSEJkQ0FrbXc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2VuREEzYVFVMDlTZTdZRmRKQjRXQ1hkNmpYOEZKTTk5dXJ4VGRUMDN3VnlCRGMyaDJ0ak56bUszcDBEUnYwUXIxZXRLdmhReE96Q2k3VGF0YkFlU1czbW5MM3NrcUUyRFVBZVE5RVN4cjF4NVFxX0Jnd3U0YXg4MUhMWEducnVYandCaXFpTlh3M2g0Uk1XaVhNdmNsc0pRU3A0a2VjbHg3VTlCZDloZ2FB0gG3AUFVX3lxTE5DWk4tU3Jhb3ZxbDBuUkxTUWJSRDg1OEE4WVIzUjU1WFkyRzRramI1aW1FZjZ2SHVVVUxQd2ZRT1dPUVZCbzBxZGR5SDlXOEZaRTBwdjBFRjZGNHBNWnFQZ1lqS0FhSnQwbmRyTmpaYUVmdnFjT203bVBETndfVHk3VHJuRm9sM3FqV2VDUF9RckYya2YzWnVVckt0eHFtSmE0NHlsTWtTWXJ1bmZJLUNTak50dmpvWQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Eunício Oliveira, deputado federal e ex-presidente do Senado, morre aos 74 anos",
+      "titulo": "Eunício Oliveira, que morreu aos 74 anos, foi presidente do Senado, deputado e ministro; conheça a carreira",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtaVGVwdmtYOUgwZk5rakFSNC0wUnpPWE9HUGppckR3UVpRczV6NTRocV9LS2szS1FQaWxaZHBxRnp4QldZVGJRNGp2SU5IbHpwRW9kWDhMN19rV0FvSjZ2ampUdGdLeFNoUUQxUFF5b1dBZ04xVEM3UjRWTU5qZEdrdWU0Q0l0UnJwNzhSLUVRclpwa0NZd1ZHd1A1Z2txRDZZTkY4N2FoNUcyRTBQNkMwTDhMTzB4ZVE4MtIBywFBVV95cUxOeGRRejZ6NHJacnRJZkUxVVpBVEhSaHA3UjJtTU1jc3hSZ2NreUtxdXdVQ2pXVDkyRHpjNTQ5a3pWOTl1TGZheTM4aW5SYTBBeFRaUm5JQ3dwRGs1cjc2N2JzR3ZzWVVxb29UblhTaGl6RVdKUmNDQ3JjOVFac3lmLVlaTWFNMTJJUWgxOEVBLVpiLWh1WGg0SVNXQ3ZOZmVoYWlGMzRRNV9VY3lrREt1TTJ4b2JlOWlQdldsanAzNFVWaERVTnE0QWM0aw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNmVaZE5OOXZ2Yl9qS2t6ejRZeGdCRU84TmstWmdmVmEtQ0tTQXF4dkgxcVd0NDZLV2lnUzVGMmFySklPYVVCWXFhekJsSkZJT0w2UFZBeDhORXh0d1JvYnZlTGVKZFhyNWdIVWdwNUsxdjhQeGk5NmlXQTBGZ0VfdjNMZTcyWTdYdHh4SWZ1X211aUl3RUdXZjM1UlJWWHNmVVZ2X2hmcENFYkppdkhBa2xWM0hGOUtHaFF1Qm92V3gzLXNEZDhlanBrQ2M2SHFPWUJmNG51WGxUeDd6bXA3WNIB7wFBVV95cUxOaHR5d1lmYTU2eFljbWs3OWtlZmJrdXNhU0JabkVIT1Q1Z2pQLU0xZGdsRjU3TXRTUEI3aWxUZk5uOG4yaVp6MDMzRV9wVS00SlRHTHJqaWd2UE5EdDBiOHV3NUs4cWY2Qktsanp5d1czUk54RzlIWVdQTGlKRXdGXy1XRFV5SThURlRXaGxKZ04tbjBNd2dXc1lyOHJqUUZ1akcyRVZTWlhaaTBBTTRUZTRiY3Y4akhHbVZHX0F3QWtPdzFLcjJUYjRNalB3YTNJcDNYYjgzQmlyZENDS0lJaFZ0YnNMQXI0RTZHVjFYOA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Medo de recessão e risco de crise bancária alarmaram Lula e levaram Trabuco à Fazenda",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnZWZWNjQktELU9zd0pmQ192M1BXNTBQUFdheWZfXzVnZTVhVUh4NXdxODY2WFF1amM3NDNISHlvTDZIR3FBaURBMkhZdUhLdTlLVU0zVkNkd2trOFE1aHYwOERsdlpld0tuSU1aRTRMU1dQRHZUcjF6NzBVc2pNVVd4ZUFHeXdIQnhKX05tc1ZHZTllbXFHQ2NJeFBMYmtmd0c4Q1pwQVVIR3VzX0Z2QUR3V0hnS1BzdndmM2dNdmNjNE5aV3czai1nZWo5Y3V6VFHSAdcBQVVfeXFMUGFIaTFrdUcyVmJNY0d6bGhYNEkxNS1UNUE2Q0RRcm5XelJKckZIa1p5TWRuZ20ydXVleGQySWo1UEdxM21qQkU3eTcxUkxRWDlSeVpZZnhHNDRIbnNNVUdxbFVPUmdRS1oxMEQ4X3pPVHBQeGZ2TDZVRjctd204dzZUZ2NJRldPbzF2bkdfX3FHZTBWVnhYMF9acmVFc1hsUzJuaWYzeTJFckZiTXN1cEdyZ0NNVGx2V01kYWpTLTFhQ1VsMm1aUF9XX21HdDFTZkhfU2tueFU?oc=5"
     },
     {
       "cat": "brasil",
@@ -334,10 +340,10 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHhhblFUS0NuaEtxRWNUOEdmdGJOVW9sbkIzZFh6dDhEcmRqX01iYlhIRXM1aTRWUm1ES1pyN3ktekcxS3dzXzVtcEJ4LUdSYnVlMlhVVWZ4YkMyaFZOOW16aVpzYnlfd21GZnA3RmhSMnVtTW1nZjlqaThpV3dSZ3lRY05Cc2lyZmw2UmRFQm1qVldBSkFUWE02T0txUVBVUWRvaHFEVXgxeVht?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "‘Fez questão’: mesmo com bala alojada no pescoço, mãe de jovem morto pelo pai deve ir ao velório",
-      "fonte": "Diário do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS1VuYkdrajdJX0NyM0E0OVRtSnlILWJ5eVUyTGJTX3l4c3hLOEU1bmlYR1JkMDE4WEVlU1BEcm5Ia1hSVUlIc213bkVMQmJfSTlBQUk5N3A4SUdxYTQ3UVIxT2pZbWJhYmN1bjRYNzd4RXRxTVZ1SlI5aHd2YlhCelNkN01FMkpWazFtRk43VmpubVJqM3hSenRfWFd4Mm9IblY1Z1RvMDB1bFRJaDU3Z0cxSFZmUjJqZU5ERng4U0FPWDlxcU9NQldoTGlScmFQWEwwX2YyQ295Tmx1LWprcGY0QjZQSlp5T3J3eg?oc=5"
+      "cat": "politica",
+      "titulo": "STF põe em xeque imunidade parlamentar e ensaia flexibilizar proteção a discursos no Congresso",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc3h0N3QxRlpOZGxyYmJNTXZYSTNUQWRXRk9JLVFkZVVySFBUWkNyZkQyMk9MdW50dnBXdGFsYUpyWmkyYXl2SzVmSFZMTFgyeWlyN0h3bUhfMmNLblJia0RYQXMtczVCY05fdEdRZG9iOTZtQUQ5RVJMV0MwQjN3TU5Hb3h3YnpEQ2dCUXlCbm1ZSF9hZWJqVXlMVkNPcW8tYm9menE1a2t3SllsN1B4bER4UkZMNWQ2Q2xFZUxGOXY3UDEzZFhMeXRuSHpzbktLMWJ6UlRwT2RDemM2?oc=5"
     },
     {
       "cat": "politica",
@@ -347,9 +353,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Eunício Oliveira morre aos 74; velório será na terça no Salão Negro do Congresso",
-      "fonte": "Espaço do Povo",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeTFXZzl4LTkxRzk3TERleDNZMkp2TFlmU3N6OENwelVLUkJPeEFTQ3V3cEpDb2FMU19VempEeWFoeXRxc1phR25NVHZLNk9uU2loZUNHdEdZV1ZBVHVPTE5FdE5WQ29hdzB4cEZiZGQwTjdjYmVRdm9vS0k0eWZxQjBXVQ?oc=5"
+      "titulo": "Alcolumbre, Motta e lideranças lamentam morte de Eunício Oliveira",
+      "fonte": "Congresso em Foco",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT20yUW1tclJVY3VTRWtkRE9fOWlmQy1TZ09JNUpOZG9DX0VOczR4UzdkSzltc0YtLVpLWXdQVENpZGpxdzBJVWNYSWNDUkl4RmJJR0p2bGpqQXozVTVkLUh4UENTV0RIZ0U0cTN1cndwakJyYlhWUFk4WkpFNWd3dVB1TVlSRGVzT0RveXdzdjZLNXpjdl9RT0VCbDVIelBDamJnaUtaZElBY2NMWm1QT19uM1k?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Advogado cedeu casa e bancou parte da festa de Flávio Bolsonaro na apuração do segundo turno",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ25abHE0M1ZfNHNoVUxIdkFzTjNjNmQxSlFpZnpWNmZBajRaTjNRc2R3cUZmVVc3QXJCX0I2WGJLc29YeEk1ZDY4Y3ViN1F4NzZWNVcxMjBXZzd3b1FSMXJfVi0tejNzdHdydmg5N3pLc1p1V1ZyZl9ScFA0QjNtYlBDckVRQ1NZdjZKMjVfWFozRmpqSXk3cjVidThXRUNnVEdaSnNLWTN4UUVaREhTNUROR0JmVUpQLV9BcV9hcEFGVHVNU244RVR2U3E5U1E3REV2aGxYYi1EUQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -362,12 +374,6 @@
       "titulo": "Carlos Bolsonaro quer herdar gabinete do irmão Flávio no Senado",
       "fonte": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlRRMldSbmpoT291RElLdDZCTGtycDc0dmsyWFZIWFc3TjdyeGtqTFZEZWlhcFFmYm04YUdLaXBTa01WMGdhZWFZVWQxckswRjNyQTMya3hTdVBVSFFWbFpkZU1MQXRFVjEwSVlEeTZtVkFqN2VoOTNMMVJYbVZqdUt2WWVzUFZCQkhTRXZzVE4yQkJlWFZLZEhXbDF2TTlQTlZJMmFzd216d0FHVTk0b1FGeE9qdllyMXfSAb8BQVVfeXFMT0pralMzbGcyVV9TWVBDalpRdUhXTXBuNmFrNnN6aGpEeVBNdmxTTjA1ZjI0UE5TRDM2N25ObGxISUpGZERxS2g1MXlNRnJPVlhSSEFyNk52d1JNbTIyWnhzcTdGMDBoNy1XdW1XUENuemt2RnJQVEdKNV9TcUR4bzFGMWZOa0IxdDRXVkhnOUdkRWg1Mmxjb1dYdVB2cVpkUlVKa1VkeHRTQmtyc045aUlMOHlDVGZWc0FzQ05kOWM?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Valdemar da Costa Neto afirma que vai se reunir com Lula para discutir anistia a golpistas",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ19mLXZtamNyR2JYQ1Q3aWRwMHViUXIydlBHWWlUcGFkRVNjbVRJOExrVERDamJKUXZNbmFJRlhhWVI0endlSGVxUERZMVF6TTRRVDh4dTRmYzB3dnNTaW1zRUkydEpPd2dJWV9rbThLMHR1eU5QOHhoYUI1VmpsXy1ybVpFQ09nYVRwMGE4cWdHc0tVamZjVmJlM1pJOFRRcmt0UU5PbG9OaEI3SzdnTHFLNlhrQy1KbENscEJ4bXpPMVk3NUhHU2NJcUE?oc=5"
     }
   ],
   "indicadores": {
@@ -1530,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-11-29T22:56:54-03:00",
+    "atualizadoEm": "2026-11-30T08:42:08-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
@@ -1542,7 +1548,7 @@
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "11 notícias"
+      "12 notícias"
     ],
     "falhas": [
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
