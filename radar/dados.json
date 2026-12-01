@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 176573.34,
-      "var": -0.13,
-      "anterior": 176800.0,
-      "minimo": 176573.34,
-      "maximo": 176573.34,
-      "hora": "30/11 08h42",
-      "ts": 1796038925760
+      "pontos": 178348.23,
+      "var": 1.01,
+      "anterior": 176573.34,
+      "minimo": 178348.23,
+      "maximo": 178348.23,
+      "hora": "30/11 23h16",
+      "ts": 1796091384302
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 42.14,
-        "var": -2.43
+        "preco": 41.83,
+        "var": -0.74
       },
       {
         "ticker": "VALE3",
-        "preco": 57.19,
-        "var": -2.62
+        "preco": 57.6,
+        "var": 0.72
       },
       {
         "ticker": "ITUB4",
-        "preco": 42.73,
-        "var": 0.4
+        "preco": 43.82,
+        "var": 2.55
       },
       {
         "ticker": "BBDC4",
-        "preco": 16.07,
-        "var": 1.52
+        "preco": 16.05,
+        "var": -0.12
       },
       {
         "ticker": "BBAS3",
-        "preco": 16.9,
-        "var": 2.18
+        "preco": 16.68,
+        "var": -1.3
       },
       {
         "ticker": "WEGE3",
-        "preco": 49.87,
-        "var": -2.9
+        "preco": 50.43,
+        "var": 1.12
       },
       {
         "ticker": "SUZB3",
-        "preco": 51.98,
-        "var": -5.27
+        "preco": 53.06,
+        "var": 2.08
       },
       {
         "ticker": "B3SA3",
-        "preco": 17.23,
-        "var": 6.62
+        "preco": 17.25,
+        "var": 0.12
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.5582,
+        "valor": 5.5685,
         "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0697,
-        "var": -0.13
+        "valor": 6.0639,
+        "var": 0.06
       }
     ],
-    "acoesTs": 1796038925760,
-    "moedasTs": 1796038925760,
+    "acoesTs": 1796091384302,
+    "moedasTs": 1796091384302,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,75 +305,75 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Ações de IA caem, e gestoras divergem sobre potencial de alta",
+      "titulo": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzRJN0VDWEZrX0xjaWJ3alVJd2g0cTJwalo4OEdVaGlzSm8yVlN3dnpKVDRaMHJ3cXUzMnp5Y21vRWg4Vkd2NDZvcEFVY2VkWU1NUkhJdFhnd2xRMndRd1pPbWJOOXVaNmxYQWNFRXZDT0lNalUxZVZ5a0FEQkV6NnFnV0dYMzFJN3NsRHEzblBoUjJ1OVJrYml30gGoAUFVX3lxTE9sdF95Y256cTZlVHJPSm41QUM5U1VPcmU2MkFpVDd2RHlHWm5SNFpXZW84TENVZk40a0Zrc3ZjSmRtNlRxQnpyMVZWZmRLR1lIZWNlOG9GNzZFenZZbVN0aGdXVHJ3cV9wMlFKVVN1SENaWVpRTkF1WnZOVTNVaDVqX3lYX19Oa1ZfWDFaMEVUa1NYdmhIQWJBYWFBd3d5Y0JUS1N1QVJyVw?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Dívida pública federal sobe 1,25% em outubro e chega a R$ 9,501 tri",
       "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDlvWlhEclVvalAwTWZCSlVQYTFMUmZxT0xlZmI0SkxwSkhrM18ybTV2YWZyMnhnbGF2ZFRJREtWQ1MtVFJYQmZCek5haXREM1RWQnVFTXZUV043dzVXb0Q0SGNrT2F0UGlRbjZzNlZjRVRoYVQtUHZfS0l2MldiNjlYLWdzSkRVOFp0MU9TemNsVUpDWTN3R0VUR2RxdjRLbnJ1cnFqaUkxclVqMk5LYTY4Sjk0V3BYeDlWTg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbzVjczFqUl9EMU1XWkt6Y3pScVJqLWhzM3o3UWpHWGxEUHFLcVNZREg2OUpncGdIRTlnT3pCRV9uRERiOUpocEFmZjdyLVpjRVU4bEhfZTc5bjB1N3B2alZiRmZBZi1FMzdZTVZDSTBnUkt5UHlQOEFnV21PS2NTekNVYkZOSDZiVXAwcVFsZjBRZ0d5OVhoYVk3NEVBemxCaThMQ2lpbDNjX3F2VUEtOGV6NVNMS0NGZE1yS1k3dHZBQQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Mega-Sena: apostas simples feitas no Paraná pagam R$ 6, acertam quina e levam R$ 40 mil",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzFSS2puekhMS2taMGhDY3ZjeWtWSmVFbXFIcy02R0pOem42Y1F2NkJPZnhTZE50RDNXLWhLbVpHczBUTHktZDN3cjRUSTBHSzViYThPSlRYOVhwMExQSTN5VHhjSEwweExTeDhxSnpwajRudGc1cEdfQ1NSZGlNZjVKQTFXNXR2Tlc0eC1GTUJhZ9IBoAFBVV95cUxPWnptWVNiNV9weXZsT2NIQlF2UlZoX2FtcndOTVFWa25KVHoxdl9vQ0tSb3VrcklXMy1xZEFITkVqWGtuQkVKa3ZscGRzbGpXd21GNUg3emNUR3pRU0prVEkwbFJNTndhdDkwcy1uamYxWlpIMzhOOWxEVFh0TDRuRzYtVjEtZlNDSjZqbWUxVHpIVzJGX041R0R6ZGoxQjRY?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Lotofácil hoje, concurso 3841: confira o resultado sorteado neste domingo (29)",
+      "titulo": "Dólar hoje sobe 1%, a R$ 5,57, em sessão com volatilidade; no mês, alta é de 2,28%",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2VuREEzYVFVMDlTZTdZRmRKQjRXQ1hkNmpYOEZKTTk5dXJ4VGRUMDN3VnlCRGMyaDJ0ak56bUszcDBEUnYwUXIxZXRLdmhReE96Q2k3VGF0YkFlU1czbW5MM3NrcUUyRFVBZVE5RVN4cjF4NVFxX0Jnd3U0YXg4MUhMWEducnVYandCaXFpTlh3M2g0Uk1XaVhNdmNsc0pRU3A0a2VjbHg3VTlCZDloZ2FB0gG3AUFVX3lxTE5DWk4tU3Jhb3ZxbDBuUkxTUWJSRDg1OEE4WVIzUjU1WFkyRzRramI1aW1FZjZ2SHVVVUxQd2ZRT1dPUVZCbzBxZGR5SDlXOEZaRTBwdjBFRjZGNHBNWnFQZ1lqS0FhSnQwbmRyTmpaYUVmdnFjT203bVBETndfVHk3VHJuRm9sM3FqV2VDUF9RckYya2YzWnVVckt0eHFtSmE0NHlsTWtTWXJ1bmZJLUNTak50dmpvWQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0Ftek1YRFhmc2o2bDNtd3h2Sm9rZFdkU1lFaTV5WFVUZjhPSnIxbnhkWURVVFNJRGo1S2xheWpSSVRkYWtjOTFWS2EtS2pjdnJPX0NfNGdheDQ1UE1BMUsxd3VzLUROQnI2R1BQSzZfZVBvR0dkNkpNc0NHSmdHQ1daTndOcUQ1RzNkV0lJVzdxVXRLSnp0Rm1zT3DSAaIBQVVfeXFMTVRNbGF4Sm1yUUJXS01xaXhYS3hXVDF6blFiMDk5VEM3cXZvalNySXl3dllFVEJYN2FyUXRsUmJOZWVpWGlMcmZ1U1JtYVBLUkxsVno1T3pMQnJCZl9fLWgtT0c4bFotWlJPYW96eDEwNUVJWjloeS15WVJZUzk5dXJCX29BX0tCdFNiR3d5b1lCRUkyZ2dVckowYUVnRGtWaTlB?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Eunício Oliveira, que morreu aos 74 anos, foi presidente do Senado, deputado e ministro; conheça a carreira",
+      "titulo": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNmVaZE5OOXZ2Yl9qS2t6ejRZeGdCRU84TmstWmdmVmEtQ0tTQXF4dkgxcVd0NDZLV2lnUzVGMmFySklPYVVCWXFhekJsSkZJT0w2UFZBeDhORXh0d1JvYnZlTGVKZFhyNWdIVWdwNUsxdjhQeGk5NmlXQTBGZ0VfdjNMZTcyWTdYdHh4SWZ1X211aUl3RUdXZjM1UlJWWHNmVVZ2X2hmcENFYkppdkhBa2xWM0hGOUtHaFF1Qm92V3gzLXNEZDhlanBrQ2M2SHFPWUJmNG51WGxUeDd6bXA3WNIB7wFBVV95cUxOaHR5d1lmYTU2eFljbWs3OWtlZmJrdXNhU0JabkVIT1Q1Z2pQLU0xZGdsRjU3TXRTUEI3aWxUZk5uOG4yaVp6MDMzRV9wVS00SlRHTHJqaWd2UE5EdDBiOHV3NUs4cWY2Qktsanp5d1czUk54RzlIWVdQTGlKRXdGXy1XRFV5SThURlRXaGxKZ04tbjBNd2dXc1lyOHJqUUZ1akcyRVZTWlhaaTBBTTRUZTRiY3Y4akhHbVZHX0F3QWtPdzFLcjJUYjRNalB3YTNJcDNYYjgzQmlyZENDS0lJaFZ0YnNMQXI0RTZHVjFYOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeE1IRUh5RElXdmVLdllVMHNUb3UzUTk5UEhCbDNhWU1UVUlSVkJza0FETGdyM0Z4UWZ3dXlITy12X1FvaVIwM3RfNVNaVm52SFUyV045MHZHTGg2QnNuZEU1U2M4SWgwY2xueW5rMDVNTWxSR3FjMEdRVXRzdHdpZmZlbGlDa1BUaHY2M1hYMXFwRE9HOXhobEdZb2gzeFFlU2hYcWQ1YUtfZ09oWV9Oc1VPWmVGb0RPcVHSAcgBQVVfeXFMTmloWEVvRDcyQk5mNWxGa3pNTl9xOW51ekVDN3lVNU9kcTYtazJpMEc2Qzk2M2JTU1F2Q2ZiZEhKeklDenpvaFhIWmRLQUhFQUtaNms2UnBmWEFLMUlWV1JmcXVVQklaX1BQRklUN3g0TS1wVDVRakYyaVF3dUY0SDlNNFFKNm04Y1NJZHRhV25MWmVJcVRVYjFrZXhwVklXZ1E2dXU1M2E5Q3otMEJnTHcxNHJmTk9yM0RqcU9JelU5ZWdFd2tZTWY?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Medo de recessão e risco de crise bancária alarmaram Lula e levaram Trabuco à Fazenda",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnZWZWNjQktELU9zd0pmQ192M1BXNTBQUFdheWZfXzVnZTVhVUh4NXdxODY2WFF1amM3NDNISHlvTDZIR3FBaURBMkhZdUhLdTlLVU0zVkNkd2trOFE1aHYwOERsdlpld0tuSU1aRTRMU1dQRHZUcjF6NzBVc2pNVVd4ZUFHeXdIQnhKX05tc1ZHZTllbXFHQ2NJeFBMYmtmd0c4Q1pwQVVIR3VzX0Z2QUR3V0hnS1BzdndmM2dNdmNjNE5aV3czai1nZWo5Y3V6VFHSAdcBQVVfeXFMUGFIaTFrdUcyVmJNY0d6bGhYNEkxNS1UNUE2Q0RRcm5XelJKckZIa1p5TWRuZ20ydXVleGQySWo1UEdxM21qQkU3eTcxUkxRWDlSeVpZZnhHNDRIbnNNVUdxbFVPUmdRS1oxMEQ4X3pPVHBQeGZ2TDZVRjctd204dzZUZ2NJRldPbzF2bkdfX3FHZTBWVnhYMF9acmVFc1hsUzJuaWYzeTJFckZiTXN1cEdyZ0NNVGx2V01kYWpTLTFhQ1VsMm1aUF9XX21HdDFTZkhfU2tueFU?oc=5"
+      "titulo": "Alcolumbre e ministros sugerem presidente do STJ para vaga no Supremo",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZTgta3hWUmdiMk1Ec1lhZXBlYXJmVjFVdFJORXg5b1MwZnlqWVExdW9hdU5rUE00UzQyRDI2T0xTUTdjX1QwNjZQa2xBMnVzZzNBTGwzMXlWUUJmRXRQX0dPbVV5UXR6QU4zTGNsR0pxQk9zNXRpX25TeWpUNzNWLVppdl9EeEl3TE5OdnVJcE1abzRNa0h3NTRpenU3Y1puMTdfSHpSOGJ5OG1BaEY2dlpUamlvc3gybEVWZXN0Z0o1UDkzaXfSAdQBQVVfeXFMT0VjOUFhaG1JNXNXblgxSDJMeTEwcTJicUNWcXBQUkxXaVRsSUxYWUY2WTU0QkVxYmwxRXZMTWdzWkI4dHNsS0habFlXY3haVnVuWmRMR2xfMmFfa1dlYm0wMy1fN3VqbU1UNklqX0V3T09KYmJiTmtFMjVrTmRUVGtmcEtHcDFLYklmSUtUQVJLTnNvU203Z3lrOG1pbWdQaXA2amVMWFVBRE9lTXY4clE4QXEwajFrcTR6ajR1NXdYYXZwb0g1d09WUGEzcXp5SFBGVkU?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHhhblFUS0NuaEtxRWNUOEdmdGJOVW9sbkIzZFh6dDhEcmRqX01iYlhIRXM1aTRWUm1ES1pyN3ktekcxS3dzXzVtcEJ4LUdSYnVlMlhVVWZ4YkMyaFZOOW16aVpzYnlfd21GZnA3RmhSMnVtTW1nZjlqaThpV3dSZ3lRY05Cc2lyZmw2UmRFQm1qVldBSkFUWE02T0txUVBVUWRvaHFEVXgxeVht?oc=5"
+      "titulo": "Matias Barbosa (MG) decreta situação de emergência e suspende aulas",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnk2OFRHdGdKVkVaNHdyWEZvMGR1c09PZlROYlIxblZCZzBqT21PblY2R3Juc0U3RzZmcVExQzBFbURxc2lUckNmbVF1R01jYU9OZHlnR1labExhcnBLVGZCUWkyQ1dVLXpmNmFfb2Q0MU1fX2pxOTNnbU5DeHFQQUEwVmh0VDFhMnhFVGJqVHhQcHRIbGNUekwxclpBVEF5V3Bua1MxR2VaRlFSYUtqZlAwWGV0YVVWT3FseC03U21ibU5xNWRz?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "STF põe em xeque imunidade parlamentar e ensaia flexibilizar proteção a discursos no Congresso",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc3h0N3QxRlpOZGxyYmJNTXZYSTNUQWRXRk9JLVFkZVVySFBUWkNyZkQyMk9MdW50dnBXdGFsYUpyWmkyYXl2SzVmSFZMTFgyeWlyN0h3bUhfMmNLblJia0RYQXMtczVCY05fdEdRZG9iOTZtQUQ5RVJMV0MwQjN3TU5Hb3h3YnpEQ2dCUXlCbm1ZSF9hZWJqVXlMVkNPcW8tYm9menE1a2t3SllsN1B4bER4UkZMNWQ2Q2xFZUxGOXY3UDEzZFhMeXRuSHpzbktLMWJ6UlRwT2RDemM2?oc=5"
+      "titulo": "Lula lamenta morte de Eunício Oliveira: “Diálogo sempre respeitoso”",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGlRS05aS1JYQmVURWlFeTJwWl9DVGo1bEh4am9RTkhITXFwZXNRYzFvZllXTnFfVjhFempyYjZ6anM0VlF2SU1SN3ZralRESGk2NmdYblpZZjN4MWRCcS04ZGVMd1ZnbXlQSmRRc3FyNGZ1YmpRVi10aTNqWXBvd2FpNWxnbThSVnY0QnhUcExPUjdSc19RMVpBa3dBSHR2N3ZXVk1xN1JZNlFHdy1WUEhUN2NNazIyZWhreTNqdw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "O ex-presidente do Senado Federal e atual deputado federal Eunício Oliveira (MDB-CE) morreu neste domingo (29) aos 74 anos. O presidente do Senado, Davi Alcolumbre (União Brasil-AP), decretou luto oficial de três dias. O corpo do parlamentar será vela",
+      "titulo": "Morre aos 74 anos o deputado Eunício Oliveira, ex-senador e ex-presidente do Congresso Nacional",
+      "fonte": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeFZKRXRoc0Jkd3BlWWlGTnVYMFMxU0NaVmYxdHA2YWU2T0JvaDBCaU9sdll1bDUzZy13VmQwSjJhTnRST1VFRjlfNlpycDVmQ3ZsRG5yamprLXQtMGRfYkJZSDRlZ3hETGVWWDBER2RFNkZyZThYYkdBUDBWUWxUWkpHMWNQbjVOczVMdkR0SVZZRlhRSUlsb1BVSHh4clYxOGdDeUczaVdpM0J3dlpnakJ0SXBwWFpQaDBtYlU2aXpoSDZBQzBiS0NJZGUtRk1wLWxj?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "O deputado federal Eunício Oliveira (MDB-CE) morreu neste domingo (29), em Brasília, aos 74 anos. Segundo sua assessoria, o parlamentar fazia tratamento contra leucemia e mielodisplasia nos últimos meses. Eunício teve uma longa trajetória na política b",
       "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUcVlIMk1WOHlwWTJRMXUyX1pKUUdNNzVUc1F2TWVoTjAxeVNGMHFUZ0l3MFNzZXd3TmlyS0ZURWktaF9fYjJiblp5dWpGY2ZKWFE?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Alcolumbre, Motta e lideranças lamentam morte de Eunício Oliveira",
-      "fonte": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT20yUW1tclJVY3VTRWtkRE9fOWlmQy1TZ09JNUpOZG9DX0VOczR4UzdkSzltc0YtLVpLWXdQVENpZGpxdzBJVWNYSWNDUkl4RmJJR0p2bGpqQXozVTVkLUh4UENTV0RIZ0U0cTN1cndwakJyYlhWUFk4WkpFNWd3dVB1TVlSRGVzT0RveXdzdjZLNXpjdl9RT0VCbDVIelBDamJnaUtaZElBY2NMWm1QT19uM1k?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xVGpaYVVqZmo5Z0Q4NDM2NHQzNXJQSGViZVRrbUY5QU05MW10eEwzRzFCS1luZEFOa2NUQ2F0M2M2aWF2ZU1fb0FPRUR3Tm4wZ1pEdk1B?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Advogado cedeu casa e bancou parte da festa de Flávio Bolsonaro na apuração do segundo turno",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ25abHE0M1ZfNHNoVUxIdkFzTjNjNmQxSlFpZnpWNmZBajRaTjNRc2R3cUZmVVc3QXJCX0I2WGJLc29YeEk1ZDY4Y3ViN1F4NzZWNVcxMjBXZzd3b1FSMXJfVi0tejNzdHdydmg5N3pLc1p1V1ZyZl9ScFA0QjNtYlBDckVRQ1NZdjZKMjVfWFozRmpqSXk3cjVidThXRUNnVEdaSnNLWTN4UUVaREhTNUROR0JmVUpQLV9BcV9hcEFGVHVNU244RVR2U3E5U1E3REV2aGxYYi1EUQ?oc=5"
+      "titulo": "Idiossincrasias das eleições no Brasil",
+      "fonte": "Outras Palavras",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUVZ5N3djeV9CQmcwenFmcWd4ak5HcTAzZEJnNGJubEhsLURlbk1wSjRFOUotUFgtOUxlX1BLeWgyazkteWVNaVk0eDgxcktsR3F6cmo3Smpid0JlWkNHN2l3MVk5TUlKSzlLX285MmhSYmZndGZrcjd0bE9SM3MtNzJRVVE?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Com 51,79% dos votos, Lula é reeleito presidente do Brasil",
-      "fonte": "Portal A12",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM25sRVU5XzJVampVbW9JaXoyeWpTdGZFalFlekxMbUVMSk56X2g5Znhrb0M0akJiVmlIWk9Bb2lSbGZrSEkxQWhkWWZjMVB3NFp0WElFWGpSUEpsUFZtNlF0UXZkWmhiNXRVRnAzemwtWE5OWGZtUzQ3QjhoVlg5OQ?oc=5"
+      "titulo": "Exposição de jornais reúne bastidores da política no Ceará e 30 anos de eleições no Brasil",
+      "fonte": "ABI | Associação Brasileira de Imprensa",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXFOOEZqUzlTQXhKdHBzemFPSXN6M3dKU1dfQVZZekdqemstb0F2T25GMWg1QjRCZy1yT0dJYUxiQ0w0X2FsYW1pMktSWnctVjdkTGtHd0NjUjdKT2FsVVhVUDhoa280bFVjdmh2OVAtb3hBNXVBZzkyUDFZU25lZkdKeFRJNXFKX1R3ZVRtZVl0N2JEcWNnNDF5eEZEY0k5czlaa3FIMG9xMDhOSWVQcGNJUmY?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Carlos Bolsonaro quer herdar gabinete do irmão Flávio no Senado",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlRRMldSbmpoT291RElLdDZCTGtycDc0dmsyWFZIWFc3TjdyeGtqTFZEZWlhcFFmYm04YUdLaXBTa01WMGdhZWFZVWQxckswRjNyQTMya3hTdVBVSFFWbFpkZU1MQXRFVjEwSVlEeTZtVkFqN2VoOTNMMVJYbVZqdUt2WWVzUFZCQkhTRXZzVE4yQkJlWFZLZEhXbDF2TTlQTlZJMmFzd216d0FHVTk0b1FGeE9qdllyMXfSAb8BQVVfeXFMT0pralMzbGcyVV9TWVBDalpRdUhXTXBuNmFrNnN6aGpEeVBNdmxTTjA1ZjI0UE5TRDM2N25ObGxISUpGZERxS2g1MXlNRnJPVlhSSEFyNk52d1JNbTIyWnhzcTdGMDBoNy1XdW1XUENuemt2RnJQVEdKNV9TcUR4bzFGMWZOa0IxdDRXVkhnOUdkRWg1Mmxjb1dYdVB2cVpkUlVKa1VkeHRTQmtyc045aUlMOHlDVGZWc0FzQ05kOWM?oc=5"
+      "titulo": "Deputado do PP entrega a Lula pedido de indulto a Bolsonaro",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlFhVTZHbV9Xc1YtTG9taGd5TVozUmF1WkIzSFlKY2UwR3ZGck9HcEtVcG9YQU9vS3dBczVCZXJzV0xRbXBNZUl4V3ZNVHVGREVESVk2U3c1Zjc0dzllVExlbnlQMFlkMFJaQkhCVHdOUUt0Rm1YMWVNazhyb2luSWJqMGhKZkpITkdXMUQ3VkotaG1yQndIOC03aEl2MExqRy13NGQyT3dFNmVpVHJtQWFkS04?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "26/11/2026",
+        "data": "27/11/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6699,
-        "data": "26/11/2026",
+        "valor": 0.6452,
+        "data": "27/11/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-11-30T08:42:08-03:00",
+    "atualizadoEm": "2026-11-30T23:16:26-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
