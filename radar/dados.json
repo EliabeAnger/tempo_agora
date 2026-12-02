@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 175187.62,
-      "var": -1.77,
-      "anterior": 178348.23,
-      "minimo": 174847.86,
-      "maximo": 178968.67,
-      "hora": "01/12 16h34",
-      "ts": 1796153642752
+      "pontos": 173959.05,
+      "var": -0.38,
+      "anterior": 174631.19,
+      "minimo": 172699.88,
+      "maximo": 174985.0,
+      "hora": "02/12 13h13",
+      "ts": 1796227984237
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.85,
-        "var": 0.05
+        "preco": 42.1,
+        "var": 0.74
       },
       {
         "ticker": "VALE3",
-        "preco": 57.44,
-        "var": -0.28
+        "preco": 57.51,
+        "var": 0.74
       },
       {
         "ticker": "ITUB4",
-        "preco": 42.44,
-        "var": -3.12
+        "preco": 41.64,
+        "var": -1.65
       },
       {
         "ticker": "BBDC4",
-        "preco": 15.55,
-        "var": -3.12
+        "preco": 15.12,
+        "var": -1.85
       },
       {
         "ticker": "BBAS3",
-        "preco": 17.1,
-        "var": 2.52
+        "preco": 16.7,
+        "var": -2.62
       },
       {
         "ticker": "WEGE3",
-        "preco": 49.5,
-        "var": -1.84
+        "preco": 49.6,
+        "var": 0.18
       },
       {
         "ticker": "SUZB3",
-        "preco": 52.24,
-        "var": -1.55
+        "preco": 51.97,
+        "var": -0.46
       },
       {
         "ticker": "B3SA3",
-        "preco": 16.87,
-        "var": -2.2
+        "preco": 16.36,
+        "var": -1.15
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.5838,
-        "var": 0.27
+        "valor": 5.581,
+        "var": -0.2
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0629,
-        "var": 0.05
+        "valor": 6.0517,
+        "var": -0.32
       }
     ],
-    "acoesTs": 1796153642752,
-    "moedasTs": 1796153642752,
+    "acoesTs": 1796227984237,
+    "moedasTs": 1796227984237,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,75 +305,75 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Dólar hoje vira para alta com mercado reagindo a falas na Febraban",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2ZjUzZETi1uYmtsei0zNDZ2VnNaMUJxMl9GWFdfdVFQNkJueXpRczY1ZFJGZ3N3N3Q0YjRHdzVrU2xwWGxPTWVSY2RnazhNeFh0c3gtUUNEVF9neldDSWZ3UG4xZnJRMEUxZVFiSTJramJBYmZ2MVBKWklKOUVHYThQaWx4dUJUdUF1cjRZYTdmZ3JWMER6bmtFbzPSAaIBQVVfeXFMTWwtYmtiYlFNUHFtV1BnMlRQeEstOF9JTk04MFFORVFURktNV051aG82VWxzV2NpNl9XQXJmQnV2ZmZ4OGxQUDdpUEx0Rmg3eXFBNElvbjJvc2JpMnBlamF5Z2otQUtYREY4QmxTME1sLXhvbHoycGlDNk9GTl9NZzRPTzVNZDJsR19qMzBrRFUzbzE0TGxaNGJLM05iWmhYLU5n?oc=5"
+      "titulo": "Warren Buffett em 7 lições: O bilionário que começou a investir aos 11 anos e se aposentou com US$ 144 bilhões",
+      "fonte": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GQVlzeDB6UzQ2emQ2V09mR1FrVklIU2Uyb1JLemdRV1VWQXh1aTFkOUoxd1lEcGthUGoxeEIwNTZFQWRHdHc2dFFicFQtWC1EUFN5VHBPekxrVmViUGFZLXl3RdIBaEFVX3lxTE5IZ0xkWEoydkcxcjJMalpfTVFQUk1Bd1FiWmpqbTFJSHh6UmZfdTdPVGxtVmQ3RGZ3RHN2Q014VHMteGhKa1JuMWVYdDdvZFBtRmpVQWNCV0ItMGZ6X3JpYzdnTnZmRVl4?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Paulo Caffarelli e Alexandre Abreu são cotados para presidência do BB; ações do banco disparam",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbEMtNDRUemh1MUNhQmFqY1JrVW5hNnVHX2x6NWFSSlZXaXV4MC1rVWRqZ3hfX3ZVeWtHeWNJbWpZOTdRR2llMkpVQU5XVG5sLTFxTFF2MlgxN2theTk1a1d2ZVVNNVhJNHIxWVR0T0tiZlEwVmUxaTlYa1VvYU83U3gtQm9oRkMyT25hejMxek1QQWV2Q0hVN0JIR2ZOWGZMMDhOSDlNNDUwR2tZTU5vX01mS0N5UzdYR2hnRElKd0Z5UF92eVFTSkotQTh3MVZfT1BIU0RPbFNsYnkwVnQzTFI4WE13UjV6ckltYnl5SGNSOGxtMmZYU2pnaEpaTEVXZzJKZ01qa1pFd3FZWVRfbldGWXFrcjDSAaYCQVVfeXFMT1cycmFDQzd0Y2JFTk55RDlKX2RtNnlvLXRPbm5IV25fVS1yWV9fOFJ0N01fbmNJcGEzOWJiVF80Tk9EWm5LN2d2T05RbXFUMDVkZjlLMk9KNzNIeFIzQVhFZHAtdU5tcEJGYUw3VDBndG93LTkwM1Y2ZFFObVRaNVlLWHg0OG1tQzZhaUtzNGx0Y2pMQzdULWxOTUFjRG1ZM01UdVZUeEdIbnM4OU9udm9KQ2Z0ZUFsTjBHZENkTDBqUVlQM096VU50QjZDSmJiNk5oRUF3aGlSeDZmWWxLbzZmNjRRME1GUWtxNDYyaS01Smg4QzZwWmFMU0NEZkFQY056OHo2a1V1U1VOaU5vM3ZXbWdiLTBWUU1oUWVfTC1OdTlqeVVR?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
-      "fonte": "Governo Federal",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVUxXZWVCVmRKUDhGQVp4NzVIUlZ0aENwODk5OVlmYkJtTWpUSFRxeUkxVUdRcDZXdEZTV0UzLWJiaDdJLXdldGJ0QzMzRXZsbXpKSGduSjR5YklCRENiM1JyMDYtbGJFbHZjMS1TX1NFTGxxTFB0VTdEd3FOTEFPWmluTmFzVUs4eG9yMl9JTzZIakR5NmVnS3lUM1hvdm00OTlFWHVPU1c5cUZRcWx4SzFsYVFfRnlPZXVJMllCQkw1d1V2S2c3cTBMRkZRamZyRTBjbVBTQVdrSVNpb1R1SVhFeHFrT3NIVk5fZ3BNZ0QtWnowc0VXTHNtcnQ2UQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Tarcísio é presença mais inusitada do almoço em que Trabuco é a principal estrela",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX3VBUDk1ZlNkM3hsQ1R1eUs0ZkliOFI2SkJZTFlIX0syeVktQkt2N2NfZmQ5QnBhdklWTm5JYmxRWUZFSHotQmNXUlpsLVJCd3ZNX1hSa0RFRktBR1lSeXFDYlk0QkVTUEhHRGRaUTRQRDFTMlpkWDljd0JCQ1NFdGRkOTh3M1ZvODJ1cDNHckJoQzRkRFhENGhrQ3Z4TVlTSjJqQ2JRQ1l6djZjYThrcTRPTlV0NWFnVG93OUZhTHRVbmdzb0MwZlozRVRxZVlfY2NFNVJB0gHkAUFVX3lxTE01b0Exd1Q4cnd3akNodVR6dkF2LVJjbzRCT3FYWUhubXY2RE01Q0Jqb0lkWHY1UENUUGhEdjZkNExNNVlRLXJfY1V2aHJxUGQ2ekNZdGkydHMtWm5paWpWbHlCem9odC1DQWF5U0lIeEF2eEUzVFV2Zkh2R191bmNEREx3TDF6a2ZoS3VSX3ZCbml4elVfSWVHYW8yVDRUek1ocjlEM0pCd1N5VHpvLXRDZGlqYmpPZ3pCcm1LTld2b3FRVmRZRmZmWEZpTmVvc0x0M1V6b3JqREtPdWFFa2hZOVRSTg?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Lula, parlamentares e ministros participam de velório de Eunício no Congresso Nacional",
+      "titulo": "Durigan diz que resultado do PIB veio 'um pouco abaixo' do previsto e que é preciso reduzir juros para retomada da economia",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeTlhY2lGUS1VaDktSXZLT0ZfOHVKTU8zRHJUZnZJWDFUQ3VETmtNWHkwUndTTkVhWXpsLVpoT1AtYWNURXBsZTVRX0pzcE9vZjExNk55TVVWVWRlMGNwNW1MMzFQX3NZajFWM3RQdWV3MlByZDYzbmxqN0JHMTZlb3JKcjNueEhYdURtaExyR1ZMSEI0dTA4c1EyRDRVU2RGc083MFdZQmd2WExvdFNlTkJremU5Vjg5djJPQWZ4ZC04R2Z2NXlYMi1kNTRtWGlqU2FVZkFuRdIB5gFBVV95cUxPX0RlVE53SEQ0RTNJUnpTLWRlRmdrMUhCRzU0RVNPQzdrWlNvSVBNdGNKSHZpNEc5UUI0SDZqN2RUSC1veDEwcUo2endLLV83OTY2LW1GT3ozNzVXbnFkS21UYTFXN01HaHVYamNQZjlCT2UxMU9kLUhBaUxINnYzMFVVNFVfSFAzSzhIeThUNUFGTjlLZXJUTmN6X1o5MDYzU3pjdUptY2lUbDZkdmNWaDB4dGU0V3ZHUTdNVnFHZ01oVnFJVWUzTHB4RTJua2p5Z1BicGtPZTdwNmxFTnpNYzBsX1pSdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdUNmbWZsbTNpUmx0VVBEbjRyQ044ZmUzVWY3T01rNUN2Vmgtb0ZxSXJkc00tRkZDZ09kdUd5Ylg2VW8yM2prMi1TY0FLRWpCM3BuWDdheGR2enU3U3FKZzFOMVRtQU5iREltdllLYWJ0ZmRzNEw2eW9CdkxlamhrTE11S25USGhiWWZWSTAybXdOZld3TnRDU0FrYmVTN3U2LXhyRFFvSjNTVTN5c1FRdGlhYVpPaGNSRFh5NHJOQjlWV0w2UlFibmRfdkU3cHRXOWRIYWJkYkZZUVVFYUIwZDNxX0ZvanU5a1BuOVd2NHZhVUc0aFVxbm03WdIBigJBVV95cUxPTWV5eXhXd2pTSE9iRjBQNm5jenpoM3F5T0VzQW1SMVVmWXNrLVU0bGFORVNpTm11X20zNDIycDlMZUFZd0ZVQThhX2hVeVBkdEZZN3p4dmE3WTNueTRkUTR0cjdJZnA2eXE5Y2ZScmZBTUdLeW9wTzY4ZmhBSHdlTjlDRG1WZG15V015M3NnanBBTXZlLXVjeHhldG9XTmkwZDdDcWFqdGlVTmo2MlpBcUhQaDVXel9qRkpEa29TeERwNk1xcjdIVGI4UHVJLUNnUTRaMVF4VHN4N2t1SEFHOUV4bGdQZmZwc1pnY3MxYWFpc216UjFlSngwejhOU1dSUGhHdm5pZ2U2QQ?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Mega-Sena acumula para R$ 96 milhões; confira os números sorteados",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdklmVzdhU0ZIckZEZnNLU0JwWU10OWVfYWJzREwtRXl6amVyVDE0eWlTZGQ1eEFXbldscFp0T1p0cDE4YWlLUWNOcy1PWjlTZHR3UVZmZEJSdGpobzJObHJsVUtHNlVoRGFyUkFhSW1xRGFiZ2lPSW5LVUJ5bWxJWnA5bXAyUm1Vd3MxcV9SRDQtNkhNY2ExemFIV2Y1SzhXYzZ6TmF2dVJ6OU16c2hocFdmcUdlTHVsNUVj?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Alckmin assume Ministério da Segurança com peso simbólico, mas histórico em SP gera críticas",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQTBsbzlhaXFhWEdfWGlodDRaSC05MjlUaHp5Q1g1NUp5LXBLQkdfcWg5S3BJQnRVVFFoczhPNXJlSEFxTU1fQjl3SUpINUM0MXdEaTBPb1Y5cHEzZHF5LTdrbmExcGRmbW90elNGWkVtdHhDRGlIbTl4eEgxWGJWUl9CS04yU3FZeHNCQzF6eU95ZHlVZTkwTWxTRmRHZ2lOTGFZQ3g4a1pNeTVDT0lleHZCY1lkb25NcjhkOE4zVEVCRmlWQ1FXVGJxMnZ2dw?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula vai ao velório do ex-presidente do Senado Eunício Oliveira",
+      "titulo": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQktwa3dKRTcybEV4WjYyV0ozUEduX3Q1WXZidWFFQlFHT3VMRF9RZURlZHBHWVhvVk5QNDlzbndWNjNaTUNzUTl0T21vM1Z6RDFEUlFuRWR2ZEJqTGticktjeHVnZUdnN0t6VE1Yck9ISDFvLWhBdXdOZHRCVGw2ZlJYajhzUzZrOGdZS25ESjhOeTlZQlUzb3RtOWhweG1yejlWY0NNUlBGOXB3Y3VYS1o1amloS094UHc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHg0T0RMNFVJT1VmSzFISm0tUWZsWG11dGtPUlFBUk50cjNtclUtNGVsaDlMemFSRVNrOHpfWmNUYXFnbEEtdG82MHFwVDhJcjVzRnFyZGJBRTJSemZobUVkRkpHTUN6ZWJqdG9jdGRYSDhrdmg3UFd3Q3AzYy05cjRseWNFWVJzRDU1VDZacnAyeXlKMkV3RWM3MmRpVF9QczNWbE54VUZSZlN4N3h5QllRdzNkTnVuM0M2NQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "‘Ninguém lembra mais’: banqueiros apagam Flávio Bolsonaro e destacam alívio com Trabuco",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdVN4M0J5VThfRjktck1YYTFhSm16OHkycTBtaXV6UElfb0xWdkY4U3FMR2REYXIzZUlGeWRPM2dKTFZ5aWloY3hYQVMwNllFUE9hU0ZuLVVPUDVsVFAyTTc1TGNqRVZ6d3o4aklFV0NmOEU3VVF5bnBzbHRwS2Y3RTUyQkZ0eGo0cmR6TFp1dXd0b0dqRXNxZFVVNVJSbFNsMXlXWDBadVVheVVEY2VwaXBaVHd0LTlLZHdhSGRab2lNV3UtcHNVOVZPbC1jdjVYbHBsR0RR0gHbAUFVX3lxTE01dTh5d002M0ZSaTJOYm1KRWNRLVpLUkJ3dG0xMUVUZUNvYWk1c1lXYmpSQjVhOFBTNGxjb2RyZkc0NTEtTG1QUW5yR3JqbWRoOVRna1g2NUJRQkZvYUZESU9vUlM2QzBwSndDdmVUWWtEZTcyY2ZUdHphYm0wR1NSM3lXMUIwTlM3NGJBWE5nVWVuV2dpejhRZUREaGZ2Q3BlSm9QSDAzZ01EX014OWMtemZvRHBqemlYVVAzVV9JVHdScEdZUmVXWTVVNEpRZXdaaDU1RGhvNkNqOA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Erika Hilton admite possibilidade de deixar o PSOL após saída de Boulos",
+      "fonte": "Jovem Pan",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUDZ1dTJYb2lsengtUzBaYWJONnhQMDdUY2dZNHdkTWIxTnhwTENOcEpGYzdRWnRudUZOa1V1VW4tZ1Y0MXctTlBJTjNWUTJ3eXRia0gwQWdXTktVRGljdXE4a2dGR0FmZEkzdm84OURUbEVaY1g1d2EwdWdzeXJlUUhwLTgxcU5xRndUbXhaaC1NR0hGUUQxY2NoVHdpbUQwMDRuNU5sMWc?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula vai ao velório de Eunício Oliveira, seu ex-ministro, no Congresso",
-      "fonte": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0doUjRBdGlzcGlMQ1dsazRBd2JqbWw4RDFabFd1S1A1TUFlNzVVTzFWN0t3cTNSMGJwaUFYWVRSc1A1UkYzU1VOU0RBcjFVWDhhQlRHbmF2XzRGVFBfbnhaakxUWEdSc2xkSnlVYnI4WExoRk44aGlkWkR4eDlGeEZmcFgtemZTcDlFaG9RaXNoc0dOeVpNa2U1R1BmUHpGQzlLOEZ1NXB5SGFnRzkzbU01cHBPcUh2UDliY1k1OA?oc=5"
+      "titulo": "Deputado que atuou na articulação de medidas fiscais deve ser líder de Lula no Congresso",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMkJMRy1lRnMwbEdPVTZacXY3UDBKMzlkeWlUTWg0d1pBMy1Qck9ORHBidjhUOVJyb2x1cmhYZXFIbWNZMVRWNWVpanJCS2xsUmh0MV9CTWE2WHJqbGJMR1JuOHFTcG9rVEdwdjdfVmVNaTZVb1ZVUVB0dFJSNjVFbGh2dkRCY1V6S01INE02ZHJsM2RZX01SWGw3UVgxTWVKbVh0UzRKcmxmSTRyNlFPM2dPc2ZjM2RZaHlFQVhJUEFMYTZ5U1ZfbHljeDV6MHpiT2NVUHp5Y0x0Y0l3VnZDWNIB7wFBVV95cUxPc3BqdGo0N01lVkhQenlmX3VOWk1VTDhkMkhWZUN2cGVGWjNpLU1IUXp1d3NZaERUTXg5MDNseUxmbndDbS1wOVFjUV9pOUczTnB4OW5NVVZhUDlGU0RCdGhqcEhBNmZielBYYnFSYzFBajVYYmxxV0RqUFI3VmgycWtuanRSRWJKTDZXNW1ILUFrZVFIZWR2QTQxUHFaQlJ4SXRoaUVMUnBhNGpuWDFfRzBrSURXRmVWNXBRU2tBRmV2ZDRDdGZRMU92OWI5YWVuZm9YbEV4N2VOZkNYVGpQWDdib1pjVmJFM0laWkRQRQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Corpo do ex-presidente do Senado Eunício Oliveira (MDB-CE) é acompanhado por Alcolumbre e Motta após velório. Cerimônia ocorre no Salão Negro do Congresso Nacional e conta com presença de políticos. 📲 Leia mais na #Folha: folha.com/brasiliahoje",
-      "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSUQyWWdFNlZEWnFDS2lXUzA1S1l4U3VOOGpyb0hSZF9JZjdEaVR3UGl6amdYdjlMODBHT0RuMENlZWRjZmNMOFNXU1ZIRmZXd1lELUNR?oc=5"
+      "titulo": "Lula e Alckmin planejam ida à promulgação de PEC da Segurança no Congresso",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWdJWlhYVHBLT2YwNFhGcEZpQWk0Uklqd0dFTElkR3RFbHl1R1VqMHBqWU55UVNIQzN3MlJMZFlKNUFCMVMwcF9tN1pCVlJkQkh0UUZIaHVGVWw4cU5CVEozY0hZa29Fb0c5OHhZRHVXTEoxR3dvN3dBeWZyWXg4ZFA2bXo0NG9GenN5SzdZYkhBMExfTVBrUjRnMUpMbkR2Vmp4S2Qxc0pxWmh2dTNCLUp1OA?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula negocia espaço para presidentes de partidos na Esplanada de olho em reforço da base no Congresso",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbnRKeUs1OVRnR1NCWXNnMWVHX1FSUDB0WGFsWnVjeTQ5NzJsSzRQQkdZU2JhNmp0THlZbUN1cHlJU1F2RkhEWTRyNHpDN0ZzMVNJeXJaN1UyRGNrWHVfeVVDVVRkamVPOFczejNRekpSUzQxazBYTy05MmhpTk80enRPellUczFXWGFNYXFDc2phNC1KTjhOLUd1TFBkM2l4TF9jLWhILU50V2xUYU1nQk4zaTlDRGZraTVWU0p2cGFCMXU2RExYU2tDRFA3bXFacnlWcmFYTC1xd3JveGI0YlZ3NlZPYlE3SnhpY1J4d1VEUdIBgAJBVV95cUxNSmVSMEZxdGhXdC1Fa1hSWkFnVW5DTk1jX0JsVE53N29CeU4tUjBHRl9yLUQ2dWdVMjJoM2N0RFhaaFFrdW80SWVJZjZkSHdWVXd6cjcyTVpLRldVeDk0SkhaVmxVSndUNjJqaFpaTDM0SkU2ZUlqb1VySWtzbDE4YWJvRlNvSU9NSHI4SmtHbHFqT2lZTmdlZktwRnc3ZXR2M1hIc1FfekhEMkxybVVaTXU2RVY5ODNvbTJtU1Z3cE56NFJfbkpibkZaQnNqQ2tzalZMcHJLeW9HenJLbzJJMVlOUXFKRFBkaGZUOU1xRmJULWVNY3YwWDdXTkhndnJH?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "'Deram um baile na gente': a definição de Valdemar sobre virada de Lula contra Flávio Bolsonaro",
+      "titulo": "TSE retoma julgamento de ação de Flávio Bolsonaro contra Lula por fala sobre Justiça Eleitoral",
       "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcktINmJyUTBVeGlfOTVWY3VKenFDdVdkc2FubFgzQUdjV1VvZ19TOS1BbktkNWhzYzR5VkpKcUR5U3JtaVZkVFNyNk5DLVhWY2tFQ1FIUW14cEk3YUUyV3luQ0x1SWZPSXA5cnNzTko4enRKWV8yTjVDSjhnU1VCU1RqMEptd3FjRzM4REN1M01WUWhTRnFBM1B6cV9mbUVVMzZoc3JyaDc2VFg1MVlzSURRbE1MZjRHbmRlenVoTXBRWXlxdkxmVDdiSDFLSWZ6ZnZuZzl3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2VWVVJMMW9nOGUyQjV2RnBVWkNic2hiLTNTR21NSXBUT3F6TmVNUVh6bnhZbUVfNlhXa0pHZ1RDMFZ4YnJDTlBiQWUwd2VyMW1QZXB6Rmx2OU54eHNzTTBJN0puRVM0S0xwSjEzc2Q2YWtsVGFMMWswdTJqTEVRRDV2dXpUckRabzNKVElwOGF5ZlhuQl9KQTBhbDlKOFZqUTU3QWk5RnZOczFxWUNFQ0dxbUxQdkdYcXlVWjdxbXdvMWl6TTRmVS16VVdTWEh2?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "TSE vota a analisar ação de Flávio contra Lula por fala sobre justiça eleitoral nesta sexta (4)",
+      "fonte": "Folha PE",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjV1ZEcxWURuUjFjRVpRa0lVQlN1Sklma2FRUFdUT2tHR3VxU1JCUjlVdVpManpiYUUxemdnZ0N2T2pXNm9HTlFPNXdpaFN2eW90VVprQkZiN0hXY0dpeURJWnZNM0NyNFEwWjBWeXpYRE90TzlUMWhfWWxyOTd0b2RLdHhOYkJORnFHb1FpYlRwX0tCTkdHT3FrWVRzM1ZUcXVaZW85ZnBfVWktT2RqYnpQZDJLc2fSAbcBQVVfeXFMT2I1dWRHMVlEblIxY0VaUWtJVUJTdUpJZmthUVBXVE9rR0d1cVNSQlI5VXVaTGp6YmFFMXpnZ2dDdk9qVzZvR05RTzV3aWhTdnlvdFVaa0JGYjdIV2NHaXlESVp2TTNDcjRRMFowVnl6WERPdE85VDFoX1lscjk3dG9kS3R4TmJCTkZxR29RaWJUcF9LQk5HR09xa1lUczNWVHF1WmVvOWZwX1VpLU9kamJ6UGQyS3Nn?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "'Deram um baile na gente', diz Valdemar sobre derrota de Flávio",
       "fonte": "UOL Notícias",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzBUc2FKNnNLQ2hnRjhPdWVyLTdUSTdxZHlVeEpfenViMXpOS0F6TXlyNC02Y2U3RkxJbHkwQ0tsTTIyN19BejdvSDR0SU94Uk9xV1p6aDhxSnAtemdCbzJrMjJKR0ZRQWFqUUkzcVl5YlZWdzMyRFVhTHdkaGR6cTFSeW9KQ1J0U1NiRmhxNHB0N0JqYXp4ZUotVW54UnFTeFFrVHlWZ2pwOHpkS1VlZnZldDM3Y1F0VXhNNlF0ME1VWVRxM0hxdnE0VU9kUQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Costa Neto isola Flávio e negocia com Lula sob aval de Jair e Michelle",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOW9GRks3X3B4b3R6dVd2V3FDeWVrNmloYXdWV2duU3BWbVFvdXd0VW1mWDlLM0kyQUhvMFdFdEpEV3RtMkQtWGo0U3dDV08yRXplRlJ3blNHMmRINWhta2NOWjZLazk4TkxPU2VLdnpMdmdrbWFRNTF4cks2Tmx0STllRXRpQlM3WjJpeEJFbDJaWWFibEdINE1DdHZ1Qnd0UVFrV2VQNmNtQQ?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "30/11/2026",
+        "data": "01/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -1536,13 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-01T16:34:04-03:00",
+    "atualizadoEm": "2026-12-02T13:13:09-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
@@ -1550,7 +1551,6 @@
     ],
     "falhas": [
       "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
-      "BC desemp: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
