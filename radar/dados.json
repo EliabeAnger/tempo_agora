@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 173959.05,
-      "var": -0.38,
-      "anterior": 174631.19,
-      "minimo": 172699.88,
-      "maximo": 174985.0,
-      "hora": "02/12 13h13",
-      "ts": 1796227984237
+      "pontos": 170835.61,
+      "var": -1.04,
+      "anterior": 172625.31,
+      "minimo": 169997.66,
+      "maximo": 173116.72,
+      "hora": "03/12 15h15",
+      "ts": 1796321729466
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 42.1,
-        "var": 0.74
+        "preco": 41.19,
+        "var": -1.48
       },
       {
         "ticker": "VALE3",
-        "preco": 57.51,
-        "var": 0.74
+        "preco": 57.56,
+        "var": 0.54
       },
       {
         "ticker": "ITUB4",
-        "preco": 41.64,
-        "var": -1.65
+        "preco": 40.58,
+        "var": -1.84
       },
       {
         "ticker": "BBDC4",
-        "preco": 15.12,
-        "var": -1.85
+        "preco": 14.58,
+        "var": -2.28
       },
       {
         "ticker": "BBAS3",
-        "preco": 16.7,
-        "var": -2.62
+        "preco": 15.88,
+        "var": -2.7
       },
       {
         "ticker": "WEGE3",
-        "preco": 49.6,
-        "var": 0.18
+        "preco": 49.02,
+        "var": 0.8
       },
       {
         "ticker": "SUZB3",
-        "preco": 51.97,
-        "var": -0.46
+        "preco": 51.46,
+        "var": 0.61
       },
       {
         "ticker": "B3SA3",
-        "preco": 16.36,
-        "var": -1.15
+        "preco": 16.02,
+        "var": -1.78
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.581,
-        "var": -0.2
+        "valor": 5.6447,
+        "var": 0.99
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0517,
-        "var": -0.32
+        "valor": 6.1072,
+        "var": 0.81
       }
     ],
-    "acoesTs": 1796227984237,
-    "moedasTs": 1796227984237,
+    "acoesTs": 1796321729466,
+    "moedasTs": 1796321729466,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,75 +305,75 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Warren Buffett em 7 lições: O bilionário que começou a investir aos 11 anos e se aposentou com US$ 144 bilhões",
-      "fonte": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GQVlzeDB6UzQ2emQ2V09mR1FrVklIU2Uyb1JLemdRV1VWQXh1aTFkOUoxd1lEcGthUGoxeEIwNTZFQWRHdHc2dFFicFQtWC1EUFN5VHBPekxrVmViUGFZLXl3RdIBaEFVX3lxTE5IZ0xkWEoydkcxcjJMalpfTVFQUk1Bd1FiWmpqbTFJSHh6UmZfdTdPVGxtVmQ3RGZ3RHN2Q014VHMteGhKa1JuMWVYdDdvZFBtRmpVQWNCV0ItMGZ6X3JpYzdnTnZmRVl4?oc=5"
+      "titulo": "PIB encolhe e inflação desafia juros: XP e ASA avaliam cenário econômico para 2027",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aYzhJMmJMZWZGQVQxRnVDYkF0R1M1dEh1c3BIM0xCRzRSUnBtVmdmanhyRE9CR1k0aXUtOVBrMDA2RkR2RmpDSXNQODZ2X21TVXJ6V2kxZ19CNW5COUd4ZjlueFVnMnN2cml2SlMtSEJfY2EyTTdGVXdEUnBrZ03SAYQBQVVfeXFMTmhFME0xNW9JRldhMVJudWJtYmNyQVJpOEo2RUljZm1TcnFlVTlMbUd4aDR6U3RNVDRYOFlOZGdhc1hzU0NTU3lKRW9OUlR4Zms2cTZjUUE2WVB3c3ZnVjJPQ1Nwc0R5c2J4RUptZGFVbnRXR3hRN0ExUElQSllhbUozRjZh?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Durigan diz que resultado do PIB veio 'um pouco abaixo' do previsto e que é preciso reduzir juros para retomada da economia",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdUNmbWZsbTNpUmx0VVBEbjRyQ044ZmUzVWY3T01rNUN2Vmgtb0ZxSXJkc00tRkZDZ09kdUd5Ylg2VW8yM2prMi1TY0FLRWpCM3BuWDdheGR2enU3U3FKZzFOMVRtQU5iREltdllLYWJ0ZmRzNEw2eW9CdkxlamhrTE11S25USGhiWWZWSTAybXdOZld3TnRDU0FrYmVTN3U2LXhyRFFvSjNTVTN5c1FRdGlhYVpPaGNSRFh5NHJOQjlWV0w2UlFibmRfdkU3cHRXOWRIYWJkYkZZUVVFYUIwZDNxX0ZvanU5a1BuOVd2NHZhVUc0aFVxbm03WdIBigJBVV95cUxPTWV5eXhXd2pTSE9iRjBQNm5jenpoM3F5T0VzQW1SMVVmWXNrLVU0bGFORVNpTm11X20zNDIycDlMZUFZd0ZVQThhX2hVeVBkdEZZN3p4dmE3WTNueTRkUTR0cjdJZnA2eXE5Y2ZScmZBTUdLeW9wTzY4ZmhBSHdlTjlDRG1WZG15V015M3NnanBBTXZlLXVjeHhldG9XTmkwZDdDcWFqdGlVTmo2MlpBcUhQaDVXel9qRkpEa29TeERwNk1xcjdIVGI4UHVJLUNnUTRaMVF4VHN4N2t1SEFHOUV4bGdQZmZwc1pnY3MxYWFpc216UjFlSngwejhOU1dSUGhHdm5pZ2U2QQ?oc=5"
+      "titulo": "Dólar sobe a R$ 5,62 e Bolsa cai pressionados por fiscal e exterior",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNalltTWlURncxY1Zzb0hGSWd5c3lJQll2VVJiM3plUFEtRHJ1cXJQQUl1bXBTcUM4UVd3MUxscXh4ZnBHNFE5LVZOaTJuOWg0Q1N1c015bFN2Y2xvajFoREJvX0tabkNsenNyemp3TW9tbHJmNmd2dWl2MEJXLTh0LW9jSUlnNGV5Q1Y5d215REpfN09UQXRzVnNKYTdRVk50OVA5bFc5YkgyNDBLWHc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Mega-Sena acumula para R$ 96 milhões; confira os números sorteados",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdklmVzdhU0ZIckZEZnNLU0JwWU10OWVfYWJzREwtRXl6amVyVDE0eWlTZGQ1eEFXbldscFp0T1p0cDE4YWlLUWNOcy1PWjlTZHR3UVZmZEJSdGpobzJObHJsVUtHNlVoRGFyUkFhSW1xRGFiZ2lPSW5LVUJ5bWxJWnA5bXAyUm1Vd3MxcV9SRDQtNkhNY2ExemFIV2Y1SzhXYzZ6TmF2dVJ6OU16c2hocFdmcUdlTHVsNUVj?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHg0T0RMNFVJT1VmSzFISm0tUWZsWG11dGtPUlFBUk50cjNtclUtNGVsaDlMemFSRVNrOHpfWmNUYXFnbEEtdG82MHFwVDhJcjVzRnFyZGJBRTJSemZobUVkRkpHTUN6ZWJqdG9jdGRYSDhrdmg3UFd3Q3AzYy05cjRseWNFWVJzRDU1VDZacnAyeXlKMkV3RWM3MmRpVF9QczNWbE54VUZSZlN4N3h5QllRdzNkTnVuM0M2NQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "‘Ninguém lembra mais’: banqueiros apagam Flávio Bolsonaro e destacam alívio com Trabuco",
+      "titulo": "Toffoli dá cinco dias para governo e Congresso se manifestarem sobre adiamento da reforma tributária",
       "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdVN4M0J5VThfRjktck1YYTFhSm16OHkycTBtaXV6UElfb0xWdkY4U3FMR2REYXIzZUlGeWRPM2dKTFZ5aWloY3hYQVMwNllFUE9hU0ZuLVVPUDVsVFAyTTc1TGNqRVZ6d3o4aklFV0NmOEU3VVF5bnBzbHRwS2Y3RTUyQkZ0eGo0cmR6TFp1dXd0b0dqRXNxZFVVNVJSbFNsMXlXWDBadVVheVVEY2VwaXBaVHd0LTlLZHdhSGRab2lNV3UtcHNVOVZPbC1jdjVYbHBsR0RR0gHbAUFVX3lxTE01dTh5d002M0ZSaTJOYm1KRWNRLVpLUkJ3dG0xMUVUZUNvYWk1c1lXYmpSQjVhOFBTNGxjb2RyZkc0NTEtTG1QUW5yR3JqbWRoOVRna1g2NUJRQkZvYUZESU9vUlM2QzBwSndDdmVUWWtEZTcyY2ZUdHphYm0wR1NSM3lXMUIwTlM3NGJBWE5nVWVuV2dpejhRZUREaGZ2Q3BlSm9QSDAzZ01EX014OWMtemZvRHBqemlYVVAzVV9JVHdScEdZUmVXWTVVNEpRZXdaaDU1RGhvNkNqOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRW01aTVWYXpOeDdkTUdNUWN6X3Iwc3ZJeW9FczFzUlpEUTVhS014dVpDY3poQ21IU01hSlZEUGktM05rN056VTVkeXl0eEdLaWo2c1VLQkJlZDVBbGdwdk94YUs1T1p0V3NFYWVvSEdvcHduNGNMemktX3phWW9UVU5KZUpxVHFHcU14cEhyTFFleXVUbll5RlRIT0R1Z19sY0VWd9IBqgFBVV95cUxNaHpHRTd4R3VuQlcyZDM1LW9SbWwwZUJGWHhHYmF5UGxzdnJNb3pMT05VeGU0YXVWVzlYdlU1OWkxTUFqUUkzM0pQMXNjZUFPbkF2YmEtbTRwYlUxNVVoYnBRZDhCVjRheTJaZWgzZkdiNW9QSWdnMlVzVGo3T0dOcnRTSWV2bF9pSFk3Vm5OYUl0YnpzZUNhY0RhV0g4QTczMUlsa2hXYkZzUQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Erika Hilton admite possibilidade de deixar o PSOL após saída de Boulos",
-      "fonte": "Jovem Pan",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUDZ1dTJYb2lsengtUzBaYWJONnhQMDdUY2dZNHdkTWIxTnhwTENOcEpGYzdRWnRudUZOa1V1VW4tZ1Y0MXctTlBJTjNWUTJ3eXRia0gwQWdXTktVRGljdXE4a2dGR0FmZEkzdm84OURUbEVaY1g1d2EwdWdzeXJlUUhwLTgxcU5xRndUbXhaaC1NR0hGUUQxY2NoVHdpbUQwMDRuNU5sMWc?oc=5"
+      "titulo": "OMM: Super El Niño segue em 2027 e prolonga risco de eventos extremos",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjNHN1ktZjV4QzFSMThGOGRYaElmc0gzdHFBTktqU3VmbXhURVJZTU9JSV9qU2E5a2RBSFRVeHBCaHd0eEYxSXQwSXQyM2lkTkNKNHBBckJ5TEVVZFRfWjZKY0NKY0xSZUN0emUxTld6eEdFYmwtZ3lyWFE1eDh4bHJKRllOd3lGM2E4QmExUlktRHlNZnFzQW5hOGpkQV9CT2V6ZmthWGlha19uSUFEbDdWN0hMb24wZURpM2NSLVVqMEJHNnhpeWI2aw?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Deputado que atuou na articulação de medidas fiscais deve ser líder de Lula no Congresso",
+      "cat": "brasil",
+      "titulo": "Com presença de Lula e Alckmin, Congresso promulga PEC da Segurança Pública",
       "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMkJMRy1lRnMwbEdPVTZacXY3UDBKMzlkeWlUTWg0d1pBMy1Qck9ORHBidjhUOVJyb2x1cmhYZXFIbWNZMVRWNWVpanJCS2xsUmh0MV9CTWE2WHJqbGJMR1JuOHFTcG9rVEdwdjdfVmVNaTZVb1ZVUVB0dFJSNjVFbGh2dkRCY1V6S01INE02ZHJsM2RZX01SWGw3UVgxTWVKbVh0UzRKcmxmSTRyNlFPM2dPc2ZjM2RZaHlFQVhJUEFMYTZ5U1ZfbHljeDV6MHpiT2NVUHp5Y0x0Y0l3VnZDWNIB7wFBVV95cUxPc3BqdGo0N01lVkhQenlmX3VOWk1VTDhkMkhWZUN2cGVGWjNpLU1IUXp1d3NZaERUTXg5MDNseUxmbndDbS1wOVFjUV9pOUczTnB4OW5NVVZhUDlGU0RCdGhqcEhBNmZielBYYnFSYzFBajVYYmxxV0RqUFI3VmgycWtuanRSRWJKTDZXNW1ILUFrZVFIZWR2QTQxUHFaQlJ4SXRoaUVMUnBhNGpuWDFfRzBrSURXRmVWNXBRU2tBRmV2ZDRDdGZRMU92OWI5YWVuZm9YbEV4N2VOZkNYVGpQWDdib1pjVmJFM0laWkRQRQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR25UZ0sxR1E2ejN6bEJob1F3TmJEZkVHSVN1cTBCeUJsWWRVZUJoc1NIYUNTNVdtaGJnOU1xS1ltWG5qS3lpYVpaYjhqQnhEOURyTDZzWGxYMUx6Slpzai13NmNQdUtST1Awc2ppY2xic2NqWm5LUUwyandJOTNfVGhXVmxnUWN6TlEyR196UzRFMkxYLXdndV9aR1dwdU1fcWZSRHAxM1hlMjJ3aTZOZHVMOEtpUk5FUGgyS0hwRkczWHNWOUVPNU5VcnY1OXpsQi0wdUhn0gHkAUFVX3lxTE1mekhNbFZ5RXVOamZpSndTYXBhSlllT0NWN3lmcnJnQmwzV0tybFZrTlAxdjNyWENpanlzQXM3NVFibHJNcUJrM1VKdWVIMEhNSUpBNU54d2ZNYzQwQmN1YzNZSDRkYlFsZ2dkdE1nS1B0V3l3dVBpUE9zTVJudTVkMmdyOWQ2RXZsV2xKMUhjc2tzdWMyeHFIMFdOcnh4QXJBSGpjeE1FaEJUaGozbU9lWktDVHVka1gyby1XZmlEbC1UNTZBUmJVS3RiZm1EVlYyQzBYVDBTeGZNaW1rUmJZTXlGMQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Incêndio atinge supermercado no bairro Santa Efigênia, em BH; mais de mil pessoas são evacuadas de hospital devido à fumaça",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZVVNd3owYy1tbl9jY0xYaEdvRWR6SXQ1clZpd3VBRFBwYTlnbzI5SUpSaFFFVUJHNWpJTG5IOGhadVdOQm41R09JZ2pxazJfWWhyRTZvX04wZ21zQTVxcGlrRHZHazJRa09RS1VCMWsta3B1cTNnSGZBM3ZMNHN6UXlvX0hBZTFMUVV4Z1VjcERaWmY5NFZTLV95NG1kMGlleThpd1pJNVd3bGRoZHNTa0d3Z3kydHRweVJYOWxB0gHMAUFVX3lxTE9pQ2pQMTBieWFxZFQ0SDZkV2pkNG9MUFFtQXhpZHBOMURCSjJQcmctb2Q5T1RHZzVQX0Fnak1CZExfOF9mdmR3czh2MWtuNkJjU3Z5RTZ3M2hzQnBKOGF5d01JZzJGZGsxN0ptSGYwUlM4YUxuaVRQSjAzOFZ1TG0zYmswM3JoVk1aWWdlQVVhRU40cE5JaV9iR2FmWnlZUkpSbUM5RUNzclhpYW5hc1pFN2V5ZGdkakx4LUNQRnl1VXFuVGRLR2xZTldIYw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula e Alckmin planejam ida à promulgação de PEC da Segurança no Congresso",
+      "titulo": "Congresso promulga Emenda com novo pacto federativo para a segurança",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYW9LQkxETUdjcG1EMVg0VFRkWTZnYmhiQjA5b2ktR1ZGN1VURnlIYXgxQldsOHRsU05sSlVNM0Q3WVdLVG9HU0MzVnE5SjFHX1NZMHVQaGI3OHpwb1NKdFZPaGFiN1ZCbVpHSnBfOXJsTTN2R01qQVNrbE9ndl9qU3RZbkpMZTFCZTg4Y3pfSjhBYWZPd0R6R3NmbGJYUjFPSTBVSzBXZWlKTTZPZTJQM282dkVLZC1TTlh5SDhIMU9PZw?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Congresso promulga PEC e Lula oficializa criação de Ministério da Segurança, que será comandado por Alckmin",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR25UZ0sxR1E2ejN6bEJob1F3TmJEZkVHSVN1cTBCeUJsWWRVZUJoc1NIYUNTNVdtaGJnOU1xS1ltWG5qS3lpYVpaYjhqQnhEOURyTDZzWGxYMUx6Slpzai13NmNQdUtST1Awc2ppY2xic2NqWm5LUUwyandJOTNfVGhXVmxnUWN6TlEyR196UzRFMkxYLXdndV9aR1dwdU1fcWZSRHAxM1hlMjJ3aTZOZHVMOEtpUk5FUGgyS0hwRkczWHNWOUVPNU5VcnY1OXpsQi0wdUhn0gHkAUFVX3lxTE1mekhNbFZ5RXVOamZpSndTYXBhSlllT0NWN3lmcnJnQmwzV0tybFZrTlAxdjNyWENpanlzQXM3NVFibHJNcUJrM1VKdWVIMEhNSUpBNU54d2ZNYzQwQmN1YzNZSDRkYlFsZ2dkdE1nS1B0V3l3dVBpUE9zTVJudTVkMmdyOWQ2RXZsV2xKMUhjc2tzdWMyeHFIMFdOcnh4QXJBSGpjeE1FaEJUaGozbU9lWktDVHVka1gyby1XZmlEbC1UNTZBUmJVS3RiZm1EVlYyQzBYVDBTeGZNaW1rUmJZTXlGMQ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Congresso aponta ao governo dificuldade em corte de emendas",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWdJWlhYVHBLT2YwNFhGcEZpQWk0Uklqd0dFTElkR3RFbHl1R1VqMHBqWU55UVNIQzN3MlJMZFlKNUFCMVMwcF9tN1pCVlJkQkh0UUZIaHVGVWw4cU5CVEozY0hZa29Fb0c5OHhZRHVXTEoxR3dvN3dBeWZyWXg4ZFA2bXo0NG9GenN5SzdZYkhBMExfTVBrUjRnMUpMbkR2Vmp4S2Qxc0pxWmh2dTNCLUp1OA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEh6MGl2anMwTmFzQkVHTUZQSU1TODNaMEhxMXpyQzdBRHFMaWUyX0NSV194ajQtYmlZaEwya1BQQjRCdk9fTkF3SnJNYjNNRFNXVmFScFNpS0tYMWZyS3k5dXdvN3ZOR18xMUdmRlFUdmlCSGVXb3cxQnQyc09uSFdoSTlLNm9aNUlZSi0ycXVJOXhRZHV3UFJGTkpoMXFWWVduNVIxdm50NFFGMC1iSTR6V1hMME5nZDdv?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Lula negocia espaço para presidentes de partidos na Esplanada de olho em reforço da base no Congresso",
+      "cat": "eleicoes",
+      "titulo": "Eleições 2026: Apuração Estadual em tempo real - Minas Gerais - 2º turno",
+      "fonte": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0RISjJUWmFVVlRSbWRrRTNZZ2VGU3NZZTQ1eXpVTl9vSkt0M3Z1T2JkTTJwVnN6NmpwbzZ6aklVU0lwQ1Y3SWVpSlhuU1BuNFl4VHBzWWVXSXRPS21zUHJ6Q0xjZGkwUl9FeGxidkRiMTF4cmlzdkRXR3AzaFJabjFSdE4?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula escolhe para Integração Nacional deputado que apoiou Flávio e causou constrangimento ao recusar pasta em 2025",
       "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbnRKeUs1OVRnR1NCWXNnMWVHX1FSUDB0WGFsWnVjeTQ5NzJsSzRQQkdZU2JhNmp0THlZbUN1cHlJU1F2RkhEWTRyNHpDN0ZzMVNJeXJaN1UyRGNrWHVfeVVDVVRkamVPOFczejNRekpSUzQxazBYTy05MmhpTk80enRPellUczFXWGFNYXFDc2phNC1KTjhOLUd1TFBkM2l4TF9jLWhILU50V2xUYU1nQk4zaTlDRGZraTVWU0p2cGFCMXU2RExYU2tDRFA3bXFacnlWcmFYTC1xd3JveGI0YlZ3NlZPYlE3SnhpY1J4d1VEUdIBgAJBVV95cUxNSmVSMEZxdGhXdC1Fa1hSWkFnVW5DTk1jX0JsVE53N29CeU4tUjBHRl9yLUQ2dWdVMjJoM2N0RFhaaFFrdW80SWVJZjZkSHdWVXd6cjcyTVpLRldVeDk0SkhaVmxVSndUNjJqaFpaTDM0SkU2ZUlqb1VySWtzbDE4YWJvRlNvSU9NSHI4SmtHbHFqT2lZTmdlZktwRnc3ZXR2M1hIc1FfekhEMkxybVVaTXU2RVY5ODNvbTJtU1Z3cE56NFJfbkpibkZaQnNqQ2tzalZMcHJLeW9HenJLbzJJMVlOUXFKRFBkaGZUOU1xRmJULWVNY3YwWDdXTkhndnJH?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPejJRMDVyUU9fQXNWdXk5N0NGNG4tYUtIQnJ4ZDdJSk1xZThtUEZ6LS1ZQTV3ZHVyZ3Bnc3BVSm5vTnJMMWgtMXJVVXZnSWRkMlBpZFBUZG1BVm4yc3VMdC1GMzc5bE5QQXhxdXhEZVA1N2s5VjB5Y01lTkxfVkdwX0NmMHlRby1fNm82MnltY2hzdTF0X1FHbWp2MVpPaTI1TEtYcWRJTV9la0F2ZkQ3SG9uNWpUazgtSloxQXBMNkVLa09DYWhsN1k1ZzVaZ2ZISmZxYjJpZ3lHRUdSVjNoakFaZnJCNXY4NkxNZUM5ZWU0NS1LdmFsU3BqRzhfME9Wd2dJ0gGSAkFVX3lxTE44QThfUFZzLXNNNWI1a1dlMy1pUGNSZnBWMmxQRG9UX3o2MzdyYlZEZmFkNW9mNDA5UUUtRHFYVzZ4RTQwbjlOQ2pjLXZYMFN3UU5VRVY4cVBQd25oRlNBSjJlRUtYVldQajg2OF9UMWt2dGNJVy1PQ1FTN3R2d2RraDBYR0pBd3d0clJENzlmbThfcWd4NFI2VjFzbHUyaldqem1hSjhONmdmZnppY1ZWMTRLM3dHb3p1Q242S3NkblJIQWhLTUFoSVJGQzlBREk1OC1vTUp0Wjk2MGM2QUwwM3d6RmFCSXAtNUNycklHS2ljTERWVXJ0dmNBa2QxN3pOTEpfX0g4d2dMSnZ0R2dDemc?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "TSE retoma julgamento de ação de Flávio Bolsonaro contra Lula por fala sobre Justiça Eleitoral",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2VWVVJMMW9nOGUyQjV2RnBVWkNic2hiLTNTR21NSXBUT3F6TmVNUVh6bnhZbUVfNlhXa0pHZ1RDMFZ4YnJDTlBiQWUwd2VyMW1QZXB6Rmx2OU54eHNzTTBJN0puRVM0S0xwSjEzc2Q2YWtsVGFMMWswdTJqTEVRRDV2dXpUckRabzNKVElwOGF5ZlhuQl9KQTBhbDlKOFZqUTU3QWk5RnZOczFxWUNFQ0dxbUxQdkdYcXlVWjdxbXdvMWl6TTRmVS16VVdTWEh2?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "TSE vota a analisar ação de Flávio contra Lula por fala sobre justiça eleitoral nesta sexta (4)",
-      "fonte": "Folha PE",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjV1ZEcxWURuUjFjRVpRa0lVQlN1Sklma2FRUFdUT2tHR3VxU1JCUjlVdVpManpiYUUxemdnZ0N2T2pXNm9HTlFPNXdpaFN2eW90VVprQkZiN0hXY0dpeURJWnZNM0NyNFEwWjBWeXpYRE90TzlUMWhfWWxyOTd0b2RLdHhOYkJORnFHb1FpYlRwX0tCTkdHT3FrWVRzM1ZUcXVaZW85ZnBfVWktT2RqYnpQZDJLc2fSAbcBQVVfeXFMT2I1dWRHMVlEblIxY0VaUWtJVUJTdUpJZmthUVBXVE9rR0d1cVNSQlI5VXVaTGp6YmFFMXpnZ2dDdk9qVzZvR05RTzV3aWhTdnlvdFVaa0JGYjdIV2NHaXlESVp2TTNDcjRRMFowVnl6WERPdE85VDFoX1lscjk3dG9kS3R4TmJCTkZxR29RaWJUcF9LQk5HR09xa1lUczNWVHF1WmVvOWZwX1VpLU9kamJ6UGQyS3Nn?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "'Deram um baile na gente', diz Valdemar sobre derrota de Flávio",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzBUc2FKNnNLQ2hnRjhPdWVyLTdUSTdxZHlVeEpfenViMXpOS0F6TXlyNC02Y2U3RkxJbHkwQ0tsTTIyN19BejdvSDR0SU94Uk9xV1p6aDhxSnAtemdCbzJrMjJKR0ZRQWFqUUkzcVl5YlZWdzMyRFVhTHdkaGR6cTFSeW9KQ1J0U1NiRmhxNHB0N0JqYXp4ZUotVW54UnFTeFFrVHlWZ2pwOHpkS1VlZnZldDM3Y1F0VXhNNlF0ME1VWVRxM0hxdnE0VU9kUQ?oc=5"
+      "titulo": "Lula dá sinal verde e deputado que apoiou Flávio Bolsonaro deve virar ministro da Integração",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWnd6ZXRGNDAtc2p6VUV4MnluNG4zR3dDalpfenJVYm12NXh3U0J4TGNqV0hhaHl1dUQtWEFoZ2RlbGVraFhiNnBVZS1OMGVTbkt2N29GUkh0UEdLdXhwTVlPYWpfVU01WmpvclhlaGJSWnotRUZyeVpnZFVtZElaXzNFaG1SQmphNlRCeDdNQlByZ3AzNzZWclU0aXpjdTJiU3F6SG5HcXZScFVFTklJMDkzNERPYVA0ZUVIdXJlaU9MWGM1Q3dER1FabGN4UjFUemppRHh3d1I0UQ?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "01/12/2026",
+        "data": "02/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-02T13:13:09-03:00",
+    "atualizadoEm": "2026-12-03T15:15:32-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
