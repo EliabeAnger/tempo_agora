@@ -167,8 +167,8 @@
       "anterior": 170703.0,
       "minimo": 170157.8,
       "maximo": 171915.7,
-      "hora": "05/12 07h47",
-      "ts": 1796467656568
+      "hora": "05/12 16h18",
+      "ts": 1796498320971
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": 0.74
       }
     ],
-    "acoesTs": 1796467656568,
-    "moedasTs": 1796467656568,
+    "acoesTs": 1796498320971,
+    "moedasTs": 1796498320971,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Leilões de baterias contratam quase 3 GW e atraem R$ 20,4 bilhões",
+      "titulo": "Corrida pela IA pode encarecer dólar e prolongar juros altos no Brasil",
       "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd29HaUhSSG40dmdxaVI0MnlGY2dfZldUSVkxZDR3bzIwWTlnWmVCWjFGSnp5eG5BLW4tUlY2MjY0RkkyenYwRjRaME8tSHV3bjN1VnR3SWFUVVNYYlNRX1BrODhUUXJlTUF0X0k2NmJCcHhORG1jeUQyZ0dRMmtUMEFENUZtN09qSWFSZnluaWUyZXFrMU1UMm5Oanp4a0dQaENKa25qN0pBcUJTdWFRMzJNMnc3cU1IbFVJMWJ3b284Q3M?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFc5Wl9jaEhKRjIzVEhTb3BMTGNBWmlHczcxU0I2U1BGdm9iODl5a2l1LXI0bW9EdkhCeUZ3cGduZHdfeGJhMVZha1FhZlpIODVoOEN0QTZLYkFtR2M0cUFET3hZRDRMRkZRMk9qNWVnTG5mVDQtRVpkYkpLYkNwOFVzV2lxY2NGT01KbnVTZVhyeHNmTEdyY21zbGw0bjhLYUtJYVhSMDRlaGdJVFlBS3ZpaFVnRXJXRll6SEVvMktTZHVUMXFvZ1pB?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "FGC afasta presidente após revelação de conversas informais com Vorcaro",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWnFWWVFCanN1ZVJNcUszQW5VbC1hcDU2SUxVYjlCaUlndmN2RzQ5U3J5azBjY1ZQNm1wcmNWUXRZUzd1ZFNfUjA3UXUtRmxaYzduS19lb3AwMXMyc0w1SW5vLWMwaVdzcTB0WkczVFZiMDlJenAtTl9QQ2l2XzdmcXV0aGRvRVJNTDRVVm5qZ2NfLURhcEQ5RGJwaFprLTd0X19PMUFyOWUzTnUxOHVQVlNQZkVna2xkNDA00gHKAUFVX3lxTE05WV82bWg2RlBPeTRGWDZpaExXcUVzWUxFc1JLODk2WWtGa3psSHg2LUVXWjBkVk54bW1MVTdIc09wU2ZtOENBemRhMm9XdnRwa3lYVHZpVFA0d3ZIMnlRckVKU3dPMHBod3plNEZRc2ZmQmo0WVhTV1RYNFQyNnZkNF9CZkVLOUt0QktfQWZhNkRfZzFFQzEtMjU0Q2ROd01CbXpQUmdXOVBzSzBWdC1tODRRa0l5WThKZ3k0cFJfNW0yMDBPQzRES3c?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Lotofácil hoje, concurso 3846: confira o resultado sorteado nesta sexta-feira (4)",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2VzUm1yVVp1UEpvYmNYSHc5bFEzckVIZDB6M0VTSWh6NHpXd0h5dkVWNHJGZTNwSEIwNlJWNGUwc2dtTmlJT2dwWEU3U1hNWEtLLTZQbm1fVzlKamV5SVQzUTg5bl9vYmE5OTQySVRIWjlhMFdwc1o0b0ZyYXBqQ3J1LUJwNWpzeXF3NkVzdWJCN3BFWERRVGExNXlrbU5oRTdrX1VOSDQ5clZwYmFyaFduZmMzd9IBuwFBVV95cUxPMVhjYmNMWXhPU2JwTFN2M2Z0SE1QOHhYNkRyaEF4MEtFMjJGMHIxUGM1VmRkdnRKcWZfNUJzWWxoQXNvX3lPLWZYUEtKblA3WHI0N09DaE9xSVRZWW55bXA2QXU0dWJSdERma2QxVUtETHhFc0lDZHkyMC15RGFYY3FXcW9wRFM3TXlNRFA3NEpCYXhLcTZubU1PbjY4NFd3Rk9TQkF3cGpabWNVZDJwdVlpQjlrUnNBU3RZ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Lei da Dosimetria: voto de Moraes sinaliza limites à redução de penas",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3QxZTNsLTBlazZVVUZaWGRxcVZ1T1l4UVc5aFVULWZGbkIxQXI3X25uampJblZvU3ktZUhadjViVUVBYkcyU2txRm40TzNhdjVSZjZpWUVhckFKTnpHMEVpMG5tUEJORVZoMWlxeWdrQjRnNUhJcnZCTF9WaVZ6X3pnMVFlZDBleXlaTERsQ0xOZlU3LXlGeDNXWkViZzFMZVpwTHlhZVFGMVU?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Governo rejeita mudanças em salário mínimo, previdência, BPC e pisos constitucionais",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYmxyYUx2SUh2aWxXQU9EVmllTWVCaHY5UVY3WE1JbkpJcFM4WlhiVGRwbkMtTzJNVzR1U0pkTVFoVzc5SS10bktSZFg5TDNjMmZNYy1hN1RaLUNNc0MzTE92eG1PanJQZDRsTUxLRFYxc1dtWXQ5VlFydzJzN1RKUTV0dlRmV2tPV0lxN1ZITnFTcndsc1ZVbldVTGtWMWswdF9FcFp2WWczVk5qbE1LbEtKTG1KOHQ0NDdMVjdGRGZKMzR2RTlraXpTZ3lvWGVBbVZXSdIB4wFBVV95cUxNWGZvUGdBdWhvS21hZnBwRm81NEhWaTd5WDBkci1WZlQxNEVSckdZVmNWMWFmVy1KX2VLbDdzRWREN2VMZ2tGTlJKV0RSRy1vNU5qNzhOOThiTU01MGZibENmVEJuSGxGb21kRUFyNjZFUUNDeWtsX3dsLXZpQXp1OWxrbDlWMDFQRjE5N3pENmEtaFFXNmVIcDN5bFljUXVFYVVqUDEwU0FYU01idlE3LXBOUXVvYUNSdWRWdG5Ddm1rTjE1SjBCaHJpSlB3Ulp3dXhGUGJOM1gtTlNqcHJ5anBFOA?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Justiça marca audiência sobre Estátua da Liberdade da Havan no Maranhão; MP pede retirada e indenização de R$ 500 mil",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdWdJZE41dkkzNVZYLVhhbDFQdXRhdHoyblAzWWJEVWFVNUxTNmRfbzVRTDc1UUxYZlZyUXBFZkx1U2FKTXptVkpTVGtramtOY0dxdzVjQnFXNU9UOVdNenVBWl9Udkd2bmFua3JHbWlKNURsb2NqYmNGdDAydVNBVW0xOHhKYThYQldVYTNCMVBfSThEOVM1THVlNFB4VjF3Z3pnWW0zMmVVOVVjRmgtWmdrWkQxeVdvb1lhcjQ5cnJzN0RiQzNVU1dIYTE5RGtMOFc5MWU0emZHbHUtcE9pU3RGZ2daUTdRMUlVdl8wMUdFTG1iT0g2cjdiRGJCUW5ocEHSAZACQVVfeXFMUHRyRXJHQmRqdmhubWtxM3pWaUtLemNfUF9MNTU4bndidXNDcVV6R1R1QU96UGtLcHNySXBZdmUwU2ZiWW96MHhDcmJOQWhGNkY5Z25KZjdUS0hobWJPa21oZXkwUENyRVNHMENtVi1EUzRFV1JmeVRLWmNJYzlyZWxuVXJzcDVwbWs0cW03aXNVS2dBQkZsYzBJUTZUUDUxdXdKOG1Jckw5dVFZN3dZNjNuRW5LU2tEOGxnRkJjOUtINFVHSnA0MEdOVWptNXNUc0l0b25YYmJaamFNLUxUYVdTbV9TY0pJbWtiS01TSmJUaU9VOWRDNlpSdG05NXhpTXlyXzZNUVA0a180bWJkN20?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Novo ajuste fiscal deve ser enviado ao Congresso na próxima semana",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNnFlcDg3Z3REbVVyMHd0MlZ1V1Rjb1dxZHRfczJabjlybzZtWjVmRWc0VFRhSUJoZFVXZnkxQXBBQW1WM010QVJJRzBRWXBrN3JxYW1URHVrbDFmdVItekJBR1pLSXRxU1RGNWFMOHp6VC1xWk51QlE1Q0FscEowMTRDOXFXSFpmOS1kdXR6YXhmU1VXRm0wcHItQWpZTWJ3b1NhcTJIYUxYRXhLZS1XWlRTWmtfLVBPOVBVMmc0eHlhSlBhN1pLNl9JMlhMQWJRdnI2RkRsaTAwUzJI?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Ajustes finais atrasam envio da segunda etapa do ajuste fiscal ao Congresso e desagradam o mercado",
+      "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVVhqYnZ3cm5DMEIxbUctNlJVMHRBYzNJY2FVX0wxLVctcy0zcnZwMWhVV1E4UktHaUs0bjVJZXFfTmlnNnpIaDdTempCWWh1Uzhud1BpZVRpd1VpQU43bEplYU8za1ZiaERoRGFGU0luRVFKWmdhVXRtdWNKTE9taGc4SWZyVEFMM3hrTnV3Z21yUGVtNHIxMExqRnVMcFRtTTFmRmxyblJXZEhfN3QxdWdRWklvVHB4NkJsLVJpWG9wV20tRWtienNPb3BNaDEwMEhoRWZ4MU1ZdHlkVkQ0Tmc0ZnBkV3dyajFkaFBiWHp6N3JjZjZiUzRB0gGIAkFVX3lxTE1jVmFwYjJ3N2NXajhJYzdFbHJKeEJDbjlIYWpOT0E2WGVEZ3RiTjlVSnRzQmxpRHdQM1Fyd1VVR0FoTkZZYm00Nk9QcERRWVdIZ3p1OENOTG43RFJWUkVlc3c2Q3hDdFJINUVVV1htTnh0ZTBIcmNPNkhaZDJVenBCV1BDTExrZGVUSnRqMHlxZnFaTWtUTEpIX1AtdUdRZlFtTTAtdnh3U3lySFVmVFVwNWw0d0NyREFQTFVOLXAzNkhyeXVlQmw1Wk5LaTF2MTMwT1NONy1reXh0ZHJEcHByX2h1UGtiNlRwa3JTMmk1Y2hqX3JPWmRKTWxjMS1TcUF3SlVrVUg0Rw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVENMaW9TU2tjYjdxV2QzRlUtekx1OE1kcHNrc0ZaQzFJa3lHWFpKWTlYMkwwZG9QRlhHbFNCUWlubkRidGJrc1B1dWlLUW1mOXlUNlB1X3o1WlFOWmZYaEhDam55OW5EUXNtOG92SGVHZ0dlMFM0dWtDeF9YSGVBRDlWTmQtSUwzR21iTXgwMmxwRXJzcGxvMVdYME92b0l1SWlpZTVqZ0JiT0thVGNTTzdWbzl3RVlELWlxcTlNdElDdHVkTXIzWGJsQ2lHSk8wemNjQktaQTRUUXJpeHk2a3h0SFJDZ0Y3RXVGZXhod09FZENXbmZwU0hEY0VwQXRX0gGPAkFVX3lxTFBpb0tQb2pMaklZUWg1TnVwdDhFVzBZWFhKb1VFdmlFN3I3d0xUanRhNVl5UG1PQkExN3I1emlOcEtSYjFLMllUUFVyWXhWdW5XczZuRG5WbjljWW1YdFhSN3QzcHY3cmZIVkJJVjY1ZDU3UWVQNnFtLUZ6NkdTMzFqWXltN0p6ZTlkVG9tVmI2dDlTeUR6STNfa0ZGMVY1NHY2aWg1cS1kZzBSWTJTdVdCQnpCTFZ4aFhEMjIyQklxbUdrOFJGajIzR1FvWDAtMEVsdU1Ua2cwZ2lfR1BQTEdvZG9QX3RVYWhjbkZycURldlFVc3hNNEtUbks5T2d5cWxrMlI5TDFncEFOOTgwTWM?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Presidente do FGC é afastado após mensagens com Vorcaro",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDl0Q0NhVDNkaklTT2ZwRFRUWmN1ZXZZUlRyUW9fUzZHclRrSzh2M3dqT2hvRG1jeHZ6NzNtYS03WmpveUlNeHdZY0lqWm5wUU1vRUFMMHdaWnZMQUJUNEhyWkxCMHpYZUtCV193SVNZaC1CVHRCY1hoQm1BYWp0QTJmMlBZcmFCd1padS1vZWNQdGk5cWhIUUhXV05PcnNs?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Lula bate o martelo sobre PEC de ajuste fiscal com foco na redução de despesas",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa04wY01NLVJJMVBJa3BKQ2VmY3dzT0UxUmxNSUtkQVVhaTFkZDFiaFl5TXptR2xmLVRxZEpsYms2V3hENkprUGpkaXFkeG1jMVhzckdybFB1Q2hWcmFIT0haZmI1dDVoaTJDbDhQNUNXb0F3dzdxbFlfa1pQeHZGamNBaDcyR0wwdE5DZXlVdlYtRkxZR1RYd1cwMzBfbm11b2VnWGxDWlZPVk1LTVFrUVpVM2I1SkhScnVueVZjUkl0ZEgyVjBOOWV3VzTSAdsBQVVfeXFMUFd4VWVodFVhTUU5c0hhXzZETEZnNlFlQzRPQjE2NWxmQ3FjekhNOUhwUUxTN0QzejVGa0dFVVhfR1BJWHV1dXktcDBFSzAzM0k5bTFBWmxGMFlvV01Za0dxYWFWczlCOVhOWVNlMWFhTll5anJ3c0lUdU1XcUVhb2JMTkJDWWUtZnJOcVVQTWRMdjVtU25iaG4wSjlPbXQya2hIVVJsSTFxODNhVUo4WndPbjcxZ3lZa1g4bXc3aXQ0Sm90bE5PckFGUUJDNWF0dG1ENXk4N0wtX2VF?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Ônibus capota e deixa quatro mortos e 23 feridos na BR-040, em Juiz de Fora",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2UxYUxrZmNteHFDLXRKbWFpLUk2WnZ4VlhhVURDTTRvVWNEWkdvaGRJcWs3U182Yk84WXpYcnNmWkpZdDFsU3pqOUVHVThKVzZVX2JBNzJSVW5BSklPXzJUSHBhMGc1NDFibjJSRXk4Sm82NUhGMnZsTHhrVzZ4dFl1WWZtYXlSMGNyTWNBdFlOTXJUYnhrNFdHc1NpdjlnXzhKdVpxLTIyVV9VUnBWT2VYYU5kekYwejVWVjlONGpmMnFDcjg1dGh5SFFTRS11ZEE?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Bolsonaro continua na UTI após pneumonia e problema intestinal; veja atualização médica",
+      "fonte": "NSC Total",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWWlNTkxUNF95RFlsaG9jcVBZOTFSb3loSHBEbDNkNDhfOWZYMjE5Z1VzbTVFR2I0SWxySjh1Q3dfaWxZa1MyUmktQUFmU0hBdHE1R1A1TXh0eVg2RGpoTjFQUFM1ak9ocXNmX1ZVYXpXRWFXR2hyaElqb1YxSW9Yc3p2QWstZ2k1dG5SYTY2R01iSnBMVGF6QXZFTjRiVWxMZFRzRGswWjVveEtoSDlEVEhVX1l4M0xhRll5dGFNMXk?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Romário revela em livro os bastidores de seus onze anos de trajetória política no Congresso",
-      "fonte": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSXdHeGFXak9mNk8wVURpSThfdTNheVNUZHViNXBYMGxLVnVHdk9BSDZyU1VmZk9wWFhPbkg2VHdaT3VHTFp5MDJFS2UyTXZhbnFoekw4ZU1RZ1VUNDloVHJOOENfZHJidGFscWRUTFZ3cXdkWWNnczJzWERXSlRDLW9FRkhwWEQ0LUFDc1RJQ0huUVhlMEdZeXROaUNLbTFsa1l1M2RhQW5iYUtDdWJCbmVaT2xuYTYwcWF1bnRDTktsRWc?oc=5"
+      "titulo": "Cúpula do Congresso rejeita PEC da anistia para 8/1",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUhwSGpBVThWRkIwNVlsMUJXNEJmOHFwSzl2X2N4ZkYySlMzb3RfVlJINFFnOHNXTEVRczZkN2pOTzdPRjFYQllXaEVOV0o5TTkwZEVMZEJZVjRhYnJsdXdDY2pHSVNGZG8wUUZ1dmE3dldRcFNvM2o2d0RMN3Z3MG91eWFkdk8zRlZBV3ZNMjlYOFo5?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "STF em 5 votos a favor de lei que pode reduzir pena de Bolsonaro",
+      "fonte": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUFRdUs1MUZySW95MVYybWE2OEJxTmt6NzRrbW5zVHdMR0ViaEJraHQ1c09zNWUyeGFTT1pzZEczOVZsZGk1d1BWNUZlSFRrS2p0Zzh3MHpUbEc3dmFfS0JOdFFhYk5MTnRFV1ZuUHNGMV9vd2NHQXUxc3VkcDB3Ql9wbktJcHNvOTFnUER5a0pnZHZzSFV0MllLRE41SWROWXfSAaIBQVVfeXFMUG1BUXVLNTFGcklveTFWMm1hNjhCcU5rejc0a21uc1R3TEdFYmhCa2h0NXNPczVlMnhhU09ac2RHMzlWbGRpNXdQVjVGZUhUa0tqdGc4dzB6VGxHN3ZhX0tCTnRRYWJOTE50RVdWblBzRjFfb3djR0F1MXN1ZHAwd0JfcG5LSXBzbzkxZ1BEeWtKZ2R2c0hVdDJZS0RONUlkTll3?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula fecha PEC de ajuste fiscal com economia de R$ 80 bi",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaHVlSFVvelpwNGZuU2tVdXNiZVR5QnhNWUJPOHJsRFJ2cGVRdFVuZEV4WTlKUFpqbFhRbWJDYlZHYklRVV9RVk8ybEVYYktfalRQdzgwLUtpVFFtLUFVeHdiN05zTU94ekp3R2F6VUpYbHN2RFpWQjhlT3hwcHQ3blpBYkdZaWNZR1pla1N3MG9uOElUbGpiY1IxUkxNZWVhWEJKX1RCLVVnZ0Z6dWpv?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmFWQmpGVXAxNFZfRGhmLWE3ODh6YlFWTHNrWWNLVG1leG0wa21Yc25PUzdUTllLTzBlSFhHZk8xTEVvS25YZ2ltUVF0M1ltODBTVHQxcUJLUkxnc1ZuRm1iLUtlSHZtNklVeEx6MHVaUFhEbzNEZGY0ZTd5TW5nd2JVMXNJdk1UNndaUHJaZGV3RnNDdGtNaU1SNXlLQXY0bldSMUJQVUl1YVhOdVppMA?oc=5"
+      "titulo": "Flávio Bolsonaro rompe com Valdemar e diz que PL 'não tem papo' com Lula",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbG9WTi02bnRRQ1RYV016V0dVYXlRb2pMSlVGY21SODJFeUFqNzVGUnFjUWtKcUdMbWhGSWVjeTFwLW5QRG1teUx2MkFqZUhBWHVGN2tWS3NMLUdmSHJibV9QUU1XdDJfRld6NmppRXR0MnFHRHc3Q3p4U2R3eXEtcjJISUhjRGNKT3BlUUlPNHg2R0VHb2U4YUtuYTAxYUlGanV6RElNY2czVmN6d3Y5MS1samJOdURLVV9MOU5idzZtdDc0MUFaSV9B?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Trump volta a contestar resultado da eleição no Brasil",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUmlYNS1tcF9iLThRZzVlMWFkYXhJYXBpdzI5cjNCcTZJdmtnM1p2QVU2SlpfbC1YZktVYVEyLUlCS3l3bFB6QlZRMFUxRXhDblhYMndtM1FpeldzNFdSNUNFT1hUY05wWTBLNUlmdEl3dkRxRS02NVRuSWhjdXFBclgwQkM0aWdrWVFwYllJemlDbldMZ01tTnE5WQ?oc=5"
+      "titulo": "Carlos Madeiro: Ministro escolhido por Lula prometeu 'metade das cidades do MA' para Flávio",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWxiakFUblhjX3JsVUotOXFreTZwRnBhZ3FqclI1enNpbHRxcmh2YWFnYng0ZzM3TlhKUEVlbExpY0N6VFdkRUZDMUpfNjd6S0N4TjNnSV9rWk1JNW9ucHdScW9sc3NENGxlMWNSbHVTTXlzb1R1VW9UVXRBZExaa052bDdHZm1YVXJ1MVNhaWZlSllnLW84T000bFJaNHFUZmxWZ2tnOEotcUhTNHJzTWxDWVEybzQ1YkxxSms4OWVSdVNhS05iejNBWEhQWldFSDdMUw?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-05T07:47:39-03:00",
+    "atualizadoEm": "2026-12-05T16:18:43-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
