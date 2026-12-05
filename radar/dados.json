@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 170993.8,
-      "var": 0.17,
+      "pontos": 170284.48,
+      "var": -0.25,
       "anterior": 170703.08,
-      "minimo": 170345.72,
+      "minimo": 170157.8,
       "maximo": 171915.7,
-      "hora": "04/12 16h09",
-      "ts": 1796411378999
+      "hora": "04/12 22h51",
+      "ts": 1796435462019
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.65,
-        "var": 0.63
+        "preco": 41.78,
+        "var": 0.94
       },
       {
         "ticker": "VALE3",
-        "preco": 58.31,
-        "var": 0.97
+        "preco": 58.4,
+        "var": 1.13
       },
       {
         "ticker": "ITUB4",
-        "preco": 40.89,
-        "var": 0.59
+        "preco": 40.81,
+        "var": 0.39
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.49,
-        "var": -0.41
+        "preco": 14.34,
+        "var": -1.44
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.47,
-        "var": -1.02
+        "preco": 15.33,
+        "var": -1.92
       },
       {
         "ticker": "WEGE3",
-        "preco": 49.67,
-        "var": 1.47
+        "preco": 49.59,
+        "var": 1.31
       },
       {
         "ticker": "SUZB3",
-        "preco": 52.16,
-        "var": 0.17
+        "preco": 52.44,
+        "var": 0.71
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.69,
-        "var": -1.44
+        "preco": 15.56,
+        "var": -2.26
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7015,
-        "var": 0.97
+        "valor": 5.7034,
+        "var": 1.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1735,
-        "var": 0.93
+        "valor": 6.1618,
+        "var": 0.74
       }
     ],
-    "acoesTs": 1796411378999,
-    "moedasTs": 1796411378999,
+    "acoesTs": 1796435462019,
+    "moedasTs": 1796435462019,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "PRESIDENTE DO FGC É AFASTADO DO CARGO",
-      "fonte": "revista piauí",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Bb01DQnhmbVFydnQ3bGh4VDJpS19WSGFtNm5zLVZxeV9FRGVqWm9mc0JpZFk0Z0UtLTJlRkxIOGpFSFBMczdKUXdTVEJKM1g0VDhLZ0poVUhXZnFmZ3pPS0pJRno?oc=5"
+      "titulo": "Dólar supera R$ 5,70 e sobe 3,5% na semana, com fiscal; Bolsa cai 3,5%",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLUhqTDlGTzF6bWtzMjJHYzRPZTB1b0NrX1RnSEpjLWRPZ3dJQTg0MzRiRnRsSTJXcHlueU5KM1Fmc1FkRHh1ajBFQzk0VktGbGtqYUxDSTd4ZU1zVHZuclhvVFFfMUdDMGpDOXBZWldSQTFWMHpGWlVHcFkxdlp1bHF1M2V5Z3dWbWRCaFZfWldDRnV6ZG1aWEFrRWpPVGtZTnVrY2hZNVZmR1lqMGdmV2hVdTFldHc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
+      "titulo": "Bitcoin é empurrado para perto de uma ‘cruz da morte’ em meio a temores de segurança da IA",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSnNoZm5qZ1dqdi1yN0NjR1NlN1hpcUFpSjZmVG4tb0dOTVZtOU8tVWEweEs5elBvUkZnSmd1ZjRQWUpUemJqbkxrNXdpSGJsVFctVnJteFV3QWFITkZLRFBOS1BTaDlKWlNRaGthWkthZ2FoTXFVdDVMZEVlaFZtaW12SFYzbmdMOFFKY3E3SGNzc2ZTRzl4b1N5UEJQOHhPNkpDdE4tQTB2dThaQXBxb2Q1Sm5GdG9HY19pX2tSTE5LaWZiVmFzMnNUYVk0ejhXRWc1X05yWnNOVWPSAeoBQVVfeXFMTjhkRmFhdGVfeGk5UTN0dEkxWnJEZF9Yb3BCS2FuX3lrbG9BTXRINlF6RVJIbHlTeElDblZDODRWWThUWnVCVjU2WjN2RFhBaHdkX2o0TnlLaHg3VV9TbFVZdUwyQ0R5bmprSWFuY1RTaVdfWmdCd3lMQ1VwVl9BTXhpV3ZnNUN2VGVTbERpZkxzWWJqVFVtNm9DNUdRclJlLVJYRlRHeVBXMXc0YXpqR2poem54Q3JGUGJNV3ZOLU4yQ0hUZ1FjMUwyNGlicTJWSXNGVWcyeUQyS1VmV21INVI0TTdiUERwaDNn?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "BC decreta liquidação extrajudicial da BMP Sociedade de Crédito Direto; veja motivos",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJRLVJDMVJXZG8tX0dTV2ZWcXpVUzJtb0tPSXA0dThzVEZiUjg2ZEJodVoyTFpQWDdLWkNRdnFtek95alB2SlptNjk1WVoxV2ZLTGd5NVBLdlZON0JSaHY4amF5WG9GMVo3aF85Tlk3UnZBakxOcWdKYlV2TmxuUTBUb0JjU0UyV2NmTVp2Q2NneUIzYnl4VlNPNFbSAaIBQVVfeXFMTjJlaTFMUVpTSF96aTJxMlRsNXVfVGl2WnZDTmpTbi14YjFvTk5yenJJY29yc3lVTm42RDlhUTdUVjk5NTAwQzZjdjVrWkh3U3hlbWVra2NUOExGYVlFamJzRUsxQU9pSFhXaXJVMGNTVm9LdEtMZVZxdHp4QTJSTWJVd1NnUVNScE9QTDlCTEdhOG5xeVVhczNTZmE0T012YTV3?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Toffoli manda governo se pronunciar sobre adiamento da reforma tributária",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXVNeUhYMVNJNWd3SDQ3ajhNX2xkR3pIaXZkN0xCaDlGSUcya2RuSE9rZDVHQVVZc2lmTGJrcXViUkJzZjZZR2kyU041SlNiRVJiSkI3Nk52NGZnVWRIMU16OW1ldmIzRld2c0pSWS13ejk5RGtyVkV6V0xHUUE0TGVZOVN1aFZaQXRLRjYyblIyM2w0NjBjakNvQ19sN0xDckJQd1VzaE9PV2ZTODBTZ3dmUWFMSVU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSHNLNVJDRFgyeFg4eUNnZ0VvVG45MkZ1VVpydWtHaEE1UzJ1RUx0U09JVmJuWkJYTUhfakVfUURnZUQ2dW9yX1JQVXFhV1hEb3U0TllOd0ZmcW1WY1N1LVhZZDNrU1VWZWxwZzFKSXhTakZLOGNWUWl1Y1dsaEJkMlkwd25id0NiZVZQclM0OUN6QzFCdkszamNGQnpCRHJ4VEZUT2Jua29xR1Z2YmhhQzFkR1o1SnhiR0djRHVtONIBxAFBVV95cUxOclJabzVrZkR2TmVBNDZuZGNTcFphaE13NFdEeHIybkF2YkFWOWxCNmhRM2J1V2RfT0NUYmVlQXFoNVhvZTFOdXhCZ2hjV3A2TEl0N29XR1RzeXJNNXlCQ0lJbl9WVDNMRGxQWUtUdlBfcWNEaG40a1pialAxV0h4SHdZWFFUWlkxOWdHaC0yd0pnTFRIMFI3NjU0MnA5b1hxSGNXQWxRWUtFWFlLMXF3RDhUWnlVaFh1amVDMDVRX3F2TEts?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Governo Lula deixa novo pacote fiscal para 2ª feira",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1NoOW13a1ZvOEh0Mm9pM29hSkhLalRFczJtd3JjUjVPQ25Oa2tjelRidDRhTFprWFlDUXhPXzk0UFNjckVvRFVndy1jNXF1ak51ZlNCRFJ2NFZ3UWRyMWJMczJndmFfZmJzN0YyYW5QMjVaSUZzOWpJYUlSY3hxVTVyVzl1SXd1T1RLQkNHSDBRWnVpQ2lVb2hR?oc=5"
+      "titulo": "Governo rejeita mudanças em salário mínimo, previdência, BPC e pisos constitucionais",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYmxyYUx2SUh2aWxXQU9EVmllTWVCaHY5UVY3WE1JbkpJcFM4WlhiVGRwbkMtTzJNVzR1U0pkTVFoVzc5SS10bktSZFg5TDNjMmZNYy1hN1RaLUNNc0MzTE92eG1PanJQZDRsTUxLRFYxc1dtWXQ5VlFydzJzN1RKUTV0dlRmV2tPV0lxN1ZITnFTcndsc1ZVbldVTGtWMWswdF9FcFp2WWczVk5qbE1LbEtKTG1KOHQ0NDdMVjdGRGZKMzR2RTlraXpTZ3lvWGVBbVZXSdIB4wFBVV95cUxNWGZvUGdBdWhvS21hZnBwRm81NEhWaTd5WDBkci1WZlQxNEVSckdZVmNWMWFmVy1KX2VLbDdzRWREN2VMZ2tGTlJKV0RSRy1vNU5qNzhOOThiTU01MGZibENmVEJuSGxGb21kRUFyNjZFUUNDeWtsX3dsLXZpQXp1OWxrbDlWMDFQRjE5N3pENmEtaFFXNmVIcDN5bFljUXVFYVVqUDEwU0FYU01idlE3LXBOUXVvYUNSdWRWdG5Ddm1rTjE1SjBCaHJpSlB3Ulp3dXhGUGJOM1gtTlNqcHJ5anBFOA?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Moraes vota para validar lei da dosimetria; norma pode beneficiar Jair Bolsonaro",
-      "fonte": "Migalhas",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX2VVVlNRUVRKQWFVMWltY3pOY1Rfc3h2NDk2dHlKbkoyWjFUd3M2bEtPbUY0OThiSExuZGxhQmYxRUN3QVIzbDBTOXBId3VHRzRuQ2hFTkxWMi1NQ0lPWkNKX1lXajYwU0J6SmhZUmptM29QOTFCd1I0Z29Sb3E1c3BXYmVEQXEtal83a1lUcVBJdHVaYjFGdERjNTctVDRrU1l2NHV0a21uZzlNck9MdQ?oc=5"
+      "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3F6d0VKQ0l1VmxaZ21uaU13WEJmQWVBUi1DbTJiUG8zNkRJRHBzbE1meHFEa1VzMGpvMGthZEZ6VkVxcGw2TmhvT05YaW44NHJLS2k4NldzZm5Ha3JfRURiRnZKeDBIeFZoU0V3SWZsMFR6d29QY2NvelR6Q0duZGtBS1l5NmpDQWhxZzNZY2ZZTkg0MHpTTHpLbHJjYnpqY1dyamxrZW9PRk80cnd0bkoxMEczTUd4UUxlSQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Veja destruição causada por incêndio em supermercado de BH",
+      "titulo": "Lula lê cartaz com pedido por ministra negra no STF, mas diz que não precisa 'pressa', porque terá 4 indicações a fazer",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUVNQ3VMRTU1Ym9xWWxtYXM5d2x2emNCX05faHp5OWxwX1VpNDBpeHhBNmxNVHlVaUJQNk1rSldVY0hNUENpMVMtMHNWbWJleWVuUEw5NVpWMWlwaldYR2Mxbm5RSjgtTmZ6cElVWTlEbnpkV1V4T2lqY2E0d2wxVS1NbkNIZHZfVEhfR2Vqa2dNUF9uQ3NqZTZJMTk5dHJBdHFwUnRQY2Joa2dWUTFsR1MwcGo5ZjU3dUF2Q9IBywFBVV95cUxOZVhiNllYOXpkVG5GaTV1MFVUanJ2WTlTQzItdDFUYXA2bWZCZjVBbTgxdVV3cU1zX0hnanFVcl9kX1ozU0ZEMXYyOGNHaDJjX09zenR3WjgzdFZSb1g0ME4tT093UVk2YV9lZVlQMldhR2hROU9aZ0otQ1BscnptM2FTRWNUYmh1MndYQXA1MnBjSER2VGJaZmx2LWFkaEc4MzU1cjB1Rk85VkxuX2RLWDBfMUNVb0RONk44ZFJ0S3VjNjVrRE9zNVdjRQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNM0hBZThxaFByazhfZ0duTG9oeFNVSXpqR1NyTDkzTjN4M3NtNTJZNVQ0WjZnekhDMmEwLWljczdIWTUzTmE3VFhvLUxuanBDcVd2M3cxdERrT1prRlA3QWZYUEd1aDR3MlhjRXh0SDRDMElPOWc5NmtDSjN4MmZDemxtOFRtaTlwSFAxSldWRGlGejhqQlU4UXNxZzJVT2IyV2R6amF6akFvS2VWSnFJcmhDRHdjQ3Z2eFctZTZFR1haUmlMNkZ6dWI5YmNfamVpdnk2VXZFQnRvSVlfOGdwUEVLQm14RGtQam1tWXZmeU5PY2hBeEZqcDlLMktqdDZqNmpxY1EyaUJnd2xGUlHSAZwCQVVfeXFMTVFVcVBRTUw1UDRUMEdPbnV2dFhHcDZmemloSXVqNS1KYUdNNUUyUG9fWVhhRlpqZlp2WlJodnVmV1cwd0tuZHJSckRWWE5oenU2WXJFdzdfcWw5aFpWenZFRFZMOEJwenY3YTh1QWJ4V1NwajBvTGdwWkZ6NlN5LUgwRXcyUUpWZmdPbVRZUndTUDlHMXRiVmY1cHdjTG1nN0FGanNWa2ZQVDNFelNhQUF5NE84UllnXzNvdmpfVzlQU29JNkttM1R6aDBsV3ZLU3lPZ3ZaWm45bmVCcnlQLVVrU3RMVDF3cHBNamVyWFlsYWl6QWxDSFJKR09odXM1SFpUcG1hdTRhU1RzbThPNTQ5RlVDNGF4UExmLU4?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +347,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Romário revela em livro os bastidores de seus onze anos de trajetória política no Congresso",
-      "fonte": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSXdHeGFXak9mNk8wVURpSThfdTNheVNUZHViNXBYMGxLVnVHdk9BSDZyU1VmZk9wWFhPbkg2VHdaT3VHTFp5MDJFS2UyTXZhbnFoekw4ZU1RZ1VUNDloVHJOOENfZHJidGFscWRUTFZ3cXdkWWNnczJzWERXSlRDLW9FRkhwWEQ0LUFDc1RJQ0huUVhlMEdZeXROaUNLbTFsa1l1M2RhQW5iYUtDdWJCbmVaT2xuYTYwcWF1bnRDTktsRWc?oc=5"
+      "titulo": "Ajustes finais atrasam envio da segunda etapa do ajuste fiscal ao Congresso e desagradam o mercado",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVVhqYnZ3cm5DMEIxbUctNlJVMHRBYzNJY2FVX0wxLVctcy0zcnZwMWhVV1E4UktHaUs0bjVJZXFfTmlnNnpIaDdTempCWWh1Uzhud1BpZVRpd1VpQU43bEplYU8za1ZiaERoRGFGU0luRVFKWmdhVXRtdWNKTE9taGc4SWZyVEFMM3hrTnV3Z21yUGVtNHIxMExqRnVMcFRtTTFmRmxyblJXZEhfN3QxdWdRWklvVHB4NkJsLVJpWG9wV20tRWtienNPb3BNaDEwMEhoRWZ4MU1ZdHlkVkQ0Tmc0ZnBkV3dyajFkaFBiWHp6N3JjZjZiUzRB0gGIAkFVX3lxTE1jVmFwYjJ3N2NXajhJYzdFbHJKeEJDbjlIYWpOT0E2WGVEZ3RiTjlVSnRzQmxpRHdQM1Fyd1VVR0FoTkZZYm00Nk9QcERRWVdIZ3p1OENOTG43RFJWUkVlc3c2Q3hDdFJINUVVV1htTnh0ZTBIcmNPNkhaZDJVenBCV1BDTExrZGVUSnRqMHlxZnFaTWtUTEpIX1AtdUdRZlFtTTAtdnh3U3lySFVmVFVwNWw0d0NyREFQTFVOLXAzNkhyeXVlQmw1Wk5LaTF2MTMwT1NONy1reXh0ZHJEcHByX2h1UGtiNlRwa3JTMmk1Y2hqX3JPWmRKTWxjMS1TcUF3SlVrVUg0Rw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Moraes, Toffoli, Gilmar e Zanin votam por validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro por tentativa de golpe",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVhzQ1BMZWNrMU9vLWotd29fbFREeTFBYmtOdDdsWXdKVGpUMi1JUzJad1lQSzR0TDVOdkpGNXVOR3BCTHc4WDFTSlZVdGowUm9EMzBjMHh1R3prTS1QTzZPbGh1eHBWdG56SVh5ZnZISTg3NEk1azNSVGt4Zk9pM1VfOWlzdC1ZWTFtclJLT1NvM2lOT3RIWUR3b01iZTNjZmw4UGlKUTdxU1FqZVA3WjBsXzlLcmZldjdNeDd4a3RZRUU5c2RLY0V5OXdBVDM3bVBYaU0zY3pqc196dlFSN3BzMFpzbWhHbFdxWEUtTdIB_gFBVV95cUxQN0ZZTjVnMmxQQ2s4ZTNSSUpGLUdzS25BdXdMWmRlT2l3TmJQQ0JaN2UwdnMwLUJFeDNtS1NVTGRzdm50WnpaSzZrcUFjM1Z3UFJqcWNpOElYV0R4VGYzRDBvaVBkZV9CRUFKX1JveF84aXh5S2FZTFZKNzVuUXFRaTBSaFh1N2NCNkcwMXlLLWZpR1ZCcU5YME1XSFM2ODUwSnZ0eXN1dDFwa253d0duVnRuMTUzSk90UF9CZWtyc0d3LTM5YVFpOUFMVUpxZzF1MlJzREdMSkg2dHBvRHJ4SDcySk9FSGV2YXRIdXJoUlFubnNyT0NuQkxEeFhTdw?oc=5"
+      "titulo": "Servidores criticam ida da Abin para pasta da Justiça e apelam ao Congresso",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSWE1RDROc3FYZmlHd2dMUWpZNS15MXdOcGlPYm1XZmdEWkxyYzNRckFma0FzY0NKYklieGI1b3J1MGJNZUt6bi1udWNzSWRKblpyQmlSMmk1RTBONzVBWHZlNnFTQXZVYjdhVjh3ZDFGOEJ5SnQzT1FvcTFVUVY0d3kwd2pCb0txMC1SVWRLVnk3cjhZbUxsRHIxSGEydWlmZVYyMkFCczE5UklLSE5PRjNLT3F5LU03a2IzNlRndzQtWEt1cFp2dXRCOHJFOXc2?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Trump volta a contestar resultado da eleição no Brasil",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUmlYNS1tcF9iLThRZzVlMWFkYXhJYXBpdzI5cjNCcTZJdmtnM1p2QVU2SlpfbC1YZktVYVEyLUlCS3l3bFB6QlZRMFUxRXhDblhYMndtM1FpeldzNFdSNUNFT1hUY05wWTBLNUlmdEl3dkRxRS02NVRuSWhjdXFBclgwQkM0aWdrWVFwYllJemlDbldMZ01tTnE5WQ?oc=5"
+      "titulo": "Marco Aurélio de Carvalho exalta virada de Lula sobre Flávio Bolsonaro",
+      "fonte": "Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU0hJT3lLd3plRU5JcTJLVTJXcjRPTnZBbHBtNHhaY01TMjIwX25rX1hPTU1EaHU0bzVtVnJpX3k2amF0WEtkcEF1amk2VllxajVOZzNQeklYVDN4UU8wTHBQTUw5ZWNpQlh4ODRzZnVXWGc1clRReXp2bmZ3clA3LVVHVTZnT0J1UnFpb1doZGpYSDVnc3NDNW1rRFVPbFZiSTBvMl9MRG9iQ1NDVE5QWWthSW9lZk5zdUVaQU1lUzEyRFo0Z0RGeUxNYmUxQQ?oc=5"
     }
   ],
   "indicadores": {
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6696,
-        "data": "02/12/2026",
+        "valor": 0.6395,
+        "data": "03/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,13 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-04T16:09:42-03:00",
+    "atualizadoEm": "2026-12-04T22:51:03-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
