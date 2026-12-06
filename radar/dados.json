@@ -167,8 +167,8 @@
       "anterior": 170703.0,
       "minimo": 170157.8,
       "maximo": 171915.7,
-      "hora": "05/12 22h43",
-      "ts": 1796521416783
+      "hora": "06/12 07h27",
+      "ts": 1796552862216
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": 0.74
       }
     ],
-    "acoesTs": 1796521416783,
-    "moedasTs": 1796521416783,
+    "acoesTs": 1796552862216,
+    "moedasTs": 1796552862216,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,45 +305,51 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Corrida pela IA pode encarecer dólar e prolongar juros altos no Brasil",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFc5Wl9jaEhKRjIzVEhTb3BMTGNBWmlHczcxU0I2U1BGdm9iODl5a2l1LXI0bW9EdkhCeUZ3cGduZHdfeGJhMVZha1FhZlpIODVoOEN0QTZLYkFtR2M0cUFET3hZRDRMRkZRMk9qNWVnTG5mVDQtRVpkYkpLYkNwOFVzV2lxY2NGT01KbnVTZVhyeHNmTEdyY21zbGw0bjhLYUtJYVhSMDRlaGdJVFlBS3ZpaFVnRXJXRll6SEVvMktTZHVUMXFvZ1pB?oc=5"
+      "titulo": "CIA confirma que Alice Huang, amante de CEO da Nvidia, atuou como espiã da China",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUWhhcXdfTWE2R0tuenhUTFAxQmpzS3M1Mjc5bzd1ZDcta25lVTNua29UTy1yd01YN3VITk9jWUxxM3l0MlFlV29ROHZQSzhZZHg2eWhURzBNLVo2cks3U29EOU1nX2tIWEhPUE1hYVJKTVFJVXFDQ3A4MHN2azBMS1V4Z2ViY2VIcEJlVElZTEw2Z1QwSzRteXhEY2d5ZDJ2LVNUOWI3N09aTFFpQjVTdVpyM2lua2QyYzRZRnhiM3pPMVnSAdIBQVVfeXFMUFFUVGtDUU8waVhpeTIzQWNlMGRGZGEyRlFuc01VU19makg1eFlIQU9YcUlZdHhIQzNYREttVEtDV1NvZHp5RW82Y2JxTE1sdy1NTVROX3ViMTVMQXpfd2ptY3hhcUdWU0t1RGJXWnFKcFhGSWpYUUt2YXpNSGRSeHc0QVNKTFVWWVEzN3NoTGo4a1hLOHNlSXBHaXRCZTBLTGNwNl9OVThhTmdMTGZTYkRXQkhqX1FuUHh1Y3U2T1NKQkR4NkN6eFB2YnlnUWd4UnNn?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVENMaW9TU2tjYjdxV2QzRlUtekx1OE1kcHNrc0ZaQzFJa3lHWFpKWTlYMkwwZG9QRlhHbFNCUWlubkRidGJrc1B1dWlLUW1mOXlUNlB1X3o1WlFOWmZYaEhDam55OW5EUXNtOG92SGVHZ0dlMFM0dWtDeF9YSGVBRDlWTmQtSUwzR21iTXgwMmxwRXJzcGxvMVdYME92b0l1SWlpZTVqZ0JiT0thVGNTTzdWbzl3RVlELWlxcTlNdElDdHVkTXIzWGJsQ2lHSk8wemNjQktaQTRUUXJpeHk2a3h0SFJDZ0Y3RXVGZXhod09FZENXbmZwU0hEY0VwQXRX0gGPAkFVX3lxTFBpb0tQb2pMaklZUWg1TnVwdDhFVzBZWFhKb1VFdmlFN3I3d0xUanRhNVl5UG1PQkExN3I1emlOcEtSYjFLMllUUFVyWXhWdW5XczZuRG5WbjljWW1YdFhSN3QzcHY3cmZIVkJJVjY1ZDU3UWVQNnFtLUZ6NkdTMzFqWXltN0p6ZTlkVG9tVmI2dDlTeUR6STNfa0ZGMVY1NHY2aWg1cS1kZzBSWTJTdVdCQnpCTFZ4aFhEMjIyQklxbUdrOFJGajIzR1FvWDAtMEVsdU1Ua2cwZ2lfR1BQTEdvZG9QX3RVYWhjbkZycURldlFVc3hNNEtUbks5T2d5cWxrMlI5TDFncEFOOTgwTWM?oc=5"
+      "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVpBRnFUaE1ReFNYc1B2VEVZV0pvVDlYTV9iZ21HalVrampJY3pTVzRYbFFQUlRPNWlCaFJ5ZVk4NkRMTGxDMHBVMmtyc0VfXzJfMnpkM1hrNUh6X0JUSzl5QmRHYlJQYWN2TmNUaEdNWTdReW9IYXlvXzIzMEVBczJFT3NBajI4Nzg3TWFJRlN3aTlMR2NQUTJQbXRzSVJXRGN2UTZ1WlEydExYMGtTaFg0SHB5NnppNEJ4ZnduQkRmeDlF?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Presidente do FGC é afastado após mensagens com Vorcaro",
+      "titulo": "Mercado de criptomoedas perde US$ 242 bilhões em um dia após alerta dos EUA",
+      "fonte": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4OE55aHFrMzVhTm16U2pNMHZsRkRXUExLNGNSeTBXYTVrMTRPM0VCMmRFVjl0TGplaTBneUVXei1NNFMtSmw5MjI1Zm1rZnNxT1QxVERBbHRUSXk2Q0dzRHZ0MmxNS1RwUUl5Y0gydHAtUlZFeVp6WnR3YUpaQQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Bolsonaro recebe alta e deixa hospital após 15 dias de internação",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMGYyY0NkYm1FYUh5VlFJUzBSa2pIM2ZJME4yeUhKd3g3VHZfVEpkQW95UnJOVFFGM0RxUVNIRWZJUXJwRmlhYllzaVhGVGhmelhOcVVLMVBTWnI2T0xrOGFYWWZoQmNCX2JiZXFHc3RYdTNaYnpONG5xUGxvSndzX3dYbnZMSk0xdlplWUNPa3lBV2hYVkVQRlV1SW1EaHdaZnJuTWJKOHl1Q3YtVFVrUUJUQUtyMzZFZndISTByT0NGUdIB0AFBVV95cUxOajBVLVJkdXhqWnZIQ3BOYlV3dlE4M0c3RVNZdjFHSG5ZSG9Nd0ZGT19wUHZBeHkwbkxYYlhpSEhWNGFmSFRnY1ZVTWlYLS01OWVtZEhodG9qRnRPR2JwSmVpWXJIUy0waFJjT0NjMU9od29adzRYQXNhT2FmbzlKUDFBUVpRQkpEbUVHTFJXT002M0tNRkpjZExPX3RSN0dUU3RBLWdxaEg2aldHcmRrZkRPV3J0VW01NnZxbUpxZEhQOHZvNW04ZXY4bGVnRXhh?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras",
       "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDl0Q0NhVDNkaklTT2ZwRFRUWmN1ZXZZUlRyUW9fUzZHclRrSzh2M3dqT2hvRG1jeHZ6NzNtYS03WmpveUlNeHdZY0lqWm5wUU1vRUFMMHdaWnZMQUJUNEhyWkxCMHpYZUtCV193SVNZaC1CVHRCY1hoQm1BYWp0QTJmMlBZcmFCd1padS1vZWNQdGk5cWhIUUhXV05PcnNs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjV2QmpmdDN1Z0ZtLWw4QmdIajVpeGRSellXNjdmNGh0MFNpdWRjbkMzblNEd2hRZ3d3bDNrVlFmbVdjMG1PdEdJeFY3eXowV1QwS0VpVThnRndVNkgwa29tUTdyMTMzZy1FRkpTajNxdkpOMl9ObFRHRWVGbDROaDBZQU5JWWNlTDNWYkRqREVmRHlMc2tJczJrSS1vNzdSS1VibWdGcw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula bate o martelo sobre PEC de ajuste fiscal com foco na redução de despesas",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa04wY01NLVJJMVBJa3BKQ2VmY3dzT0UxUmxNSUtkQVVhaTFkZDFiaFl5TXptR2xmLVRxZEpsYms2V3hENkprUGpkaXFkeG1jMVhzckdybFB1Q2hWcmFIT0haZmI1dDVoaTJDbDhQNUNXb0F3dzdxbFlfa1pQeHZGamNBaDcyR0wwdE5DZXlVdlYtRkxZR1RYd1cwMzBfbm11b2VnWGxDWlZPVk1LTVFrUVpVM2I1SkhScnVueVZjUkl0ZEgyVjBOOWV3VzTSAdsBQVVfeXFMUFd4VWVodFVhTUU5c0hhXzZETEZnNlFlQzRPQjE2NWxmQ3FjekhNOUhwUUxTN0QzejVGa0dFVVhfR1BJWHV1dXktcDBFSzAzM0k5bTFBWmxGMFlvV01Za0dxYWFWczlCOVhOWVNlMWFhTll5anJ3c0lUdU1XcUVhb2JMTkJDWWUtZnJOcVVQTWRMdjVtU25iaG4wSjlPbXQya2hIVVJsSTFxODNhVUo4WndPbjcxZ3lZa1g4bXc3aXQ0Sm90bE5PckFGUUJDNWF0dG1ENXk4N0wtX2VF?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Ônibus capota e deixa quatro mortos e 23 feridos na BR-040, em Juiz de Fora",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2UxYUxrZmNteHFDLXRKbWFpLUk2WnZ4VlhhVURDTTRvVWNEWkdvaGRJcWs3U182Yk84WXpYcnNmWkpZdDFsU3pqOUVHVThKVzZVX2JBNzJSVW5BSklPXzJUSHBhMGc1NDFibjJSRXk4Sm82NUhGMnZsTHhrVzZ4dFl1WWZtYXlSMGNyTWNBdFlOTXJUYnhrNFdHc1NpdjlnXzhKdVpxLTIyVV9VUnBWT2VYYU5kekYwejVWVjlONGpmMnFDcjg1dGh5SFFTRS11ZEE?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Bolsonaro continua na UTI após pneumonia e problema intestinal; veja atualização médica",
-      "fonte": "NSC Total",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWWlNTkxUNF95RFlsaG9jcVBZOTFSb3loSHBEbDNkNDhfOWZYMjE5Z1VzbTVFR2I0SWxySjh1Q3dfaWxZa1MyUmktQUFmU0hBdHE1R1A1TXh0eVg2RGpoTjFQUFM1ak9ocXNmX1ZVYXpXRWFXR2hyaElqb1YxSW9Yc3p2QWstZ2k1dG5SYTY2R01iSnBMVGF6QXZFTjRiVWxMZFRzRGswWjVveEtoSDlEVEhVX1l4M0xhRll5dGFNMXk?oc=5"
+      "titulo": "Vou matar o criminoso e ressuscitar o homem, diz Cleitinho sobre segurança",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUTNMdzhOVUdrNElCWmJ3TWZqamtWbUNXNm9NWXVBTGFCaFY3R19qbTJ1YmFlUU0zQUcyS19jUGVfTGxVLWY0MEVGUm41bDJ4X0Rvb2dsMTBEVDN4SFJ3N0dXMHRWXy0zMTVfalJBR3ZOOVpTSHlsWWV2SzVBbGlCc0EzVndjcm5mTVpydzFCN0U4al9vdGQ1WGFRX2JiNW94X1AwYkhtdElqQmlEQVpWUDh3?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Cúpula do Congresso rejeita PEC da anistia para 8/1",
+      "titulo": "Congresso prioriza pauta econômica e redução da maioridade antes de recesso",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUhwSGpBVThWRkIwNVlsMUJXNEJmOHFwSzl2X2N4ZkYySlMzb3RfVlJINFFnOHNXTEVRczZkN2pOTzdPRjFYQllXaEVOV0o5TTkwZEVMZEJZVjRhYnJsdXdDY2pHSVNGZG8wUUZ1dmE3dldRcFNvM2o2d0RMN3Z3MG91eWFkdk8zRlZBV3ZNMjlYOFo5?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHFPenRVd2hubVNmcVZlUnc0T2dxNEl0M040elJLWTRWY1k4R1VGTEpUVHNsZG1kNkgtWFViblM5MnBQOG4wbEZWcC1NQnJvWFpNb1pWcDZBeFZnMnJRc2RrdTlyWVU4Nk1VWVl0SWd0MVJVeFZOeVRvTFljZVZkcUE0REt3R1JneWx2eU81QVlrSTVCVFZMVk41SVU2Q2VnYlEzeC1JWjZmWlJvN3JsRGpBQy0?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Da camisa 11 aos 11 anos de Senado, Romário revela bastidores da vida política",
+      "fonte": "PlatôBR",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEJFeHQtSEtCR19rN3FOX3pPZlp1NjIxMlVpYTVhWk9iVGUyV1U3cy1MR3VlWlM5bVRPMHVQS2d1OVgyM1NmUVJDM3pNYm5tUFZaRW1kTEtvc2lWa3dvaVBCa3RiZkpxMVRiUDk4S2lIUUZ5dXhFRVpaSUVpWGZ3T2drVGJSRjg1ZlN3Skp4Ujc4S1YwaUg4R2Rjc3NNakZpaHc?oc=5"
     },
     {
       "cat": "politica",
@@ -352,10 +358,10 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUFRdUs1MUZySW95MVYybWE2OEJxTmt6NzRrbW5zVHdMR0ViaEJraHQ1c09zNWUyeGFTT1pzZEczOVZsZGk1d1BWNUZlSFRrS2p0Zzh3MHpUbEc3dmFfS0JOdFFhYk5MTnRFV1ZuUHNGMV9vd2NHQXUxc3VkcDB3Ql9wbktJcHNvOTFnUER5a0pnZHZzSFV0MllLRE41SWROWXfSAaIBQVVfeXFMUG1BUXVLNTFGcklveTFWMm1hNjhCcU5rejc0a21uc1R3TEdFYmhCa2h0NXNPczVlMnhhU09ac2RHMzlWbGRpNXdQVjVGZUhUa0tqdGc4dzB6VGxHN3ZhX0tCTnRRYWJOTE50RVdWblBzRjFfb3djR0F1MXN1ZHAwd0JfcG5LSXBzbzkxZ1BEeWtKZ2R2c0hVdDJZS0RONUlkTll3?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Lula fecha PEC de ajuste fiscal com economia de R$ 80 bi",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaHVlSFVvelpwNGZuU2tVdXNiZVR5QnhNWUJPOHJsRFJ2cGVRdFVuZEV4WTlKUFpqbFhRbWJDYlZHYklRVV9RVk8ybEVYYktfalRQdzgwLUtpVFFtLUFVeHdiN05zTU94ekp3R2F6VUpYbHN2RFpWQjhlT3hwcHQ3blpBYkdZaWNZR1pla1N3MG9uOElUbGpiY1IxUkxNZWVhWEJKX1RCLVVnZ0Z6dWpv?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Comandado por Janones, Exército de Lula engajou mais que 'tropa' de Flávio na eleição, diz pesquisa",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeVlGSm1yQlVmNERsbWtYSnljX1hqcXZuVjRISnVtWWsyRUFGT0ZNbENlM1FQZlg5UW5LSC12YS1CVHpleXV6d3UzQ0VSaktWS0g2cHViX0V0Uno0UHhTdHJMY3k4V3BBLURubmdndG5Hd0hZSGRWVlFkRDdfNFA1ZkQ2eEZSOFQ1dmxqYVF2cGFDMHhCNVpjZFFRLTBMTWdXWFFfWkFIUjJwbFZSSGV2Vl91T2NsMVd2NlNMUXF0dFdsaFpHSkFSS1lEYm5ubnFjRk5sc2ZnOUR5dFVCblZrVjBQYUczdkZjOWfSAfgBQVVfeXFMT2NVZlRkN296dEMzdHpKblVxTU9fN25sMVFxbmdKZmU2NnhLMTFLalNCN0hUblQ3OHZiaG1yYnVNdG9nMlh1MGNERW9IdlFRODIyRnJpcGZGSnBveFVFVnZuR1ZkZjNHQk13ZHZRWXVyTG12UXp1Q3M5aUY2YXQxRkRGcll3cF9wUDdrUDh3U3RiWWJkSkljQ1pmUUhQNzdlbkJMNmdxal9CRmNuU01GSHVyZHloVUhtVmJ6anpKa2U4UVhWNUFPc1E2RVNKakd0N2pLbERxTHExbzJyeGNTbTlIbWYteUZHRGgzTFZuUWxKRkxPWlpENnc?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro rompe com Valdemar e diz que PL 'não tem papo' com Lula",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbG9WTi02bnRRQ1RYV016V0dVYXlRb2pMSlVGY21SODJFeUFqNzVGUnFjUWtKcUdMbWhGSWVjeTFwLW5QRG1teUx2MkFqZUhBWHVGN2tWS3NMLUdmSHJibV9QUU1XdDJfRld6NmppRXR0MnFHRHc3Q3p4U2R3eXEtcjJISUhjRGNKT3BlUUlPNHg2R0VHb2U4YUtuYTAxYUlGanV6RElNY2czVmN6d3Y5MS1samJOdURLVV9MOU5idzZtdDc0MUFaSV9B?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Carlos Madeiro: Ministro escolhido por Lula prometeu 'metade das cidades do MA' para Flávio",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWxiakFUblhjX3JsVUotOXFreTZwRnBhZ3FqclI1enNpbHRxcmh2YWFnYng0ZzM3TlhKUEVlbExpY0N6VFdkRUZDMUpfNjd6S0N4TjNnSV9rWk1JNW9ucHdScW9sc3NENGxlMWNSbHVTTXlzb1R1VW9UVXRBZExaa052bDdHZm1YVXJ1MVNhaWZlSllnLW84T000bFJaNHFUZmxWZ2tnOEotcUhTNHJzTWxDWVEybzQ1YkxxSms4OWVSdVNhS05iejNBWEhQWldFSDdMUw?oc=5"
+      "titulo": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmFWQmpGVXAxNFZfRGhmLWE3ODh6YlFWTHNrWWNLVG1leG0wa21Yc25PUzdUTllLTzBlSFhHZk8xTEVvS25YZ2ltUVF0M1ltODBTVHQxcUJLUkxnc1ZuRm1iLUtlSHZtNklVeEx6MHVaUFhEbzNEZGY0ZTd5TW5nd2JVMXNJdk1UNndaUHJaZGV3RnNDdGtNaU1SNXlLQXY0bldSMUJQVUl1YVhOdVppMA?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,26 +1536,22 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-05T22:44:36-03:00",
+    "atualizadoEm": "2026-12-06T07:27:46-03:00",
     "ok": [
       "BC selic",
+      "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
-      "8 de 8 ações"
+      "8 de 8 ações",
+      "12 notícias"
     ],
     "falhas": [
-      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "notícias economia: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&…: HTTP Error 503: Service Unavailable",
-      "notícias brasil: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl…: HTTP Error 503: Service Unavailable",
-      "notícias politica: https://news.google.com/rss/search?q=pol%C3%ADtica%20Bras%C3%ADlia%20C…: HTTP Error 503: Service Unavailable",
-      "notícias eleicoes: https://news.google.com/rss/search?q=Lula%20Fl%C3%A1vio%20Bolsonaro%20…: HTTP Error 503: Service Unavailable",
-      "poucas notícias novas, mantidas as anteriores"
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
