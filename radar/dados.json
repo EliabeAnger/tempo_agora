@@ -165,10 +165,10 @@
       "pontos": 170284.48,
       "var": -0.25,
       "anterior": 170703.0,
-      "minimo": 170157.8,
-      "maximo": 171915.7,
-      "hora": "06/12 07h27",
-      "ts": 1796552862216
+      "minimo": 170284.48,
+      "maximo": 170284.48,
+      "hora": "06/12 16h18",
+      "ts": 1796584738266
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7034,
-        "var": 1.0
+        "valor": 5.6846,
+        "var": 0.67
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1618,
-        "var": 0.74
+        "valor": 6.1561,
+        "var": 0.65
       }
     ],
-    "acoesTs": 1796552862216,
-    "moedasTs": 1796552862216,
+    "acoesTs": 1796584738266,
+    "moedasTs": 1796584738266,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "CIA confirma que Alice Huang, amante de CEO da Nvidia, atuou como espiã da China",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUWhhcXdfTWE2R0tuenhUTFAxQmpzS3M1Mjc5bzd1ZDcta25lVTNua29UTy1yd01YN3VITk9jWUxxM3l0MlFlV29ROHZQSzhZZHg2eWhURzBNLVo2cks3U29EOU1nX2tIWEhPUE1hYVJKTVFJVXFDQ3A4MHN2azBMS1V4Z2ViY2VIcEJlVElZTEw2Z1QwSzRteXhEY2d5ZDJ2LVNUOWI3N09aTFFpQjVTdVpyM2lua2QyYzRZRnhiM3pPMVnSAdIBQVVfeXFMUFFUVGtDUU8waVhpeTIzQWNlMGRGZGEyRlFuc01VU19makg1eFlIQU9YcUlZdHhIQzNYREttVEtDV1NvZHp5RW82Y2JxTE1sdy1NTVROX3ViMTVMQXpfd2ptY3hhcUdWU0t1RGJXWnFKcFhGSWpYUUt2YXpNSGRSeHc0QVNKTFVWWVEzN3NoTGo4a1hLOHNlSXBHaXRCZTBLTGNwNl9OVThhTmdMTGZTYkRXQkhqX1FuUHh1Y3U2T1NKQkR4NkN6eFB2YnlnUWd4UnNn?oc=5"
+      "titulo": "Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0dwNExYWktaa2J1bFhhTWt1YTNLemhQZUR6cTdMOF9EMFFmVmJTdmluTktLY2JXU3VjUTdaWDBmbi1ONFZoOEtDemFpRU9GOXo4ME92c1Rnd1NtRG1VRUtyTUpzY0lPcFp2NTVucTMyTy1NVzVqazdOakxTZ21xdThhWVpia25KRGtSeXRwTml3dFE0ekdEYjg1UEZYdmJOcmdCay1WQk1lUEZs0gG7AUFVX3lxTE1DTWdoNDBYMElqVW5IVTdab0JZdDFFYXVQSThWZmRHMkdRWXVWalpFTkdMY1Y3c1k0eDdOcEJqZk5UZUF3c1c4bE1IUG9nSXVjNGd2N0FuNWV0aG9UdFNtV3JERGhKT0dONlFaRXE3WFRLMlBNOFNsc0hseDViWlJ6Rl9qZ2tuVDdPMEFKZmdXUjMxbFpzbFdPek9GN3ZoSjlWRnRNMGRDa25GSzM0aURROHNfNGtuTnhUeWM?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVpBRnFUaE1ReFNYc1B2VEVZV0pvVDlYTV9iZ21HalVrampJY3pTVzRYbFFQUlRPNWlCaFJ5ZVk4NkRMTGxDMHBVMmtyc0VfXzJfMnpkM1hrNUh6X0JUSzl5QmRHYlJQYWN2TmNUaEdNWTdReW9IYXlvXzIzMEVBczJFT3NBajI4Nzg3TWFJRlN3aTlMR2NQUTJQbXRzSVJXRGN2UTZ1WlEydExYMGtTaFg0SHB5NnppNEJ4ZnduQkRmeDlF?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Mercado de criptomoedas perde US$ 242 bilhões em um dia após alerta dos EUA",
-      "fonte": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4OE55aHFrMzVhTm16U2pNMHZsRkRXUExLNGNSeTBXYTVrMTRPM0VCMmRFVjl0TGplaTBneUVXei1NNFMtSmw5MjI1Zm1rZnNxT1QxVERBbHRUSXk2Q0dzRHZ0MmxNS1RwUUl5Y0gydHAtUlZFeVp6WnR3YUpaQQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Bolsonaro recebe alta e deixa hospital após 15 dias de internação",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMGYyY0NkYm1FYUh5VlFJUzBSa2pIM2ZJME4yeUhKd3g3VHZfVEpkQW95UnJOVFFGM0RxUVNIRWZJUXJwRmlhYllzaVhGVGhmelhOcVVLMVBTWnI2T0xrOGFYWWZoQmNCX2JiZXFHc3RYdTNaYnpONG5xUGxvSndzX3dYbnZMSk0xdlplWUNPa3lBV2hYVkVQRlV1SW1EaHdaZnJuTWJKOHl1Q3YtVFVrUUJUQUtyMzZFZndISTByT0NGUdIB0AFBVV95cUxOajBVLVJkdXhqWnZIQ3BOYlV3dlE4M0c3RVNZdjFHSG5ZSG9Nd0ZGT19wUHZBeHkwbkxYYlhpSEhWNGFmSFRnY1ZVTWlYLS01OWVtZEhodG9qRnRPR2JwSmVpWXJIUy0waFJjT0NjMU9od29adzRYQXNhT2FmbzlKUDFBUVpRQkpEbUVHTFJXT002M0tNRkpjZExPX3RSN0dUU3RBLWdxaEg2aldHcmRrZkRPV3J0VW01NnZxbUpxZEhQOHZvNW04ZXY4bGVnRXhh?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras",
+      "titulo": "Fundo pede despejo da Casas Bahia de 3 centros de distribuição",
       "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjV2QmpmdDN1Z0ZtLWw4QmdIajVpeGRSellXNjdmNGh0MFNpdWRjbkMzblNEd2hRZ3d3bDNrVlFmbVdjMG1PdEdJeFY3eXowV1QwS0VpVThnRndVNkgwa29tUTdyMTMzZy1FRkpTajNxdkpOMl9ObFRHRWVGbDROaDBZQU5JWWNlTDNWYkRqREVmRHlMc2tJczJrSS1vNzdSS1VibWdGcw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM09mcWNUQkNIbmFxWld4U3ZzV1g1QUEyczBNMEgzLXhmQlkza3NpUURXTG5pSGNQQ3RlSWVfM3hyeElTekJNM1FNM3NIM1Q3bUFwUmZ0UmFFSlUzcl9pSWx2dVFaS1lpU0lnSHZJZFhCV3R3Wlp6dUY2R0xsSHVlY3k1eXRWRzFDVzd6Ym1Kc0h0Z1NtRkczbGVIemE2bm81dlEtcHN5UW0xUQ?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Lotofácil hoje, concurso 3847: confira o resultado sorteado neste domingo (6)",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMjduZ2kxQTZXbTVnSkVIMGRLaktnQUFqd0ZoM1JwUk9laURVTUhiem1EUzl1YkI3UkYyZlF3UnhyTFoyQk40QjJVeFhkbkswVWZTSGh1ZkRhc0Z2dEQ0SjQxUHlFNXc4WTB3YVo1Z1hBbXZnMW1CbkE3Q0dYRFU3VERQdHdTMkJkZUJOWnozb2UyRXl2REJFSjFlM2tjRjllbEpueWlNU05RUUJUZHgzRtIBtgFBVV95cUxNcHljMUxtLUhfbkVvOVVYZ3B0YmtIOXRyMG9oQkRqX0FCcEdJTzFOdXNXX3VTRWdscUJ6ekV6MkUwdG9VTmJnUzVwNlM3TUM5Vzc0OW1ERks3eFNRYXplRzg2OHYza1Rhai1adG9aOTVacC05MzJlazFuSkNpeE1tMndkRDNHR0RRWU5ybEJzUmw5ZGxzRmlyQ0hXVWZNVmU0bmwzN2stWXA0NjUteklHYkotZVFqUQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Vou matar o criminoso e ressuscitar o homem, diz Cleitinho sobre segurança",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUTNMdzhOVUdrNElCWmJ3TWZqamtWbUNXNm9NWXVBTGFCaFY3R19qbTJ1YmFlUU0zQUcyS19jUGVfTGxVLWY0MEVGUm41bDJ4X0Rvb2dsMTBEVDN4SFJ3N0dXMHRWXy0zMTVfalJBR3ZOOVpTSHlsWWV2SzVBbGlCc0EzVndjcm5mTVpydzFCN0U4al9vdGQ1WGFRX2JiNW94X1AwYkhtdElqQmlEQVpWUDh3?oc=5"
+      "titulo": "PT vê ‘retrocesso’ em maioria no STF para validar Lei da Dosimetria",
+      "fonte": "CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNTN6bm5UNWNsZjZZNlBZUnBzSXVmTU9yZE5CT09uczRBWXBMeXNNWnJyUFMwek1NNVBXdEY5VG5ORGFEMnpXWDJQV0tMa2VtZ2VuWGFGbGcwNWtDaFFsbjUzeVVYaGpvRHlHMXRmV3pDZzVSaWk5QlVyTUFFTTN0ekJmMGtqTnVWQkJyUHFUU3BVM0Q4NUo5Z1pMSXFDaVRoUUJrSzJqSXM1V2hnOGJ2RmxKdkpoSEFTeDdyandXci1sMm04LWxkTUVrb1N6R0g2Z0ltMDFCeHhMQ2RvQ2c0NA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Em live, presidente Lula diz estar livre de câncer de pele",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSW9wcWt6MU5jZVR5VThlUmNXSWJrZG1mTk0yZHNpeVFuQ29ScFNybXA1UXRDcHB2NnBNUzlMcEQzaUVUdE1sMVVic1pkOFlqMXNxZEFWcHNtS1dMY0lCNU5XWldoQUl4T2U5T2s2SnlncFRGZlN4VkctR1dQY1p0NldzSDRsY3c3anhZYUlDOUlfUVdicjhRY3IyYm1JUWFLVXVhN1hDWDB4aGF5N1BnNlJGZHMzQjjSAcYBQVVfeXFMTlBPblpWWUlURFJIU3lYZHdBYW14YzFFSjdtVE1UdWZXLWYyOFdNcTBIVVVDLUsxVGRTNzI4Nnh0NGFab29MQ2VVVV84THdQVGpSUnVFYnAwb2owRzRXazZldE8ycVhzblZCVGp0czVvSWlHUXVfTmlrVERGT3dQYVY5bmM2ZTFRazdWa3FSQm9CdHZXYXJSd3c5Q3JJcGtseWVHWXhtVjF2YURPM3h6MjdFM3d6RTBYWlNwQXBWRkNmWXE0cGVn?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Redação da Fuvest 2027 propõe reflexão sobre mortalidade e narrativa inspirada em Clarice Lispector",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaW1ua0x3NTNseTN1VmFKdndWUVdpOC03RGN0c1VESW8xbFdDUzU4Y2NxRGxiS1dobnhfa0NfRUpTRFVCcTZvUmdsQ0cwVDBIOXhYcTk5VDlZRU5Fb3RfclExMFhNc3VyckpPQTlzM1BaNU91NC1SbnB0TUljRUpPRVEwa1pBU2szXzdvTXdJWEoyNjROSzczNjJ2c1haOFZ0RU85eWhVQ09CQmMyUDYydXdrZ1FPR2Y0WXczaU5GdHllWkXSAdIBQVVfeXFMT29KQmt1Vk41T1JVY3Z0OVJtZkhPWmIyY0NseGNaU1BYaUtyc1J3SGVDcURuanRoeV9aTHFiTHpqbHN4RERVeV95VUVZVUpIbzE2eFRfaFhldkp4VEFRVlFscTR6TS1laG9mcm82S2VCUEtVVVBDWUIzWUNKdjRTNm4zWldwRHc0eGJvQTZIazlwSmtOU2U0alhzOTgxa2tMOUJZME14aHBPSXZtMWMzaDhYRWt1YjlZN2RuWUxRR3lOSlBrSm9rc3BJY293OFY4azBB?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso prioriza pauta econômica e redução da maioridade antes de recesso",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHFPenRVd2hubVNmcVZlUnc0T2dxNEl0M040elJLWTRWY1k4R1VGTEpUVHNsZG1kNkgtWFViblM5MnBQOG4wbEZWcC1NQnJvWFpNb1pWcDZBeFZnMnJRc2RrdTlyWVU4Nk1VWVl0SWd0MVJVeFZOeVRvTFljZVZkcUE0REt3R1JneWx2eU81QVlrSTVCVFZMVk41SVU2Q2VnYlEzeC1JWjZmWlJvN3JsRGpBQy0?oc=5"
+      "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObG8zeHNScjFiLUVRWE9XcVFnTFRDVFYwenh4M0JLa0djX0ZoNV95ZkFsdTZaZ3FVT2JRYVltME83dHQ5eEllY3g1ZkZLdHdxZ0FELTJlUjdEaUJRRTNjRWNFajJHazBQTnhtVDhQNGZPaU41ZnE0ZFFobTgxWEdQeXlnQjE0SlhUcFVyYkJSQmJ1TVZKQ1psSWxQcVpMZ1h1YWlBR1ljREpGcHRmOWdj?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Da camisa 11 aos 11 anos de Senado, Romário revela bastidores da vida política",
-      "fonte": "PlatôBR",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEJFeHQtSEtCR19rN3FOX3pPZlp1NjIxMlVpYTVhWk9iVGUyV1U3cy1MR3VlWlM5bVRPMHVQS2d1OVgyM1NmUVJDM3pNYm5tUFZaRW1kTEtvc2lWa3dvaVBCa3RiZkpxMVRiUDk4S2lIUUZ5dXhFRVpaSUVpWGZ3T2drVGJSRjg1ZlN3Skp4Ujc4S1YwaUg4R2Rjc3NNakZpaHc?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "STF em 5 votos a favor de lei que pode reduzir pena de Bolsonaro",
+      "titulo": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
       "fonte": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUFRdUs1MUZySW95MVYybWE2OEJxTmt6NzRrbW5zVHdMR0ViaEJraHQ1c09zNWUyeGFTT1pzZEczOVZsZGk1d1BWNUZlSFRrS2p0Zzh3MHpUbEc3dmFfS0JOdFFhYk5MTnRFV1ZuUHNGMV9vd2NHQXUxc3VkcDB3Ql9wbktJcHNvOTFnUER5a0pnZHZzSFV0MllLRE41SWROWXfSAaIBQVVfeXFMUG1BUXVLNTFGcklveTFWMm1hNjhCcU5rejc0a21uc1R3TEdFYmhCa2h0NXNPczVlMnhhU09ac2RHMzlWbGRpNXdQVjVGZUhUa0tqdGc4dzB6VGxHN3ZhX0tCTnRRYWJOTE50RVdWblBzRjFfb3djR0F1MXN1ZHAwd0JfcG5LSXBzbzkxZ1BEeWtKZ2R2c0hVdDJZS0RONUlkTll3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQl9RNWVEeE92cEdnNjZHSmR1Zmg1anVCMTQzTnJpZkw2bGFNRmJSa2x2clNLamFoNkdVdWhQbUpHR3R5aV9Ya045NTFGVjVZNnZaUl9SeVVPUzZRUURFMkJhOS1xMXdUUGdJUFFjWXhMT1BreHp0d1BweDN1SFJwdWh5ZGlYVGtYZE5BZ2h2dWs0blZMSWpCTDBObWtKSEQxYm400gGjAUFVX3lxTE1CLXhoUWpsWWFyVWFpWDEyM0pQUW9oeW8wU3ZaX09pZ0hfNG0xNWU0b05oOXZ0THZWNEVscFU3NDJmTy1QSHQ4MDdQZFpta3dLNjNhU25ISlJfektraUplYnBBUlV1c2w2VENrM3A1Z0lYTXlmQ0pNLVVVNnJCajM2MGFUZzN6SzRZUnBjQmFyZFE4ZWtYRnRGVUNGNVdJbllXQ1U?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Nikolas, Pavanato, André Fernandes e a ‘revolução’ que pode mudar o jogo evangélico no Congresso",
+      "fonte": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSG5Cb0dWWkQ2WUlpT084cXNZU3VIWTkyRmk4RVhzMEtBN3N3ZU95VGN5TzE1dHRKM2I4U3RaN2F5NU52bEdLQ1RqVXlLUTlUYjcxV05mN0I4Zk1jMWRieVlFNFd3c29nbV9fZkRvUGZFdkgyRWstX2FlOWViOElkMWFXeS1OaFZYWkdtVXV6RkdOSEdpV0NJOHhqbXc5OHNaRzhKckhicnVydmxPaDF1QzlTVkFLUDhiODRXWER2ejNabTRhZ05z?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro reage a Valdemar e diz que o PL deu ‘baile’ nas eleições",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWC1hR1hGVFF1VWtCVXViMEY4WlNvalVwVnFtRUxtZDd4ZTlVd1VZek1YbkRhNTdWTVpmUF9LcVktMGVZWUJhaEZIWGZHdU5Oa19DR2g0bVBVY3hSOUxFcGtzUm8zUzFLWnJ6cEQxMlpTVUp0aGpZVlFKS3ZpWUhzS2poUTRrUXRjTVl0SDhtX3RxWGJrbVBFeEpnMVBwTGRSb3RHOXRUWVZnU1JJdmJNbFd1aw?oc=5"
+      "titulo": "Flávio Bolsonaro fala em ‘traíras’ e cobra lealdade em meio a racha no PL",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjRIMTdfeWlQU0hiX1FXalVMMzhyX3MtN256amI4TFZqQlBjQmMyWGEwZlQtaTlOX1V6ZkNjQzdCS2FxajRTaTdxRlJSUWVhLXFoSUFRUGhVc0NuMkxuV1lIWGQ4TXdnQ0swNHlYektiYW1IcnB6VGFaakNxaU1MeGxITHpOM1R50gGOAUFVX3lxTE82VTVJRkFGM2k2dy1KQldUVWprRGFoQzNkUGVWV1FMcUwzSFNvQTJQNlNoZW50UDN3eFFZQlo5c1BJZFFjQS00NmljdzZGSHp0amhReEUtaENYUjlGTFdMbGJRVjhtdVE3dG1sYlhEUGdFS3p6OTA1M2hBSVppUnlMRTVQZjRJM1dQUlpISGc?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmFWQmpGVXAxNFZfRGhmLWE3ODh6YlFWTHNrWWNLVG1leG0wa21Yc25PUzdUTllLTzBlSFhHZk8xTEVvS25YZ2ltUVF0M1ltODBTVHQxcUJLUkxnc1ZuRm1iLUtlSHZtNklVeEx6MHVaUFhEbzNEZGY0ZTd5TW5nd2JVMXNJdk1UNndaUHJaZGV3RnNDdGtNaU1SNXlLQXY0bldSMUJQVUl1YVhOdVppMA?oc=5"
+      "titulo": "Flávio Bolsonaro contesta Valdemar e fala em “traíras” em meio a racha no PL",
+      "fonte": "Brasil 247",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDhDTFhDdkJnbXlpNGg2TWtjVEI2TkxlRzRuZ2V6RE1DcFlVSzYxZ0pQUXgxR1pRWTdTNk02MkszbFVZTWJhVnVUalRLVE5nZ1kxWGVOTlhrVzNnRE5LeUdfcC1fUE1pN1ZHdG5nekFiUjBiZ3F3cEVyVkJvQWg2d05jaVE5MkY5WnZTMXBHVE1FQ2NyTGpQdTRWcS0zaDlFU25RZ3ptNmZObDNr?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,11 +1536,10 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-06T07:27:46-03:00",
+    "atualizadoEm": "2026-12-06T16:19:02-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
-      "BC ipca12",
       "BC ipcam",
       "BC igpm",
       "BC desemp",
@@ -1550,6 +1549,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
       "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
