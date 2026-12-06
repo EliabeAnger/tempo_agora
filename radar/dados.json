@@ -167,8 +167,8 @@
       "anterior": 170703.0,
       "minimo": 170157.8,
       "maximo": 171915.7,
-      "hora": "05/12 16h18",
-      "ts": 1796498320971
+      "hora": "05/12 22h43",
+      "ts": 1796521416783
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": 0.74
       }
     ],
-    "acoesTs": 1796498320971,
-    "moedasTs": 1796498320971,
+    "acoesTs": 1796521416783,
+    "moedasTs": 1796521416783,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -1536,10 +1536,9 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-05T16:18:43-03:00",
+    "atualizadoEm": "2026-12-05T22:44:36-03:00",
     "ok": [
       "BC selic",
-      "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
@@ -1547,11 +1546,16 @@
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
-      "8 de 8 ações",
-      "12 notícias"
+      "8 de 8 ações"
     ],
     "falhas": [
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
+      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
+      "notícias economia: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&…: HTTP Error 503: Service Unavailable",
+      "notícias brasil: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl…: HTTP Error 503: Service Unavailable",
+      "notícias politica: https://news.google.com/rss/search?q=pol%C3%ADtica%20Bras%C3%ADlia%20C…: HTTP Error 503: Service Unavailable",
+      "notícias eleicoes: https://news.google.com/rss/search?q=Lula%20Fl%C3%A1vio%20Bolsonaro%20…: HTTP Error 503: Service Unavailable",
+      "poucas notícias novas, mantidas as anteriores"
     ]
   }
 }
