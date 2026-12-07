@@ -167,8 +167,8 @@
       "anterior": 170703.0,
       "minimo": 170284.48,
       "maximo": 170284.48,
-      "hora": "06/12 16h18",
-      "ts": 1796584738266
+      "hora": "06/12 22h53",
+      "ts": 1796608424263
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6846,
-        "var": 0.67
+        "valor": 5.7004,
+        "var": -0.05
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1561,
-        "var": 0.65
+        "valor": 6.1686,
+        "var": 0.11
       }
     ],
-    "acoesTs": 1796584738266,
-    "moedasTs": 1796584738266,
+    "acoesTs": 1796608424263,
+    "moedasTs": 1796608424263,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,21 +305,21 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados",
+      "titulo": "Mega-Sena: aposta do interior de SP fica a um número de ganhar R$ 128 milhões",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0dwNExYWktaa2J1bFhhTWt1YTNLemhQZUR6cTdMOF9EMFFmVmJTdmluTktLY2JXU3VjUTdaWDBmbi1ONFZoOEtDemFpRU9GOXo4ME92c1Rnd1NtRG1VRUtyTUpzY0lPcFp2NTVucTMyTy1NVzVqazdOakxTZ21xdThhWVpia25KRGtSeXRwTml3dFE0ekdEYjg1UEZYdmJOcmdCay1WQk1lUEZs0gG7AUFVX3lxTE1DTWdoNDBYMElqVW5IVTdab0JZdDFFYXVQSThWZmRHMkdRWXVWalpFTkdMY1Y3c1k0eDdOcEJqZk5UZUF3c1c4bE1IUG9nSXVjNGd2N0FuNWV0aG9UdFNtV3JERGhKT0dONlFaRXE3WFRLMlBNOFNsc0hseDViWlJ6Rl9qZ2tuVDdPMEFKZmdXUjMxbFpzbFdPek9GN3ZoSjlWRnRNMGRDa25GSzM0aURROHNfNGtuTnhUeWM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPclJLWHA5cTZtVTJGQnkxMTZ6R1czdkZZUGhvMFNyRTV3R3NuUGg4MlIyaW5ENGQwRXU0amsyRHk4dEhjOE9XUnczVVpoNXpvTnV4MmMzU2JnbE9mUUd5N3JJRHFpYUFpMmc2QVIxM1FxcXU4Q0NBMkZxZmlsSld4V2ZVRE1TSzdmdEhnMnZ2YV9yTThqQ1VJRHA2Q1U2a3c4bzA1Y2twSWxIREdORFA5aUt3azFsN3d5NDNpR1NmcXFSc0RpTEI4cTA1blFfcm5qOFd1NVlHRWZ5UdIB6AFBVV95cUxOVUJhQXVoWFNWNzVad2pjN1EtY2xSOTE5bkJUSTVLYVRaMkxNRWRJVXNFSE1vdG1lOVBVV0pidkdGT3A3d3NnMkZJSTJjbEFnajBlbUluSUxvazMzMU9IZ015eUJ5a3htazg4SEk5dmtTN3lQZUEydGJTdVJLZWNVUGpJeGVhMlZjQVBuWm5mVmRUMzFVbm1DVnFTSTA2Wkt0b01PNkVZUC1NYm43VGVDQkJHcURRN2ZMaWVraFpEVzRjYVd4X1M5Q2tvdG5HNS1NQThjYmwxZEJQcDFrVVpocWwtNFJ5MWZt?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Fundo pede despejo da Casas Bahia de 3 centros de distribuição",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM09mcWNUQkNIbmFxWld4U3ZzV1g1QUEyczBNMEgzLXhmQlkza3NpUURXTG5pSGNQQ3RlSWVfM3hyeElTekJNM1FNM3NIM1Q3bUFwUmZ0UmFFSlUzcl9pSWx2dVFaS1lpU0lnSHZJZFhCV3R3Wlp6dUY2R0xsSHVlY3k1eXRWRzFDVzd6Ym1Kc0h0Z1NtRkczbGVIemE2bm81dlEtcHN5UW0xUQ?oc=5"
+      "titulo": "Diretor da CIA diz que lei chinesa o fez suspeitar que Alice Huang é espiã",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZkgybUdTMVhJYzlpd0JiQWRQcmJBbG9tVzI3MWJGMzJlWGVkNjQtWHVEaUkxLWtCaUF3VWtJekZmMldyS2VJNUxFbV9ScmhVTkpNNmt5c2dsV0U3THVNOXBHT3NTUzhqeENycllzNHBnYkVzNjYwWjlIZXNsRGlrS3VjWkx4VVNJb1hFVl9VSHpsYU5mUEFqd1IwUVVFTW9HSjJGd19UVU55Wl8xNUYyREpPZUljWThORmc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Lotofácil hoje, concurso 3847: confira o resultado sorteado neste domingo (6)",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMjduZ2kxQTZXbTVnSkVIMGRLaktnQUFqd0ZoM1JwUk9laURVTUhiem1EUzl1YkI3UkYyZlF3UnhyTFoyQk40QjJVeFhkbkswVWZTSGh1ZkRhc0Z2dEQ0SjQxUHlFNXc4WTB3YVo1Z1hBbXZnMW1CbkE3Q0dYRFU3VERQdHdTMkJkZUJOWnozb2UyRXl2REJFSjFlM2tjRjllbEpueWlNU05RUUJUZHgzRtIBtgFBVV95cUxNcHljMUxtLUhfbkVvOVVYZ3B0YmtIOXRyMG9oQkRqX0FCcEdJTzFOdXNXX3VTRWdscUJ6ekV6MkUwdG9VTmJnUzVwNlM3TUM5Vzc0OW1ERks3eFNRYXplRzg2OHYza1Rhai1adG9aOTVacC05MzJlazFuSkNpeE1tMndkRDNHR0RRWU5ybEJzUmw5ZGxzRmlyQ0hXVWZNVmU0bmwzN2stWXA0NjUteklHYkotZVFqUQ?oc=5"
+      "titulo": "Lotofácil hoje (06/12): veja números e resultado do sorteio",
+      "fonte": "Ache Concursos",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRl9kSHY2MEN3TjAyNjJFTE56TmdOUFNhdTNQU3E0VVJNeEdqQ2lBdUZzY0xXOEJzNmZjQ0VGU0J1eXR0dWdJaGlDT1N5TVk1ODk1SU5WaGFPVTJvN1FTNnZ0N3lkdmlKc2g5YU5WN19UZUcybzNwU0daQ21kdTlIZVBjd0xHaE8yT282T2VTbks3ZmNHTzlFdQ?oc=5"
     },
     {
       "cat": "brasil",
@@ -329,15 +329,21 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Em live, presidente Lula diz estar livre de câncer de pele",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSW9wcWt6MU5jZVR5VThlUmNXSWJrZG1mTk0yZHNpeVFuQ29ScFNybXA1UXRDcHB2NnBNUzlMcEQzaUVUdE1sMVVic1pkOFlqMXNxZEFWcHNtS1dMY0lCNU5XWldoQUl4T2U5T2s2SnlncFRGZlN4VkctR1dQY1p0NldzSDRsY3c3anhZYUlDOUlfUVdicjhRY3IyYm1JUWFLVXVhN1hDWDB4aGF5N1BnNlJGZHMzQjjSAcYBQVVfeXFMTlBPblpWWUlURFJIU3lYZHdBYW14YzFFSjdtVE1UdWZXLWYyOFdNcTBIVVVDLUsxVGRTNzI4Nnh0NGFab29MQ2VVVV84THdQVGpSUnVFYnAwb2owRzRXazZldE8ycVhzblZCVGp0czVvSWlHUXVfTmlrVERGT3dQYVY5bmM2ZTFRazdWa3FSQm9CdHZXYXJSd3c5Q3JJcGtseWVHWXhtVjF2YURPM3h6MjdFM3d6RTBYWlNwQXBWRkNmWXE0cGVn?oc=5"
+      "titulo": "Três candidatos são flagrados com smartwatch, celular e óculos inteligentes no 1º dia da 2ª fase da Fuvest; abstenção foi de 6,5%",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVUkzb09GdF95RTlvS1RNTzBuYW1zS3JmcEJ4WnZxRVFpd251dkxfR19pN2JYRTFFZF9Ka2pYUmhtenJRU1VGWkNFRk5ZRXVxcHJGTXFoOWg2alVJNWQwSkhxZ2NQSGM3Wk5xX21VQWJSMzBhMnI3aGhqT2JRVlBYUmVxbE1oVi1GaW5YOUhFUDRzb1YtZDQzMHdCRXV0YWtDVElnZ0FKYmZXa2VwREFIanRSSWhqRVg5VXdLQ0ZlcVhTeHpIOTg5ZTF6TjlBaUpZYkVwelNVRWRPS2xZYlNvMkNYQ0R5SjRNeVdrS3JjYnQ4alJCWXRtRGd4QUowbHJBQkhXTmg2WWpnQUlmemlYODlMaEY0ODlIaFRF0gGqAkFVX3lxTE9fcHNSNkJlelQtUDhEd1JnZWpSbUtjRUlIdWxieFNaQjR1Q21HaV9mWEV6cmpvYjNPbENJQTFZUlZiVkJIRWhmUGUyb0dBeThjdHI2OUZGSXRiUFRUajFQaFFWMkRQYmU0UG9fdmZLdS04MUpVX3UwSXBQd0FJa0RaeGR2eDU5RF9Wd3VjOXdPVU1iRXNYQkkxRjI2bm01dFBiVEd6UFlvUEdJSmN0dkhGWGNxdm14SXFfeFFkcUc5Y3FDMlJiVUZLY18xYXNKa080MURVcWo2ZzNUTkhmbjZ4N2p0eE9lRTZkNmcySE1QMTI3bE84V0ZlRm1HMDZuMXFjWTFqd280b25vbmhLNUdEVnhaQ1Iwa2pjSlJjUURnQmRNcEhOQkxVZGc?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Redação da Fuvest 2027 propõe reflexão sobre mortalidade e narrativa inspirada em Clarice Lispector",
+      "titulo": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaW1ua0x3NTNseTN1VmFKdndWUVdpOC03RGN0c1VESW8xbFdDUzU4Y2NxRGxiS1dobnhfa0NfRUpTRFVCcTZvUmdsQ0cwVDBIOXhYcTk5VDlZRU5Fb3RfclExMFhNc3VyckpPQTlzM1BaNU91NC1SbnB0TUljRUpPRVEwa1pBU2szXzdvTXdJWEoyNjROSzczNjJ2c1haOFZ0RU85eWhVQ09CQmMyUDYydXdrZ1FPR2Y0WXczaU5GdHllWkXSAdIBQVVfeXFMT29KQmt1Vk41T1JVY3Z0OVJtZkhPWmIyY0NseGNaU1BYaUtyc1J3SGVDcURuanRoeV9aTHFiTHpqbHN4RERVeV95VUVZVUpIbzE2eFRfaFhldkp4VEFRVlFscTR6TS1laG9mcm82S2VCUEtVVVBDWUIzWUNKdjRTNm4zWldwRHc0eGJvQTZIazlwSmtOU2U0alhzOTgxa2tMOUJZME14aHBPSXZtMWMzaDhYRWt1YjlZN2RuWUxRR3lOSlBrSm9rc3BJY293OFY4azBB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa0VyT1dhMGM1X3dmckhPQXA2eXpUNHBDWjJxSkN0OUhzV09OZVltZlBvSGNlSTY1eUZtX0E4dTRnNkhDNmtjejJ5OEJrWnA3R2VWZlBLaGNMZUo0QWhOREw0ZVljZ0s4Sk0xblNSNEp2UE9aQWcxVHc5N2RVcHVoYmFEMWhqN2FvdEtDVEdwVFA2MzdhMmFYNlcxSkhqMlNxVGE3UFZORG5lS2VSQkpJX3BIMDVXM2VJZFo4dF8xSTlRWFZid3FCNjFRZkxoaW5FaG1ueWE2UGh0M2hwV3VDWHh3QdIB8gFBVV95cUxPWEdoUXNJaHpZbGRINUx1b2l6MVBISno3VGU0WlNjTDYtZFZmaHp0WDNLYTBPZHJPQTRUR1ZpdGtCVUR6NVRJV0M4N1JoVDZSVWdGalRLQktKX0h6VzZQUnhmRndVbHpCNjVVYkhCZF9nQ0xwTmRlUTVVVmZ6UnRYWmo2S1E3V0V5eEJzM0xIejExUVNwUjVmdmZvYzkyUTI2NEM4RC01dm1WQ2ozeGtUQ1l5TXl5YzRrRFpkYl9KNkZOZF90a2ZBQ1NXUjdCVXRiUklFTjA2LVZ4cE1FSVlpdFJueFRNWVlyX0ZlclV2a05FQQ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Decisão do STF sobre dosimetria indica deferência ao Congresso, diz jurista",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXE4d2w1M0RYY0ZrenZpbDZYb3FWTUVTdURURHpEemlHa0NaejRyWVp1bktlZDNYS2pYYkh3TkgxTDZnNnlEWV9LUXRCTEctODh4NXhWQ2djSEp0aW9hWkk2OTNITEVQVFRmY2NBUS1CbEQtUi1QUzkwSHZvUm1JcGl5ZkN5bjNCTE5TSTVjaHhDMGZLSlBSdVdZQURpdFBIUmFfU081bkFhVFhJSmdsSU9NYw?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
-      "fonte": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQl9RNWVEeE92cEdnNjZHSmR1Zmg1anVCMTQzTnJpZkw2bGFNRmJSa2x2clNLamFoNkdVdWhQbUpHR3R5aV9Ya045NTFGVjVZNnZaUl9SeVVPUzZRUURFMkJhOS1xMXdUUGdJUFFjWXhMT1BreHp0d1BweDN1SFJwdWh5ZGlYVGtYZE5BZ2h2dWs0blZMSWpCTDBObWtKSEQxYm400gGjAUFVX3lxTE1CLXhoUWpsWWFyVWFpWDEyM0pQUW9oeW8wU3ZaX09pZ0hfNG0xNWU0b05oOXZ0THZWNEVscFU3NDJmTy1QSHQ4MDdQZFpta3dLNjNhU25ISlJfektraUplYnBBUlV1c2w2VENrM3A1Z0lYTXlmQ0pNLVVVNnJCajM2MGFUZzN6SzRZUnBjQmFyZFE4ZWtYRnRGVUNGNVdJbllXQ1U?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Nikolas, Pavanato, André Fernandes e a ‘revolução’ que pode mudar o jogo evangélico no Congresso",
-      "fonte": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSG5Cb0dWWkQ2WUlpT084cXNZU3VIWTkyRmk4RVhzMEtBN3N3ZU95VGN5TzE1dHRKM2I4U3RaN2F5NU52bEdLQ1RqVXlLUTlUYjcxV05mN0I4Zk1jMWRieVlFNFd3c29nbV9fZkRvUGZFdkgyRWstX2FlOWViOElkMWFXeS1OaFZYWkdtVXV6RkdOSEdpV0NJOHhqbXc5OHNaRzhKckhicnVydmxPaDF1QzlTVkFLUDhiODRXWER2ejNabTRhZ05z?oc=5"
+      "titulo": "Bolsonaristas manterão cerco a Moraes, enquanto ala do PL vê ganho para Alcolumbre com dosimetria",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV1ZlaXVIbFVweG1rU0NIY3Vxc2d5TncxczRrVUpRc0IxVWR4NVJMc005TjczeDZoMVNkTjJYX2ZkWlpXVmpDUlViODV4SGZUQXBPT3NzbDlSeGNxYlNVTWFRano2SHZIZmI5YnJZdW4yai1jX3hDQ1hHNDVxRllvYzhoNG53YlpkM1ZHNTNBTm05YzRBaFRXOUF0eldJSXRtZUYwY3BRMXVjWlpZVG1IWWx2TGNFdkF5R2JjeGppb1NtLXUtZFFqcVp0YkpLRkpwVmJjakg0cnNNYVFRSXlN?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro contesta Valdemar e fala em “traíras” em meio a racha no PL",
-      "fonte": "Brasil 247",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDhDTFhDdkJnbXlpNGg2TWtjVEI2TkxlRzRuZ2V6RE1DcFlVSzYxZ0pQUXgxR1pRWTdTNk02MkszbFVZTWJhVnVUalRLVE5nZ1kxWGVOTlhrVzNnRE5LeUdfcC1fUE1pN1ZHdG5nekFiUjBiZ3F3cEVyVkJvQWg2d05jaVE5MkY5WnZTMXBHVE1FQ2NyTGpQdTRWcS0zaDlFU25RZ3ptNmZObDNr?oc=5"
+      "titulo": "Flávio Bolsonaro chama aliados de 'traíras' em meio a crise no PL",
+      "fonte": "Portal Piauí Hoje",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3JiTi0xTzFCcTlIS3drRV8yeHp2aDZVUWtaZ0Rhc2ItZmJfM3BzLXdmRTl5VWRrSkFPNFY5dXk4TXhBYXBVek9HM3IyVV9SWXMtdnFTUTNtbWkwZ1haeENOWUNLUU10TGJIUThqbTZwSmVaT0RQUnFMVXZ4ZjZoWmRkV0kzZDhWT2hHa2dZbmN4dkg2OGJHWWVqdVI2bjZMSG04VF9LbENNaTF3Sm5pRXF0YmJud9IBuwFBVV95cUxQdk0ydW9TeUVZcGpUcWwwY2pxa3RKeGx6cUV2S1BkaUhIQThMcW5ZaFhyZ05uZm0tZUNGX25UVTI2bnlzeEFhYTg4N0U0eVFtLTJRVnF6akdOSjZZTTlRZjhYOWh1cnR3VktKVDJIbmdaYU1OYnpBdHA2TXc2UTc3amkwUE50Zmt1YjlFbVVRbWp0ZHdMMXcxdVRlYi0xYWF0cE9hcUhjQ2lKUnJSaUxxWWJPeEJlekhUZU5B?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,12 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-06T16:19:02-03:00",
+    "atualizadoEm": "2026-12-06T22:53:47-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
+      "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1549,8 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
