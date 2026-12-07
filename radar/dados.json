@@ -167,8 +167,8 @@
       "anterior": 170703.0,
       "minimo": 170284.48,
       "maximo": 170284.48,
-      "hora": "06/12 22h53",
-      "ts": 1796608424263
+      "hora": "07/12 08h38",
+      "ts": 1796643526029
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7004,
-        "var": -0.05
+        "valor": 5.6997,
+        "var": -0.06
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1686,
-        "var": 0.11
+        "valor": 6.1971,
+        "var": 0.57
       }
     ],
-    "acoesTs": 1796608424263,
-    "moedasTs": 1796608424263,
+    "acoesTs": 1796643526029,
+    "moedasTs": 1796643526029,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,51 +305,51 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Mega-Sena: aposta do interior de SP fica a um número de ganhar R$ 128 milhões",
+      "titulo": "LG retoma produção em 7 fábricas após ataque cibernético",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPclJLWHA5cTZtVTJGQnkxMTZ6R1czdkZZUGhvMFNyRTV3R3NuUGg4MlIyaW5ENGQwRXU0amsyRHk4dEhjOE9XUnczVVpoNXpvTnV4MmMzU2JnbE9mUUd5N3JJRHFpYUFpMmc2QVIxM1FxcXU4Q0NBMkZxZmlsSld4V2ZVRE1TSzdmdEhnMnZ2YV9yTThqQ1VJRHA2Q1U2a3c4bzA1Y2twSWxIREdORFA5aUt3azFsN3d5NDNpR1NmcXFSc0RpTEI4cTA1blFfcm5qOFd1NVlHRWZ5UdIB6AFBVV95cUxOVUJhQXVoWFNWNzVad2pjN1EtY2xSOTE5bkJUSTVLYVRaMkxNRWRJVXNFSE1vdG1lOVBVV0pidkdGT3A3d3NnMkZJSTJjbEFnajBlbUluSUxvazMzMU9IZ015eUJ5a3htazg4SEk5dmtTN3lQZUEydGJTdVJLZWNVUGpJeGVhMlZjQVBuWm5mVmRUMzFVbm1DVnFTSTA2Wkt0b01PNkVZUC1NYm43VGVDQkJHcURRN2ZMaWVraFpEVzRjYVd4X1M5Q2tvdG5HNS1NQThjYmwxZEJQcDFrVVpocWwtNFJ5MWZt?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbUVhaXFSZVlJekUwVTk1NkhvR19XbkdQQWJYNi1zUHk1YW1HNF9tc1hiZndNVFpPS3lxRlNSTEVYeGN1TTRCcEdpVHF3dWpwamN2LUNHM1NEN3NDMXIta0hnQVRCVTBRazluT0theFlPZkxIN1BQSzN6SFp0NGhjYjBJYWtsSVRmbWtQcEZmNlBpMWZMXzdMbmpvMlR6TnpG0gGvAUFVX3lxTE10VHY1cGtDRjFmcHpkRWhOX2dGdE4xZ1N3T25rOGpqcUI2SUY0WmZNYlB4ZjctRFY0N2hVaXI5WWsxRlRLYWRBUk9FV0pkWUxmSmNaOE1zYmNEa0RyQ0poVEJLQ0FhNEl2RzVQem9nODQybVBNWFlEWHZnbHRjSHk4OWl2ZTRSU1doRVFiSUtsUjNRbE9VOFNPTmZkeU5lX3hWYnRyT2FqY29FZXBjTmc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Diretor da CIA diz que lei chinesa o fez suspeitar que Alice Huang é espiã",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZkgybUdTMVhJYzlpd0JiQWRQcmJBbG9tVzI3MWJGMzJlWGVkNjQtWHVEaUkxLWtCaUF3VWtJekZmMldyS2VJNUxFbV9ScmhVTkpNNmt5c2dsV0U3THVNOXBHT3NTUzhqeENycllzNHBnYkVzNjYwWjlIZXNsRGlrS3VjWkx4VVNJb1hFVl9VSHpsYU5mUEFqd1IwUVVFTW9HSjJGd19UVU55Wl8xNUYyREpPZUljWThORmc?oc=5"
+      "titulo": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXBzZndPZWJBeWNHcWEwMzNsTEhCRjlhamRfXzdBeVRrNkhLTTFqRm1LelFnN3l4T2ZjNzVvRy0xc1pkV2dwbkhPdjRBVllmc2YwTV9kR2ZQNk9pN2RBMEExa0xtNS1ObGlSc1RQOXNtMUZYU2hsY3dfYW55QXo0RUhsVmVuSGI4TFAwQmtBU2tVSm52TWIyYzZxdkFNZjV2eEhQM3JyT0ZxM3BjUnZjN1YwWG9XZGtw0gG-AUFVX3lxTE9kZGdCNmJCeTU4cWsydFRxbXFuOUc4U1BoUjI4eWJVNkxyUEZzYTZWTWdLMGh5czR5S0lqZzNTR3JZOU1OdEhPSGtUUVVUZGd6ZFRaYzdNN082allEamhPYWZ1bTVaRmpSdTVnMWZnOHh3S2xkaEV5M3dnLVFuUzBzT1JNVXh2S0I5RElDTkJ6SHdfcVpGTVhZZTBfbUdQTkE0ZFVZaHUwUVA5Z3NveXhhNlFhZWZPclY1UkM4bnc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Lotofácil hoje (06/12): veja números e resultado do sorteio",
-      "fonte": "Ache Concursos",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRl9kSHY2MEN3TjAyNjJFTE56TmdOUFNhdTNQU3E0VVJNeEdqQ2lBdUZzY0xXOEJzNmZjQ0VGU0J1eXR0dWdJaGlDT1N5TVk1ODk1SU5WaGFPVTJvN1FTNnZ0N3lkdmlKc2g5YU5WN19UZUcybzNwU0daQ21kdTlIZVBjd0xHaE8yT282T2VTbks3ZmNHTzlFdQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "PT vê ‘retrocesso’ em maioria no STF para validar Lei da Dosimetria",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNTN6bm5UNWNsZjZZNlBZUnBzSXVmTU9yZE5CT09uczRBWXBMeXNNWnJyUFMwek1NNVBXdEY5VG5ORGFEMnpXWDJQV0tMa2VtZ2VuWGFGbGcwNWtDaFFsbjUzeVVYaGpvRHlHMXRmV3pDZzVSaWk5QlVyTUFFTTN0ekJmMGtqTnVWQkJyUHFUU3BVM0Q4NUo5Z1pMSXFDaVRoUUJrSzJqSXM1V2hnOGJ2RmxKdkpoSEFTeDdyandXci1sMm04LWxkTUVrb1N6R0g2Z0ltMDFCeHhMQ2RvQ2c0NA?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Três candidatos são flagrados com smartwatch, celular e óculos inteligentes no 1º dia da 2ª fase da Fuvest; abstenção foi de 6,5%",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVUkzb09GdF95RTlvS1RNTzBuYW1zS3JmcEJ4WnZxRVFpd251dkxfR19pN2JYRTFFZF9Ka2pYUmhtenJRU1VGWkNFRk5ZRXVxcHJGTXFoOWg2alVJNWQwSkhxZ2NQSGM3Wk5xX21VQWJSMzBhMnI3aGhqT2JRVlBYUmVxbE1oVi1GaW5YOUhFUDRzb1YtZDQzMHdCRXV0YWtDVElnZ0FKYmZXa2VwREFIanRSSWhqRVg5VXdLQ0ZlcVhTeHpIOTg5ZTF6TjlBaUpZYkVwelNVRWRPS2xZYlNvMkNYQ0R5SjRNeVdrS3JjYnQ4alJCWXRtRGd4QUowbHJBQkhXTmg2WWpnQUlmemlYODlMaEY0ODlIaFRF0gGqAkFVX3lxTE9fcHNSNkJlelQtUDhEd1JnZWpSbUtjRUlIdWxieFNaQjR1Q21HaV9mWEV6cmpvYjNPbENJQTFZUlZiVkJIRWhmUGUyb0dBeThjdHI2OUZGSXRiUFRUajFQaFFWMkRQYmU0UG9fdmZLdS04MUpVX3UwSXBQd0FJa0RaeGR2eDU5RF9Wd3VjOXdPVU1iRXNYQkkxRjI2bm01dFBiVEd6UFlvUEdJSmN0dkhGWGNxdm14SXFfeFFkcUc5Y3FDMlJiVUZLY18xYXNKa080MURVcWo2ZzNUTkhmbjZ4N2p0eE9lRTZkNmcySE1QMTI3bE84V0ZlRm1HMDZuMXFjWTFqd280b25vbmhLNUdEVnhaQ1Iwa2pjSlJjUURnQmRNcEhOQkxVZGc?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa0VyT1dhMGM1X3dmckhPQXA2eXpUNHBDWjJxSkN0OUhzV09OZVltZlBvSGNlSTY1eUZtX0E4dTRnNkhDNmtjejJ5OEJrWnA3R2VWZlBLaGNMZUo0QWhOREw0ZVljZ0s4Sk0xblNSNEp2UE9aQWcxVHc5N2RVcHVoYmFEMWhqN2FvdEtDVEdwVFA2MzdhMmFYNlcxSkhqMlNxVGE3UFZORG5lS2VSQkpJX3BIMDVXM2VJZFo4dF8xSTlRWFZid3FCNjFRZkxoaW5FaG1ueWE2UGh0M2hwV3VDWHh3QdIB8gFBVV95cUxPWEdoUXNJaHpZbGRINUx1b2l6MVBISno3VGU0WlNjTDYtZFZmaHp0WDNLYTBPZHJPQTRUR1ZpdGtCVUR6NVRJV0M4N1JoVDZSVWdGalRLQktKX0h6VzZQUnhmRndVbHpCNjVVYkhCZF9nQ0xwTmRlUTVVVmZ6UnRYWmo2S1E3V0V5eEJzM0xIejExUVNwUjVmdmZvYzkyUTI2NEM4RC01dm1WQ2ozeGtUQ1l5TXl5YzRrRFpkYl9KNkZOZF90a2ZBQ1NXUjdCVXRiUklFTjA2LVZ4cE1FSVlpdFJueFRNWVlyX0ZlclV2a05FQQ?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Decisão do STF sobre dosimetria indica deferência ao Congresso, diz jurista",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXE4d2w1M0RYY0ZrenZpbDZYb3FWTUVTdURURHpEemlHa0NaejRyWVp1bktlZDNYS2pYYkh3TkgxTDZnNnlEWV9LUXRCTEctODh4NXhWQ2djSEp0aW9hWkk2OTNITEVQVFRmY2NBUS1CbEQtUi1QUzkwSHZvUm1JcGl5ZkN5bjNCTE5TSTVjaHhDMGZLSlBSdVdZQURpdFBIUmFfU081bkFhVFhJSmdsSU9NYw?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
+      "titulo": "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObG8zeHNScjFiLUVRWE9XcVFnTFRDVFYwenh4M0JLa0djX0ZoNV95ZkFsdTZaZ3FVT2JRYVltME83dHQ5eEllY3g1ZkZLdHdxZ0FELTJlUjdEaUJRRTNjRWNFajJHazBQTnhtVDhQNGZPaU41ZnE0ZFFobTgxWEdQeXlnQjE0SlhUcFVyYkJSQmJ1TVZKQ1psSWxQcVpMZ1h1YWlBR1ljREpGcHRmOWdj?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2pEd3FEUk4zMkpiU3AxYTRJX1ZKbWJpMTcyQnhfTVk2TG5TeGVzeU9ta3hGMi14UVJUTGxabElpT3ZJNEVENkJySklqT3hPMFdRdzd0SmhOSlR2ZDFqSk54RUdnRE5PczVWNEFyY3d3MHljdGJOTlk2aDBITkIxVG5tSFJFb1Uyak9yVkRlNWVYWFpTS3JNVHI2SXp0NU85ZUpGcnFjTkJZTEZ6Skg3eWdsMXVYMjJ4ZEE?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Saiba como devem ficar as penas do 8 de Janeiro após Lei da Dosimetria",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObl9Xbk9GeWxZajBoZUFkcEZHcVNJX2M5OGhORTdMc0RvSTVQbk1ROUYxbk5tZ2FsZjd4bzFxMzE2dWctSVJ2OGpfdW1aby04X05IOTg5WUlMbzZwcUdWOTBzNWFzRksyUWxyTEVPSklqNUhwNnRRVDItb2I0UXh0a1lfNXM3RmZDWmtNNUs3LU00V2E2SHByVW03d2lyRk1VUmNaeDBoTjJqdzZvYnhkTS1Fbw?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Pacote fiscal deve incluir taxação maior para bancos e para o agronegócio",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0RwRmkyaEFqTHNtTTdoTzMzZXVJNlR5ZUkwQzdzVmF6YzU3SThFSXdaM1c1UHd3NV9jbE90VjlockEtLWdjNGZWd1M2aTlVNDVhdm5hUlZ6V1ZIYkpkRnppMDhXa2oyTmNhTjRvMDdpMEduYWRJRVlUN0liZmJpZmowbDBhZ2ZVTzBTdlBUb3ZSUDFwbVZNVE1KcXJxUm4yRHdZY21SRm4yUzB0ZFVJeWNBSDZaMUhTcGlNUGdzMHBOXzFsZmZYTlZVMF8?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Defesa Civil de SP emite alerta para rajadas de vento na Grande SP",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam5WUjVGWnhHQmJCUEI3YkREa3ctem9kSGZKeDkwVHdEeEZPV1YyZ0wxRFBHZ0xjWVBFRVRLNDFkQjhYMWNpaHAxTmhJSWV6bXQwaUYwSVU0LWpBR0xMX2NObXZRY0JmSG84OWtmb2txaHlvbzZveExVaElLR0RGWGNNbGs4TUdkZExPMUpCeGxYcThJUlotc3MyM0ZiSkQ2MmltQXlnWjdVaUFOLWNlZE1jMUowQzQ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Governo quer avançar com nova rodada do pacote fiscal nesta semana",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUtBZUN0VGN6bmZfbktaX2sxQmEzbXQxQTVJbEVENEZkc0ZmR0ZVTzBSQlY0c3pKc1IwY0VpTXBoWlZUZjEzZ0VTbG52QzEzbmVJTDkwcEswa0RUdjloVEFfT0Q5dFoxUjdETHJZZUVWVnRtRlVOeWNBdC05ajFaZG4tZ2V1NFlVZTlzUHdBejVlUDRXUTRHT1oyME9UWk1VcE1yVUpiMjc?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula reeleito, mais LGBTQIA+ no Congresso e direitos em disputa",
+      "fonte": "Agência Diadorim",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHEzNHhhUG1TSzN3Q29uNmYzaVQ0WDNGVncxSFFXalRfOG5NZFNOeXNtX1MyT1pkYjNUSU5BMkpSeXdxMUY2emh0UEg1aGM5bjVQMTB6a3JpSUU5WkdjUkRMcld0UVJwR0lCZmVmWjF6V3dVckwwVktqSkdlUjlPSDRqaXpZLXVFLXFhOWUtYUx6VDFlaFh6UGsxU1lITlFzYjlz?oc=5"
     },
     {
       "cat": "politica",
@@ -359,21 +359,15 @@
     },
     {
       "cat": "eleicoes",
+      "titulo": "Porta aberta? Após apoiar Flávio, PP negocia ministério no Lula 4 enquanto alega traição",
+      "fonte": "Agência Pública",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDlHbEhwSDd3TEk4XzN5d3k1eW56UWwybmx3dHFVZXBmSG0ydkJvUXVzcGcwb0tRWkFQeGhkS2dEMmlIUVd5LThpQlpJRFBJTEtDMGVHam9HZmdweGdWOWVDem9sWGZwOWgxNV9UbVVzaHRrTXE5aFJzdDJNUnlwRjJpc0dMNThLaUVuMURTTUZKU20wM1HSAZsBQVVfeXFMTUZlSW1PZHhEc3plbjVjTlh1X1NXQmI0akhBZ0tJd1puZHZEZDh6NEtQLWNyOWNJX09obno5cHE2YU9ZcUxYWmhzc3pJS0RoVk5jSjc0UFlEOGlhY0hoNzU0Z2VBYkdubUhLcWVjU1ZSc3NYdWk3dTZfa2xyZnBHX2laYXJOVTBsYi1uX1JqSHA5NWVMclFwTzZDOTg?oc=5"
+    },
+    {
+      "cat": "eleicoes",
       "titulo": "Comandado por Janones, Exército de Lula engajou mais que 'tropa' de Flávio na eleição, diz pesquisa",
       "fonte": "O GLOBO",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeVlGSm1yQlVmNERsbWtYSnljX1hqcXZuVjRISnVtWWsyRUFGT0ZNbENlM1FQZlg5UW5LSC12YS1CVHpleXV6d3UzQ0VSaktWS0g2cHViX0V0Uno0UHhTdHJMY3k4V3BBLURubmdndG5Hd0hZSGRWVlFkRDdfNFA1ZkQ2eEZSOFQ1dmxqYVF2cGFDMHhCNVpjZFFRLTBMTWdXWFFfWkFIUjJwbFZSSGV2Vl91T2NsMVd2NlNMUXF0dFdsaFpHSkFSS1lEYm5ubnFjRk5sc2ZnOUR5dFVCblZrVjBQYUczdkZjOWfSAfgBQVVfeXFMT2NVZlRkN296dEMzdHpKblVxTU9fN25sMVFxbmdKZmU2NnhLMTFLalNCN0hUblQ3OHZiaG1yYnVNdG9nMlh1MGNERW9IdlFRODIyRnJpcGZGSnBveFVFVnZuR1ZkZjNHQk13ZHZRWXVyTG12UXp1Q3M5aUY2YXQxRkRGcll3cF9wUDdrUDh3U3RiWWJkSkljQ1pmUUhQNzdlbkJMNmdxal9CRmNuU01GSHVyZHloVUhtVmJ6anpKa2U4UVhWNUFPc1E2RVNKakd0N2pLbERxTHExbzJyeGNTbTlIbWYteUZHRGgzTFZuUWxKRkxPWlpENnc?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro fala em ‘traíras’ e cobra lealdade em meio a racha no PL",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjRIMTdfeWlQU0hiX1FXalVMMzhyX3MtN256amI4TFZqQlBjQmMyWGEwZlQtaTlOX1V6ZkNjQzdCS2FxajRTaTdxRlJSUWVhLXFoSUFRUGhVc0NuMkxuV1lIWGQ4TXdnQ0swNHlYektiYW1IcnB6VGFaakNxaU1MeGxITHpOM1R50gGOAUFVX3lxTE82VTVJRkFGM2k2dy1KQldUVWprRGFoQzNkUGVWV1FMcUwzSFNvQTJQNlNoZW50UDN3eFFZQlo5c1BJZFFjQS00NmljdzZGSHp0amhReEUtaENYUjlGTFdMbGJRVjhtdVE3dG1sYlhEUGdFS3p6OTA1M2hBSVppUnlMRTVQZjRJM1dQUlpISGc?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro chama aliados de 'traíras' em meio a crise no PL",
-      "fonte": "Portal Piauí Hoje",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3JiTi0xTzFCcTlIS3drRV8yeHp2aDZVUWtaZ0Rhc2ItZmJfM3BzLXdmRTl5VWRrSkFPNFY5dXk4TXhBYXBVek9HM3IyVV9SWXMtdnFTUTNtbWkwZ1haeENOWUNLUU10TGJIUThqbTZwSmVaT0RQUnFMVXZ4ZjZoWmRkV0kzZDhWT2hHa2dZbmN4dkg2OGJHWWVqdVI2bjZMSG04VF9LbENNaTF3Sm5pRXF0YmJud9IBuwFBVV95cUxQdk0ydW9TeUVZcGpUcWwwY2pxa3RKeGx6cUV2S1BkaUhIQThMcW5ZaFhyZ05uZm0tZUNGX25UVTI2bnlzeEFhYTg4N0U0eVFtLTJRVnF6akdOSjZZTTlRZjhYOWh1cnR3VktKVDJIbmdaYU1OYnpBdHA2TXc2UTc3amkwUE50Zmt1YjlFbVVRbWp0ZHdMMXcxdVRlYi0xYWF0cE9hcUhjQ2lKUnJSaUxxWWJPeEJlekhUZU5B?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,21 +1530,21 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-06T22:53:47-03:00",
+    "atualizadoEm": "2026-12-07T08:38:49-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
-      "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "12 notícias"
+      "11 notícias"
     ],
     "falhas": [
+      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
