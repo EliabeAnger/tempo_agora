@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 170284.48,
-      "var": -0.25,
-      "anterior": 170703.0,
-      "minimo": 170284.48,
-      "maximo": 170284.48,
-      "hora": "07/12 08h38",
-      "ts": 1796643526029
+      "pontos": 168866.78,
+      "var": -0.83,
+      "anterior": 170284.48,
+      "minimo": 168866.78,
+      "maximo": 168866.78,
+      "hora": "07/12 23h07",
+      "ts": 1796695630444
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.78,
-        "var": 0.94
+        "preco": 42.18,
+        "var": 0.96
       },
       {
         "ticker": "VALE3",
-        "preco": 58.4,
-        "var": 1.13
+        "preco": 58.31,
+        "var": -0.15
       },
       {
         "ticker": "ITUB4",
-        "preco": 40.81,
-        "var": 0.39
+        "preco": 39.79,
+        "var": -2.5
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.34,
-        "var": -1.44
+        "preco": 14.05,
+        "var": -2.02
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.33,
-        "var": -1.92
+        "preco": 15.04,
+        "var": -1.89
       },
       {
         "ticker": "WEGE3",
-        "preco": 49.59,
-        "var": 1.31
+        "preco": 49.1,
+        "var": -0.99
       },
       {
         "ticker": "SUZB3",
-        "preco": 52.44,
-        "var": 0.71
+        "preco": 52.34,
+        "var": -0.19
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.56,
-        "var": -2.26
+        "preco": 15.57,
+        "var": 0.06
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6997,
-        "var": -0.06
+        "valor": 5.6872,
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1971,
-        "var": 0.57
+        "valor": 6.1791,
+        "var": 0.0
       }
     ],
-    "acoesTs": 1796643526029,
-    "moedasTs": 1796643526029,
+    "acoesTs": 1796695630444,
+    "moedasTs": 1796695630444,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "LG retoma produção em 7 fábricas após ataque cibernético",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbUVhaXFSZVlJekUwVTk1NkhvR19XbkdQQWJYNi1zUHk1YW1HNF9tc1hiZndNVFpPS3lxRlNSTEVYeGN1TTRCcEdpVHF3dWpwamN2LUNHM1NEN3NDMXIta0hnQVRCVTBRazluT0theFlPZkxIN1BQSzN6SFp0NGhjYjBJYWtsSVRmbWtQcEZmNlBpMWZMXzdMbmpvMlR6TnpG0gGvAUFVX3lxTE10VHY1cGtDRjFmcHpkRWhOX2dGdE4xZ1N3T25rOGpqcUI2SUY0WmZNYlB4ZjctRFY0N2hVaXI5WWsxRlRLYWRBUk9FV0pkWUxmSmNaOE1zYmNEa0RyQ0poVEJLQ0FhNEl2RzVQem9nODQybVBNWFlEWHZnbHRjSHk4OWl2ZTRSU1doRVFiSUtsUjNRbE9VOFNPTmZkeU5lX3hWYnRyT2FqY29FZXBjTmc?oc=5"
+      "titulo": "Dólar fecha a R$ 5,69 e Bolsa vira para queda após anúncio de pacote fiscal",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzNMOE92WTFhblhzTDNvbDlFQlpKNUIzaXdCazE0bUc1U1BELTNzSnJkbjBOSzhvR3FaSTlXR1ZZRHVBSk5oVmFZU0RsZm15ajRKVUFyZzdQRVUyakZtcmxiNWlidXl3QmdGWDExeVUxakswbWtsWUM0SzluOXRoWTFNSHRmdm81NDA4dUpvLW1pdlpZTmlRbmxEWHNLeGxkVGN3NVUyek1lOUhBUzRuZg?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXBzZndPZWJBeWNHcWEwMzNsTEhCRjlhamRfXzdBeVRrNkhLTTFqRm1LelFnN3l4T2ZjNzVvRy0xc1pkV2dwbkhPdjRBVllmc2YwTV9kR2ZQNk9pN2RBMEExa0xtNS1ObGlSc1RQOXNtMUZYU2hsY3dfYW55QXo0RUhsVmVuSGI4TFAwQmtBU2tVSm52TWIyYzZxdkFNZjV2eEhQM3JyT0ZxM3BjUnZjN1YwWG9XZGtw0gG-AUFVX3lxTE9kZGdCNmJCeTU4cWsydFRxbXFuOUc4U1BoUjI4eWJVNkxyUEZzYTZWTWdLMGh5czR5S0lqZzNTR3JZOU1OdEhPSGtUUVVUZGd6ZFRaYzdNN082allEamhPYWZ1bTVaRmpSdTVnMWZnOHh3S2xkaEV5M3dnLVFuUzBzT1JNVXh2S0I5RElDTkJ6SHdfcVpGTVhZZTBfbUdQTkE0ZFVZaHUwUVA5Z3NveXhhNlFhZWZPclY1UkM4bnc?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
+      "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2pEd3FEUk4zMkpiU3AxYTRJX1ZKbWJpMTcyQnhfTVk2TG5TeGVzeU9ta3hGMi14UVJUTGxabElpT3ZJNEVENkJySklqT3hPMFdRdzd0SmhOSlR2ZDFqSk54RUdnRE5PczVWNEFyY3d3MHljdGJOTlk2aDBITkIxVG5tSFJFb1Uyak9yVkRlNWVYWFpTS3JNVHI2SXp0NU85ZUpGcnFjTkJZTEZ6Skg3eWdsMXVYMjJ4ZEE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnkyMFpWOU10SlZXVkthWFVjZ0RDMUl2N2RSdzFhdUdUUUlwMjI0U1NOZV9UTEZENEhxSS05MjVXVjFvTDlxQnBDLWUtU2JvY0tmdkNSRWtYVFRZWDRLUHlpaVB1ekJSN05VbVF6bktub2RzSmVEaVZMVDJqbHZfYjVrM0dyOXd0cFVzRTBSNV9mTkRPZmZoS0JDeHpqb0MtZUxyd09kVHVkb2JheXJBN0FuRi1ocnl4X0FSblZvaW1jZUtx?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Primeiro leilão de baterias do país deve trazer R$ 3 bilhões ao Ceará; veja empresas vencedoras",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRmlGNnA1aXNtZDRPV3IxQ2tHMGNyZF8yM3dfc3NzVHNiVTB0bFo4UHd2aFpqWUFXQ3FuSXZCLXowTEpCRl8xb01LWmNZNmg3MTkyS1A4emtVSllubHd1SmZOajFoX2lVUFM1b3VrcnQ5cG5TM0tZdGROZXZaY2JNMWdjODBWWWpWemlwV1hhWGpxb0dCTWVqa1pSYUpGZXY1VS1CTXR0MEdsaXJ3QmZOQXRjLXkwdnctUDVfeUE4a2t3a0pFcFdHTllja083VFd3ZkUzcEE2ZXQxdFhUY2lYZVZadGxjeks4bXJxV0I2LUx5aFBTQWdqbmNMMHJmOTJVa3VqR3BFa2h5Ungx?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Saiba como devem ficar as penas do 8 de Janeiro após Lei da Dosimetria",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObl9Xbk9GeWxZajBoZUFkcEZHcVNJX2M5OGhORTdMc0RvSTVQbk1ROUYxbk5tZ2FsZjd4bzFxMzE2dWctSVJ2OGpfdW1aby04X05IOTg5WUlMbzZwcUdWOTBzNWFzRksyUWxyTEVPSklqNUhwNnRRVDItb2I0UXh0a1lfNXM3RmZDWmtNNUs3LU00V2E2SHByVW03d2lyRk1VUmNaeDBoTjJqdzZvYnhkTS1Fbw?oc=5"
+      "titulo": "Pacote de ajuste fiscal de Lula: produtores rurais ricos, bancos e Big Techs vão pagar mais impostos; entenda as medidas",
+      "fonte": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YVFpGX2o4RWQ2UW1TQXJUTWZtLWFLc09rSUJzTkEyQmgxX0tHN0pDQW5aWTJnRDRIQzBQekJ6cFd6YzFuRG45eGNYM29NY0NoVUNqeldNZlRCTEhaN2s3cVd4VdIBaEFVX3lxTE1PV1NfNGg2RkpWeHRtSnNRSnJWNUh5UGxybDZXZ3U5T3FVam5OUkJUcUdHQWNPVFVfdlBLNUtKUmQ1bzdKaFVodGR1TnhNMUItemhRanJTcXNjQ2tnaUplOXdXWDVnaG5k?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Pacote fiscal deve incluir taxação maior para bancos e para o agronegócio",
+      "titulo": "'Textão enigmático', 'unfollow' e cobranças nas redes: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
       "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0RwRmkyaEFqTHNtTTdoTzMzZXVJNlR5ZUkwQzdzVmF6YzU3SThFSXdaM1c1UHd3NV9jbE90VjlockEtLWdjNGZWd1M2aTlVNDVhdm5hUlZ6V1ZIYkpkRnppMDhXa2oyTmNhTjRvMDdpMEduYWRJRVlUN0liZmJpZmowbDBhZ2ZVTzBTdlBUb3ZSUDFwbVZNVE1KcXJxUm4yRHdZY21SRm4yUzB0ZFVJeWNBSDZaMUhTcGlNUGdzMHBOXzFsZmZYTlZVMF8?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU1NTUGJYVmdRYVN0VHdkSlcyUGU5eGE3SEhBREp3VENnYzU0UGhJQUVaYlhlLXdJYWxPbFpTZlk3LUctQUVYTGUwalFEWGdGd2hJSHdiVzlSVE9FV2pzdUd0LVZONTNwZjRCSzVWbzNJc1RBY0ZGZUdmM2lWRElyU2lWQWFNemZQQThRbDRuSUdIRG1LNzl1NjFHZ0dBS2Y0Z2EyejlJOEZrdmpLZm1ZLTE2Z3hBSlZRWExVU05sOXNINmxtNllZUkpRMUFyYTBQU0JTVW9vRGE3TVJGVC1WZUJwbS00dFJCaXFNbDg3N1BBeVNaVHhrdUhjV1pTZlMx?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Defesa Civil de SP emite alerta para rajadas de vento na Grande SP",
+      "titulo": "PM lotado em batalhão que recebeu coroa de flores e cabeça humana é morto a tiros na Taquara",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUmRLVVhGVzY2LW5TMDdidTFqdGZlaEJqWk4wcGY5akc4S2ZyYTlSLVVURWNESC1XRnRZQVNmRi14dWpQSktMQUxlSUNJYjlwT3FtWjE0NnRCaXlZWG1qZnFzay1YQWl2ZWhvMkxjai1ESkllMGlZdmFqLXhUdi1kd0haRWg0MFJLbm42eHhxSFRZaWJ6R0HSAaQBQVVfeXFMTk1nejRuS0cxRlJna29GbDBzakZacHA5a2hTaVlldWlTTHRKTFdEblJ2WjhXclROYVVnNDRXVkE5RWpkOW1YLUZkVk9mZjNHS3BqaHZpemlweTlpWWxRY1oxQ24xZFBxR283LUM1cUE4cHUyM1JXV2NQTWhEX2lxWndxc2MyNEUzbXRiRmxKeEt4ckhsaTl2LW1TbE9UNHRhTE9EV2I?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Corte de 30% nas emendas enfrenta resistência no Congresso e parlamentares já discutem mudar proposta fiscal do governo",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVEtsQ2F4UHVfbEM4THZWRmJsQUFibDJuS2FDX0JseENsOC1HQWZOa2JZZTRnaDJ5UGg2bGN5Uk1ZLTVrLWRQdG9xX0dTMFZlakVsQk9qSU5kcFlheWFLTnZUUW9EZEpXUklZT3Zjd05XUHkwcXU2SlhoVzA5UDUwTnJxV0NRaE1rZFBoemczc2VzMy1QbDNDZW5uT3hJZHZTbUFrNGlacDZxa2JzNGg2N3lYaTRiNzFmN3hZYXRnLW5YaFRZTXlEZ1VYZWJEZWNKdWhTRE5CNFp0OVJjQTZlZmhMc0JvVmw5Z21ybExSOG9hNnVKQmV2MjVPRXBoRmc5dS1LUHZlYkrSAZcCQVVfeXFMUGIwQ0FBMkJkVHZybmNqSWZJa2dfbjVPT0xWcDFYT0tPRnpKSUw0X1ZaZ1F5aW02bm1wWjFkNU85YzVQQlBUWkZjNC1ZNF9kT0h5X1hiUjFQSzdxakdrNV9Cc0FEazdkaktKU3NDU2NXRDUyOWZtTmR6VkQyNERKR1VDcjRVcEowbjR5V01jeUtlcC1Gc1djVHdBWWtuV0t4Q2dZVldVWlNNb3A2VEpSOXdVQ1ZtdUlDV1AzRXRYYzlTSV9kTDBVdDJJMlVJQ0dnTXNYVVVlanRxelRib0NVWE16d3hLRVBFX2NhckNlclZ4eThDdGVKb05WbXp2Qk15VTJVZjRZcURQTXpPcE1PY1YtTzdCZDlN?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Congresso resiste a corte de 30% de emendas e fundos partidário e eleitoral",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam5WUjVGWnhHQmJCUEI3YkREa3ctem9kSGZKeDkwVHdEeEZPV1YyZ0wxRFBHZ0xjWVBFRVRLNDFkQjhYMWNpaHAxTmhJSWV6bXQwaUYwSVU0LWpBR0xMX2NObXZRY0JmSG84OWtmb2txaHlvbzZveExVaElLR0RGWGNNbGs4TUdkZExPMUpCeGxYcThJUlotc3MyM0ZiSkQ2MmltQXlnWjdVaUFOLWNlZE1jMUowQzQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3FYbW1XVnVueEplV3l0WGxZcXprVjBhUWozSkc0OXB1Tkd0SnVtWF96LS10UjJkZ0FibFdFdEl3Rk9RUlFNSm9VS1I1eFdBdV9OdnNtTGVjZGN0bHZXbko5SnJKejVQbUFyaDlkUHREYmNObHJ5T3pTZW5sOW5YOXB1TDBnTmhyWHAwZmxlLW5IekxYanU3MHZKaGx5djBrSnNrMnVteDhoVlFYWE1BY3plVDVwa05IZTZ2eFVyaUtsUFJQeU1VZTM5WnB1aFE?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Governo quer avançar com nova rodada do pacote fiscal nesta semana",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUtBZUN0VGN6bmZfbktaX2sxQmEzbXQxQTVJbEVENEZkc0ZmR0ZVTzBSQlY0c3pKc1IwY0VpTXBoWlZUZjEzZ0VTbG52QzEzbmVJTDkwcEswa0RUdjloVEFfT0Q5dFoxUjdETHJZZUVWVnRtRlVOeWNBdC05ajFaZG4tZ2V1NFlVZTlzUHdBejVlUDRXUTRHT1oyME9UWk1VcE1yVUpiMjc?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula reeleito, mais LGBTQIA+ no Congresso e direitos em disputa",
-      "fonte": "Agência Diadorim",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHEzNHhhUG1TSzN3Q29uNmYzaVQ0WDNGVncxSFFXalRfOG5NZFNOeXNtX1MyT1pkYjNUSU5BMkpSeXdxMUY2emh0UEg1aGM5bjVQMTB6a3JpSUU5WkdjUkRMcld0UVJwR0lCZmVmWjF6V3dVckwwVktqSkdlUjlPSDRqaXpZLXVFLXFhOWUtYUx6VDFlaFh6UGsxU1lITlFzYjlz?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Bolsonaristas manterão cerco a Moraes, enquanto ala do PL vê ganho para Alcolumbre com dosimetria",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV1ZlaXVIbFVweG1rU0NIY3Vxc2d5TncxczRrVUpRc0IxVWR4NVJMc005TjczeDZoMVNkTjJYX2ZkWlpXVmpDUlViODV4SGZUQXBPT3NzbDlSeGNxYlNVTWFRano2SHZIZmI5YnJZdW4yai1jX3hDQ1hHNDVxRllvYzhoNG53YlpkM1ZHNTNBTm05YzRBaFRXOUF0eldJSXRtZUYwY3BRMXVjWlpZVG1IWWx2TGNFdkF5R2JjeGppb1NtLXUtZFFqcVp0YkpLRkpwVmJjakg0cnNNYVFRSXlN?oc=5"
+      "titulo": "Governo propõe conselho para discutir contas públicas entre os Três Poderes",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazRwTENvUEtiMm0yUXFTOGVLOW1uV09hZHFwdmg4U1QxU3hRTk12bjhPcE9lZDdONUxJS2VMRkh1OGZDSVRiTi1fbFBnQ3kzOUhKVnN1akNVcS1CVEdIM0U3MTJ0LUJKM2hTdUExU1VoSE84UDRNcGdoaW5BTW9xWVgyNWRmTlZzck1zR1JuVUxYLXJIVUtGUl9td2t2bGJveEMxTnBQVnloMFN1OF82bUJFRm9SRTYxbmFZ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,9 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Comandado por Janones, Exército de Lula engajou mais que 'tropa' de Flávio na eleição, diz pesquisa",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeVlGSm1yQlVmNERsbWtYSnljX1hqcXZuVjRISnVtWWsyRUFGT0ZNbENlM1FQZlg5UW5LSC12YS1CVHpleXV6d3UzQ0VSaktWS0g2cHViX0V0Uno0UHhTdHJMY3k4V3BBLURubmdndG5Hd0hZSGRWVlFkRDdfNFA1ZkQ2eEZSOFQ1dmxqYVF2cGFDMHhCNVpjZFFRLTBMTWdXWFFfWkFIUjJwbFZSSGV2Vl91T2NsMVd2NlNMUXF0dFdsaFpHSkFSS1lEYm5ubnFjRk5sc2ZnOUR5dFVCblZrVjBQYUczdkZjOWfSAfgBQVVfeXFMT2NVZlRkN296dEMzdHpKblVxTU9fN25sMVFxbmdKZmU2NnhLMTFLalNCN0hUblQ3OHZiaG1yYnVNdG9nMlh1MGNERW9IdlFRODIyRnJpcGZGSnBveFVFVnZuR1ZkZjNHQk13ZHZRWXVyTG12UXp1Q3M5aUY2YXQxRkRGcll3cF9wUDdrUDh3U3RiWWJkSkljQ1pmUUhQNzdlbkJMNmdxal9CRmNuU01GSHVyZHloVUhtVmJ6anpKa2U4UVhWNUFPc1E2RVNKakd0N2pLbERxTHExbzJyeGNTbTlIbWYteUZHRGgzTFZuUWxKRkxPWlpENnc?oc=5"
+      "titulo": "Entenda a crise interna que \"rachou\" a direita após as eleições",
+      "fonte": "Congresso em Foco",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm53UHNKZEdQT1VsZjFpZU92UE5wS1lpTEszQ3Bqekc1YzZsVGtLXzBQenVER0tfZndIWTBxd1ZDVjhMUUZPejN0NURPVlVsclg0T1c5WFVFdVhCXzZuZzNnOGRHNE4wbXM2SWhfckNWOTZIa0QwdjBOLUtCMnVjNGYtLWJ4Skp5bDFJWXI3blZLSjZFVFNtQnJLbjdTVVZ0MmRaQWg5TXB5aUFwdk5GSQ?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Meta diz que não preservou dados de usuários em ação de Flávio contra Lula",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmJyaVFwMFkyX3UwbmRVbDE2YjJJNUNRWXdCNUtQTEUwaTFta25IZkJSZHdWRzBvUkxZNm1zci0xMldjWXFUaTBkMFM0ekozZDlGTEY3ZnpvMHFvZzVDWVUtbkhiRWFZYWdIM1ptR3VCU0NzWHdYN3NXOE03eERWY2QyVk5oUjd1V2g4LWRGcEpRbGg2NDR4c3NydjUxWmZ0NFAxMk95Ym02R2phY0hydnJTcw?oc=5"
     }
   ],
   "indicadores": {
@@ -380,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "03/12/2026",
+        "data": "04/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -1530,20 +1536,20 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-07T08:38:49-03:00",
+    "atualizadoEm": "2026-12-07T23:07:13-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
+      "BC ipca12",
       "BC ipcam",
       "BC igpm",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "11 notícias"
+      "12 notícias"
     ],
     "falhas": [
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
       "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
