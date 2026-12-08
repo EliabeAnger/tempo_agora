@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 168866.78,
-      "var": -0.83,
-      "anterior": 170284.48,
-      "minimo": 168866.78,
-      "maximo": 168866.78,
-      "hora": "07/12 23h07",
-      "ts": 1796695630444
+      "pontos": 168823.88,
+      "var": -0.03,
+      "anterior": 168866.78,
+      "minimo": 168823.88,
+      "maximo": 168823.88,
+      "hora": "08/12 10h18",
+      "ts": 1796735931010
     },
     "acoes": [
       {
         "ticker": "PETR4",
         "preco": 42.18,
-        "var": 0.96
+        "var": 2.95
       },
       {
         "ticker": "VALE3",
-        "preco": 58.31,
-        "var": -0.15
+        "preco": 58.1,
+        "var": -0.36
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.79,
-        "var": -2.5
+        "preco": 39.15,
+        "var": -1.61
       },
       {
         "ticker": "BBDC4",
         "preco": 14.05,
-        "var": -2.02
+        "var": 0.0
       },
       {
         "ticker": "BBAS3",
         "preco": 15.04,
-        "var": -1.89
+        "var": 0.0
       },
       {
         "ticker": "WEGE3",
-        "preco": 49.1,
-        "var": -0.99
+        "preco": 49.05,
+        "var": -0.1
       },
       {
         "ticker": "SUZB3",
         "preco": 52.34,
-        "var": -0.19
+        "var": 0.0
       },
       {
         "ticker": "B3SA3",
         "preco": 15.57,
-        "var": 0.06
+        "var": 0.0
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6872,
-        "var": 0.0
+        "valor": 5.7661,
+        "var": 1.39
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1791,
-        "var": 0.0
+        "valor": 6.2544,
+        "var": 1.22
       }
     ],
-    "acoesTs": 1796695630444,
-    "moedasTs": 1796695630444,
+    "acoesTs": 1796735931010,
+    "moedasTs": 1796735931010,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Dólar fecha a R$ 5,69 e Bolsa vira para queda após anúncio de pacote fiscal",
+      "titulo": "Copom abre reunião nesta terça sob expectativa de manter Selic em 13,75%",
       "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzNMOE92WTFhblhzTDNvbDlFQlpKNUIzaXdCazE0bUc1U1BELTNzSnJkbjBOSzhvR3FaSTlXR1ZZRHVBSk5oVmFZU0RsZm15ajRKVUFyZzdQRVUyakZtcmxiNWlidXl3QmdGWDExeVUxakswbWtsWUM0SzluOXRoWTFNSHRmdm81NDA4dUpvLW1pdlpZTmlRbmxEWHNLeGxkVGN3NVUyek1lOUhBUzRuZg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjhWX0pBRDM1WWN1SFBpMGRWTW1Bdy1IZXRjMGNpSnBZRzhOQllFQ3Y4c0ZJakZHV1FZTmpQRjdWVmVrNW1kUTZLQzZCMlFfRElldVlISHBHaVdnSkd3bzVIVVJta1NnbHBSU1d4Ulpwbno2TkJtak81dC1xemNGS3ZMZGRhdHN0bnd0X2ZfbTR2UQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnkyMFpWOU10SlZXVkthWFVjZ0RDMUl2N2RSdzFhdUdUUUlwMjI0U1NOZV9UTEZENEhxSS05MjVXVjFvTDlxQnBDLWUtU2JvY0tmdkNSRWtYVFRZWDRLUHlpaVB1ekJSN05VbVF6bktub2RzSmVEaVZMVDJqbHZfYjVrM0dyOXd0cFVzRTBSNV9mTkRPZmZoS0JDeHpqb0MtZUxyd09kVHVkb2JheXJBN0FuRi1ocnl4X0FSblZvaW1jZUtx?oc=5"
+      "titulo": "Tesouro do Brasil vai emitir até R$ 4,2 bi em títulos de dívida na China",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQk1mMWQ1NXJOVmtyODRrZWwtbHlOQi1ldmNoNTloUnBBYUhzVVcyYW1Gd1NtLXlWTXdyRkNveGJ2TDVWSEM4dVNGdmoxVEU2TXVoMFVDX1EtUUctc2FyaDZ2a3RQd3pVYUZ2aEViU01RQUoydEowMW9KZjlHbEpxRm85d2ViY0lVWVlCWERuQW9qUmtOUEZYWXRwRkIzTkxwQmxfSVdDYl9pbnIzQ0xPeXU5bmtyOHIzOFk2Nk9Daw?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Primeiro leilão de baterias do país deve trazer R$ 3 bilhões ao Ceará; veja empresas vencedoras",
-      "fonte": "Diário do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRmlGNnA1aXNtZDRPV3IxQ2tHMGNyZF8yM3dfc3NzVHNiVTB0bFo4UHd2aFpqWUFXQ3FuSXZCLXowTEpCRl8xb01LWmNZNmg3MTkyS1A4emtVSllubHd1SmZOajFoX2lVUFM1b3VrcnQ5cG5TM0tZdGROZXZaY2JNMWdjODBWWWpWemlwV1hhWGpxb0dCTWVqa1pSYUpGZXY1VS1CTXR0MEdsaXJ3QmZOQXRjLXkwdnctUDVfeUE4a2t3a0pFcFdHTllja083VFd3ZkUzcEE2ZXQxdFhUY2lYZVZadGxjeks4bXJxV0I2LUx5aFBTQWdqbmNMMHJmOTJVa3VqR3BFa2h5Ungx?oc=5"
+      "titulo": "Pacote fiscal, varejo e balança dos EUA movimentam mercado antes da Super Quarta",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYS1xRGx0T3RrSVA4X25uUVNHZ2NrejRyMFlKSHpzSGpmT0FCTU9TSnl3VjFORENJbV9kaHBaci1OczM2Mm9xLVhRNURGZUVMVFpKRUswM2lpT1VwaWczQ2ZWaERTb0N1d1ByTHhwSlBxWnFoMTNyeU5iX3VtM21uNllaT2FEQmtRZFZtQ1pOZ3NpaHZoX3dxcWFOVmQyNkJT0gGmAUFVX3lxTE5yXzVjTm5zVVhEbGV1MHFGSXIzUFV6ZUJTZkUwclkzY3JPZDJKWi1MQVV4OGN6Xy1VMEhLUWMtNUVBN2FHRFg4LVcycUI5OWQwTTdyTV8tRzk2YXo0YXhBNUZyOE9KcEMzVGxBdDltdmZhZ0VLaFBVdTZaYjZFN3FtZm53RzQyOXplbFNoQjVGNFB3cWZJbHF2QjAwMTZLdjRPSkZoVFE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Pacote de ajuste fiscal de Lula: produtores rurais ricos, bancos e Big Techs vão pagar mais impostos; entenda as medidas",
+      "titulo": "Ajuste fiscal defendido pela Faria Lima prevê revisão de aumento dos benefícios e mudanças de pisos",
       "fonte": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YVFpGX2o4RWQ2UW1TQXJUTWZtLWFLc09rSUJzTkEyQmgxX0tHN0pDQW5aWTJnRDRIQzBQekJ6cFd6YzFuRG45eGNYM29NY0NoVUNqeldNZlRCTEhaN2s3cVd4VdIBaEFVX3lxTE1PV1NfNGg2RkpWeHRtSnNRSnJWNUh5UGxybDZXZ3U5T3FVam5OUkJUcUdHQWNPVFVfdlBLNUtKUmQ1bzdKaFVodGR1TnhNMUItemhRanJTcXNjQ2tnaUplOXdXWDVnaG5k?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsMXNDczA0QzgzMXpIdENWSkJqNTZPZURNSTR0ZFNKVjRoZkZ1TVp2b0FYeGlwUXBpcUFVUEJON2wtQjJkZlhUZUJ2LXhMTG9SVFI3VG9MdUVXME1vMUk4X2lJd9IBaEFVX3lxTFBfMmRCc2Q5cWV6a2pqM2sxYVN0LXlLODJQZjV2SzZoNDdmOUhfajdycUdqX0R6OFhPTjhtejdFWWdlZWoyYXo0cnppbEwzN28wVFNUVXA5VjJGc1FhU1JRNkwxT19UNTZF?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "'Textão enigmático', 'unfollow' e cobranças nas redes: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU1NTUGJYVmdRYVN0VHdkSlcyUGU5eGE3SEhBREp3VENnYzU0UGhJQUVaYlhlLXdJYWxPbFpTZlk3LUctQUVYTGUwalFEWGdGd2hJSHdiVzlSVE9FV2pzdUd0LVZONTNwZjRCSzVWbzNJc1RBY0ZGZUdmM2lWRElyU2lWQWFNemZQQThRbDRuSUdIRG1LNzl1NjFHZ0dBS2Y0Z2EyejlJOEZrdmpLZm1ZLTE2Z3hBSlZRWExVU05sOXNINmxtNllZUkpRMUFyYTBQU0JTVW9vRGE3TVJGVC1WZUJwbS00dFJCaXFNbDg3N1BBeVNaVHhrdUhjV1pTZlMx?oc=5"
+      "titulo": "Valdemar sai em defesa de Nikolas após críticas de filhos de Bolsonaro",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGEteWdqUXZUYWRRdVdQa3M0Xzl3VUs4al9QWjZQVWViQ1BVN0dFWGpmTERQWlhvSWQ5ZEFxbHlTcFk4YVNyUkhiVmlKQXU3ZURGeDJRMDM4aDM1WWV1Q1FPWkxROVBUejBtRVpad2hWLVp6b2w1VEN6YVF2RGdHYnBJRjRvZm1uSXVFYW1xWjl1Rm5WZnVBTWhPa2pEV0lyQVgwb2J4allpaFgxREVQaWlLSnhpZDJCbzFBNUlNaEdBUQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "PM lotado em batalhão que recebeu coroa de flores e cabeça humana é morto a tiros na Taquara",
+      "titulo": "O que é o Movimento Olga Benário, grupo feminista alvo de ataques em ocupação de antiga biblioteca no Centro de SP",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUmRLVVhGVzY2LW5TMDdidTFqdGZlaEJqWk4wcGY5akc4S2ZyYTlSLVVURWNESC1XRnRZQVNmRi14dWpQSktMQUxlSUNJYjlwT3FtWjE0NnRCaXlZWG1qZnFzay1YQWl2ZWhvMkxjai1ESkllMGlZdmFqLXhUdi1kd0haRWg0MFJLbm42eHhxSFRZaWJ6R0HSAaQBQVVfeXFMTk1nejRuS0cxRlJna29GbDBzakZacHA5a2hTaVlldWlTTHRKTFdEblJ2WjhXclROYVVnNDRXVkE5RWpkOW1YLUZkVk9mZjNHS3BqaHZpemlweTlpWWxRY1oxQ24xZFBxR283LUM1cUE4cHUyM1JXV2NQTWhEX2lxWndxc2MyNEUzbXRiRmxKeEt4ckhsaTl2LW1TbE9UNHRhTE9EV2I?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUm5qR3FIb2g0ZktxRlBkYk54TXc4d0RoSVlYSXcwbTQwcEpyV3VEa3c5SG9hVy1YUF9DMXBhTFBTdFFDcmlKbmI3RW1uSEtiVnJiRjhtVnRvbWZ0NEl2Y1Z0VjZhWGh4alZqRklhc1U5Qk8yaEFCc2lsSnhRZGxnb1RDVGZ2SnFVUkhsZWtqNlRNcE1uX0R5U3RxSDJNZTJVN2w3WTJxRzBkZW1YOEYtd0NtbkZqWEFPRHBMek1LUGJWVDNtZUd0RDVsa3dRN2RkQmN5aDExNl9TS3pHNVBOSmQ4blpDR1Jmc3ladTJsRjNYUmF3cDJFU2tZUUQ2bTdJLUHSAZACQVVfeXFMTWk5TjJBbmd0cEdUdVR0aGJCRGE1MHZFVkotLTQ4eUxGSzE4VV9teDFlXy0xbjdnOTF2bnZpblFScGtwU1phNDZ4ckJRWmpzRV9Id0U1VU8xakxVVG5WQ1J1WEREWGFaUUR0eENzUEd2MlJLeXZta2tqTUNWUVV5RlIyb0FJaHkxdzVGWW9sRmU4dnFUMDFEU2JUU05iTEdRSkJYWlFjMGJzUVlydTRPLXFSeXhZVVlySE5WWEtZN05qSlhhTVFPV29ObWo3b1RMSFJHNmlGSkV2YVdMSEVPcTRpaU5iZ0pxUjg5NTdpM3p0RU1hVFZMekdXak0waWxBX2tuUlJTNnpoWDlJVVNtbTk?oc=5"
     },
     {
       "cat": "politica",
@@ -347,33 +347,33 @@
     },
     {
       "cat": "politica",
-      "titulo": "Congresso resiste a corte de 30% de emendas e fundos partidário e eleitoral",
+      "titulo": "Ajuste fiscal: Congresso busca \"meio-termo\" em corte de emenda parlamentar",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3FYbW1XVnVueEplV3l0WGxZcXprVjBhUWozSkc0OXB1Tkd0SnVtWF96LS10UjJkZ0FibFdFdEl3Rk9RUlFNSm9VS1I1eFdBdV9OdnNtTGVjZGN0bHZXbko5SnJKejVQbUFyaDlkUHREYmNObHJ5T3pTZW5sOW5YOXB1TDBnTmhyWHAwZmxlLW5IekxYanU3MHZKaGx5djBrSnNrMnVteDhoVlFYWE1BY3plVDVwa05IZTZ2eFVyaUtsUFJQeU1VZTM5WnB1aFE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUJ5dDl5VWd0M2ZUSGExSGJYZG5GRC00N3ZPa0dmaFVBY01obnVaNUtib1hON0pkaWdBaV8wZnZEYmsxeUs3TzlGck9uM0tfU3hfanc2TXd4QXk5alNxOUV1aEtZellKVHQtQUFhSFF0UVZ2Yy1PSFRiQ3dRVE1xeXZkYms2V2hBSjlQN04zYUdJbTdUNW1PM0ZWUUo3R1BRdjNoaUJ3cnpydlJncjE2ZU8xMy1sTERMa2pYdlM5bUhNd0k5NlU0OWhDeGtSaHM?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Governo propõe conselho para discutir contas públicas entre os Três Poderes",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazRwTENvUEtiMm0yUXFTOGVLOW1uV09hZHFwdmg4U1QxU3hRTk12bjhPcE9lZDdONUxJS2VMRkh1OGZDSVRiTi1fbFBnQ3kzOUhKVnN1akNVcS1CVEdIM0U3MTJ0LUJKM2hTdUExU1VoSE84UDRNcGdoaW5BTW9xWVgyNWRmTlZzck1zR1JuVUxYLXJIVUtGUl9td2t2bGJveEMxTnBQVnloMFN1OF82bUJFRm9SRTYxbmFZ?oc=5"
+      "titulo": "Como a Justiça atrapalha a política e impede uma democracia melhor",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3BoaXZGNUZpcGZ6YUxLcGxXbElIeDN6bmt5Tl9PaDN3YUdNZGdKY29GRmdMOFlJYzExQlZyeFppM1M2VVVnb2oxNUx6ZkthdFdySHEyYzZkMlU1b3hTbGRRWDBUNVAtQ2FSUVh5LTgzY1VCRXBWNjg3YTlSNEtYdi1CR05hM1lvZWRncmgzZFRtMS1INWRlaEpQTGkxdF8yYXZsUDRXenZ3YjUtcjV5TkNZSlBBTFQ5?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "‘Vamos deixar claro quem é ladrão de verdade; a família Bolsonaro não escapa’, diz Lula",
+      "fonte": "Partido dos Trabalhadores",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdW4xRDNGUmRWM0F3anlCdy02UzZtaG0tZHZkVnFyX0VkOGZrLVpqT0JGdnJZOGpoLVNURW94MGwtYmpULVFCOXZXUEp0eFRCM0ZYcjVveGc5MHRxVVliRUVraVMwMHBkNmhRTlk5NkkzYzU3bTBxTEdVQ201ak5XX3BEbGNROWxyc3Vjal9ZZjE4YXJmR3BFUWZaNTZxUTVSRkM1bNIBrAFBVV95cUxNR1RPOVQtY0tMUUpaekhiTm4weG5EcEZTSy1WVnlVelIxZDl3R2l3S1dFajJoMWlLcFhFakpuVE52QVA5WFJSZktvM0J4dVNPUVBmWE5NRXJkS2lIYncyUE92WnhzbTZPQlYwZkxaRGlTcWpQUExENE1QVXE0cFpKU0JDTmFxNHdEYWlib1JhUVkwMXQ1MU5KbDlzQ3lsNEZILWRKYUVkYkhpdUVJ?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula reeleito, mais LGBTQIA+ no Congresso e direitos em disputa",
+      "fonte": "Agência Diadorim",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHEzNHhhUG1TSzN3Q29uNmYzaVQ0WDNGVncxSFFXalRfOG5NZFNOeXNtX1MyT1pkYjNUSU5BMkpSeXdxMUY2emh0UEg1aGM5bjVQMTB6a3JpSUU5WkdjUkRMcld0UVJwR0lCZmVmWjF6V3dVckwwVktqSkdlUjlPSDRqaXpZLXVFLXFhOWUtYUx6VDFlaFh6UGsxU1lITlFzYjlz?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Porta aberta? Após apoiar Flávio, PP negocia ministério no Lula 4 enquanto alega traição",
       "fonte": "Agência Pública",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDlHbEhwSDd3TEk4XzN5d3k1eW56UWwybmx3dHFVZXBmSG0ydkJvUXVzcGcwb0tRWkFQeGhkS2dEMmlIUVd5LThpQlpJRFBJTEtDMGVHam9HZmdweGdWOWVDem9sWGZwOWgxNV9UbVVzaHRrTXE5aFJzdDJNUnlwRjJpc0dMNThLaUVuMURTTUZKU20wM1HSAZsBQVVfeXFMTUZlSW1PZHhEc3plbjVjTlh1X1NXQmI0akhBZ0tJd1puZHZEZDh6NEtQLWNyOWNJX09obno5cHE2YU9ZcUxYWmhzc3pJS0RoVk5jSjc0UFlEOGlhY0hoNzU0Z2VBYkdubUhLcWVjU1ZSc3NYdWk3dTZfa2xyZnBHX2laYXJOVTBsYi1uX1JqSHA5NWVMclFwTzZDOTg?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Entenda a crise interna que \"rachou\" a direita após as eleições",
-      "fonte": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm53UHNKZEdQT1VsZjFpZU92UE5wS1lpTEszQ3Bqekc1YzZsVGtLXzBQenVER0tfZndIWTBxd1ZDVjhMUUZPejN0NURPVlVsclg0T1c5WFVFdVhCXzZuZzNnOGRHNE4wbXM2SWhfckNWOTZIa0QwdjBOLUtCMnVjNGYtLWJ4Skp5bDFJWXI3blZLSjZFVFNtQnJLbjdTVVZ0MmRaQWg5TXB5aUFwdk5GSQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Meta diz que não preservou dados de usuários em ação de Flávio contra Lula",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmJyaVFwMFkyX3UwbmRVbDE2YjJJNUNRWXdCNUtQTEUwaTFta25IZkJSZHdWRzBvUkxZNm1zci0xMldjWXFUaTBkMFM0ekozZDlGTEY3ZnpvMHFvZzVDWVUtbkhiRWFZYWdIM1ptR3VCU0NzWHdYN3NXOE03eERWY2QyVk5oUjd1V2g4LWRGcEpRbGg2NDR4c3NydjUxWmZ0NFAxMk95Ym02R2phY0hydnJTcw?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "04/12/2026",
+        "data": "07/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6395,
-        "data": "03/12/2026",
+        "valor": 0.6697,
+        "data": "07/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,13 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-07T23:07:13-03:00",
+    "atualizadoEm": "2026-12-08T10:18:53-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
