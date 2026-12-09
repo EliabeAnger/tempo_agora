@@ -165,10 +165,10 @@
       "pontos": 167726.17,
       "var": -0.68,
       "anterior": 168866.78,
-      "minimo": 166411.31,
-      "maximo": 168823.88,
-      "hora": "08/12 21h46",
-      "ts": 1796777168973
+      "minimo": 167726.17,
+      "maximo": 167726.17,
+      "hora": "09/12 09h50",
+      "ts": 1796820627471
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7181,
-        "var": 0.13
+        "valor": 5.7055,
+        "var": -0.09
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.2167,
-        "var": 0.22
+        "valor": 6.21,
+        "var": 0.11
       }
     ],
-    "acoesTs": 1796777168973,
-    "moedasTs": 1796777168973,
+    "acoesTs": 1796820627471,
+    "moedasTs": 1796820627471,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,9 +305,9 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Dólar fecha a R$ 5,72 em meio à reação ao pacote fiscal; Ibovespa cai",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSVRSWWd6dUkzVDI5NmR4YTV0TkV0b1pWNlJSR1FjeV96TFRjRzBjYTZheDJmNjBSdm9uTXA4UTcwamp3aXp6ekxhQ01YMWd6OW5qYW9MWnpyOXpiUWNWR3ZDMWU5eWlKb0dUdkc2RHI1dHkwUXFNeE4zRTljYnNZS0pUckVmaTRTcW5RXzNqNlZUY1FoUkxqLXowRGtNcGRWdFB5ag?oc=5"
+      "titulo": "Copom define taxa de juros hoje em meio a debate sobre ajuste fiscal",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdkRicjl0VEdqcVhnNDVUS0VYYzdzYTFhcHNhc2ZlamNoUllreW11WENMUEdTVlNFRDd1dEdsZnQyVmtNMGlRdC1NT1RaMDVteE9wWmhxN3JuR0pFeDlRY0o1dEZHMlRtSVd6bGRrVE5CamU5QWcwUkN3dTYtZzZXbzZjS19hLVhFanNfdjdzc25VY09WOFdjWEVNWFc5ZGhqNERpZTBHYw?oc=5"
     },
     {
       "cat": "economia",
@@ -317,33 +317,33 @@
     },
     {
       "cat": "economia",
-      "titulo": "Governo Lula renova concessão da Enel no Rio até 2056",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlNNY3hKSW14UUpYemdmeURPbTljemVIUnYyQnJ1dkhGRzktVWFDNXliaEhJODB0a19iUGVTbTVvT3oxQ3F4TVdyS0p2Q1BHcGh2WjNVQjVTWXZzTFFoVWFIeW5LTk1GY0llUVhJczREdWh2LXFCbExnRjdfYUticDFUT2ozX1N1Q0hsTlNITUs2VHRFUXJKV2FhU01HQmxhanozZUJqX1haMWlUUEphV2ZB0gHAAUFVX3lxTFB3dl9NRjhaaWJKbGdUOFpjbkd6aUxfanNSUGhJeWtCdERSalluWHFIbGtHQW9CbEJDSnlIVmRfN25XS1JuU1c0REVjcU1jNFMwUjFQdVZNMV9OeXVBVzJCZlFWMUZ0Uk4zWm9tN2ZjM0FRQW41dWNhc3hhWVJDZHo5Nk5aM2trYUhXOEVMdUdaQXp1YV90cU10dmRPemJRRWo5d25JNnJCbVUxRGpudmZ3LTVIMGhMQTl1S2k0LWExNA?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Líder do governo sinaliza acordo para reduzir o tamanho do corte das emendas parlamentares",
+      "titulo": "Copa do Mundo, eleições, Claude e 'six seven': Google divulga os assuntos que bombaram no Brasil em 2026",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc1NNd3VKUURfdUtUSWtKREpNLXp4c0I4Wi0tRVBndjFJOFU0RXpPV2hQendUTVQzS21sWDMwanpHUVVRQVZTbzAzbUtXTmN0TjhRSlBaX2hwSmNDdUpTY1pEUklBVTM4WDZ4eEIwV0lpTUdVaEdydDU2Vm1WWHE0UEpKYllvTjNkSEFLN25vNEVlWWxSN2R4NWRjbGNWRTBwNTNIXzU3NUpsY2FDOEQ1TkZlcW82QVRzeFZ4TVdCU3FtbUhxVE1jMHBQa0xJUjh0bWNzV193OUk2VV9kdUHSAewBQVVfeXFMUDhOR1lVeWxveFBoVE81WXpZSENWZHoydjZvM1ZEZzd4Z29BQkI4a21EaUVRYUtJcnhuRnItTGJRb293Qmk0eF9TUTQwWU1OVnhGTjJlNDhnUUROYjk2UXZHcUJqMEVCcEQ3SGIyMFdBM2ZqMmlzam5TUzJOS0NSdTFSYkJ1UElGX0tEcXAzXzJQSmVxd3BzbEg3WWxreWozSE1SbjQ1T0VWdnRiMFc4aXBkaG44UTZGcVl6Z2g4eUx6NHFRSWprMkhDc09hNmlfY2FSQkhaTG1paGQyOHpBRTRuc3p6WnFQRGhtY0o?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT2pLNzRTdkdvRkt0R09wR1RFTzlXSUdTdmpNYU1HWXFRWGV6SURPSUs0b0h6NFVoZFJDYm9Vdllta3hpM21UUFFKWWxSRnVsdldRYTNlS2RCZERnZU1sZFZBcTNldGpNb1VNR0RnRUlsTklJbk9PcTRWX3JidVA3OTM5RlFWdWowblZSZDNLa2l1a1c5VWNoWWk1Y2FqRjU3MTZuNjlvbXRjU0EtcllNdC1JRkVzMkY3SEVvWnR1YURwSmwzUzlZMWd4WE80YWdOSDFSWHhqTlZNcWZld2duSUdqSFdNanpiS2R6btIB-wFBVV95cUxNRm5VVlFVWW1RaFpidHJmeVRYeTFxRW05dzZQcEU2WmU2THJsVkNoeU9RMmc4NF9HeUFVdjZPQ0JDV21jcEhVNEpOOFdOTnV0TzBxLXZOZ3A5M3NsUDdQSVF4c0tQM1Bld2xmZmViM0ZPbG5NV3htclBKdnZfNkNGYkZqR1g4MkZvYWI0bmhJYU5UZEZ3NUNySlVTWlNzQ0s3NG5JQUdTTXYzVTUwaGVIcmlBNlk3MGdGVlBFQVBfOWEwU05Hdk1JN0N4UnltS193aEE0MHM4Sy10Zy1zU3RSN25wLTc1UzFBR1lCem9aOE5NMEVwNFM1dWlIQQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Comissão aprova redução da maioridade penal para 16 anos",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3BoYVlSaVVmanA1MWRuNzZwWGc2Y1dZT0VaTnRuYWl0VUFUejk5R1A1RU5NbE1qWnNjM0djVUtndEx0dTVHTzhqLXZhT0pBTlNvM05oam1qajNsSkY1V1V1Z25hT0o5T1N1NWFSbmFZdUswdlZmZHNMMW5UejJQSDFySG1HOF9SaThyRnRqZGpmUXZSajREVUtLYzhPcGo3Ny1hS2ZkakFrNWJFczBiQlhHREY?oc=5"
+      "titulo": "Congresso e governo fecham acordo por corte de R$ 10,8 bi em emendas",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYTByZlh5UWR5NFpOY0NYTTh6ZjVvejB1TzZ5cEZ3cEhIX0V1MXh1UktPR014ZFhPbzBXemZGT2FXT1k2N1NvdUxzNC1NbWxmNkZ5SzdPMndVSDJYNEl0MmdnRzk1NEJmYm04d3JpQmJCa1dPX1pvUDFzQVpTRWJhQmpPdEhVMU9WcHJOSnBRSlFkdEVseU1tdkNKQVREOXJrWE5WWVlSZEJsemxNNUwxQg?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Vinicius Drumond, herdeiro do bicheiro Luizinho, é assassinado dentro de shopping no Rio",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLTZXbmZtYkpKSDFWLUxtS2FGYjhDR2x4cjVqNGZhYmhJVFJKcXRWM1V5YXlSY09kMl9LMEttdnBHZm9MQ1B2WnlnR0k0c0hnN0E4TThITDktcldnWmFPYTNWZm1VNUhOUTJ5S1BzdkhOM05udFkxb0FZeGVtUGh3QWZwWGNNaDh6RE5pTWRkMHh1b2JqZDhsaTYyWmgxVXZyYXBDaUYzYWRqMnNVdmVWcXF5Z1RvRUcxcGw5V1plOGFoLVZF0gHKAUFVX3lxTFBQcU1qR2JWT2R1NnVpYlNmdWFOYWhsWWYyWkxDNjlxZ3pXaHlXQWZuX3lGc2tGMThYcUIwU3lyOXJkekdqM2ljZmRtQldIWjBtcWFRaF94N1Z0alNfd2pRUjBwS0ttMnFDQzhodE9ad3dJRkNMREVzZlBNU0JUZjZVX0Q2TDNDcmFwZUMyTFEzNmxUUVVqUkx0LVQtdm1uTllvNl9sWWFPRXdlWXRXT0l3Zi02d3E3OEp1clNGNy1PNmZkNXBNYmRwUUE?oc=5"
+      "titulo": "Sob críticas, Senado deve retomar hoje projeto que pune 'discriminação' contra políticos; veja principais pontos",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQUNLQm5KNDFjUXI5TUdTLXh5NHdqVHBUR3huMmxHRTI5dlp0VDJXakF3QWJrQkdRYmtHMnJsYkx5OWRnVkhUUmp1SmlGM2Yyd2hNM1BMR2hXajBHc0JwWTRSWWVmQWEtUmlMaVpEVURQZXFCREllLVAtUEppY0xIQllBSDd4TzVnTG5IR2FQSW1pYWdOTkRrQXBWalllVk16Tmt2RUdGM05OVXk4VHp6djhtS0dmcDY1d1JLeWJmbF90bl9TRDFPWFFGVDZhYXVHZ1pOamkxTW5rWXZqNU9NTHlXQXNPalNTZ3FORjJpRUpFWlZPRVdVcjU2VdIBigJBVV95cUxPTnN6MUxxcjh4OU5yVTdES3hsNklibDNFWngyOGRLV05Jai1QQWNYT2ZXbDdBYnlzU0RsYURpMWZ1NmR6OXdlMmJ4aW5pRWVYVDFmX0dQQm1jbENmUk9aSXpNZzhsbHp5d0daSkxRczJOTlU0d0w1SVpvQjJFQnlNSjNyeTV5MUR5QjJYMV80RGtLVmwzZmplaHlSUmlkNXU0VGMyU210NDgyWmprV3VuRVg3UF93X0VJdm5XYU1mZjJRcFlaemMxQ1c1Y1ZvMm8xVTN3SnBSX292a0JCYUNGMVZiQ2JlSGY4MWdreVNvLWhSV1FnVE54Zm9oU0ZzNTFkMzB5ZXJYRWt1Zw?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Grupo suspeito de esquema de compra ilegal de fuzis no RJ é alvo da PF",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSTVRQy1mbmpZX19fMURNTG91dXVCWWFFa2w4bm9IWU81bkdRSEZqMXNfQmlsc3FZcnNaVUR2LWdLTFNuSHBfMGp3LU4zQ1hWS29hb1ZnWUZUejQ0dnVPZDk5WnpiNEg0SU1LY2hVZThMMWM5elNoV2ZscC1XeHlFMEZTUEhYZ0I3ckR2UDNVbXlLclI4RWFaLWtOWHRkMElWMzFiSVBlNWFDNGhjVzRVa05mRjZHRF9mZEp3aXdIX3FORUZuczZtWUNOb21mT0Z3VFdZRWc4VjMzR3FuMU82VzlxeVhrUQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenF6NmZUVmV2OFpWOTFneHVNRHRKelNTQ2dMTG9GX1d5OUVVMGY2ZHB0bnZEUElvZFJoR1dVUFRSSTByRWYxLWdaTnZndUVRTjFmVzM0T1RXVHBfdmZ5enlYVHczdXJjVDZib29nc2hDM0lScU1Cd1d5aDFfRU9KQVE4MU1DV0xZVHhrVS1pVUxqRkXSAaIBQVVfeXFMT250Vm1kTjF2a1ZQcWJ1dVk1Y1lFNlFmM3ZKbVZlTE1EUDV0VFhjNHNxS0ZBbWRBRUMydTlTZm1OYXBlUHF2Q3VWcnk5RE0yam13Qm9GSjA5cXBydEloSms1aEdTU0hISnhhYzVPeXlIWmlwSldJMHhGSERDcXZIakR6Uk9vU2dTWkI1ZVd4RFp5MWhqYUVHdWxoamZQNW5faHNR?oc=5"
+      "titulo": "Congresso deve avançar hoje com novo pacote de ajuste fiscal do governo",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa0ZCMGFCNXVHQjVHM0NYX2Z1REYwUjN5SVU5SDl2ODBaaWd4Y29ET19ZLUNkcnhmamVPdE1nelRPTnNjbHFUamRuTjNOaUhNazQ1dFMtMnBtS1VFaGppUzdCZi1fM2xKMjM2dlJITWc2a24tNDhkeWg1STg3cmprc1JHX3B1SXFQVzQxNW5tZF9VQkU4emRGam5GeU5wUWlUZTNPZm84Q1ZPWUNscDhZ?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "Nova frente parlamentar de energia e mineração será lançada no Congresso",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0JFY1VXdE1BeFlIZHFDcnlXZXliLWdYVUozUG13VVdYeDZ0NzFVYWx5SmdEYWhVNk41dDZva0F5UE9USFplRlJWX0hSaWd5TTVfZ2hIalU4b0VDOExHNjdpU0YzY01jOENPekJpNi1uT2M2S0ExZUJXV3oyTkN3Z29rMmtTbEZuTVBlX01QLXprSTJuOE9BcktiX18zVXdCTUFtelZFSEdEZ05p?oc=5"
+      "titulo": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenF6NmZUVmV2OFpWOTFneHVNRHRKelNTQ2dMTG9GX1d5OUVVMGY2ZHB0bnZEUElvZFJoR1dVUFRSSTByRWYxLWdaTnZndUVRTjFmVzM0T1RXVHBfdmZ5enlYVHczdXJjVDZib29nc2hDM0lScU1Cd1d5aDFfRU9KQVE4MU1DV0xZVHhrVS1pVUxqRkXSAaIBQVVfeXFMT250Vm1kTjF2a1ZQcWJ1dVk1Y1lFNlFmM3ZKbVZlTE1EUDV0VFhjNHNxS0ZBbWRBRUMydTlTZm1OYXBlUHF2Q3VWcnk5RE0yam13Qm9GSjA5cXBydEloSms1aEdTU0hISnhhYzVPeXlIWmlwSldJMHhGSERDcXZIakR6Uk9vU2dTWkI1ZVd4RFp5MWhqYUVHdWxoamZQNW5faHNR?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,9 +365,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Por que o PT considera Flávio Bolsonaro o melhor adversário para Lula",
-      "fonte": "PlatôBR",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHFCRjh2cWp4emdwNTVJSU9KYzR1eVRtZ2NXLUNzYm5xeHEtbDlzS3pxaS1malZUcGVpS0RYUm45eXVBQWxuZlU4THZhUXRFdzFaNTc5LXFyOFBhZmloQXRnb1BvRFpxT0tnRmpfUDNQdVBlREZjQk41aHQ5bUMyYXRqa0FFVkNGRFBHVnJsbFFkYXBIN0FB?oc=5"
+      "titulo": "DECISÃO 2026: Flávio Bolsonaro tem 55% dos votos válidos contra 45% de Lula no segundo turno, aponta pesquisa Gerp",
+      "fonte": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenJMSEotYjRvWXIzOV9hWkRjbHhhZlR1N3RVOGRzTFFXS0g4em5GWGU3NUtCeVBqNzFNXzR0TU5QNGhNYl9tNkI1ZDVFVWNPRlZMcFBRY1lfZzBFUHZGSE44V3JLUjRwWWRWSUNYRklZd2wzdVJORDYxQkttbF9YMk14Y0pzY282c1NHRzQ1RUlwUzlRWHFPQVZ5TlNubGlTZGJXdFpZTkFHZzV6NVVROWJ3MEFxb0pCTUxlSzhfT212c3BhcVJtWHloanB1bkpI?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "07/12/2026",
+        "data": "08/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6697,
-        "data": "07/12/2026",
+        "valor": 0.6698,
+        "data": "08/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-08T21:46:12-03:00",
+    "atualizadoEm": "2026-12-09T09:50:30-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
