@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 168823.88,
-      "var": -0.03,
+      "pontos": 167726.17,
+      "var": -0.68,
       "anterior": 168866.78,
-      "minimo": 168823.88,
+      "minimo": 166411.31,
       "maximo": 168823.88,
-      "hora": "08/12 10h18",
-      "ts": 1796735931010
+      "hora": "08/12 21h46",
+      "ts": 1796777168973
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 42.18,
-        "var": 2.95
+        "preco": 40.59,
+        "var": -0.93
       },
       {
         "ticker": "VALE3",
-        "preco": 58.1,
-        "var": -0.36
+        "preco": 58.6,
+        "var": 0.5
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.15,
-        "var": -1.61
+        "preco": 39.14,
+        "var": -1.63
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.05,
-        "var": 0.0
+        "preco": 14.0,
+        "var": -0.36
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.04,
-        "var": 0.0
+        "preco": 16.16,
+        "var": 7.45
       },
       {
         "ticker": "WEGE3",
-        "preco": 49.05,
-        "var": -0.1
+        "preco": 49.23,
+        "var": 0.26
       },
       {
         "ticker": "SUZB3",
-        "preco": 52.34,
-        "var": 0.0
+        "preco": 51.95,
+        "var": -0.75
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.57,
-        "var": 0.0
+        "preco": 15.25,
+        "var": -2.06
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7661,
-        "var": 1.39
+        "valor": 5.7181,
+        "var": 0.13
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.2544,
-        "var": 1.22
+        "valor": 6.2167,
+        "var": 0.22
       }
     ],
-    "acoesTs": 1796735931010,
-    "moedasTs": 1796735931010,
+    "acoesTs": 1796777168973,
+    "moedasTs": 1796777168973,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Copom abre reunião nesta terça sob expectativa de manter Selic em 13,75%",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjhWX0pBRDM1WWN1SFBpMGRWTW1Bdy1IZXRjMGNpSnBZRzhOQllFQ3Y4c0ZJakZHV1FZTmpQRjdWVmVrNW1kUTZLQzZCMlFfRElldVlISHBHaVdnSkd3bzVIVVJta1NnbHBSU1d4Ulpwbno2TkJtak81dC1xemNGS3ZMZGRhdHN0bnd0X2ZfbTR2UQ?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Tesouro do Brasil vai emitir até R$ 4,2 bi em títulos de dívida na China",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQk1mMWQ1NXJOVmtyODRrZWwtbHlOQi1ldmNoNTloUnBBYUhzVVcyYW1Gd1NtLXlWTXdyRkNveGJ2TDVWSEM4dVNGdmoxVEU2TXVoMFVDX1EtUUctc2FyaDZ2a3RQd3pVYUZ2aEViU01RQUoydEowMW9KZjlHbEpxRm85d2ViY0lVWVlCWERuQW9qUmtOUEZYWXRwRkIzTkxwQmxfSVdDYl9pbnIzQ0xPeXU5bmtyOHIzOFk2Nk9Daw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Pacote fiscal, varejo e balança dos EUA movimentam mercado antes da Super Quarta",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYS1xRGx0T3RrSVA4X25uUVNHZ2NrejRyMFlKSHpzSGpmT0FCTU9TSnl3VjFORENJbV9kaHBaci1OczM2Mm9xLVhRNURGZUVMVFpKRUswM2lpT1VwaWczQ2ZWaERTb0N1d1ByTHhwSlBxWnFoMTNyeU5iX3VtM21uNllaT2FEQmtRZFZtQ1pOZ3NpaHZoX3dxcWFOVmQyNkJT0gGmAUFVX3lxTE5yXzVjTm5zVVhEbGV1MHFGSXIzUFV6ZUJTZkUwclkzY3JPZDJKWi1MQVV4OGN6Xy1VMEhLUWMtNUVBN2FHRFg4LVcycUI5OWQwTTdyTV8tRzk2YXo0YXhBNUZyOE9KcEMzVGxBdDltdmZhZ0VLaFBVdTZaYjZFN3FtZm53RzQyOXplbFNoQjVGNFB3cWZJbHF2QjAwMTZLdjRPSkZoVFE?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Ajuste fiscal defendido pela Faria Lima prevê revisão de aumento dos benefícios e mudanças de pisos",
-      "fonte": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsMXNDczA0QzgzMXpIdENWSkJqNTZPZURNSTR0ZFNKVjRoZkZ1TVp2b0FYeGlwUXBpcUFVUEJON2wtQjJkZlhUZUJ2LXhMTG9SVFI3VG9MdUVXME1vMUk4X2lJd9IBaEFVX3lxTFBfMmRCc2Q5cWV6a2pqM2sxYVN0LXlLODJQZjV2SzZoNDdmOUhfajdycUdqX0R6OFhPTjhtejdFWWdlZWoyYXo0cnppbEwzN28wVFNUVXA5VjJGc1FhU1JRNkwxT19UNTZF?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Valdemar sai em defesa de Nikolas após críticas de filhos de Bolsonaro",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGEteWdqUXZUYWRRdVdQa3M0Xzl3VUs4al9QWjZQVWViQ1BVN0dFWGpmTERQWlhvSWQ5ZEFxbHlTcFk4YVNyUkhiVmlKQXU3ZURGeDJRMDM4aDM1WWV1Q1FPWkxROVBUejBtRVpad2hWLVp6b2w1VEN6YVF2RGdHYnBJRjRvZm1uSXVFYW1xWjl1Rm5WZnVBTWhPa2pEV0lyQVgwb2J4allpaFgxREVQaWlLSnhpZDJCbzFBNUlNaEdBUQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "O que é o Movimento Olga Benário, grupo feminista alvo de ataques em ocupação de antiga biblioteca no Centro de SP",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUm5qR3FIb2g0ZktxRlBkYk54TXc4d0RoSVlYSXcwbTQwcEpyV3VEa3c5SG9hVy1YUF9DMXBhTFBTdFFDcmlKbmI3RW1uSEtiVnJiRjhtVnRvbWZ0NEl2Y1Z0VjZhWGh4alZqRklhc1U5Qk8yaEFCc2lsSnhRZGxnb1RDVGZ2SnFVUkhsZWtqNlRNcE1uX0R5U3RxSDJNZTJVN2w3WTJxRzBkZW1YOEYtd0NtbkZqWEFPRHBMek1LUGJWVDNtZUd0RDVsa3dRN2RkQmN5aDExNl9TS3pHNVBOSmQ4blpDR1Jmc3ladTJsRjNYUmF3cDJFU2tZUUQ2bTdJLUHSAZACQVVfeXFMTWk5TjJBbmd0cEdUdVR0aGJCRGE1MHZFVkotLTQ4eUxGSzE4VV9teDFlXy0xbjdnOTF2bnZpblFScGtwU1phNDZ4ckJRWmpzRV9Id0U1VU8xakxVVG5WQ1J1WEREWGFaUUR0eENzUEd2MlJLeXZta2tqTUNWUVV5RlIyb0FJaHkxdzVGWW9sRmU4dnFUMDFEU2JUU05iTEdRSkJYWlFjMGJzUVlydTRPLXFSeXhZVVlySE5WWEtZN05qSlhhTVFPV29ObWo3b1RMSFJHNmlGSkV2YVdMSEVPcTRpaU5iZ0pxUjg5NTdpM3p0RU1hVFZMekdXak0waWxBX2tuUlJTNnpoWDlJVVNtbTk?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Corte de 30% nas emendas enfrenta resistência no Congresso e parlamentares já discutem mudar proposta fiscal do governo",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVEtsQ2F4UHVfbEM4THZWRmJsQUFibDJuS2FDX0JseENsOC1HQWZOa2JZZTRnaDJ5UGg2bGN5Uk1ZLTVrLWRQdG9xX0dTMFZlakVsQk9qSU5kcFlheWFLTnZUUW9EZEpXUklZT3Zjd05XUHkwcXU2SlhoVzA5UDUwTnJxV0NRaE1rZFBoemczc2VzMy1QbDNDZW5uT3hJZHZTbUFrNGlacDZxa2JzNGg2N3lYaTRiNzFmN3hZYXRnLW5YaFRZTXlEZ1VYZWJEZWNKdWhTRE5CNFp0OVJjQTZlZmhMc0JvVmw5Z21ybExSOG9hNnVKQmV2MjVPRXBoRmc5dS1LUHZlYkrSAZcCQVVfeXFMUGIwQ0FBMkJkVHZybmNqSWZJa2dfbjVPT0xWcDFYT0tPRnpKSUw0X1ZaZ1F5aW02bm1wWjFkNU85YzVQQlBUWkZjNC1ZNF9kT0h5X1hiUjFQSzdxakdrNV9Cc0FEazdkaktKU3NDU2NXRDUyOWZtTmR6VkQyNERKR1VDcjRVcEowbjR5V01jeUtlcC1Gc1djVHdBWWtuV0t4Q2dZVldVWlNNb3A2VEpSOXdVQ1ZtdUlDV1AzRXRYYzlTSV9kTDBVdDJJMlVJQ0dnTXNYVVVlanRxelRib0NVWE16d3hLRVBFX2NhckNlclZ4eThDdGVKb05WbXp2Qk15VTJVZjRZcURQTXpPcE1PY1YtTzdCZDlN?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Ajuste fiscal: Congresso busca \"meio-termo\" em corte de emenda parlamentar",
+      "titulo": "Dólar fecha a R$ 5,72 em meio à reação ao pacote fiscal; Ibovespa cai",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcUJ5dDl5VWd0M2ZUSGExSGJYZG5GRC00N3ZPa0dmaFVBY01obnVaNUtib1hON0pkaWdBaV8wZnZEYmsxeUs3TzlGck9uM0tfU3hfanc2TXd4QXk5alNxOUV1aEtZellKVHQtQUFhSFF0UVZ2Yy1PSFRiQ3dRVE1xeXZkYms2V2hBSjlQN04zYUdJbTdUNW1PM0ZWUUo3R1BRdjNoaUJ3cnpydlJncjE2ZU8xMy1sTERMa2pYdlM5bUhNd0k5NlU0OWhDeGtSaHM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSVRSWWd6dUkzVDI5NmR4YTV0TkV0b1pWNlJSR1FjeV96TFRjRzBjYTZheDJmNjBSdm9uTXA4UTcwamp3aXp6ekxhQ01YMWd6OW5qYW9MWnpyOXpiUWNWR3ZDMWU5eWlKb0dUdkc2RHI1dHkwUXFNeE4zRTljYnNZS0pUckVmaTRTcW5RXzNqNlZUY1FoUkxqLXowRGtNcGRWdFB5ag?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Não é só rumor sobre CEO: por que BB subiu 7,5%, enquanto outros bancos tiveram queda",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1JHVUg2aDBzUGFHcTIydGVtNkJlR0VoRllwTVltSnVkLWtXMHF3cXZ6UFNlU01zalZxM2RfLUt1blREVGVLZEdKOHQ5eFdTRXE4c3JmUTdJeWY4Ry1GajlPYmFCY3VmNXdmcF9WSFFWb3k2NGxtdWlQQlhOMHU0LUE3ZE8xNG0xZTNMRm5Tc0pxNGh1V2ViSElfdlJVMkotTUh4V3dGaGc2NmxETGxJOV9KSXhWUUFWUTgwZGFhcDRadlJy0gHKAUFVX3lxTE5RVGM3MV9tUUhodFVVczRmbWE5d0pLUW8zRDFnTThOZ1I4MGJOTWNzYVU0OS10OVZYdVdsRGx5ajV6TWZ5Rm1hcEFvb3lfc1ZsU1VvMExoTW9IMl96QnVHU3hqMElEamVYdkJ4dlhMemVPLVVrM3Q1a1VZYlpZVEh4U29lRXJHRUtkRXA5X1RLd3pWeTNCa1BiYlg1ZmllVVRvMi1UczdWODlneEtTdHBsS2JMbEx3b3o5Yi1DcmRNNGhwOUpxS0ZScGc?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Governo Lula renova concessão da Enel no Rio até 2056",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlNNY3hKSW14UUpYemdmeURPbTljemVIUnYyQnJ1dkhGRzktVWFDNXliaEhJODB0a19iUGVTbTVvT3oxQ3F4TVdyS0p2Q1BHcGh2WjNVQjVTWXZzTFFoVWFIeW5LTk1GY0llUVhJczREdWh2LXFCbExnRjdfYUticDFUT2ozX1N1Q0hsTlNITUs2VHRFUXJKV2FhU01HQmxhanozZUJqX1haMWlUUEphV2ZB0gHAAUFVX3lxTFB3dl9NRjhaaWJKbGdUOFpjbkd6aUxfanNSUGhJeWtCdERSalluWHFIbGtHQW9CbEJDSnlIVmRfN25XS1JuU1c0REVjcU1jNFMwUjFQdVZNMV9OeXVBVzJCZlFWMUZ0Uk4zWm9tN2ZjM0FRQW41dWNhc3hhWVJDZHo5Nk5aM2trYUhXOEVMdUdaQXp1YV90cU10dmRPemJRRWo5d25JNnJCbVUxRGpudmZ3LTVIMGhMQTl1S2k0LWExNA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Líder do governo sinaliza acordo para reduzir o tamanho do corte das emendas parlamentares",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc1NNd3VKUURfdUtUSWtKREpNLXp4c0I4Wi0tRVBndjFJOFU0RXpPV2hQendUTVQzS21sWDMwanpHUVVRQVZTbzAzbUtXTmN0TjhRSlBaX2hwSmNDdUpTY1pEUklBVTM4WDZ4eEIwV0lpTUdVaEdydDU2Vm1WWHE0UEpKYllvTjNkSEFLN25vNEVlWWxSN2R4NWRjbGNWRTBwNTNIXzU3NUpsY2FDOEQ1TkZlcW82QVRzeFZ4TVdCU3FtbUhxVE1jMHBQa0xJUjh0bWNzV193OUk2VV9kdUHSAewBQVVfeXFMUDhOR1lVeWxveFBoVE81WXpZSENWZHoydjZvM1ZEZzd4Z29BQkI4a21EaUVRYUtJcnhuRnItTGJRb293Qmk0eF9TUTQwWU1OVnhGTjJlNDhnUUROYjk2UXZHcUJqMEVCcEQ3SGIyMFdBM2ZqMmlzam5TUzJOS0NSdTFSYkJ1UElGX0tEcXAzXzJQSmVxd3BzbEg3WWxreWozSE1SbjQ1T0VWdnRiMFc4aXBkaG44UTZGcVl6Z2g4eUx6NHFRSWprMkhDc09hNmlfY2FSQkhaTG1paGQyOHpBRTRuc3p6WnFQRGhtY0o?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Comissão aprova redução da maioridade penal para 16 anos",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3BoYVlSaVVmanA1MWRuNzZwWGc2Y1dZT0VaTnRuYWl0VUFUejk5R1A1RU5NbE1qWnNjM0djVUtndEx0dTVHTzhqLXZhT0pBTlNvM05oam1qajNsSkY1V1V1Z25hT0o5T1N1NWFSbmFZdUswdlZmZHNMMW5UejJQSDFySG1HOF9SaThyRnRqZGpmUXZSajREVUtLYzhPcGo3Ny1hS2ZkakFrNWJFczBiQlhHREY?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Vinicius Drumond, herdeiro do bicheiro Luizinho, é assassinado dentro de shopping no Rio",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLTZXbmZtYkpKSDFWLUxtS2FGYjhDR2x4cjVqNGZhYmhJVFJKcXRWM1V5YXlSY09kMl9LMEttdnBHZm9MQ1B2WnlnR0k0c0hnN0E4TThITDktcldnWmFPYTNWZm1VNUhOUTJ5S1BzdkhOM05udFkxb0FZeGVtUGh3QWZwWGNNaDh6RE5pTWRkMHh1b2JqZDhsaTYyWmgxVXZyYXBDaUYzYWRqMnNVdmVWcXF5Z1RvRUcxcGw5V1plOGFoLVZF0gHKAUFVX3lxTFBQcU1qR2JWT2R1NnVpYlNmdWFOYWhsWWYyWkxDNjlxZ3pXaHlXQWZuX3lGc2tGMThYcUIwU3lyOXJkekdqM2ljZmRtQldIWjBtcWFRaF94N1Z0alNfd2pRUjBwS0ttMnFDQzhodE9ad3dJRkNMREVzZlBNU0JUZjZVX0Q2TDNDcmFwZUMyTFEzNmxUUVVqUkx0LVQtdm1uTllvNl9sWWFPRXdlWXRXT0l3Zi02d3E3OEp1clNGNy1PNmZkNXBNYmRwUUE?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Como a Justiça atrapalha a política e impede uma democracia melhor",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3BoaXZGNUZpcGZ6YUxLcGxXbElIeDN6bmt5Tl9PaDN3YUdNZGdKY29GRmdMOFlJYzExQlZyeFppM1M2VVVnb2oxNUx6ZkthdFdySHEyYzZkMlU1b3hTbGRRWDBUNVAtQ2FSUVh5LTgzY1VCRXBWNjg3YTlSNEtYdi1CR05hM1lvZWRncmgzZFRtMS1INWRlaEpQTGkxdF8yYXZsUDRXenZ3YjUtcjV5TkNZSlBBTFQ5?oc=5"
+      "titulo": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenF6NmZUVmV2OFpWOTFneHVNRHRKelNTQ2dMTG9GX1d5OUVVMGY2ZHB0bnZEUElvZFJoR1dVUFRSSTByRWYxLWdaTnZndUVRTjFmVzM0T1RXVHBfdmZ5enlYVHczdXJjVDZib29nc2hDM0lScU1Cd1d5aDFfRU9KQVE4MU1DV0xZVHhrVS1pVUxqRkXSAaIBQVVfeXFMT250Vm1kTjF2a1ZQcWJ1dVk1Y1lFNlFmM3ZKbVZlTE1EUDV0VFhjNHNxS0ZBbWRBRUMydTlTZm1OYXBlUHF2Q3VWcnk5RE0yam13Qm9GSjA5cXBydEloSms1aEdTU0hISnhhYzVPeXlIWmlwSldJMHhGSERDcXZIakR6Uk9vU2dTWkI1ZVd4RFp5MWhqYUVHdWxoamZQNW5faHNR?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Boulos defende orçamento participativo nacional a partir de 2027",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVHJiejFzVTVoUFJJd2x4VmVVUEhJUFNOS1hhZjM1SE9YMzN0YjA1Z0s2R25KM2RhNmNmRG12aWVfbTdkTmRVa0IwRHNkVmFyWm54aldWTEN0REREcWF1ZG9iRXI4VDZadDlWN2VDaXhEckRxeGxDZmlmZjJoYWlYaVZ4aERVZmctM3RXdUZpRjgyX0ZMWVZUcy0zcUVId0dzcTB1XzhVOE1pVXE3RGFNZHp6ZDhWdWZ4NW54TA?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Nova frente parlamentar de energia e mineração será lançada no Congresso",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0JFY1VXdE1BeFlIZHFDcnlXZXliLWdYVUozUG13VVdYeDZ0NzFVYWx5SmdEYWhVNk41dDZva0F5UE9USFplRlJWX0hSaWd5TTVfZ2hIalU4b0VDOExHNjdpU0YzY01jOENPekJpNi1uT2M2S0ExZUJXV3oyTkN3Z29rMmtTbEZuTVBlX01QLXprSTJuOE9BcktiX18zVXdCTUFtelZFSEdEZ05p?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula reeleito, mais LGBTQIA+ no Congresso e direitos em disputa",
-      "fonte": "Agência Diadorim",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHEzNHhhUG1TSzN3Q29uNmYzaVQ0WDNGVncxSFFXalRfOG5NZFNOeXNtX1MyT1pkYjNUSU5BMkpSeXdxMUY2emh0UEg1aGM5bjVQMTB6a3JpSUU5WkdjUkRMcld0UVJwR0lCZmVmWjF6V3dVckwwVktqSkdlUjlPSDRqaXpZLXVFLXFhOWUtYUx6VDFlaFh6UGsxU1lITlFzYjlz?oc=5"
+      "titulo": "Por que o PT considera Flávio Bolsonaro o melhor adversário para Lula",
+      "fonte": "PlatôBR",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHFCRjh2cWp4emdwNTVJSU9KYzR1eVRtZ2NXLUNzYm5xeHEtbDlzS3pxaS1malZUcGVpS0RYUm45eXVBQWxuZlU4THZhUXRFdzFaNTc5LXFyOFBhZmloQXRnb1BvRFpxT0tnRmpfUDNQdVBlREZjQk41aHQ5bUMyYXRqa0FFVkNGRFBHVnJsbFFkYXBIN0FB?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Porta aberta? Após apoiar Flávio, PP negocia ministério no Lula 4 enquanto alega traição",
-      "fonte": "Agência Pública",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDlHbEhwSDd3TEk4XzN5d3k1eW56UWwybmx3dHFVZXBmSG0ydkJvUXVzcGcwb0tRWkFQeGhkS2dEMmlIUVd5LThpQlpJRFBJTEtDMGVHam9HZmdweGdWOWVDem9sWGZwOWgxNV9UbVVzaHRrTXE5aFJzdDJNUnlwRjJpc0dMNThLaUVuMURTTUZKU20wM1HSAZsBQVVfeXFMTUZlSW1PZHhEc3plbjVjTlh1X1NXQmI0akhBZ0tJd1puZHZEZDh6NEtQLWNyOWNJX09obno5cHE2YU9ZcUxYWmhzc3pJS0RoVk5jSjc0UFlEOGlhY0hoNzU0Z2VBYkdubUhLcWVjU1ZSc3NYdWk3dTZfa2xyZnBHX2laYXJOVTBsYi1uX1JqSHA5NWVMclFwTzZDOTg?oc=5"
+      "titulo": "Flávio Bolsonaro cobra investigações sobre Lula, Master e INSS",
+      "fonte": "Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2ktYnFTUnJ0NVNsZExjY2JPRUlZR29DOHBSeXJPYlhlb01ROUFzaEZrWW5ZNkVrVkhUTlVYU2o2bVFhTW95QXBQSDYyU2VWdTBab0hiSi1WOFhfSlRLUE5qdGpHNFU3VjZqWDZ3Skp1a2ZVWGs3bTFUMnBRWmVFS2M4MTZUN055Qk9oVlduVnRKZ0RUNmxNclJGVWlDQjl1eTc2YVpuZw?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-08T10:18:53-03:00",
+    "atualizadoEm": "2026-12-08T21:46:12-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
