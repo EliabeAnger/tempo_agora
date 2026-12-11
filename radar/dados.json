@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 165180.16,
-      "var": -1.74,
+      "pontos": 165566.44,
+      "var": -1.51,
       "anterior": 168112.33,
-      "minimo": 164871.33,
-      "maximo": 168111.44,
-      "hora": "10/12 16h46",
-      "ts": 1796931972740
+      "minimo": 165566.44,
+      "maximo": 165566.44,
+      "hora": "11/12 07h18",
+      "ts": 1796984318276
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.44,
-        "var": 0.63
+        "preco": 41.42,
+        "var": 0.58
       },
       {
         "ticker": "VALE3",
-        "preco": 56.89,
-        "var": -2.3
+        "preco": 57.33,
+        "var": -1.55
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.45,
-        "var": -1.08
+        "preco": 38.58,
+        "var": -0.75
       },
       {
         "ticker": "BBDC4",
-        "preco": 13.72,
-        "var": -2.9
+        "preco": 13.8,
+        "var": -2.34
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.28,
-        "var": -3.54
+        "preco": 15.62,
+        "var": -1.39
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.91,
-        "var": -1.46
+        "preco": 47.53,
+        "var": -2.24
       },
       {
         "ticker": "SUZB3",
-        "preco": 51.03,
-        "var": 0.91
+        "preco": 50.34,
+        "var": -0.45
       },
       {
         "ticker": "B3SA3",
-        "preco": 14.97,
-        "var": -3.04
+        "preco": 14.95,
+        "var": -3.17
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7761,
-        "var": 1.74
+        "valor": 5.7633,
+        "var": -0.25
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.2151,
-        "var": 0.52
+        "valor": 6.2537,
+        "var": 0.56
       }
     ],
-    "acoesTs": 1796931972740,
-    "moedasTs": 1796931972740,
+    "acoesTs": 1796984318276,
+    "moedasTs": 1796984318276,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,69 +305,69 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Banco Central mantém Selic em 13,75%, deixando o Brasil com a 3ª maior taxa real de juros no mundo",
+      "titulo": "Dólar sobe 1,67% e Bolsa cai com dúvidas sobre ajuste fiscal e juros",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGZUTm5GWjE0ZE90THhGV2VGNmthbmdMVDJzUDNNSHNESW9DLVZualJXWUE0aENyaTNfY0hCWTZwS1R0Zi1nY3hLc3JrWWZwdjBBekVOa01VNHBVUGtYMVdCX0k3ZWw2VXU2QXJiZDBLd1Vja3g5MUVIaUQ3am10MVhNRDUxTzNPWjJVZjNFZUxOdUZlUXZPY1ZvNE9OTzVoV3N3bkNSZ0JoUkRxcnpITlB0VEo0amxDQWc?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGxXYXl5YUlYUzdOcG1nN200eExUSEVfcWxzYWpDa29ZNG13ejEyWWxqdk9DSk9PNzl4aHE3blJqdWZlRnp1dHBQQWJQdTNZdnZHU091bTdLMmJwRWZNNXgtcnJQVThLbnB6T3NCc1pnaXgwS1BnRXpOSVpZcFNoZjJabTFjd0pQY2pzaHRlbXVlWHJJMjhjVHh2aDdzSjFQcjJKVEZvYTVydkdiUTQ0MWlyaFDSAcMBQVVfeXFMUEw1RWpKQjBDX1JFeUUzWGF0ZlQ5UE5kZ2pId1BQWUV5dmVFdzEzY0pNTmZhNHRPb09pZ2VIVm5JV212Q1dzSjVRcE1DaEF1MlpZNTF0aDlIY09PMm14R3lmQmlPN0RIdnJ6czNsQk5kMEZTbkNKaklYWDdnWFJxTFNGYlRuSFNpX3IxSTF1R2VjeURZNktGRGh6YnBuY19UdVI0bGt3cnJOWVdPSHltUUxPQzQ1elBWYVZud3N2dVk5eTdR?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Dow Jones Futuro cai com cautela sobre IA e petróleo desaba 4%",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXpOYll6cFN3aHBZM0NUclU5OElCUS0zM2lEN2FBZm9mVDhUeXJHUi1PbjhRSlFhM3ZQWFVLeW1OSWMxV0EwQlJfQnhPR1YzMHpOQjlkbnQ3d3dlbnBCMDI4UTZiTGxwcVBZN3JMcF82MzMxdFR0RlUzVE1Idkt5TTd4a0tPNXNnaWhITHE3OG9JVGdwTzA1VWg1VjB1cmhKMXfSAacBQVVfeXFMTUpwZ2cxd3Q0QTZzNUd4V0M3dEtZUEp3b3BXdEtPb2dhU0FTeTFQRXJYMXl2RGI5SmktMUJ3SExSMkF3c1RPX3JQVGhNUFR4bWRlR2lMbkxNQmFTNk16Vk8xY0FKQmwyUnhlMG1OdURKeDNSTHhUcEpwQ002OHE0ZXBLbHdHX0JNSFEydGRFM29XU2VUQ3RFdnpMbVZHY2ZEZW1RdndOWkU?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbmpKeEFvdGdHRlJoQldLRXdVQ3JKUE5hUmFwd2p0LUlzMVdTeWFUMXFEMkdpYTVpeUZsSGNlMjdnWTh1MXJvWHNNb3FwbE9qZEx1Y0l0UW5rTGE5UVZhUDBVQ2h2blZFcC1GTlYzRmRZMXYtbE5GWTZka2hwWFNqQV9USHB4MWwzdHVvYUZRNTR6WXpVZ2ZHOHBxdjk4UGFWeDhXdW9YTUoyLUQxZTFxeE8wSVNTYnU0NkpQbldaV2RpMDU0WGc3WGJzeVMxVS02U0hRWGxKZ2NiaGVX0gHrAUFVX3lxTE9ldmJtQmZXczlGWnd5U3pJX1dlNmYxajBDM2ZjamNCSzNKaHlUSnhSNWxjaFVVTTNHWEtzaDZ3Z1g1dllnN19uV3FybjBIMnhic3dEeC1QNFZNSTlsNlg1ZUZRdzBfVjV5ejJGT0R1M25YSExqWHZEMHpEZExod054TlRLRm95R1lGUVY3bE9lMGVGTnV0RlVmTFFIaXMxNVg3WGNSNGhYdnZvSm11UWc0cFJNV1dkdHZleGNDd0pOZ1NtS0FMbWRTNTNsUEQ3QlFIZXZaR0ZnR2RiVndlYWtHZHZRdHAxMndqaVU?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Saiba como votou cada senador na PEC do ajuste fiscal de Lula",
       "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUHMxRUMwbzVXMTZrMlRWek1mSmRxQ2I5X29NSWttU0VnWWhCVjhuTTZBR0FpVFczSTZVSURDMlItNk1ZM21pQVo5eGh3cjE2TVZSUy1meEMtQXAtMnRBSTFWVC1IUVk2bDVZNVFxVmlyRDR3UHp6UDdPZi1LNlU5NGhnTHQwU09DMlNNRGcxNWRvTksxS0RpWjhMU1dZUy1tT2lLUVM1WlFTcktld2I0b0ppWW9jZEtld2FFSHlWb2FvSVEtQl9oeGdnXzNYcWlzcHhr?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Ajuste fiscal: Câmara aprova texto-base de projeto que taxa big techs, aumenta imposto sobre bancos e legaliza vapes; veja pontos",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSHJpYmNKSUk5eUJvOU5pa0xyQ2Z2QjVlNWJhN0VScThiZHdrYWxORUd2eHFTZUh3UFQwd3c0emlSMUM0OFE5NWk0YlVLeEc0VjVPTUdtZFFWY0Y3VUo1aUgzT0tXTGxJbENuaUVkWkFERkktN1lwN0NwNXgyZ2lqbnZnOXJGdEZSaGhkQjR4TThkamZzNlBtcnd0U0VpNllwT1Q1N2dFNWdhQlVhaVZ1X0w3MkxPQ1NQLThfb2tOMWEtVldzNU5uNi1EQUlOa2RWQTZNcWcyN1hsa29EazVHZ2ZMRkVEV0tNNThmZWxjZkNZZ9IBgAJBVV95cUxQaE04RmZwOVV5dmlmZ1VjVzA1SjNha0YzSm1Uc0h6LXZrSE0ycVRhMTBGOEtaOXhpX3dQejVVZzF0SFdQSVdvNHhHS09HckF6bWhzaW8wTUdnTjh0TzJMbXVUMDFKNUd0RkFReV95QWRuM0xvSjI1MWtvalh1aTk1ZEtzM2VUZ0p3c0VZVDZDazlWQUlnb3dlSGpmaFJ2dk1SNzRkaHdBVF9wWEtMR291OUMtZ3hwaHNxY05JU24wS2M5bFRJYUROTWo2dkVUMFh5ejBsd0RzWEc3NnVnUmwzd0pjeXFYdlJDSlhyN2xHRDBjZ0p1REU4RTEtMWZXSjVj?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Fed sobe juros nos EUA para faixa entre 4% e 4,25%, segundo aumento em 2026",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWkhLX004ZjhXNUZrMWMwV1lqRjBXOWxWVXNGLTFVT3NRRWduV05Ga05seURUbTA2Q3o3aXA1ODktRHJ4cVRCeG5nVTEyRTJjSm40bThleDRlUUJ6dDJHOUxjTi1FRFo0UF9yMXhaYjVTbTV0N25mZ3pZLVlrTXlYV1VrdWdTOHdBeklGUUFxYUFHd1dEZGRObWo0Q1I3bzNBeS1vUlBEOWpZOHlLLThSMC03RGhWZHRGWjBTaEljaGZseU1OdGVndDhR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWxJR0NRNU5aTkNYUm5lOFl4WFY0b0t3c3IxdHlDeHNSR2E5Yy1QUUg2TExUSkdPU1dwMTY1NDNRMktQV1B2cHY2QTRKbWlQMUlIWE5jMnlBRTNSTW05bkh4dEJXNEJ3bzVXT0VsajFpU3h6SzFtV240YjlmdjJLRVp0ZnlSR2dWMUUyYmlKSzhNVWl3Wllzdmtqcw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Relator da PEC fiscal, Camilo Santana reduz de 30% para 10% corte previsto em emendas",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSHdHM1NfSFU5TldXbWlORkNnYkpWdGlqUDBNczJoX3VrVzlGSktzOUtyN1dERXNfY21FTXN3VnVWLW9PZTB0NS1taEkwM2ZrMFoyWk84OEM2RGo3bTd3S2szakJtRXE5bHVIY0tjU0taQzdmbmliSVdqR0kybUFjQk5FYTNkNlNDSWlpbmlXV0pNMFRJUUpfdV9IRU1FWmFHcWxfVWN4MHNDbUZNRFZYc0tjVGJrODAtVDk0Yk44ZGxITEhxd2VVSlRvWmIyblpscmszajZlVFcwQWdUMDRtR2V5WnNzXzhMOUczZHdEQl9qT0lJMDVRY9IBhwJBVV95cUxPLWdQa1lFbFpJRDNhT1AxdXdIblFrY3E4azlVT1dqaXh6UENWWWlac0o1M2lrRElLeE1IQ1htX1NxR2djVXlqa2QwR0ZYd253WXJ1TlEzbHJIc0hTcUpRdktibl9pTkZyeGVZU1lrVWoxZUZEVXR0UW95SUo3RTRhdTc4TURHWjZDVkRoQlJyNzdXaFJ2blVld1F3Y1ZYU3J1blp2UDg2QkFST0YxOEp5WVRadlRkRVZZRDllU0o1WDJlV2wxQTdhOTFpSUxWZW1CQlc5dlJScmluTHhqMGNPVGdUa19XYnJ3M2VsbzVWb1lMOGVGSV9rVENLRTQtYkJuZVdsem84dw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Queda de torre de energia deixa seis mortos em Minas Gerais",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc3d3MGt3SDJqSE94RVRsM0FvbTRCcDBSRjhWcUZHYnBoU3ppcHRfTzVsdEdrYkZUUGkwLWhTOHZnbkFjVnhmXzNEV0lJOEl4M1JfeE5xS3FrNnBwRjBaZjA2eUtHSng1VWFYTkVsRXlIaUhDc3g4RHVwV3RhYmM0LThTWVRBV3F1WlVyZEtHZHNMTWthLTV5dENxcDZzS1ZuV05iNkhuT0FLYWVIQmc?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Rio é a única capital do Brasil com mais mortes do que nascimentos, mostra IBGE",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbnZKQ3RtWTdja1JBbzRHVWMzWW5GTGNxM3pEa1lMY05JSkFjYVRZQ00yNUhWVE9XZEIxR1hKN09aUnA1NTQtQlJsNXRxTTA3NVUya2tyY012Rkp6Yk9TT09YOTFmZGhHWUlIeU1iemMwX01LbGhkOXJuaGNiZTVSaFVOQkg3RUVLWHJuOE9QMEF3ZEQwMVhLONIBpwFBVV95cUxPYU9rTFV4RzE2RHBqLVhlZXk5alF4TnV5bXRFdTQ2ajBFS3ZBT3YzQkZOZno3Y3NqeGJKWUVmSldWT3k1bTI2dFpiMVFfWDU0RXBRQzFER0JIUDhVWmg5ZU5lLU9CTkZXcS1jcDJMczdZZWRxV3hpTGM0YWNGVzFENHFXcEtZakktVEV1UjN3bWdMTWZNZ3BjZHk3SERaWGo1eG1majRrOA?oc=5"
+      "titulo": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekkyZk1ITURUSmFqZGpHc2E1NUs1cS1Sa1VKMm4xMENkcHVMX2dfYURJVUF3ZEVqMEh2cW12LUUwSVNaLUpzSFFTdnFUSzRyczVRaHB0TmxjSk1vSkhOLTlPRmp5QVhsYmdrX2hRRjZzSk16MDNFUDFoZGVRSUtDMUVsUERTMnRSQjY0dzN3d2hOcFpIdXhucGZWX0lVZw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
+      "titulo": "Avanço do PL nas eleições abre caminho para Lula atrair Centrão no quarto mandato",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeVhuSzVjbjFFbWRhOFlfMlNNRktwMHVSSTlTXzY3RVUwQ1E0eGptMk5sVERWYTZlcDBzSVI2ZDZSMUMzd1VJM3lYMHJYWk92YzBpVllxN3hldDVFS3pHc1JnU1ZJNENZR1lhWVhPa1E0OTk1M1dpbUtsSno3eXhobmY2SEVqbkxWdzJ2RlNNY3ZkQk8yM1RGRVN2NjQ4dUVGU05kQWZsSkp1ZER6TURYRFU0TUMtdHRtS3fSAb8BQVVfeXFMT0ZoMUNRcVpHZmpJY2l2Y1RBeExRUzRnNjAwS2VVZkIyaHpkaTRQWEFSVGtwaFlHODdnTjZ5aEE3OHBuYmdLTFJGV05mVW0xS1hxQkxnUnlBR1o4M0YwUjhYclUwWFIxRU9MVndCMU9jWGFCWlZoV01hMlBKYU9uZnZNbFpXdFVJczI5NktUMXVzdFZFdU03elVwX0o5Mld4eC1WRW1GZHN4R3RDbjRNYWlnQS1OWHZPejRtOGRxN2c?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula anuncia envio de projeto sobre supersalários ao Congresso nesta semana",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2VvUlVZUDJ4bGRFSjNibmJ1aEp5X3BkXzhtMHNwYnJibEdTem9GU1J5dzhnYjNXSHM4X25uM2V2YXlRbEJrdUR2WlBPM2I0TUlWNEdReTh3VnlLR3BfbkZPanExSVZZb3JzbUV3UWVoblNvUlpQaDlUMGNDOEwzRDZLTUdaMkNXUFlfcTVLQzdrajJZSHV2bmFMREF5RXRlX1FpZU9HYzloU01uNHVjbVNPNDM?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula diz que enviará projeto para regular supersalários de servidores",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdERFSkFaYVdVc1dWSkN3bFhwdFYzSGhBdnNXTFIxVHR3aVVtWnJNZWtGdTBOOXllTU9qVHlOblRxNkxVTjAtSXl5aWVkY3M3S05TVVR6cjB0Z2ZwcElZZzBVaXJxQTV5dlhJMGw1N0pkbzRMMWFEWnVFNGpqa1VUOXFxQ3k2RFVFUmhua2hwWlNuTEFPYUJtZHlSY285eEN1NFBBbEtxZjJyTHpxY0VFUVhjMU5OazlmYk9Ha0xMbkFsMTYxdm9z?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Governo Lula 4: desafios no Congresso Nacional",
-      "fonte": "Fundação Perseu Abramo",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxUF83eWNaNjU4NFNmQzk2Y1ZCUTNTOXRIeldyRTVGMXdweTAxZUhVQnQxalhuallSakRJZnk5YlFyeDVQUlY0NU5RUDBUaDEtcEFNa08zMzdrd3N0RGJQdXo5Um9GNkUtUW9fSFdtc2l5SjhTTGw4TTd3?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Comissão Mista de Orçamento do Congresso aprova Lei de Diretrizes Orçamentárias de 2027",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdGNrRVZwNlF1V3RDQVFUOW9nY2JRSkFSN0xzNnRRRmRrS3hQVFZ3YURmeWRiRjUyZTJBZmpJZWNZbkdiS2ZqUTNGZlhmRnlhOGRDV2pxazI4R1VuUld1WklVZlV4cWc1aGRaSmRCdmZfRjl4dVgyMy1iZlRwamhFQnREaDY2SGNvMFZ2bEdnSExzaDA2RGFLTDh3VDZGNTBDSFN2anlTQm5kNmp4THR5S3V1SnFnVGVreVE0S090REIwZGd6TjV5N1VoRzZRWlVWaU5qRWNOVjMwUFXSAeoBQVVfeXFMUFlHU0ZmTVQ1TTNnVVNsZV9saW41cVFoWHFhTzBVTU9fd3o5ZFQxbDI5ek9mUVJseFhPaHVGczdYTWJuaHhBa0cwZ2pQNTlWMWlkWGozU2xtWUhqVTBoaUF1VS1JYS1HOVNSUGdmR2RlakVic0VXTlZIVElDd0JScVdWRDl4a0Z0WDBtZ2hrNFhYWE0zUkJMMDRycEJONDZMOWk0NGlucFl0T2xSY0JxTUNyWmpFc0FwWmlWQVRLZ2xkTkdncUJYbno1d3hjZmJSeTRJdFlzN0RCUkxQZGF4SUhXckdleFZlOGp3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdGhHdjFHeFZUSXVQb1JyV1phZlNJZnFfQlBveXRsWll6bHFRYlJEd0loa1ctTVh4aVhVaDQ0YXQydEwySUZiYkxQXzJGbG1FTE5oN3RTajJFVEFHQW1fc01KdjNEN3hjdFN4eHFwTk8tczJuRWJtNlQzUHY2S1VjY1hWemd2MmhTUGcyWFZMbmtKLXFWdG9JMC1IclVHaDJKMVA2YUhXcDNxX0tOWnJPUlQ5YWVHbkNnVFZjbHJzTnB3LXhPVVE?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "‘Vamos deixar claro quem é ladrão de verdade; a família Bolsonaro não escapa’, diz Lula",
-      "fonte": "Partido dos Trabalhadores",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdW4xRDNGUmRWM0F3anlCdy02UzZtaG0tZHZkVnFyX0VkOGZrLVpqT0JGdnJZOGpoLVNURW94MGwtYmpULVFCOXZXUEp0eFRCM0ZYcjVveGc5MHRxVVliRUVraVMwMHBkNmhRTlk5NkkzYzU3bTBxTEdVQ201ak5XX3BEbGNROWxyc3Vjal9ZZjE4YXJmR3BFUWZaNTZxUTVSRkM1bNIBrAFBVV95cUxNR1RPOVQtY0tMUUpaekhiTm4weG5EcEZTSy1WVnlVelIxZDl3R2l3S1dFajJoMWlLcFhFakpuVE52QVA5WFJSZktvM0J4dVNPUVBmWE5NRXJkS2lIYncyUE92WnhzbTZPQlYwZkxaRGlTcWpQUExENE1QVXE0cFpKU0JDTmFxNHdEYWlib1JhUVkwMXQ1MU5KbDlzQ3lsNEZILWRKYUVkYkhpdUVJ?oc=5"
+      "titulo": "Diplomado no TSE, Lula diz que Flávio Bolsonaro não tinha tamanho para ser presidente",
+      "fonte": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0ZGM01HRmh3U1Fnck1EMnlFZElKZWgwUlVzTm1VZC1mNmN0aG5iREVLRVp6SE5IV0hLb1Zka1N0V2RDc3gzdzhQaHhhdVdVclhxLTMwSnctV1BDeHNpRExicEFrNUEyZ0RaZnJxZnVoTGhmdWZ3VkRJLURNSDNOdzVrcDl1WVlWOGtPSk1XNEp0VU1xT001MS0zVHhuSWNsTFpPZnphNGcwV1V1OVpYRFVydDFWdURZQWc?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Crise no STF vai definir eleição entre Lula e Flávio, diz Cristiano Noronha",
+      "titulo": "Quaest no DF: Flávio Bolsonaro tem 50% no 2º turno; Lula, 40%",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUp2UExpOE1ZSlEwM1ZxbFRLLXlSNE9TQ0lkQVhtdUJiYkZPZ0VIaXN2VWMwX092dVJCVndVbWZVNTdOWHdXbVdHZTVqYkluNTE1b2ZTX1NsT2xlOVY5R0M1YzRVQm1BZ05hUUpJdExRQWNjTkJ0d21lZHloSFg3cVhQYkxSakNkcXp1TnVLWDBFWHp1a3hCQWg0R0lET0xnNkI1Tm9WWld0TmtCd0NFYi14OA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGR3emNLbVpkNUx4UU1EdWpyQzNFeGRSV1hscXl3dHRqc0FzY25LcW8yWFBIYm55UkFuYUNkQUplRWkxcDZBYVlnYlNneWNqZ2Q0M20xQlNSbUlBODA2bHNlcmFHQmNBV2lEMzFwWEZUbW1TekJJcTRuZnp0WnlKN1lieDBWV0k0QWtOdjAzOGZiQUpfbU51NEdoZw?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6698,
-        "data": "08/12/2026",
+        "valor": 0.6697,
+        "data": "09/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,26 +1536,22 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-10T16:46:57-03:00",
+    "atualizadoEm": "2026-12-11T07:18:39-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
-      "8 de 8 ações"
+      "8 de 8 ações",
+      "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "notícias economia: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&…: HTTP Error 503: Service Unavailable",
-      "notícias brasil: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl…: HTTP Error 429: Too Many Requests",
-      "notícias politica: https://news.google.com/rss/search?q=pol%C3%ADtica%20Bras%C3%ADlia%20C…: HTTP Error 503: Service Unavailable",
-      "notícias eleicoes: https://news.google.com/rss/search?q=Lula%20Fl%C3%A1vio%20Bolsonaro%20…: HTTP Error 503: Service Unavailable",
-      "poucas notícias novas, mantidas as anteriores"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
