@@ -167,8 +167,8 @@
       "anterior": 165566.0,
       "minimo": 164996.3,
       "maximo": 166708.98,
-      "hora": "12/12 16h49",
-      "ts": 1797104959952
+      "hora": "13/12 05h38",
+      "ts": 1797151122353
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.41
       }
     ],
-    "acoesTs": 1797104959952,
-    "moedasTs": 1797104959952,
+    "acoesTs": 1797151122353,
+    "moedasTs": 1797151122353,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Adeus à isenção: aplicações antes livres de IR serão taxadas; entenda",
+      "titulo": "José Paulo Kupfer: Inflação sobe, mesmo com atividade mais fraca, via choque em alimentos",
       "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3QzdzNicjRaMnNfM0dINXBGWnVfakoyZnVUZXNiS2pnZ2sxV3pPbHhEOUJkR1lGMEhnZ2JlcFp4bm8xbWZleUtiNUw1LUNkYmEzWG5WWHAyZ1NwVUdFd3Z4UmxJSXJYREt0Vmt5X1ZYVTVia2o1eVctYkJrOURYaXc1c1FzeXhHVFlhZVNiRWtKLWh2YzFWclFrYkpLcUxOZ1Zpd0FSTXR2WFpIaklQRVdBV2xlRXc4VVBZbmhjZlVwMGViTFdRYmJ4Q0dYVi1F?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQS1mM01LTXhjNVBuVWdwY0hfb0FYaUs5VjRMUEFwRzdtOVoxV3pjbklKU19UczVKX3FGaUM2TFM3YklGVTV5Y1l0MXFUM05YRE1fZ1FIcTlOSmFTdmlGYTUzZVE1THlKb2ZXRVhFdlhqY2ROSnBGSXAwNlNMeDJqQjk4MnlDQlBWZm44eFNlRkJaQzY1eW5XVzJRc1AtNVZrZHBQQVNXZjdfR3dHWVVLZjEySzdvaGFrVnVSbWNCN1c3cGp6WkhPZjVNU0dwelNmX1BZ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "De benefício do INSS ao PIS/Pasep, veja o que muda com o salário mínimo de R$ 1.743 em 2027",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkt0SWVVSzZxa1NLZVhBUEg0dWgySnNfUURfa3IzQUcwaXBxQk0xcjBTWEdvSjhjZmhCVWRXcm5vbmMyLU9EVWVFRjdpem96eXFkNFoyXzlReEtaNmZDMzF4dGNGbVltckJtWkFHckN2STJjV2JZV3VUNHR3UGZUMm9aNXZESUtqV0l1Zzgtc2I3eTlPcUJDUWVkRnNpR05NbXhMQWFSeFA2azM2bnlLSzNjTTdnZi1jQ0ZEWkVXY0JXaFFOUzl3Nk9yMWRkMHNyN3RURTZXYjZzWTdIZGNR0gHuAUFVX3lxTE9uZmZ0TW5ZNGl4Mkd2MW1QZTRtRWNRcEVzTFRueGpDN0NodjIzaGEyOHlkSXE2WEpnNGcxRW9wRGstd2xuX2daQXV5SFNPMzFjeTl6ZzJlQlVxVDEtRW5wU3RhVnRyT184d1ZMa2g2dm1oc1plbm1kek9aZmdfYWhqRHhSZVV5ZkRLVkFvdk1SVTNMcEVzSWwyajNVUENpX0lQYmVURllOWC01Z05aU0lkU0NRVlp3alVOYWRQODBPRTNrUTM5ODhfTXRPRnVFd2JGZEF6eGh3UUNSVlVJY003dEZmSlFlVm5XSG9XT2c?oc=5"
+      "titulo": "“Taxa da internet”: novo imposto do governo Lula deve encarecer compras online, Uber e delivery",
+      "fonte": "Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpVOEp5dXB1a2RlaW1aT2Q0dVZreFozYzVoaVJ6cDZYS3lBRVY2MzNQZU81ZERPbmNSRFg1bURqTXRmRmtDYWN3eEpiTmZjNWdXV2NBTFo4a3JXREdONnhIaS1qbDVzQkhCN3pCcjNNU2I0RTVqOG5pbjUwdVBZVlVoajQzNGNlY0xoRERLcVcxQWd2?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Toyota lança a nova Hilux 2027 e nós já dirigimos; mudou mesmo ou só ficou mais barata?",
-      "fonte": "Motor1.com Brasil",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXhCNkxFemwzQkRsNGx5ckRKZFptd2thc2hvLUdZdEw2a3NYNnpKOFZYU0xRdS0yeWozY0ViY29ZMmxmTk9aUTVYU3pyWno0aTJadmk1eEFWbW5SV0NrWUlhM09IYk1rNE9ic0ZXWW1Iem41a2g0Qzg5RHBkbVJoTQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Lula deve anunciar 10 ministros em live com Janones",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmRFZjdRbGtsazhKa3dOb3VKVzlseHNDSUo3VlBEa0c1dkh2T1BFUmFmRzJtTy0taFNQemZtdFFuQUQ1WHB0bmhGR0tNS0tTUlJXejhCZmhlTDZVQmRvS1hXNFZGN0RtM0lCRHJRMzluelJZRGpJTG0zemxaczFYVGloT19icnlSVXU2VEo0eXUyN3p4WGx3OGR3?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Cleitinho decide retirar R$ 15 milhões de patrocínio do Carnaval Belo Horizonte",
-      "fonte": "O Tempo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY3UtV0ZFSHNPbzl2ZUJkSWNIMXRSOGxJNV93X1FNcVdfa3hYS211eXJTWlhZanBpek0waTk0VWJYcnZvT2RWTkJERGR6cGlDT3UwS3hjYmt3X3pMV0lROTZnenRFR1o1MDlmRkR2MU9TWUJZTExBMmNVdnFMcXhoVkhDLXVGSmxud084TTFBTTNuTFdFOWNrTGEzd2k1cF9fNFRfNWMyejQzNmNUc2NXalo2Z0tNNU55TDVRZWN0cUQxQQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "129 anos de BH: por que Belo Horizonte foi construída para ser a capital de Minas Gerais?",
+      "titulo": "Toyota lança nova Hilux a partir de R$ 273.990 e confirma versão elétrica para 2027",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbWVuaWhaclpqZ3dFQzJ3RDhDMXhob215bHBsbGxfY1pDVHpiZ2F4eEZhZ1Q3YU9EVG83YTNhUjdaa0hObzlUTjJ4T1NOOE5yUDNBdmVtc283QXRjMmFBNlViTnViZy1UU1l2aGdnUlFMS2hNSi15N3UwZVprSkNGalhRT1Z2UkNkV3ZXZkdKeDRVRTByV0hwMXNxYnFBY3ZrR0xXNjdwdnoyY2MyOGtaVmVBMll3Rk1pREN4d25OUHV3LVE5YzlydWNCZWtsYUtPUk93YkZuTVdYci1yN25CbEJwRdIB8gFBVV95cUxPOWo3SWdnQUZyUWtZX2ZrY1haOEhQWWZPd3pUU0RiVWJHLXZFNnVoRHVseDY2dDAya1M3eDR0Rktwem0taGJ1ckhtdDM5UXU1SEFuRVhGUmJNRDZyRnA5NFJWRnI4TldPWVJiVmVnbGlVVTZtbHVpUE5zTXFGbGRuajFVMmtzRXRveldGQXFETU5GOVZKeTh4T2Z6RHN6d3lFa0NVTVE2LWYzM2ZuV1NCdjFJaGhyUTdXS0RTVHJpXzU2VDUweXFhUU1MQng1UE5yME1mM24wYzd5LVJzcDNuUVFFYXVyb21ZWm80ZWFDRV92UQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMnQ5LTQ0WVV1UTBGdEt4Vlg5ZzZTbWZQZzVXeW9pc1hCejV0M1VfcXNhbEVnR1Q0eC1yeW5xVGVsWnJtRGxBVnJOUHlva0VGOUlXY1dHT09ybm5SX0ZuSl9ZSTZqMkhpODJoZnNqcXdMaUc5SjY2Qnk0WGRMU3pUSEcwVFhOaGxBbEdoVklGTmEwQkxuNThtRXg4ejk1QndPLVJEcEE4czRtZ1FLdzVHc1R0dkJxZG1VSXNkZmswWjRKVmtKc1VLbllmMF9zbFk?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Adiamento de anúncio de ministros por Lula mira não atrapalhar votações no Congresso",
+      "cat": "brasil",
+      "titulo": "Covid-19 já responde por 58% das mortes por síndromes respiratórias no País",
+      "fonte": "R7",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVEwdmtUSzdIRnlHRDRnTlRMWkVDWTRIZXgzeE1uVmdlaFY5UlhlU2pmWEQtNXdNckVkMVA0V1lXel9WMnNfNWJ3cElTZ3BNMjNLaXU0VWZEMTI1UC1VQWFEMUVhd1o5cXdVY3g5TkxUVWlYQXd3Z2NyVWJyejBXOHFfMHJZRHY0UDFzMS1jTkt2SVJYcVlaelBFZUpLVnJyaXVxS19QNTdSMG9LWXd5WnFIRFBGeWlR?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Em evento de Natal no Alvorada, Lula prega pacificação e defende coalizão com 'pessoas que trabalharam contra a eleição’",
       "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOUtGVUgxNFZSRkVoSl9xb0ZLV2M2VkNRalhvekpUV2tRNHBLalc1ZXh1bjdJaWdfN3JMRVVVYjZ3T1RYMDJtRGdoZWJORkVfSlVucnVTSWRCamJyYjlXVDh1Y3JiQk9yc1E0RjJ3eE85YmtKaXhlZXA1M3lnSTA0OEtHTVZBRGRzd3NmZ0ZINUxZQXZsLVV2MDJvSTRqQjNDR1otVkdEOUNjbDlhX3p0dlAxRzYwRW0tQzhqaU1CaFZkaW9YdnhUS1drSllfdnlfSEZ1X3NNMVNUODTSAeoBQVVfeXFMTmRhbGNrbUtsSlpxVUhrUWstNEFqamVKMVFILUpmNHFYdDVQSk1Pa0FhOVltUnpYNzZPcE1aaFJaU2l0S3BEWEEzamY4OWVGUW5wQXFyVDdMaTJXcVVnWERlZXRCdFEydVBKR21mWWlyTHUzR2lUVWoyb2lGTUUwU1BNdnhIaERWLWRHQUlpMEtLZUlaVFRiZm9FOUt1QlJPN2p6UTA0NHBqVXBLMFlLTl84LVNmQzltUHhSU3F3ZUYwZnBlSHhKLTRDRkVuNk1DNkhhMHpnT3E0SXN4MFlOUU5keVk3TF9rOHZR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUxiZjhheGt5TkhzeDFzVW5oY3VjeXBJVVFWcEVTbklNS1ZkQzlGMmk0dW55N2pxaGEycS0yZUhXRXp5alU3dHE5X1pGSEVLcHpVUkxPRGUzejhwZ1BOc05OT1RIUEdKa3ozUF9FVVM5ZGhVREZtSmFaLTNUX2E0aWlzU3HSAZMBQVVfeXFMUFBKLThoRkZZT3FNX2JJbHZhOGpUWVN5d0FkUXYxVHNrS0hMT29hX2oyR21xYTl3SE01SG5fd3pIZ1BaUEt4NGJBSjRobHFPUUZDZllqbVJlQlhwNHA4NXl1bVFyV3ota3BET2lnM2tkYTBsUDdLcUNSaHhZMzJpOGpFUnBTR05KbHR1YUV3VDRkZ0Y4?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUYtOEE0UDBKaVMxTzdEVFUxMTB2d0dKWUItS1NaNTh4TG5vekFTeEkzRkJZU3JqTnJYMTJUX3l3ZXNEcEFsbUpJTnFjSEViNDNlTUlLSmloc2hzUWJGb2xSc2lIY1JuMUF0M25WOW9CeHZFOFFVM2VFVlJ4LVN4WG5IWjZGZFZibVBESFVWTG5OeWM2eDBoUVV5aDBmV1R5RktRQnJYN2lSM2NlemFvVnp3?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
+      "titulo": "Congresso negocia pautas de interesse próprio no fim da legislatura",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV2xtSlJGc3VVcFZMRFBHUi1oMThWZTQxeTJOSE5BUnZKWHFtTnViMjdFaVo4RkF4MHZxZTVWOTRHX3JJSi1nTUhIN09kTjMxSVRNOWJHNEJRQk9vMUxoemk4T3c1SHlUakxSSlJYZTJuNmtEYlJFZVBYdThCaXBfOXN3Qmg3QnRJaTdUMWNSdVRqQkN4ZjNfVDVPSE5yVUtLMUFya1lyUFluU3djLVQ5NUwyR0dlZWs0?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenNGYU5LVFI4dERiS3F6cmYwYmlnMHBiQWMzd2EyR2wyRDlReFM0a2k0NlJkU2tXd2x2RGpaRmdKSUtVM251elpKSmE2c3VRS1lDVjh3WDRhVlFpNzRsWHJ3RUl2eUloa2ZDVE5XYWM0MkIzaGl3ZG9zNUljU2g5RjQ5RWU5WDgzRkx4RXhLN2VlamU3bGNFWDdrZ0xSWlVzWHpJdlFIRHE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGc1Y2I1eDdxc2JXVHcwTDJKSERVSndVanZpSG9yLVdKZlowc0hrUmNxY0hhUTc3YlZlcVFHZHo2NGxZYUpobWRtdkJTbURtMzhLZUtYVkFVdkdzZ1I3NUJOSWVYVXEtTVVRRWxUZUNfMXE1T1pFbFdDb2tpS1BpY1RDVFRjX0JMRUdqUlNqMEJodi0xV3FCYlVLSTNPZzU3MlNUM3BiX0V6bGxWQnV5dkxQUGcyQjd4MkE2NUxKYTBJSGMw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXVpUmpKd2VnNEoyTFROZHY4a1JqUXNmcThQTUNIYmp0RXNtSEo5ejA1T3F6WFpGQk1jTFNQeTVOQ2lsX1hxVkEwYmw5czVFLTBZWDE2Vm9QajNrWXhxRk05S0pQeWVVSm1PM0xjcm9VU256VlQxWjdsb2dUMGNBR1liajBFWnZuSERFN0JsNm9vY1ltLWNmMVZnTTFCRk9zYjFkT0lqb2R2NTA?oc=5"
+      "titulo": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUjRMWDBYMHVsNVRrZkFlTVE2ZkVmYzF5dFJFdG8xNFRFX1R3SVFydWh0MFlYRGdsdTFEZV95bGJDSklJenF5d3p0WEdsY3JLS0FRbmg4MzVGX3BrUGZBTVRkallwd3VnM1NZSTJPaFpHSWRlMXpNN2NiZzd6M1Z5NEg3NTZQUWt6SjJSY2VqdUFRcXFsNFh3UGVNamdKbnhac3dUWEpUX1k2Ty02S29BTFJEUXZYejhUR3I1M3c5NVFQcTdIZjdLdlU2SHV4V1hxYXJrblIzdzd2alVMa1pEOUtnajF1MGlseW1n0gH6AUFVX3lxTE51Q3ptcHFTYnF5N1BtbjI5Y0Jhd2pRd180NURuSE5zYldpSXd5emVja2FsZlJVWS1iNUJpMUNZdTg0X05xWWIydF9zOXlVbzBEaHhpdGc2LVB6cUw0THgtYWkxOS1HOVdVZ1JwbDJqU3BTSHI3ZC1UMnUtQm15bHh2VVdDUi1nRUo5Q2pyZ0xnajd4WW82Z2l3bjdEQUhLb291Z2Z4cG9RaV9tZWdObTFtb1ktd2xXQ1c4ZmxYWjZYa0s4aFZvVGVpWU9hVGlSdEhGSDZNUGRUWlVyeklBMTMwaGdUcUNZdlJUWDZURTVRZnIyQlMzU3d6TkE?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Diplomado no TSE, Lula diz que Flávio Bolsonaro não tinha tamanho para ser presidente",
-      "fonte": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0ZGM01HRmh3U1Fnck1EMnlFZElKZWgwUlVzTm1VZC1mNmN0aG5iREVLRVp6SE5IV0hLb1Zka1N0V2RDc3gzdzhQaHhhdVdVclhxLTMwSnctV1BDeHNpRExicEFrNUEyZ0RaZnJxZnVoTGhmdWZ3VkRJLURNSDNOdzVrcDl1WVlWOGtPSk1XNEp0VU1xT001MS0zVHhuSWNsTFpPZnphNGcwV1V1OVpYRFVydDFWdURZQWc?oc=5"
+      "titulo": "Em quase dois meses nos EUA, Flávio Bolsonaro vive 'solidão' política e família perde influência, diz Financial Times",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNDYwSlh5cXNVWkVXTk9CVVVxTGFEN09Gd1lRUDE3UENJdWhyZVZsbmZGNFhpUE9Fd2h1MjN1R2RZT3V5UEJ0Q3RHVndKdGNkRnE4cEJHOTlYejNKLS1kWFA5T0hTVzl1Q1lXNkJnQkJzQkxWTDlWek81Yk9RSmlEWWZwaFgxcGRWVmphTEUtU3UxbjVGbzhwRHprb3hSeTY5TG1QUmIxU21Zc29MVlNBcFFZY0tCVlBaYVV3VVB4SjNCWkdHX29CZFhRX1pFWkJhQm0wVUJNZ2ZreU9xdmoxaXFxVmtvX2pYdEpwSVRfcVB0cTQ?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio visita 3 regiões e Lula foca Sudeste em penúltima semana da eleição",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXdFWHlxdUFtVjBxNDVmX25TQXVqN3BlQ3R5UFJVendrM2ZNaGt0UVZQYm9ER2NyMzRkNzVkZ0M2ZmdKMUxicVp6Rjg3dDhBeUVDaGFtQl9uUlNHN1REczN3a3dsdTFuY1pZRGdsd3JEOXl2dXdmQkxlVHFhNm9IT2hLSGJHU1lYTUpfOHhXeHgwM21ENnU3ckpFUmNOSFdESHhtQ1FYdXYzeG9NdG1rNFVFaw?oc=5"
+      "titulo": "Aliados de Flávio se irritam com atitudes e alertam para grupo de Nikolas ocupando vácuo de poder",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORUNYbWdxZl9fSU10R0Uzdl92Qk9vMGlhTXh3ZVRJYi1qRmo5cGtSN0lNdVVCREJFODBEZFJUUHlPRjBqME5KR1pIeXEtWnlGLUFsOF96WkZMZjdCYU4tRlhiYXlMYmYwME9FNTV5NEJKZG9rZDlvdDExUE51dHVERFlLMnlwUWhjM0t6VU9LelVwTnR6Qjd6NWlDeGY1WW9tc3FKYS1acExsNm9IWk9xT3Z6Z3dDTVU3N2xCZDNZRndzcE1za09uanB2VWp2a0XSAdQBQVVfeXFMUG1vdVZnUXhIa1hHQVlwVWFCQm9NWHQ5LW9ZX1dTQzB1Z2pKa3NWSU9zUlpRTFJRWmtjWkRMTnFsQWFSa1BXZTdWM19nc1dYSC1BR3N1Z053N0ROWjhxSXlmV1h3bmY4cTF3UTlZQ1hIV1k2WUZudkVnQ2dGWnhvSVdoenhJWXlhWXdueVd1Q3hiY0dTYkdyMkg2UlRHTVY0cWNSTzNJLVZjY1BodGF1SnA5LWR1S2h2b2RRRmFnNzJlamQxMVBFSkpVS3ZvLUNlLWhib20?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-12T16:49:22-03:00",
+    "atualizadoEm": "2026-12-13T05:38:44-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
