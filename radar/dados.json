@@ -165,10 +165,10 @@
       "pontos": 165174.38,
       "var": -0.24,
       "anterior": 165566.0,
-      "minimo": 164996.3,
-      "maximo": 166708.98,
-      "hora": "13/12 05h38",
-      "ts": 1797151122353
+      "minimo": 165174.38,
+      "maximo": 165174.38,
+      "hora": "13/12 21h59",
+      "ts": 1797209995285
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7445,
-        "var": -0.58
+        "valor": 5.7448,
+        "var": 0.01
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1936,
-        "var": -0.41
+        "valor": 6.1944,
+        "var": 0.01
       }
     ],
-    "acoesTs": 1797151122353,
-    "moedasTs": 1797151122353,
+    "acoesTs": 1797209995285,
+    "moedasTs": 1797209995285,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,75 +305,75 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "José Paulo Kupfer: Inflação sobe, mesmo com atividade mais fraca, via choque em alimentos",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQS1mM01LTXhjNVBuVWdwY0hfb0FYaUs5VjRMUEFwRzdtOVoxV3pjbklKU19UczVKX3FGaUM2TFM3YklGVTV5Y1l0MXFUM05YRE1fZ1FIcTlOSmFTdmlGYTUzZVE1THlKb2ZXRVhFdlhqY2ROSnBGSXAwNlNMeDJqQjk4MnlDQlBWZm44eFNlRkJaQzY1eW5XVzJRc1AtNVZrZHBQQVNXZjdfR3dHWVVLZjEySzdvaGFrVnVSbWNCN1c3cGp6WkhPZjVNU0dwelNmX1BZ?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "“Taxa da internet”: novo imposto do governo Lula deve encarecer compras online, Uber e delivery",
-      "fonte": "Gazeta do Povo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpVOEp5dXB1a2RlaW1aT2Q0dVZreFozYzVoaVJ6cDZYS3lBRVY2MzNQZU81ZERPbmNSRFg1bURqTXRmRmtDYWN3eEpiTmZjNWdXV2NBTFo4a3JXREdONnhIaS1qbDVzQkhCN3pCcjNNU2I0RTVqOG5pbjUwdVBZVlVoajQzNGNlY0xoRERLcVcxQWd2?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Toyota lança nova Hilux a partir de R$ 273.990 e confirma versão elétrica para 2027",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMnQ5LTQ0WVV1UTBGdEt4Vlg5ZzZTbWZQZzVXeW9pc1hCejV0M1VfcXNhbEVnR1Q0eC1yeW5xVGVsWnJtRGxBVnJOUHlva0VGOUlXY1dHT09ybm5SX0ZuSl9ZSTZqMkhpODJoZnNqcXdMaUc5SjY2Qnk0WGRMU3pUSEcwVFhOaGxBbEdoVklGTmEwQkxuNThtRXg4ejk1QndPLVJEcEE4czRtZ1FLdzVHc1R0dkJxZG1VSXNkZmswWjRKVmtKc1VLbllmMF9zbFk?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Covid-19 já responde por 58% das mortes por síndromes respiratórias no País",
-      "fonte": "R7",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVEwdmtUSzdIRnlHRDRnTlRMWkVDWTRIZXgzeE1uVmdlaFY5UlhlU2pmWEQtNXdNckVkMVA0V1lXel9WMnNfNWJ3cElTZ3BNMjNLaXU0VWZEMTI1UC1VQWFEMUVhd1o5cXdVY3g5TkxUVWlYQXd3Z2NyVWJyejBXOHFfMHJZRHY0UDFzMS1jTkt2SVJYcVlaelBFZUpLVnJyaXVxS19QNTdSMG9LWXd5WnFIRFBGeWlR?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Em evento de Natal no Alvorada, Lula prega pacificação e defende coalizão com 'pessoas que trabalharam contra a eleição’",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUxiZjhheGt5TkhzeDFzVW5oY3VjeXBJVVFWcEVTbklNS1ZkQzlGMmk0dW55N2pxaGEycS0yZUhXRXp5alU3dHE5X1pGSEVLcHpVUkxPRGUzejhwZ1BOc05OT1RIUEdKa3ozUF9FVVM5ZGhVREZtSmFaLTNUX2E0aWlzU3HSAZMBQVVfeXFMUFBKLThoRkZZT3FNX2JJbHZhOGpUWVN5d0FkUXYxVHNrS0hMT29hX2oyR21xYTl3SE01SG5fd3pIZ1BaUEt4NGJBSjRobHFPUUZDZllqbVJlQlhwNHA4NXl1bVFyV3ota3BET2lnM2tkYTBsUDdLcUNSaHhZMzJpOGpFUnBTR05KbHR1YUV3VDRkZ0Y4?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUYtOEE0UDBKaVMxTzdEVFUxMTB2d0dKWUItS1NaNTh4TG5vekFTeEkzRkJZU3JqTnJYMTJUX3l3ZXNEcEFsbUpJTnFjSEViNDNlTUlLSmloc2hzUWJGb2xSc2lIY1JuMUF0M25WOW9CeHZFOFFVM2VFVlJ4LVN4WG5IWjZGZFZibVBESFVWTG5OeWM2eDBoUVV5aDBmV1R5RktRQnJYN2lSM2NlemFvVnp3?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Congresso negocia pautas de interesse próprio no fim da legislatura",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV2xtSlJGc3VVcFZMRFBHUi1oMThWZTQxeTJOSE5BUnZKWHFtTnViMjdFaVo4RkF4MHZxZTVWOTRHX3JJSi1nTUhIN09kTjMxSVRNOWJHNEJRQk9vMUxoemk4T3c1SHlUakxSSlJYZTJuNmtEYlJFZVBYdThCaXBfOXN3Qmg3QnRJaTdUMWNSdVRqQkN4ZjNfVDVPSE5yVUtLMUFya1lyUFluU3djLVQ5NUwyR0dlZWs0?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+      "titulo": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGc1Y2I1eDdxc2JXVHcwTDJKSERVSndVanZpSG9yLVdKZlowc0hrUmNxY0hhUTc3YlZlcVFHZHo2NGxZYUpobWRtdkJTbURtMzhLZUtYVkFVdkdzZ1I3NUJOSWVYVXEtTVVRRWxUZUNfMXE1T1pFbFdDb2tpS1BpY1RDVFRjX0JMRUdqUlNqMEJodi0xV3FCYlVLSTNPZzU3MlNUM3BiX0V6bGxWQnV5dkxQUGcyQjd4MkE2NUxKYTBJSGMw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2htMjNsTEFVcm9qanBhRXh3MUhOM05IX2xoekhlMThSOTFJUV9nN050ZmdHdFdyME9ydlpvZWZhWGM0MUp6TmRuRFFrM1ExaDV1NUtRWlptUVRGOEYzdjlwd2RKV2w2THpTMmJZOG5sSGFTeUwyd1lsUUlkalVlVkhkaUQ1YjJGQUViWndzSnpORS1yOVo2cUFLUWJuUXNRZ3JVcE5KaU9HTUpnOVBoMEdQSWhTN3M?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFNONjZWbzRSdDM1b18yWHFwR0hic2RGcWF5ZkNia045b2FyTjRHeERQTTc2Ry1jSE83T2U0dUhRM1hxRklzajlKMnRERXhzWk9jN1hITzkzdm82dC1LN3NlUy1uSEF3LW9hVklINHVXakZ5UWVqM3BNa2NhVmxIMHUwTdIBkgFBVV95cUxPOU8tU2tVMkVvdzBZaTFTR2tpUFJIcV9VU2FCSEJvLUdCdXpja2l6S1VhYkdmbHRPbC1IdTFvRU5VRjBMS2JXX3RaWTdlTkdndlZ4TlR4emtndnk5TmRfVVk1aHAxVjJ6aWNLNV9JZ0V6THBQR1c2QnBnNkR5dUlKaS1fU2JidjdJMnJnMVRrNklrUQ?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Quina hoje, concurso 7185: confira o resultado sorteado neste domingo (13)",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGVZelpQNmd4aEdiWG5EbnhrcGlLNnpTb1dJYmxzalBhTXduMEhOOUZZZl9zVkZFcktoaW4zU2ZHdjljNGx5NjRHdG1nRlNjVEFkZEowWXdFR1dvR0dGd2hNRWgtMm13QjdVQXdiR0s3aVQxc3RFc2hlQWhDcnVvek5JOUUyOVZIcDI5dnFydWtpdU1Zc3hBd3NFWGRZb1R5d2FFZm1LNTBhSDZp0gGyAUFVX3lxTE1tN0Nsb2oxYVR3Vk4yQU10MzhoTXE2VDFFSm1wRGNTbGEwUWhKN1hOM0NwRVdkN01Lc3BieUlIUHFXeWRPck84ZUVTbm8zd3BzX192ZHoxQ09nMzExNzRmLVladklTYmxZaU5Uclg2UWRmaXhaUGVvbTJuT1BleWp4ak9WbmZSb1NpTkcxenJ3STVRN3ZiZm12VXR4MzhGR2NLVTBfblcxZGlrckt5TnpoN3c?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR1A5NElRQjVuM0lzd0hjTHN5MWV3eEFuR2lGc01lUVdjVkNRdFlxMzdsZElOaTdSejY1X2haR1Blb0pHOWgzZHNBcXBFcWFMZG5tdzFEXzcya295R2I0OXpST3hPN0RKNTg5Z2Z0bDd6MGdwbEhZcFQ3VG1GTWNvbGItWmtmRmZfd2Y5bTVBdEFCR1FaZE9POUR5dWZtOTh1VGMxZG9PZUs2R3hpQkhVbXdDWTI0SDJBbV9VYW53YVU?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Com jaqueta do Missão, Cleitinho mostra preparativos para correr 22 km",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVmN5RHBGd29JeVpvVFRoWEtsYkk2dWp0eXMteHlHcURCVkZSZFdQV3FVd3VHSjlrQW1XZDBOUkNNMEQybnIzQVEwMlNxUzZkMlhXZmIxbDUxWU5yZzJQbGVlSzd0TjRVUUpSZDItdVE3NFZpSUczY1luNXJVXzdUMXoxY2tiV1U0MVhNSjJZQ29CbENDSjFJODhGRlAtUlZzU1ktN090WDZBMGx1U1Rj?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Greve de motoristas de ônibus é suspensa em Belo Horizonte; entenda motivo",
+      "fonte": "O Tempo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOEZqd2VYY2stWVZZTHktcUVxY1lBVmM1VW5kNV96c21LTEQ1OWRCU0wyVGowR1ZKNDhZeGdSNDZGNVoyYTdLTFl0T2h5VXhiek12UU5HT2VjbzA3TUl2SFJHNGQ1cTFtLUpDeWkxd0JiTm5jMFhFZVZsdzFMVDVQZEJJUm4tRHB1N2tTMjZGTGRhc0ctLTFoVUhJMU95aFgtTmtBOEdoNmJkd0F1RDVRNmpOWlRONmhBbVE?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUjRMWDBYMHVsNVRrZkFlTVE2ZkVmYzF5dFJFdG8xNFRFX1R3SVFydWh0MFlYRGdsdTFEZV95bGJDSklJenF5d3p0WEdsY3JLS0FRbmg4MzVGX3BrUGZBTVRkallwd3VnM1NZSTJPaFpHSWRlMXpNN2NiZzd6M1Z5NEg3NTZQUWt6SjJSY2VqdUFRcXFsNFh3UGVNamdKbnhac3dUWEpUX1k2Ty02S29BTFJEUXZYejhUR3I1M3c5NVFQcTdIZjdLdlU2SHV4V1hxYXJrblIzdzd2alVMa1pEOUtnajF1MGlseW1n0gH6AUFVX3lxTE51Q3ptcHFTYnF5N1BtbjI5Y0Jhd2pRd180NURuSE5zYldpSXd5emVja2FsZlJVWS1iNUJpMUNZdTg0X05xWWIydF9zOXlVbzBEaHhpdGc2LVB6cUw0THgtYWkxOS1HOVdVZ1JwbDJqU3BTSHI3ZC1UMnUtQm15bHh2VVdDUi1nRUo5Q2pyZ0xnajd4WW82Z2l3bjdEQUhLb291Z2Z4cG9RaV9tZWdObTFtb1ktd2xXQ1c4ZmxYWjZYa0s4aFZvVGVpWU9hVGlSdEhGSDZNUGRUWlVyeklBMTMwaGdUcUNZdlJUWDZURTVRZnIyQlMzU3d6TkE?oc=5"
+      "titulo": "Congresso escancara (ainda mais) as portas da corrupção",
+      "fonte": "NeoFeed",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMlVjSE9XNUd6MlJCVE9OWUFGZEJlYUpKSlVpUzd4M2premc3eUVDdGJaX0ZTU3A4cG5Ca0hyRXp4VG1NcWN2TE5lbUZuSE1yb2dIdlN4RzRZaWRBMTR4bVBnLXB5dDMtakJ1Q2dmWGhZTnhrNTI4T21MM1RySFR6dXBNVVBobjdGTF9z?oc=5"
     },
     {
-      "cat": "eleicoes",
-      "titulo": "PAINEL | Marqueteiro de Lula nas eleições de 89 e 94, Paulo de Tarso pediu para se desfiliar da associação que reúne os profissionais do setor após pedir a expulsão de Duda Lima, que fez a campanha presidencial de Flávio Bolsonaro (PL). 📲Leia mais na",
-      "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZVk5nVllZWS04RXJLMVU5cXZpT0xvVjBTY2czMVROdUtnU081VVctM0d5SElCMGo4Z2FrNGtFN2RpTDRIRk5zaTZ6aEtqN1JLeGNNNjBB?oc=5"
+      "cat": "politica",
+      "titulo": "O destino de Lula e a separação entre política e religião na Presidência - Luiz Carlos Azedo",
+      "fonte": "Correio Braziliense",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTkkwQzhiTENEUjZILVd6R1I2OHUzTGZ0VDFHcFpNbngzMlJHbW9PWTNQXzRBeFljei1uV2s5VGxRRE5pSjRXYkVBR3VoVmcwZGRKQWNXWVlkb19yd29IVms4cVVIckw1ZzRUMUR6aTd2TktUVnd3WUJqMmpmVkU1dWJYc2daY1UyeXA4bmlWWWdib2cyUFpEbEpsMzdVUTI2Nm5tbE9SdDRLc0JuNjZOb0R2S2ViQTM5?oc=5"
     },
     {
-      "cat": "eleicoes",
-      "titulo": "Em quase dois meses nos EUA, Flávio Bolsonaro vive 'solidão' política e família perde influência, diz Financial Times",
-      "fonte": "Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNDYwSlh5cXNVWkVXTk9CVVVxTGFEN09Gd1lRUDE3UENJdWhyZVZsbmZGNFhpUE9Fd2h1MjN1R2RZT3V5UEJ0Q3RHVndKdGNkRnE4cEJHOTlYejNKLS1kWFA5T0hTVzl1Q1lXNkJnQkJzQkxWTDlWek81Yk9RSmlEWWZwaFgxcGRWVmphTEUtU3UxbjVGbzhwRHprb3hSeTY5TG1QUmIxU21Zc29MVlNBcFFZY0tCVlBaYVV3VVB4SjNCWkdHX29CZFhRX1pFWkJhQm0wVUJNZ2ZreU9xdmoxaXFxVmtvX2pYdEpwSVRfcVB0cTQ?oc=5"
+      "cat": "politica",
+      "titulo": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcVF2bThtWmRoRzlOeTNQNWV2MGVHblBjaHROMGpUN193bWt4emhhYXF0bU5nTVF3UmpXZWlUOERyeV8tNUIwc0syNGZRbzdrZWprMjdLTkV0b3pPQ081QjJKaVYyNE4tc0N2YmpLNlZqVmpuVjE5MGN5REZrcTdvMWNYNHd0MkJPUEd3ZXBMTG1LeUFZZm1aMWlkcXF0QUJHeHUyLVhOb0ctVlh3OEowSllibE5oZzd2Vmd2UENmZzJPNUdfZVpZVk5vRW90NEhKQ1NOQndNSVUxOVloX1cwRE56eFNyUUE?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Aliados de Flávio se irritam com atitudes e alertam para grupo de Nikolas ocupando vácuo de poder",
       "fonte": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORUNYbWdxZl9fSU10R0Uzdl92Qk9vMGlhTXh3ZVRJYi1qRmo5cGtSN0lNdVVCREJFODBEZFJUUHlPRjBqME5KR1pIeXEtWnlGLUFsOF96WkZMZjdCYU4tRlhiYXlMYmYwME9FNTV5NEJKZG9rZDlvdDExUE51dHVERFlLMnlwUWhjM0t6VU9LelVwTnR6Qjd6NWlDeGY1WW9tc3FKYS1acExsNm9IWk9xT3Z6Z3dDTVU3N2xCZDNZRndzcE1za09uanB2VWp2a0XSAdQBQVVfeXFMUG1vdVZnUXhIa1hHQVlwVWFCQm9NWHQ5LW9ZX1dTQzB1Z2pKa3NWSU9zUlpRTFJRWmtjWkRMTnFsQWFSa1BXZTdWM19nc1dYSC1BR3N1Z053N0ROWjhxSXlmV1h3bmY4cTF3UTlZQ1hIV1k2WUZudkVnQ2dGWnhvSVdoenhJWXlhWXdueVd1Q3hiY0dTYkdyMkg2UlRHTVY0cWNSTzNJLVZjY1BodGF1SnA5LWR1S2h2b2RRRmFnNzJlamQxMVBFSkpVS3ZvLUNlLWhib20?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "É preciso tempo para reorganizar oposição em 2030, diz Tereza Cristina",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcXRjemx5S0lWWHRxdy1EZHMyZUdkNFNCVHFNS0ZtaWFrQ1ZRV2JfbHNVdk9FYkYyOGNkd3VBOHJyLVNVMF9OdEljYlhlRGxUVXc0WW8ySXRuSWVZM2loS0FsMEFkbXppQlFQb3lWVk5HUVkzSERWYllhWld3aDdzM3I0alp3c1BhUjFTNG4xYV9Fbk93N1NfTUlHOWtuS0NVa3loMHZmckZBOEZCbzdaX3VCOFc?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Em quase dois meses nos EUA, Flávio Bolsonaro vive 'solidão' política e família perde influência, diz Financial Times",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNDYwSlh5cXNVWkVXTk9CVVVxTGFEN09Gd1lRUDE3UENJdWhyZVZsbmZGNFhpUE9Fd2h1MjN1R2RZT3V5UEJ0Q3RHVndKdGNkRnE4cEJHOTlYejNKLS1kWFA5T0hTVzl1Q1lXNkJnQkJzQkxWTDlWek81Yk9RSmlEWWZwaFgxcGRWVmphTEUtU3UxbjVGbzhwRHprb3hSeTY5TG1QUmIxU21Zc29MVlNBcFFZY0tCVlBaYVV3VVB4SjNCWkdHX29CZFhRX1pFWkJhQm0wVUJNZ2ZreU9xdmoxaXFxVmtvX2pYdEpwSVRfcVB0cTQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,12 +1536,8 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-13T05:38:44-03:00",
+    "atualizadoEm": "2026-12-13T21:59:57-03:00",
     "ok": [
-      "BC selic",
-      "BC cdi",
-      "BC ipca12",
-      "BC ipcam",
       "BC igpm",
       "BC poup",
       "BC desemp",
@@ -1551,6 +1547,10 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC selic: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?form…: HTTP Error 503: Service Unavailable",
+      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 503: Service Unavailable",
+      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 503: Service Unavailable",
+      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: HTTP Error 503: Service Unavailable",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
