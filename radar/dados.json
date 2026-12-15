@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 164220.77,
-      "var": -0.58,
+      "pontos": 163550.44,
+      "var": -0.98,
       "anterior": 165174.38,
-      "minimo": 163664.2,
-      "maximo": 165145.05,
-      "hora": "14/12 12h42",
-      "ts": 1797262977886
+      "minimo": 163550.44,
+      "maximo": 163550.44,
+      "hora": "15/12 09h43",
+      "ts": 1797338596435
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 39.76,
-        "var": -0.08
+        "preco": 39.55,
+        "var": -0.6
       },
       {
         "ticker": "VALE3",
-        "preco": 56.41,
-        "var": -2.72
+        "preco": 55.48,
+        "var": -4.33
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.62,
-        "var": -0.46
+        "preco": 38.34,
+        "var": -1.19
       },
       {
         "ticker": "BBDC4",
-        "preco": 13.7,
-        "var": -0.51
+        "preco": 13.61,
+        "var": -1.16
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.09,
-        "var": -1.37
+        "preco": 15.07,
+        "var": -1.5
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.95,
-        "var": 0.99
+        "preco": 47.4,
+        "var": -0.17
       },
       {
         "ticker": "SUZB3",
-        "preco": 50.18,
-        "var": 0.18
+        "preco": 49.75,
+        "var": -0.68
       },
       {
         "ticker": "B3SA3",
-        "preco": 14.8,
-        "var": -1.07
+        "preco": 14.69,
+        "var": -1.8
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7711,
-        "var": 0.46
+        "valor": 5.7795,
+        "var": 0.16
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1998,
-        "var": 0.1
+        "valor": 6.2036,
+        "var": -0.13
       }
     ],
-    "acoesTs": 1797262977886,
-    "moedasTs": 1797262977886,
+    "acoesTs": 1797338596435,
+    "moedasTs": 1797338596435,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,75 +305,75 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Caminho para BRB não é aquisição pela Caixa, diz Durigan | Finanças",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1lCR0FsMTIyOUs2ZTlIMFFUWWwtUnEyaHpaRG9rSG1IU19BeGlicGRyS2JxTVA5M1RUNWxzcGxTTTZ2NDdaYThsYTVxSGxwMjBsbl9mczdZNURsTFh6Q09FblZiWElwYXJ3V0s1YzAxRlZXNVV3VHpOcU1fYkN5azA5VjVDZFZvRjVFdEVMZWdINnhGQXpiREpKSzd4TDI0TmNmTE9mak9MTjIyNHRESVg2bw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Instagram e WhatsApp fora do ar? Plataformas da Meta sofrem instabilidade nesta segunda-feira",
-      "fonte": "GZH",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNck5ETXNkbU5TMUl2ZnkxaFEzY3p4UDY2aS1YY2NwMS1pUXNYdkRmWkxTd0hqMC0yLVBZdXRXSFNBTkxxNVRRMi1NUVRFc3h3SjFIbW1XOUkxc0FFR3ZlOFVZdzZ6dzRoZXJyaWs2aGNSSlpkNllSQnloWTlhaG52OENKSXhkU1hIaDBoZ1NNWHNZak55eWdwaVBySUVWWnBYUmhCaE52NnJJUUh6WjMzWUJQQ3M0MWFzVXMtZjIwWEI4TjBBTzhONFhZX19hSXRCT0J1a3dNaGF6NWlTOUF6QWFyalV4d2hCaWZ0MDRjWUJYTnZYSGlsZkpqaWo?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Patrick Cruz: Corrida do petróleo esbarra em terras sem escritura no Amapá",
+      "titulo": "Ata do Copom cita desaceleração econômica insuficiente para corte de juros",
       "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMEtSTkRwT1gwY3FZcGQ4T1RtMW4yMTFlLTF3aWFrZTFmeDJXbENrTE1LSzNDMnd4cWNJR1otSl9ySk9tS3h3cTZxcXdlR3p4aWpWbTE2Y2p5WGxWa0s1aERMZlYtdzY5ZVNWVXBCeGtGcHo5RlFySGdvU0NMVXZmWUItdmZJNVNjNjVidm85T1NhQnpvRkR2c1I5ZHdXOHJWQXZDdllPNkhReGotSXFocGJtTm9zVjFZTVVMY0ttbEp5dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWtDVHh5cGMwWE9TaXNaeU9GMlpNQkJjZlBQSFhwZzczLUFPeXhKUUQxMHhYZUcySVNxMzJINWJuV2xjc2NtbHg4X1RtZ3JoTXo4czQxZV9pclF1Q3kxRzZvdHc0Vk5RUkQzRmw4YmRVdGNBSEF4Y0M0NW9rX3FVeEVDNy1UdGpucVhRdFVB?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Greve de ônibus na Grande BH: veja o que se sabe sobre o movimento até agora",
-      "fonte": "Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMzRpZVpnZ1N1bEpqM1BkQVZUb3Ewbnd5bV9rRWg1TDlCYTJDbk8tQzBGbXFubFVjLTFVQm9EQXl5WTN3dnkwRWJpT0Z0S3EyUEkzeTM1VWxCcl95TGQ5SzhkWjRleDcxMC1GR3NsVEl1MFBaM1pZZjBKQ2pQSmdIdGttM0RKVldEdEVCcmJ1UWk1c1BRZlBFcmo0bjJ4dUNxcXdRUVZkVFU3WHRBM3ExNjE0RVpuMDBjeVJTeU4wSQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Região da 25 de Março atingida por incêndio já entrou na mira de Trump; relembre",
+      "cat": "economia",
+      "titulo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUlZ5b2dRazFld29XUy1yOXRuQzF5THBOTlZGTTZVYnY2MzdOSkU5RjlfSnZyczFhNEpPTnVfMWtwWmdPR2pteXViSThkY3BJMzFZbVUtTGRGbzNHeTJXaVpYN3lwaHZZRUJacmNGMEtwUGw4ek03VUlYOGc1YnlUd1JmMlVxRHhXZnFHYk5kSnZQaG9wNC1tR2paRGg4UmhiSDJrdG1RZTFuSElfdWRySE12UmJwbTJONFYwLTNLUEQyZTNLYnJLQ1dMMkNNc1VnQ0VSc9IB4wFBVV95cUxOXzNBZmI5TEowQUt2cTlITmlvN0hMY2hXRW54TzRzcVppS1Z5T2p3ZmszRExvczY4QU9ZMjltN21qUkc5YU9UclpwQ3ZldHl4YnVUeUpEa0hyclpMQU9FbnZoMk9fZFJORTR6c00tOVl0LUUtNHNqTmMxWkRaeXFWZnhxRklkVTFYNFlOZ25IR3AxMk5IOFFEcG9vWjJoYjFzLUxURDZWMlBiU1l1Y0FyanVPVTdzOXpVVk9ocjB4NEdOWGVBek1NSUhJczY2ZjFfSVZtNnJjVC1faUNLZXN0VWRsVQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNb3Q4c3U1STI4TWw3M2JacDdDLXVTUHRTRGhBNFBDMkdmRVFrRmUtOGJYeXZST0JBcmtVY1VJQmE3UlFLVE4tU1BmS19BRTc0Mk5BNmxFNVdLNXJrVDMxaTJBV0k2TVJaWDdGV0hrN3RmWDEzS1A1SlFKYUpkYjdxZTBKMWdnUDVXdnVmV2JOWkxrUmRsTFhLbk5KUWVqMHJNUlhLRkZISE5XanNwSzZHbkpFeWtKVDgzdG4xX0taNk9sOUZLeVJiZ09PSklnbTY5M2V5UXhNVVVxOTZ4QWpVLW5YV2tBTjBqYUJJUFQ5YzlEZHE5ck41TjBXZzM1SVhVS2dCVWdxN2s1V0lEU19pMDlaMzlMamtyaXfSAagCQVVfeXFMT3F3WFZ5VU10SG1lOGlRSEs5bnZ6b3RCRFl4M3UtcHVfTFlJT1F3WEJHRXktSkxWTXlIMnNOVUxqbF9NOFVWZGVQV2FmMXRsSVBOZGlZSjNiaExWUUdxT043QWs0UVJTaG1qcF9rQ0FxM2hiU3U4N1FPaXpUT2x2V2QySUg1Wk80QmxaVWhHd1E1X3RiLWNFSzJXWkduQWlFSXpqOFNveGlveENLLTRXczZkUDB2Vk5xV3lmSGtIcVlTZllIREpLaVRiS2JIWHFvQ09xSXZBam5xN2JLN1NJcWZHNXluRGgtNTI2VTExbjdRaERRZVRUU1B2ZU9MdVFtTmpQR3lEbjN0Ym55TUhRbEhNU09XbzU3SzFlWWhoU0ZJN3daY1piWTg?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Onde os ricos colocaram dinheiro em 2026 e o que deve mudar na carteira em 2027",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVpZSXRFSWx6czB6eDVPdnRnWWxVUGdVcDN2aTh6djljcTZJcVk0SHVrMVU5U3pLekJyajU5LVYxZ0lNNXhwdnpxdm1MVzBScEU2V2RaRjhzMGRvNnMyd0h4MERORE0wRW5CUWUxeFNUUzN4M2xtM01GQWE3Q0lzTjR3WG5JRWc0Nldad1dXcXNrMS1vVmd0bjM4a2xuUTgxVzRkb2Y4YThBUVBCejE1T2ZfUlpCaV9oWHZqZG1DNy1kY3FiSlFYUm1hclpMYS01QlNv0gHYAUFVX3lxTE5POXZOSUI2OEhROFYzUXNhTmVtVDV5NTRDcEFGV1VjRkZ5czJTdUhzSVVHaGFwRkdGUWQ3ZjFYYXIxeUFlS2hTTVJ3MFQxa1ViUXRjNzczSF9aMllUMmRLUHE4eTMtZUZMMUJIbGlvdWVzWjhBWXdOMThSOTZFUzZrNFVPT1MweXFWQk5UeWNFV0hsNWp1TFlQdTgxLWZhLWItaThXLVlCaE83RWFlRVlmVW5wSnlSOFRZYjdrNjd0ekViNkVXak1va0t2ZU1JTGxyUTd3anNjdg?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Apesar de adiar anúncio, Lula já definiu \"cozinha\" do Planalto e deu sinalização sobre Camilo",
-      "fonte": "O POVO",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbnBvV242ZDVLc1VLNFh2VUd5dVRlMzJaMFM1bXdEaDRKbGw4QUk1bVB1b1k5eVN4T2pEXzl2eHpJWTRTT2JjVUJjaDZ1TklocDYtUmMwSGdFcFp5UDYyOHpPanZqSVp6dlJ4ZmFXWFB0RE1ON0tLOVpyQ29LNDNsYk5lSnc2TWxFeGw5a0xzUmVLcklTNTZFRnFsYloxNnIwbkd0UFJIaUJRb3ZoR3ZrN0g3WU1NQ1lydTQ2TlV4aVVfZ1RXdXFRbFkwdmVNck44enl6SzlLT21YTldqanh0Y3FBTQ?oc=5"
+      "titulo": "PF mira ex-governador do DF Ibaneis Rocha em nova fase da Operação Compliance Zero",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmtxeVI0TkNLdlJ4TExVc29fTjZYeGNOazVfcU5xaldNa1RNT0ZkbzM3UFdhM1pEamdpZWg0UlhuZFJYdnkya3piWEpuRl9fLUlOa2loeHJ3V3hpeV9ZV2FDSjhxd0hrYjNpTWVtVHl6Q1V0UnhHbm5jRndRakhBRDhRMm52UEZDVlhQWlRQNEF6dXhlOTVUaldQZDk0VWZyd0lvdFhn0gG0AUFVX3lxTFBXWHNnQzRTY29uRWlVXzJRQ3ppbjRYYUtUVkw4dmFBNjVOREZQNEhHeWw5VzBZSC02VE9tbFhOcFEzTTB6a2J1T0ktSy1xY2hncEFudnlmS3JQTGpydjc3Zm9YeE9zLTlEdGVkVTYxcHY4MWhRSWkyOFpqaHAzZkVnZ1pKaFNpbHJYbDdsbkZpVVc5ZG9KbkxWZVNtbzgtYU10c091ZnpUZ0dWT3JwSGh5RGN2Rw?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Corpo do cacique Raoni segue para aldeia para rituais fúnebres após velório em MT",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRWU1Qm91bEJydzIzX1ozelM4Ty1YM28zSjdTUm9TaEJ4UXhKQmxRZGx4akJ5d3hIMFFpc25MckhYbExvUU1Udll5Qzd5SGZBaFJIUHAwdVlFVm5FRG1CblJETDR4WWpFNTg5RlVhTVNlc1lWc3c0YWs3cVdaY1BRQ2I0UDkwNHRxNDRxcGg3dE9wdHFIS2hRdGozZHpYejhtNXlLQV81NWs4Rlo1RG05ODVZVDhYcmR2R0w2QUQwaEkzY1I5WTl4LXNmcnFqZkpWeXA0ZnE1UDlZd9IB6AFBVV95cUxQOXh6Q0hqQXJsZktDTERicklweVE5Ukdoakh6aUY5aExnd2doVFo4dHdsemlDWFdaZUJGdmQ4bWZHS2hJVmFlUXZmVmU0ekRxaXlSdzdJdk4zZzZ4VWNGU0tmdkV3NDJHdTZmbk9neVhDSXZjSnJSdEZHYVB3RC1UbldLMHZJLVF6aWFfcXN2aHJRaFJWN21YYnhhVy1jdWZWT3FrNldOR3JudWRFZl9UMS1yd2s5NmU2MGExUUJQZ3g2c21vNm4ySndmblJlZXMycWFPMUZYbXl0VzN6M2g3TzMwbE1oakx3?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Paralisação de motoristas de ônibus continua em BH e afeta estações nesta terça; passageiros são prejudicados",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQY2g5TnZmellRNkMtamZTOU9rN2locWhpTTlGX2k3VWhyZk02c2RYdVk2QVJ6Wmd3endwMkt5bmdxb2FVd2tDSTltbkxiNkYzSGRVRFYwMFlNMDRkVDYwUmR6WFQ1RU5yNE1WNHhHZkt1RzhpV3d0ZGUzcmxZbkRiU0o1M3B6Z3JLWWVhZ21ERHFLbXJMem1ZYUFCdEp1eWxueVRtX1dlemhzTDVPN085YVN0VThrMzlGLXJoaUhXLVpBNGlKMkJDWV8wdW1idEFPVmR5UGFmb29SWXl3Q2hlbFBzRmY3dUgzQnVWWkI0YUJOOUFlNkJBdk04OVBFa2_SAY4CQVVfeXFMUFhEMV85Q2tETzJ6eUdVcGlNRjYxeVRTSzNyVU5HNlVYZlBYMnFEb25UYWczcTRFRE9BTC1fM1BFVEJNRXZlb2lMODFUX3Y2VjN4SkwwbkNTclhmbWhlUUhjMjFsYXo0Y2ZSRTJsZ3RyaGx2Slh3cXZxc0dVVUtZQUFsZXp5YUs0dDdzZGRNOWc2MlV2eUFLaTBwbVY0c1k1VWtaOHBSeF9uRXlMd3hpTFNGMllPOFNGclk5UURtd0k2WG1UU1Nzc3hGaDZLUzloLVdxc2gwS3prZUtIZFg1RGN5Q0NNVE1iSENqRWJONUtkUXdZRDNONEJqTFlYUnltNG9WQUx5VnhMcUdiSkpR?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Governo vai enviar projeto contra supersalários ao Congresso nesta segunda-feira, diz Durigan",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT3h0dVJ3cnRZYU9ZRTQ0ZzB4SEtQMnBCUlNoRnRRdVFyR3RJcExTOFFYdnZlNXgtTHFxejktN24zWENHQ0RwZ0pxUnp3dnNRd0Fuem9QYXhTNmQwQ2p0VEhUQWRENnpkMUJaaWJEcElORXl2am5UNjFhU2lDS0ktNEtwM0xXVHpOeWprM21Qd0ZRNTJWSVpWcVNjVzBCaFlFbU84QU0wM2NaQzJOVUprX3FDaUlBd09LTlUtaVZLWmN5bnkyOU9FRnUtUEt5RXB6SjFRNmk0WFRGTHhSaXNPZUt3RTlKd9IB9AFBVV95cUxOdnpPX0lNVm9XY3FGTXZoblJMeTI1Tk5oZGFTQUhCWFY1dDMzTVB3cUZiQVJ5Z0hoemRoOVljWVczWlA0T25lOUtkZE1oZUt4TVZ0UWZlYWRKTEpORjdXTV9mc1gta2VwRUFBdnZpcFZXT0xkNWhzQnVtUG0tTVV3RDZzZUVjYVVZb1BtYWFPUlI1NWlIaWt6XzlsMzR1cXJBcmJTdE51TExhWGVHTi0wYmFiYUlEbXo3NXZybWNzZm5ULVJBazlwY2VidlhsMmVrdExsRUl6Nm1vZU5UdmplQWMycS1HdXRiWklRRUw1QjNtczhl?oc=5"
+      "titulo": "Como as relações pessoais moldam as negociações no Congresso brasileiro",
+      "fonte": "R7",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1dwallGVW1fdkdNLXZHMVNra1c5Q3RCTzdkc0Q1LVRBWHZLRzJPQW1UdG5xQ1dOS1VBdURRWlNJa1llTmdWV0xTemlPekxzd0pmZ1dFNFpJbzRFYkp2cWtLS3lqb05ReWhnUkN5M3otcFBmMGhOdUR6T1MtSW1LeFZLS1dmYk1UZENvU2VvVkdWVVdDLXJ4VQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso terá semana de esforço para aprovar Orçamento de 2027",
+      "titulo": "Senado celebra os 50 anos da Universidade Estadual Paulista –14/12/26 — Senado Notícias",
+      "fonte": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Sete prioridades do governo disputam a última semana do Congresso",
+      "fonte": "Painel Político",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDJFSkV3QV9lUE45d0dlUFA1OWpVYUZnNG5HNTM4U2hxYVNlWHVTRU1raXpWdFNMRnNKNHFEZHRwREJKVjRUZ3UtRjJmTTBnLVJ4b3ExVlllNGlaczJwNWFlbzdTdmdPQU10cy1YQ3BtOE9PNkRRR1dLenN5aXloRDZXRUdTdWFoRkJuVm56c2lqS2JNYUhF?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Mônica Bergamo: Prerrogativas pede à PF que investigue vídeo falso sobre Lula e anúncio de posse paralela de Flávio",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMGJjVFlNZmo5OW4yVWFuQzdIOU8yS3NyV28tYVpiZTlJbHZ4dmxPN09URG9COEFKdVp5Vk9UVHBqNjZPZnRvdUUzNEVzZE1Gbmc0WnpwbGcyRDJHT2VyMTZKMGFBTG93eE9oSEFETmZIRUN5Y1hSdUZmOFJVWlcyeUV5QzRBekZCcWdVWjltWFBkMGRHQV9xa0FCWVJ0TjZkMlFDTC1CUjA1WHhzS3ZhRDNMVjhxYm52VWU0TnZSeFM1dG5sV1B0d3BDYTZsWGw1aFd2UEZuWUp1YVlRYkpaZE9pZmN2blllaGRXVXdzOGJDZnVzMXJuVQ?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Moraes nega pedido de Flávio para suspender ação por calúnia a Lula",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVhKSE8taF9SemdXNFE5V0h0eVpDZHN3bGN5WXlWZHFCbXVFdUdXdV9QRjNDTUp0SHFnU19LZ05tV2VNMi1OVkN5UmJoMVYtUmlZdjF4MmphVy00SUFzNjB2RVlYNG5ObWRzaEp0NTMtQkZxRjIzTU5pOEVzbFV6YUVzQkxkcG8wMFJtM0ZpUU5td3JSRmpsbkJsSElnY0wtdFhNTA?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Jeito mineiro de Reginaldo Lopes pode ajudar a comunicação de Lula",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVkJHdUdSZUw1aUhTRE1IV3puYmZVNTV4a3pQdjJteF8zVHFwNHdsdzduekFjYUJNd3Z0VXExUnAwZ2VvcmlkNWhqeEZtYkJaNjBPX3p0YW9rZ0dMYUpZMkQzazM2UExFX05kUWJkeGNvNk1IQ21CM3djV3BoYkc1NFNyUHk2WFRGOWYzRmp1RUc0NGdnVDZuTGZyVkV5Yk1jNm5aREktOXNxa3QxLUZ5eTBhUGItRUU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEtzcnI1UGkwY0g4eWgyNnBwbDVFTWpzdVhtbHA3b19RdjdOa3o2b2YxWHJORWROWHNlV2pldEpIUHdnNHdEcnFDMXVQR1VzdnJxUkZDU1k5cEpzSk56aDFyb1l3QXFjOHMzYmNNWTQxdWdnTUY4TDhFZ1hSdjZUcm9mMmFkcER6NTBJRXBhRWVwclNQUkgzVVlJNHZfa1JzZ3RDcGo5SU1jQQ?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20",
-      "fonte": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yYURIV2xDQThBRWo5eGRHT1BLT182WTEteEhJbFNDYjJVcW9QNTc5bFhwa3c1TVpwT1ZkaEVUYWFSeFdJU2VDR2lvVlRHWHNjYlhKVkpRZzVMU0l5TXUzdnkzMNIBaEFVX3lxTE1WT21iY3pKMTRITWw3T3l4bWxTa29fMnFvYjF2Y0lLaFJxZFAzYmxsc1BTSnZjSFVIc3FYSjJpLWRZN3plazJmSF9xNHd6SFpqUU1jRXhjU1JPRVpRTjNIRS1fcnU0Sk1W?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro encerra mandato como começou: no ocaso",
-      "fonte": "PlatôBR",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0RRdktJTGdmSXB5Uk12azdoa3dDbDVpOHdJbml6d2ptTTgya1dUSW4tYUNjdWZjekhWSWlGenBGcU1xcGFiX1ZLSFNTY1dROFI2Q01BZ1BHZU0tRTg5TEwxbTJQcG04cUJ2ODFQb1NhVGNpN2h0ZFRUNTNXcDhhd0pYWQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio aciona TSE de novo e pede cassação de Lula e Alckmin",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUkRGaGFSVXpKMXNRbEthemx1MlpWVjJTcGhULVJHUTR6M2pJSkIzUzZ3THBEaHFFdzVJb3hzWWpxZVVPbGV1WEQ1am9XQUpOVUI0YkNJaUNvNjlvSTZxS2JZRk8wYkEtRGpHWTNWbzdGSlpVUE9qdlBPdHNhT2dTZkVoOHJSU0V6dDM3c0pPTmZyYkRkbW5oTWxvWTRxbWIwcEFvd0lfMjdEeUExNHZ1TW50QVFaRUtxZDhn?oc=5"
+      "titulo": "Moraes chama Flávio de foragido e mantém ação por calúnia a Lula",
+      "fonte": "Congresso em Foco",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWtfS3RXVFI0c1otZF9oMjZuV3Fra1cyNHFoYkhzY2tGYzNrNlQxcldyZE9jV19CLWFDdHVXUnNYTldzVVZ1Vk9BdzZYdjFmZ09iaTU2R1RESjBVSExOV1gwT0VuZFl4ZmRpRmFrT0Z2cmMwUlZfWDA0X19EODFJX29hZFFXNWRmcGM3ZnVscnNmbnRVOTJhYXdVUV9KOUVaNFVvbzY1aFZabXpSeUNtR0F1b1Y?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "11/12/2026",
+        "data": "14/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6447,
-        "data": "10/12/2026",
+        "valor": 0.6698,
+        "data": "14/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,12 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-14T12:43:01-03:00",
+    "atualizadoEm": "2026-12-15T09:43:18-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
     ],
     "falhas": [
       "BC igpm: https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados/ultimos/1?form…: Expecting value: line 1 column 1 (char 0)",
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
