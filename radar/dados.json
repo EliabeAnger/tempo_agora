@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 165123.3,
-      "var": 0.92,
+      "pontos": 165026.19,
+      "var": 0.87,
       "anterior": 163610.0,
       "minimo": 163644.16,
       "maximo": 165829.3,
-      "hora": "17/12 15h29",
-      "ts": 1797532140306
+      "hora": "17/12 19h50",
+      "ts": 1797547823707
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 39.93,
-        "var": 2.62
+        "preco": 40.09,
+        "var": 3.03
       },
       {
         "ticker": "VALE3",
-        "preco": 55.08,
-        "var": 0.9
+        "preco": 55.1,
+        "var": 0.93
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.42,
-        "var": 1.19
+        "preco": 38.31,
+        "var": 0.9
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.24,
-        "var": 3.11
+        "preco": 14.1,
+        "var": 2.1
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.48,
-        "var": 1.11
+        "preco": 15.17,
+        "var": -0.91
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.17,
-        "var": 1.07
+        "preco": 47.0,
+        "var": 0.71
       },
       {
         "ticker": "SUZB3",
-        "preco": 46.5,
-        "var": -2.96
+        "preco": 46.67,
+        "var": -2.61
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.18,
-        "var": 0.2
+        "preco": 15.08,
+        "var": -0.46
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6863,
-        "var": -1.3
+        "valor": 5.6664,
+        "var": -1.65
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0908,
-        "var": -1.04
+        "valor": 6.085,
+        "var": -1.13
       }
     ],
-    "acoesTs": 1797532140306,
-    "moedasTs": 1797532140306,
+    "acoesTs": 1797547823707,
+    "moedasTs": 1797547823707,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,27 +305,27 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Banco Central corta pela metade previsão de crescimento do PIB em 2027",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGhJRi1LbUFMQkU5SlRWTVROODVzZXJjVXd5R1BXVjJBZUxjMzBROWd4SHVsYUduNXU5Z0IxbGs0UW8zOG5xV2VXcmF3Y2Q2QXhoMnRMM0V0YlhtUU9wblFjMEMwNkVyaXNRZ2JpQ0s3SG1XSGUyUTNuVEpSaGNIWlNuVlBGNm1PUC1kNW5ockVsLXVGb0d6TVExUk54dw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+      "titulo": "BRB 'continuará 100% público', diz Celina Leão; acordo com governo federal será analisado por Fux",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEcySnprYVoxSXRqMFV6dXpFWUNfN3NTYkIxSVR6YkRDa2hCemdxRTJlMDE1OHBYYWxuaThMd2xXMUlrdHpUUC0xcUFCcEkxYXlPYWVYbTFoaWxqZmN3VC1aVnMtN29SS0lXSTNZZUtyU2hKSU1wZm9iNTBsazJtZVJpNnREVGtucVdGS00wUEpaWVpQa3RFVXNiOVFMRTNWU3BVRGNXWm5zU0pTbl9IcHVPTk9CeHZiMnfSAcgBQVVfeXFMT19hV2lyZkRIVTNnRkJQWVRwVy1wa0hRVTZyU1dtTjRTcW9NbC1KUlhIN0JKTWg2Y1ZWRnJvby1aZzI5MTNLSWJjWUFDZk5walFFMl80UnJlT0FxT0NrdWFKa3JGRlhRMXdBUnN3WjVNZ2otR2o4Vl9DelJ3UEhiYUo3cC1pOUdxSGh3aFVBQ1JOSndXeWJISFZLeWROcEFJTkphVGNZOFlRNDJrT3loN3JsdkdEWG9RbHlJZVo4ZTVLXzVhZ1JwZWU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ3hlNWJzNkR0WVZrcjBJN3QtYTdtU2pqVW1mTUNaUzFsWmhxQzB4dWRkRFFScEtkeDdpcEE4bHRxTTh3eU96UG9SODVrdXUxOTNOcFF5UWRGSnFTSWlzaXU1ekFOSmhGcEdhNDFoS0hKMV92eWlWZnlSMjdna0M5ZE9OTy14Mlh0QjB0SlBaWUdpMHpWZ1Uwd20tQTZjcDlEN3NvelRHUFU5bm1nWUxoS1Y5Qm9sbldCeV8wLXkyWE1zUmJ0S1oyNUVVWWJGeUZ6eEpVX3JfaTNRUC1Rci1mLVZuNTFFMHFoZVRwSEc0Q1hvdk9tUXlfLdIBhwJBVV95cUxQUzBsWU54VjlyTFlZTFJXVUVvSUE5dXJ3Qm91eGppbW9HZjZ6Z3pVYVR0Yklvc2hBYWRGb3NYWDF5dXkyS2hXQlF0YkxCWnk1NTZvaEtfQXZhQzFuUGhqTWVtS1N0SllmOUlJamlFUkxjMVFYcU1hRlVxSFdWNFBVZGlYaElHOWpmQ1VnZEk4R1lRWTRsdVpqaG5nWF82NDJXQjhOZmpveHlEd2duR1hscGtRdDd1YWp4OC1qZTZQSEZ0YmJNWDgzeTEwUTYzOC1wc1JqN200djVaN2lQdkZiVVZzb0daYzgtVzZ1X1FHTElNQVZieTA1TXFwdlV0ZnZQZzFfU2lzWQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Dólar reduz queda a R$ 5,73 e Bolsa avança com relatório do BC e exterior",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmlyNEVUdTBBUmJnMHVORHBSdmZwM1NmNkdtOEFibUdiNGZoVnkyc3BiTV9MZjNaaXF5NDd2empTQWllYnBEVVhLdi0tQ01mSjkyeUw2ZkNtNmRPNFNBbmZjS1VydmF4b3lFVmRDemRtdmlwazlRaEQ3dFJBdkFtajFQV0RYMEd2cUIxMG4xLXlaTEFTbHc5SlhKRGUxSnplcFVJQ2hiNnZHZ2EzN2o1aklTeEdFZw?oc=5"
+      "titulo": "Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjBGQUNMbFZXUkYteDF3cUNDeFgybTUyUW5MNEw5eUJaRGQzUVFsRzhzblJKQ0NIMEtHUFJ6RUFFQXJuUTY5R0xCY2N1NHpCVGVUT0daY2VZcU91VHI3TjFWcERMTk5GZng2QU1XTVF4bGE1UHZkemdHYVpQZXkwenNhSFBmOG91VWQ00gGQAUFVX3lxTFBFVnR2VzFWLVJQYTVtY01oWVdCVEY0SE9kaVMxRTFsTTE5Q2U5R1pyaUhGTFJ3d0dDRzVRR1c2UjNzeWt5MXhxd2dMUmRSeUxGVEplaVpFSi0wSGxTRUpIT1pOTE45cHhhNlg0TXVobWZKMk1jRFpIQ3g0a2lWNXpOazRRQUViSnNSemU5NTBpeg?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnBja2NqQ0tvdnlvcTA5TkpiWGNoV0RtQl9FdjZSa1RjU0JGMEdCSEhOZzBaWXAtQzRrbGFvZlFHOW9hZ1VkZHVTcGpKMXFPMENQT2lNOTh5X2pMSFRkZ3hsVG1oMHFYUHJuZmdZbUpwSzR1ZE9HWnRwbzlNSXVWblpUcjREamQ4Y2x4ckplbmNoVW5Lc2JORlNmUGpGWnNvWVVSMFhzVGZvVFlLaDUxdHM4VldBTmkxUGRYa180T0VaRGZB?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
+      "titulo": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMkZzV3NfMmNSUlZQV3lMTHhBNHljLXh0azN6WXBLQ1ZIeGVTZTU2QTNLRThuSUk5UnZ3N1RNSTNWX3lfeVpsVHMxR0xsU1pVUTZZaEtuV29USHBMdkFjaDdtbEZlenNaeVNzWnBKbmx3Tm5aRUFTUTdnOEpfRFVsbC1relFjWGV5bW42YTljYTAwZW5JdTdzek5BUnlTeDQyekJkVG9jSlBwNGdrZE5QaTZkM1ZRdHhndmNjdTR4QUkzYjFlc3l5aU5INnR2OUlt0gHfAUFVX3lxTE80V3pqaFlIVkZSdW9tdmh3TC16OFVQNkIwOERTUGpsbG5ORkgyT0ZWRDVMR0lVWkNxVi1iYWdXVDNXVGhWTkJrM3V3YzVjNnFoU1dDXzZRRWJ5WXY2cVBqZzRKbVpENVB6Tmk0cGc5S3drUGt1VHJpR0VLYmNJZlB6Nm1pTGlRWS1Lc0c1cUpielo2bXJLRUdDU2VSaDZHTEV6MHkyUU80cFZLN0lsTFU0NENhUl9YVXA4M01JV2RxSEVZN05YZnhZbnBfUGlfUmwyNEhhakFzdy1fb2ZNMG8?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdnl5MGVoRnYzQ1o1MnoxY3BmazlDTWN2ZTFhdFB4aUEyQzJnQzl2emthTXJRc0hFNUpfMlF1bjM2OWROQkJ4ZldFWXFMQmM2Qm5ReGYxX2N0SE5JbDlBTkZyTFR6SWJidWM3T3E2bDE4TVd6VzhRcWotSUVneW1wZjJvMC1wNFl1UEVsRUJFRjkxVUU1d3U2VE56X0hMRThUM2RUc0FESGRnbzJJb3c4VFdSYjd1M0todHNoRzBTTGdNQmVETm1UZ2lyTGh0MXl0X0xpYkxUZzYway1xODRJTDNNQ2MtcVpW0gH3AUFVX3lxTFBHT2JUd1RyaTBLNTBYY04ycUZNV3NJMV9KX1ZuQmlxMlhWQjlObW9tTnd3bFYxazVBXzZTYzZXeGY3X3VhSG9VYVVMN1dsYkZTalJvOUdEYnh5ZWJRcFJmM1JTanA3Mk9QN3RPZWFkdDBxTXBkTnBDOUlRcGt5UnNzbThpamN4WG53ZDJHVm5najhSTk0zcUlqVmlGSTUzcklhNG1nd01yR3A5T3JiZkxzcTF6dzN4bjQ5ZmF3UjRBTGdpRXBUalFrSlFaWlFRWUhYOWl6cmhQd1h6WVJEQ052dVRPM1FyTVp6bnlGaDZCNGxmNWdxWXM?oc=5"
     },
     {
       "cat": "brasil",
@@ -335,45 +335,45 @@
     },
     {
       "cat": "brasil",
-      "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+      "titulo": "Vai piorar: chuva que gerou caos na 4ª em SP deve se repetir e agravar no verão, diz meteorologista",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc0JSYmRZZF9KLVFieW9qYkYyVl9TS0JlSEQyLWZlTXpVR2g4OXhCNE5iWjkyZTJsQ1NZV01DOG5hMENNTFdRRUM1R0hsd0NCdG5ubE5qMFpoVFlPZXlsNWUxc0h6a0lieEk5TzVoWWx5Y1RSTm9nMzl3d0NLSUk0LVBSX2ZNS2ZHU0JpZ1hnby1SQ1V5LXhmdzkzOFVnTVo4bDBySUJFRUZZLTNoUWZYU21jOU0zVDJtTFpsUEZ0ZWNvc1ZYRHdLbDZvYkZjS3NXMFpKNNIB2gFBVV95cUxPeUV4RnFBNmg3bDZwN3pmVEU4ejhJZTBsVEhyS3pZQ0FuSFN6Q05qN3RJREJkd1AzLV9Lb3VoRDFJbXpwckNtbUhublIwVm5qSThqNjdqRF9HdjVsYmlBcW5mUEItQ1N4VVdSek1iT0JCdHdpNGV2QjRtX2NuOG1nUWRrUTczS240TW11NFlwZXRYTFhwTkxVemhENWlNS0F4M1hkbElRaE9tZ0dzdUZIM2xtTEVIZEo3QUpFeHEwWTYxcGJYb1FEY2tIVF93VnU4NjRxUGZLQk9zUQ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeG9DOEhIWGV6OEM3TTF0UEdGNkxWVmFrMHB5NXpndTRjUmdGN3dhcWZ6Tjc5ams4UC04Rm5uNDJfTHBFejY3RHhQM01qYTFUTWl3U1V2Nm1ENXExaVZ5ZHRabVdraC1HN2p2Sl80VEI4dVpvRFBZQjNHQjhuUW5aNEgySklIUkV2SEtRZUJ1Szd6SzB6QlIyaG04b3hraHRlQTJPVTlYVWJyTUF6NVBvSGRFU2w5bmlxUEJXSkotbWZwUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ254dTRKTFZ6anRHSjlxQndNQUFFWEpmU1RZOE1sdWQ4b0F6VzdXdHQ2UU9GRkpKU1U1dEZxTHZQTUtha2wzOExwNHp2ZnRoajM2X05qbmk2WEVXcHBnT2tOQ05qMno0UzdWTXdGZHJiajAyMFBGMTk5d3kxUXhJVVlQWmdYNW1RNENkUkMtUG9CUXYzUlZPcWtfQi03VWctTzlqX3BEQmVRSF9TaXJOczlMNV91QmlabTh4bzMzejE5Qzl4Ymc?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso vota hoje orçamento de 2027 e vetos presidenciais",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWlhYb0l3UE1tal9xckZjX20tbFJvZ0p2dTZ6bEdKcUZJSndneXQ3S2JkdGFQQmNCaW5Yb0tZNEkyc3dvRTZaV2hSU0VkNFJpWWIyS3FVMnZJRzAyRk11QlpNZ3gxUEhtRE95ZXRzUEdhcE1UQ3pQMzJ0S1VjWFNBeHlodTB6ME1wVzlDcWQ5cmFJSkR4NlI0T1k1Wk8wQ3dZSWVPR1NTSDZ5dWdLYUVsZW9PMTM5QXMxWndIdUhwR1pCT3FhSXVZZkprclVGWEY0ZENJ?oc=5"
+      "titulo": "Sessão deliberativa ordinária – 17/12/26",
+      "fonte": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Supersalários: líderes do Congresso pediram para governo não enviar projeto",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYTU5M2I1bWt3VzdGOVdQbTQ2WGc3cF9YNHdubjRmZW1HYVU0MG1pZDFRblVuUlpWRDVzcDNQNTlfclRMVFpVS0J1bDl6MVRna0V1V3pzMUdsRW9IZmhJVkxHM1hla2V1azlCUkVkLWYxNnQxRFM2QWZER211QUtOSzRNalZtaTM1WklwTGJmSjFCOFMzUUMtWHpaMS1QRHFRNGxMMGdsTmM5aVU1SDlNeXNxVV82bGowa25QczR5eGdZcGxSUW4wQmZGV3psZ3ZESF9MbnA3blk?oc=5"
+      "titulo": "Análise: Descolado da realidade, Congresso aumenta emendas",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN1czOXpDTkUyb3kxVlJXNmxuSGpGeHhCTGFzd3ZBbzJjV0h0Q3dhV3M0NERVVXZlV2RoczlOYlpoSTNKRnRzdXVYTU1VdHNDVUtEM1dvS2JoeGItN281MjhESXpIVE1EN3ZFWGdfanp6V0doaFFhTGpfeG5LQUY2cTdRdmluR2FXR2NSYnI1UHU3Ui1HRkdjdzZYMkJRWl9DVU80enF5YWFscWpzTmVOU2xsV1d5Zw?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
+      "cat": "eleicoes",
+      "titulo": "Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcUNvOHRqUkxRdnlXV3dhXy14WnZvNW1vVFV1aHhTNmlVY0t0YWZqako0WlVwN29yN3diREtEMm5abmZ6LVRqdmNXaEZTeGxqY3hkRERVVVpuWDd4QXNPcDBlZmY0VFptTFVQa1RxeEJZX1huRVYwQnJQSERnNnczVTRtVHZDUjhDbmJHeW1iZm02ZGx6ZDNwQXIyWTFjdm1pYWZHWk1FbXdzY1JxV2lEYVNPZ0JIUnRybmp0R2s4cmRNVkplZ2ZucnpfcEc2TExjMWhPRlpOV1LSAecBQVVfeXFMUDdlY1VDaHYxcGhjU1FQMDhHcktWQXNGNHdaU0ZiRlVRVTQ2N0xWS3dLelczOV9oMkhvOXZ3eDRGNTV0SXRydG5HemhyQW5pejlxd3Nkb0xydDFZS0ZXekxBQWhWUnVXelpVLUdKYmR4cnBvOGdzdEhlUGlVSzRFVkZON21WWGpZaElwY0dFeC1UR2dDME56eTZpQVYtYkRIMEVjWUcwYmEzSWN1MjBWSk51MnBPdWVnRXJpbGhOaHVKeFBfd3lMQUN1Nl9uUVVqazhORE42R2pxVkE3aUVkeWdoMk1MRnhB?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula chama Flávio Bolsonaro de 'mequetrefe' por ter fugido do Brasil após segundo turno das eleições",
-      "fonte": "Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEJ4Uy0tTEdVQWs0TE91bHJPeUswMzEtSXdUaFBFZkZRTV9WNmhxUk9ZNGJyRzRST3RoVVZfaW1LVENnX2JwUUt0S3JpQ0J1TzJfTTNoeFljc0RuREtKSXFESWlpY3d1aTBqV3RpaWpxbGpDZTRFM29USjJFOGtTdXFsam5RdVRRazhsekdaWDdFMnl3SGZ2d1dNb3gwTlZyQ3B6ellEcFZ6RGtaYXNKM1FjNHREaE9MSlU3QUlqeWxPSFVIVURnOGxwNHd5S0JxNEE?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro chama Lula de 'presidente fake': 'Você envergonha a nação'",
-      "fonte": "Estado de Minas",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzlFSndoaWRLNkpOenJCVFl2ZUxLZUFkZXNIZUdkTzhHcE5NRHAzREZwUWFRYVhuLWxVemZzU2R2RDN0UVVkZ0Y1Z3V2X0RwOHdnTzFtcUcxN1BfRmNBSS1hQ1Bqa2IzeFp3VXk1UjlSWENYLTR5RVU0R0hhQkx6ZWw4UnpQR1ZUYmNFOHNHM05BOE1ZeWRma2Zxeng3SWFVNlJvSDU4ZDA1dDE5STNOZnc1cDdvbDI3RElDQmd0d9IBxAFBVV95cUxQakVQdmNkZXZ6TUJ6N0MwcWJ5NjRsMUUtcHRQSGMwV3JfWmg2dE1FN0xiX2xxbl91NmpSSGQ3NHVNRnRLMEZBdFBfSzdUcXV4MW9WNlBodTA3amIwWThJUHNRNFBVMzI0Unc3bWgyOEhVYllHdXBOZ0p1NTJYSVR6SFlMTExlTGJZaW1heVg5bnhndFFVTTdBamF5YTJVOHNuSHlXYkdZbFEwMFE4Q0Nmdm1ON0owVmQycGhXTlJMMUd0RHRG?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmxMMEUzc2NXdU5rXzZobjRCdDJCdDZRMFpzSkRrTFdWQVo2V1dPTERkQkdQLVhCVkVlTFlScWczMWFzZlJFc2VlWll5dWZndnd0eTlSMWxfamZicklwMmEybW42dnN1Z3E4bXFqVVZyME55MTI4bV9nQzllSFV0MGQ2OUhaWE5ZckhRU3hwclpjMnhVTUdCU3R5T1k1eXpJSWpUNGg2VHVSbVpiME91RTM2aEZuYWFqRmJWS3V5UXA0ZHBKeXd5UXZWbmhsN24taFHSAeABQVVfeXFMTkg5bXZzbjRBSHZHci03VjZROHBQWktVd2FWN2hxRGNvUmxvZTRIdU9qWnIwNUlBdmk0MldkczZ6bTdtbkh4aUJSS2FFR2FrampjN2N4YmRlblcwSmdUQnhwb2pWRWZxdFF3RDVLRDZXMVdqM3hoRE1YLTdWVmFJdEM1ZWd3OGJpSjFTYUNZeHJ3bVFDUzdDSGRMQ2JSRHAwajNBcm1veDljcXcxMGpZTFAtUlV5REhWcE1BNFhYRlVMTEpxQVBuX1RadHBHcGtibXUyY0pfUGY1Vi1TdXZJSHo?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Flávio diz que Lula envergonha o Brasil perante o mundo",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXVVQjY4MHVsMldsdTFvN0lqMm5BR2NNZjZySVdEMm0wcWQ1UVVMbE8waEJHZmpHSlM5cFlpNDQ3VExkZURYcm5XSlVBTW9QazB4WDlWLXZsc25WOXpnNUJmeTVkbW9nbTJ0WGxhOUltSE9Mb3JFOVJXUEU0YXdKTlhaTzNzU2VrRmZ6TXNVdU1xODNZQy0tNlRGSkQ4dw?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula Critica Trump por Abrigar Bolsonaros nos EUA e Não Reconhecer Resultado da Eleição",
+      "fonte": "Forbes Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDhGSDBYdDdiMUp2MUdTUUZ0V2lYcTZ2WkZodVZKTnJ1cnlfS2VSMU1teHVXTkt3OTZSMV84WWJGZ0E4SkYyZ2F6R082R0dzY0h0bi15MHJXeUVFRFdEZ0pJcHRGcFBpWVV6RmN1aThIN1ktX2E4bUxxVU1Hd2o3eWRVbjBmSDVsS0FWdkIxN1IwYmRjcjBEMHEzaV8ycVhWZGxSRnZIamlJcEI2OUVGYkhhMWRMMnN5LXhLN1hjYjZUdXpOenlyd3dyVQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,13 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-17T15:29:02-03:00",
+    "atualizadoEm": "2026-12-17T19:50:26-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
