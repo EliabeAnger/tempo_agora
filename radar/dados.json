@@ -163,43 +163,43 @@
   "mercado": {
     "ibov": {
       "pontos": 163610.0,
-      "var": 0.7,
-      "anterior": 162465.66,
+      "var": 0.0,
+      "anterior": 163610.0,
       "minimo": 163610.0,
       "maximo": 163610.0,
-      "hora": "17/12 02h57",
-      "ts": 1797487049159
+      "hora": "17/12 10h13",
+      "ts": 1797513214956
     },
     "acoes": [
       {
         "ticker": "PETR4",
         "preco": 38.91,
-        "var": -0.33
+        "var": 0.0
       },
       {
         "ticker": "VALE3",
         "preco": 54.59,
-        "var": -1.11
+        "var": 0.0
       },
       {
         "ticker": "ITUB4",
         "preco": 37.97,
-        "var": 0.96
+        "var": 0.0
       },
       {
         "ticker": "BBDC4",
         "preco": 13.81,
-        "var": 2.37
+        "var": 0.0
       },
       {
         "ticker": "BBAS3",
         "preco": 15.31,
-        "var": 2.55
+        "var": 0.0
       },
       {
         "ticker": "WEGE3",
         "preco": 46.67,
-        "var": 0.28
+        "var": 0.0
       },
       {
         "ticker": "SUZB3",
@@ -209,7 +209,7 @@
       {
         "ticker": "B3SA3",
         "preco": 15.15,
-        "var": 3.34
+        "var": 0.0
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7613,
-        "var": 0.0
+        "valor": 5.7207,
+        "var": -0.7
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1515,
-        "var": -0.05
+        "valor": 6.1279,
+        "var": -0.44
       }
     ],
-    "acoesTs": 1797487049159,
-    "moedasTs": 1797487049159,
+    "acoesTs": 1797513214956,
+    "moedasTs": 1797513214955,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Ibovespa consegue a 2ª alta de dezembro, com bancos; dólar volta a andar de lado",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWdqbkZDVlRsX29lODJYRlV5WjVNaEY3dHF1RVUtT3k1ak5CeE1kb3d4YVVRbUxVSVUyWHFoZmFoQ0MwX2xsTjNCeFJHTmpMV1haQmx1MVlyMXhCSEwyeS1IX2ZfTmNPdTNBVFRCc1Y4a1pna2YwX0loWTFmVWRJODdFR1RPNWRBR085cUFoWQ?oc=5"
+      "titulo": "Banco Central corta pela metade previsão de crescimento do PIB em 2027",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGhJRi1LbUFMQkU5SlRWTVROODVzZXJjVXd5R1BXVjJBZUxjMzBROWd4SHVsYUduNXU5Z0IxbGs0UW8zOG5xV2VXcmF3Y2Q2QXhoMnRMM0V0YlhtUU9wblFjMEMwNkVyaXNRZ2JpQ0s3SG1XSGUyUTNuVEpSaGNIWlNuVlBGNm1PUC1kNW5ockVsLXVGb0d6TVExUk54dw?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Na UTI, BRB busca solução política para salvar o banco da liquidação",
-      "fonte": "NeoFeed",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYWJsQ1o3S0RQaUFiSnVPMzRVN2lLV3d2Y3RBT3lxQVBDLUxXOXduM0FQSlRzbDlXcUV1TGRxRnp6b05YUmNaSi1WUGY3OExsV1ZPV0JQRmxNV3NEOUN0MjlWMEVaUEIxWHE5cGxWME5uZGpYZXZVWmxQbG56THFBZFNBRThXZUlXTG9UUmpFdHhadEpET2MxbWZIeGl5QQ?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Senado aprova projeto que cria regras para big techs; texto vai à sanção",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0V3YndVWWR2MDFKdnNkaUhQY0piZXpweEVkN3pXZFJVLWpNWnF2V3pQU3JoVHVJcmtxU3VDNTZqZlFIdU0xckJ3NXZ6dzZ3a1BNRndaNXBtdElSa09EY0szalhkcEhPVUpGeEZmdG5LSXpPOXB5OFAtUmtDU1dKMGI4UGs3bnB1Y3ozS2ZTUzZDcVVUNEE?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Temporal provoca caos em São Paulo, deixa carros submersos e causa mais de mil quilômetros de congestionamento",
+      "titulo": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSzdZN0cyTDUwdVc3UDZ1cWVVTXlDUVprYWdpNnpyZEhacW9SQkNvbEU3MkVFS18zOW1Bdm9teHBoclBSWGVzSUk0ejVkV0JIdWtWenh2VloxN2Q1eDJsdFBYMTFSNHd3UWZQOWlmbm9JWm1LNlR1MkJNanBzX1pIenROc0ZfWW5GMmpBX2V1TDFRMWtOdE95NGxLWVJJb1c1NkpZVFg2UFBDbG02cUtWQk5pZjBaNHl6cG1JMkhjNGFBeEpZWDNtNTBkUk5VWFJNODlfR2VSa2UzUlRwWmV0QmpBTkhkeWFpNlR5TWd5Vm1PRkVORmJ1Z09FeHE5RXNz0gGPAkFVX3lxTFBkR3RvZEN1VWltTlI4OU1TVjlHaXBObzRNR2ZsTUtOM3JzU3B4dURDRUJPR2FjeUxvdDJ6WEN5LVNNNHJQSGFUb25PNW9teXZ6N0pfVHhBM3pRVTRBTUJoMU9TNW5FRHhTVDEzQ3l0bnJ1RHZORk1jZ1lZdVVhc3hrdFN5ZHVra1VBcnFJRzlxMnVQR0ZOdUR4SFp4Sjd0MnAwc0NONEhHdjhFTDFTUkJTTjlZX1RoZHRvWWpRZUpLZVVpZzJvS0cxQ19ISFR5VFJiTEx2RFViV2luNjQzRDI3NWRrdmw5TFVSaUlidkh3WkZGRUh4Ym9MenRFYV90LS1sVXNwblktT1htcUhRbFE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEcySnprYVoxSXRqMFV6dXpFWUNfN3NTYkIxSVR6YkRDa2hCemdxRTJlMDE1OHBYYWxuaThMd2xXMUlrdHpUUC0xcUFCcEkxYXlPYWVYbTFoaWxqZmN3VC1aVnMtN29SS0lXSTNZZUtyU2hKSU1wZm9iNTBsazJtZVJpNnREVGtucVdGS00wUEpaWVpQa3RFVXNiOVFMRTNWU3BVRGNXWm5zU0pTbl9IcHVPTk9CeHZiMnfSAcgBQVVfeXFMT19hV2lyZkRIVTNnRkJQWVRwVy1wa0hRVTZyU1dtTjRTcW9NbC1KUlhIN0JKTWg2Y1ZWRnJvby1aZzI5MTNLSWJjWUFDZk5walFFMl80UnJlT0FxT0NrdWFKa3JGRlhRMXdBUnN3WjVNZ2otR2o4Vl9DelJ3UEhiYUo3cC1pOUdxSGh3aFVBQ1JOSndXeWJISFZLeWROcEFJTkphVGNZOFlRNDJrT3loN3JsdkdEWG9RbHlJZVo4ZTVLXzVhZ1JwZWU?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDJ2LXY5M2pHS3dTcDU3STBZcDBiVVdZT2NiWGxjZVNDVzhVWXQ5aHRHdURPaHBvZldPQ2ZuMHk5YnY2S3JXZEpRd0p2eHdaMkgzMlNIR1I1RHZUMmRkbDFkUmF6R29MRDNVZlBOeUpGaGNOQ0R2dlUxT0FlRHJhZUxvZkxlRnZPUy1YYkpOLV9DVlNBdmdTb09lSnprTExpWlQ4YUZ4RzFZQdIBrwFBVV95cUxQQVNVekM1TVhaMmRTemtPSWZuZFI0LWFnMFgwX3NRY1V4M3ZMN1VnRFRodjJoRk1BU2oxeVJNT0dDLWtqQVBPQnZrbV9NRjViQlJYVnlLcU9QYjVkOG5adlZuV0p1VzBTVXIxNXhFRWdfOElYRW9NbHFSUnE1NUsyX1gzZlpJMjV6Y0JaWlhaSEU5a09Yc19sWXNqZzJvNHRveUdxbnBscHBRN3NHOVJB?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVTBpMEZZSnF5dmM0eFZuT1pVYXRZOHlzRkdyUGVUTUJQYzd6cUNuX0lLSlJHbW9XZ1BWOVowbTUzaWhrOERRclkzUlctSy1ZMDVRTk9nYUtUc0kxT3ZiY3k5YmNqUXk4LW0zbF9BSnpxMWpoS1NZUDZ1MnRqak1maEMyMkxsZXlEYkFzWnYySS1QZ0UxVTJfRU1HbVM4TFgtMDBiTU8zcTJZWmdpdl9KVnJLbVNBZXRDY1E?oc=5"
+      "titulo": "Preparatórios de R$ 30 mil pagos pela faculdade, rotina de simulados e média mais alta: como cursos de medicina tentaram 'sair do buraco' no Enamed",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1NWRVVPc3p4LVNJalFuWWxrX2JXclg4ZmZ5bEpBQ1RUWDlzUzZnR1MycGVYcDBZS0pKUld0WHFIM2xoZ3lyOG11YlRmeXlLV0h5bTZlaE5abmRadHhzUVZqaXJoMjIxVHRuN01yOVA4R2dwUWJ2ZXVzV2xJQWZaQ1U4RUthX3Q5RExDR0tST19sVl9TUTVGSU93TjRZeWlTMEVJaE9zbWtoV2xobENWcWRBdENrU2NDbno40gHKAUFVX3lxTE1SSXRmY3FaVzVTT2kycUlfZGo0RUJjaXI0T1FDS3k2dUZUbExDRmZGSzJ4blFwaFk4NnZmWXlWWW9ZR255UWNwZlZuczJJc1h4VC1YTXNkcWFITDNySTFPRkdrblhKOUhRYldndVlnc3J1c0t5WGJUYnI4ZjJPZVdDNkpaS0U2QzVkTEFSWWNicVlBLUd5dXViaWpFRnJsYW44SFdvQlJJQ1gwWERCLXhVaHNTekR3TjR0b0FkZGhMaW5GbXpYU0FDenc?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWU5pQkkzQURneS1nRDNBTXZmcmFZVUNKQlhlYzQ3OC1mZlZsNkExQklHV0E3ZHNFTFdLRzFQcS1rUkN0M0ZkVklVUF9xdVpKTnJwUnIzSE03RFdNS0lWdHdhMlZiTUVudnBlZ3lXS3lBYU9VWEpXREt5bWRrYkRYb3NDU0RzNlFnUDd6WjQ3cWJ4Rm41NDdRRi1MclpkWkxadVBHMnhTRld6eWNDV2N2QWNkdXdyVUVL?oc=5"
+      "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
+      "fonte": "Rádio Itatiaia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1NrOWt0Z2JXVHBab0tjdVc2RjFtNndVZ3otZEdtYUw3Z3BoZmE5clVlUHdvcFRsTEY5SFV3MzFXa0o3RDJ3RVh2VXQxNDZxOHRIczhGNFRxS05GR2tlNGxUWDdIcWpSUmxjaW5FaXFjOHJvTGpYbmVYTjB0M1RuWVBrTDhHTXlobW9jR0Jmc3BrWENJUGZHRmRnb2VNN1YyR3hVdndZZHRRQjMwTTlGVkJZWXJxNUpqLWpjYjY3Sjk1bVVVcWYzNmRUUQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
+      "fonte": "Terra",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUm5vc2ROUm5nVFRwamNhLVNURUNJZE9fN25rVGYyY2pZY2xVT18wRVloNG0xZkRjOXJzbE1ja1VrOXBxZGEyaEdDVktlT0pWcGs3Zk5BQWk5RnIzZFJzajdiQ09uMkhfSDhsUlJQZXBJTXVabjZRZ1RSSVYyTTE5ckdwY1BGXzJhNjBuNnJhWFZJamxwS3VmUnRnVS1qTFI4MGtUelJJNTB6eHVCQldEbk0yOFk0SjhCSDJMaklDMWNKMUlCOTcyallLd05hLVJOU3A4YmhkTkJpVkh0Q1p1V3VwTEYwaUZySFBYeW82RHdLcmQ4ZWd0dE9BLWZ0bDRZ?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "Câmara inaugura nova maquete do Congresso, para substituir a que foi quebrada no 8 de janeiro",
-      "fonte": "Portal da Câmara dos Deputados",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeDFFWlVlYXI3M3k5dEVpb1NaeUFPc0JtbjdQamQ5M3ZZLVdPN1FvZUZKZ2pVMndVTWU1OEFsQTdmU2lwZXZ4ZlZEVzdVMzhrU3F4TEdVRzNYV3hweHAxLXRURi1QZmktY0hnZFhNQjZ2R1JMNHFNQWtUek1oVzhuUmYyblgwOHItbWdVeFBwWGMtRHZzTzVUVC1Ja2tRWlQtSVU5bDJoZEJUWmRaZUJZbk1vT2hQSkRpSEpOTnlsb241aDA0Nl9NNllDZzFZQVVI?oc=5"
+      "titulo": "Governo monitora adesão no Congresso enquanto Lula define nova Esplanada",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVZUNm5vbFNXZUExNXNyVjZkVEpDNDdJQWV1SmFhSk5JdnNLVWhjazBBY2VVX1VaeTljdWxLRjdOZG9zTjJKWFNEV2Z3M2xwUDVfcFhEM1JiaC1TYlZYNHlrS3l4OFF0dmtVRmFRZ1lSRHduekNNT0ZTMmVoQ2hSQlVGZGdHSjdXMExJX0dEYkVXZ1VDdWVpWVhOaUhqcDc2Vl9WdjNkVTFXZ1djSWNnLQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmxMMEUzc2NXdU5rXzZobjRCdDJCdDZRMFpzSkRrTFdWQVo2V1dPTERkQkdQLVhCVkVlTFlScWczMWFzZlJFc2VlWll5dWZndnd0eTlSMWxfamZicklwMmEybW42dnN1Z3E4bXFqVVZyME55MTI4bV9nQzllSFV0MGQ2OUhaWE5ZckhRU3hwclpjMnhVTUdCU3R5T1k1eXpJSWpUNGg2VHVSbVpiME91RTM2aEZuYWFqRmJWS3V5UXA0ZHBKeXd5UXZWbmhsN24taFHSAeABQVVfeXFMTkg5bXZzbjRBSHZHci03VjZROHBQWktVd2FWN2hxRGNvUmxvZTRIdU9qWnIwNUlBdmk0MldkczZ6bTdtbkh4aUJSS2FFR2FrampjN2N4YmRlblcwSmdUQnhwb2pWRWZxdFF3RDVLRDZXMVdqM3hoRE1YLTdWVmFJdEM1ZWd3OGJpSjFTYUNZeHJ3bVFDUzdDSGRMQ2JSRHAwajNBcm1veDljcXcxMGpZTFAtUlV5REhWcE1BNFhYRlVMTEpxQVBuX1RadHBHcGtibXUyY0pfUGY1Vi1TdXZJSHo?oc=5"
-    },
-    {
-      "cat": "eleicoes",
       "titulo": "Flávio diz que Lula envergonha o Brasil perante o mundo",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXVVQjY4MHVsMldsdTFvN0lqMm5BR2NNZjZySVdEMm0wcWQ1UVVMbE8waEJHZmpHSlM5cFlpNDQ3VExkZURYcm5XSlVBTW9QazB4WDlWLXZsc25WOXpnNUJmeTVkbW9nbTJ0WGxhOUltSE9Mb3JFOVJXUEU0YXdKTlhaTzNzU2VrRmZ6TXNVdU1xODNZQy0tNlRGSkQ4dw?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmxMMEUzc2NXdU5rXzZobjRCdDJCdDZRMFpzSkRrTFdWQVo2V1dPTERkQkdQLVhCVkVlTFlScWczMWFzZlJFc2VlWll5dWZndnd0eTlSMWxfamZicklwMmEybW42dnN1Z3E4bXFqVVZyME55MTI4bV9nQzllSFV0MGQ2OUhaWE5ZckhRU3hwclpjMnhVTUdCU3R5T1k1eXpJSWpUNGg2VHVSbVpiME91RTM2aEZuYWFqRmJWS3V5UXA0ZHBKeXd5UXZWbmhsN24taFHSAeABQVVfeXFMTkg5bXZzbjRBSHZHci03VjZROHBQWktVd2FWN2hxRGNvUmxvZTRIdU9qWnIwNUlBdmk0MldkczZ6bTdtbkh4aUJSS2FFR2FrampjN2N4YmRlblcwSmdUQnhwb2pWRWZxdFF3RDVLRDZXMVdqM3hoRE1YLTdWVmFJdEM1ZWd3OGJpSjFTYUNZeHJ3bVFDUzdDSGRMQ2JSRHAwajNBcm1veDljcXcxMGpZTFAtUlV5REhWcE1BNFhYRlVMTEpxQVBuX1RadHBHcGtibXUyY0pfUGY1Vi1TdXZJSHo?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "15/12/2026",
+        "data": "16/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6698,
-        "data": "15/12/2026",
+        "valor": 0.6697,
+        "data": "16/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,12 +1536,11 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-17T02:57:32-03:00",
+    "atualizadoEm": "2026-12-17T10:13:38-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
-      "BC ipcam",
       "BC igpm",
       "BC poup",
       "BC desemp",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
