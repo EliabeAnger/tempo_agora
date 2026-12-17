@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 163610.0,
-      "var": 0.0,
+      "pontos": 165123.3,
+      "var": 0.92,
       "anterior": 163610.0,
-      "minimo": 163610.0,
-      "maximo": 163610.0,
-      "hora": "17/12 10h13",
-      "ts": 1797513214956
+      "minimo": 163644.16,
+      "maximo": 165829.3,
+      "hora": "17/12 15h29",
+      "ts": 1797532140306
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 38.91,
-        "var": 0.0
+        "preco": 39.93,
+        "var": 2.62
       },
       {
         "ticker": "VALE3",
-        "preco": 54.59,
-        "var": 0.0
+        "preco": 55.08,
+        "var": 0.9
       },
       {
         "ticker": "ITUB4",
-        "preco": 37.97,
-        "var": 0.0
+        "preco": 38.42,
+        "var": 1.19
       },
       {
         "ticker": "BBDC4",
-        "preco": 13.81,
-        "var": 0.0
+        "preco": 14.24,
+        "var": 3.11
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.31,
-        "var": 0.0
+        "preco": 15.48,
+        "var": 1.11
       },
       {
         "ticker": "WEGE3",
-        "preco": 46.67,
-        "var": 0.0
+        "preco": 47.17,
+        "var": 1.07
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.92,
-        "var": -1.13
+        "preco": 46.5,
+        "var": -2.96
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.15,
-        "var": 0.0
+        "preco": 15.18,
+        "var": 0.2
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7207,
-        "var": -0.7
+        "valor": 5.6863,
+        "var": -1.3
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1279,
-        "var": -0.44
+        "valor": 6.0908,
+        "var": -1.04
       }
     ],
-    "acoesTs": 1797513214956,
-    "moedasTs": 1797513214955,
+    "acoesTs": 1797532140306,
+    "moedasTs": 1797532140306,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -311,51 +311,57 @@
     },
     {
       "cat": "economia",
-      "titulo": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+      "titulo": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
       "fonte": "G1",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEcySnprYVoxSXRqMFV6dXpFWUNfN3NTYkIxSVR6YkRDa2hCemdxRTJlMDE1OHBYYWxuaThMd2xXMUlrdHpUUC0xcUFCcEkxYXlPYWVYbTFoaWxqZmN3VC1aVnMtN29SS0lXSTNZZUtyU2hKSU1wZm9iNTBsazJtZVJpNnREVGtucVdGS00wUEpaWVpQa3RFVXNiOVFMRTNWU3BVRGNXWm5zU0pTbl9IcHVPTk9CeHZiMnfSAcgBQVVfeXFMT19hV2lyZkRIVTNnRkJQWVRwVy1wa0hRVTZyU1dtTjRTcW9NbC1KUlhIN0JKTWg2Y1ZWRnJvby1aZzI5MTNLSWJjWUFDZk5walFFMl80UnJlT0FxT0NrdWFKa3JGRlhRMXdBUnN3WjVNZ2otR2o4Vl9DelJ3UEhiYUo3cC1pOUdxSGh3aFVBQ1JOSndXeWJISFZLeWROcEFJTkphVGNZOFlRNDJrT3loN3JsdkdEWG9RbHlJZVo4ZTVLXzVhZ1JwZWU?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDJ2LXY5M2pHS3dTcDU3STBZcDBiVVdZT2NiWGxjZVNDVzhVWXQ5aHRHdURPaHBvZldPQ2ZuMHk5YnY2S3JXZEpRd0p2eHdaMkgzMlNIR1I1RHZUMmRkbDFkUmF6R29MRDNVZlBOeUpGaGNOQ0R2dlUxT0FlRHJhZUxvZkxlRnZPUy1YYkpOLV9DVlNBdmdTb09lSnprTExpWlQ4YUZ4RzFZQdIBrwFBVV95cUxQQVNVekM1TVhaMmRTemtPSWZuZFI0LWFnMFgwX3NRY1V4M3ZMN1VnRFRodjJoRk1BU2oxeVJNT0dDLWtqQVBPQnZrbV9NRjViQlJYVnlLcU9QYjVkOG5adlZuV0p1VzBTVXIxNXhFRWdfOElYRW9NbHFSUnE1NUsyX1gzZlpJMjV6Y0JaWlhaSEU5a09Yc19sWXNqZzJvNHRveUdxbnBscHBRN3NHOVJB?oc=5"
+      "titulo": "Dólar reduz queda a R$ 5,73 e Bolsa avança com relatório do BC e exterior",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmlyNEVUdTBBUmJnMHVORHBSdmZwM1NmNkdtOEFibUdiNGZoVnkyc3BiTV9MZjNaaXF5NDd2empTQWllYnBEVVhLdi0tQ01mSjkyeUw2ZkNtNmRPNFNBbmZjS1VydmF4b3lFVmRDemRtdmlwazlRaEQ3dFJBdkFtajFQV0RYMEd2cUIxMG4xLXlaTEFTbHc5SlhKRGUxSnplcFVJQ2hiNnZHZ2EzN2o1aklTeEdFZw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Preparatórios de R$ 30 mil pagos pela faculdade, rotina de simulados e média mais alta: como cursos de medicina tentaram 'sair do buraco' no Enamed",
+      "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1NWRVVPc3p4LVNJalFuWWxrX2JXclg4ZmZ5bEpBQ1RUWDlzUzZnR1MycGVYcDBZS0pKUld0WHFIM2xoZ3lyOG11YlRmeXlLV0h5bTZlaE5abmRadHhzUVZqaXJoMjIxVHRuN01yOVA4R2dwUWJ2ZXVzV2xJQWZaQ1U4RUthX3Q5RExDR0tST19sVl9TUTVGSU93TjRZeWlTMEVJaE9zbWtoV2xobENWcWRBdENrU2NDbno40gHKAUFVX3lxTE1SSXRmY3FaVzVTT2kycUlfZGo0RUJjaXI0T1FDS3k2dUZUbExDRmZGSzJ4blFwaFk4NnZmWXlWWW9ZR255UWNwZlZuczJJc1h4VC1YTXNkcWFITDNySTFPRkdrblhKOUhRYldndVlnc3J1c0t5WGJUYnI4ZjJPZVdDNkpaS0U2QzVkTEFSWWNicVlBLUd5dXViaWpFRnJsYW44SFdvQlJJQ1gwWERCLXhVaHNTekR3TjR0b0FkZGhMaW5GbXpYU0FDenc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMkZzV3NfMmNSUlZQV3lMTHhBNHljLXh0azN6WXBLQ1ZIeGVTZTU2QTNLRThuSUk5UnZ3N1RNSTNWX3lfeVpsVHMxR0xsU1pVUTZZaEtuV29USHBMdkFjaDdtbEZlenNaeVNzWnBKbmx3Tm5aRUFTUTdnOEpfRFVsbC1relFjWGV5bW42YTljYTAwZW5JdTdzek5BUnlTeDQyekJkVG9jSlBwNGdrZE5QaTZkM1ZRdHhndmNjdTR4QUkzYjFlc3l5aU5INnR2OUlt0gHfAUFVX3lxTE80V3pqaFlIVkZSdW9tdmh3TC16OFVQNkIwOERTUGpsbG5ORkgyT0ZWRDVMR0lVWkNxVi1iYWdXVDNXVGhWTkJrM3V3YzVjNnFoU1dDXzZRRWJ5WXY2cVBqZzRKbVpENVB6Tmk0cGc5S3drUGt1VHJpR0VLYmNJZlB6Nm1pTGlRWS1Lc0c1cUpielo2bXJLRUdDU2VSaDZHTEV6MHkyUU80cFZLN0lsTFU0NENhUl9YVXA4M01JV2RxSEVZN05YZnhZbnBfUGlfUmwyNEhhakFzdy1fb2ZNMG8?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
-      "fonte": "Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1NrOWt0Z2JXVHBab0tjdVc2RjFtNndVZ3otZEdtYUw3Z3BoZmE5clVlUHdvcFRsTEY5SFV3MzFXa0o3RDJ3RVh2VXQxNDZxOHRIczhGNFRxS05GR2tlNGxUWDdIcWpSUmxjaW5FaXFjOHJvTGpYbmVYTjB0M1RuWVBrTDhHTXlobW9jR0Jmc3BrWENJUGZHRmRnb2VNN1YyR3hVdndZZHRRQjMwTTlGVkJZWXJxNUpqLWpjYjY3Sjk1bVVVcWYzNmRUUQ?oc=5"
+      "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcG5qc3d1T1RzWUstY0VCaVloSDhQTGx2dU5EUlIwTU9pSkhlbXVnMmpmcmZGc1FFTFhrekg3NXRISm10c3NRTXpVME1SMDgycm1wRl8ySlJ1bzk2dkJOcHhMaUlHM1ZEQ2xGYjM4S201N0lxMEFmYWVTUmlIY054RjFpR0NoeWVFVUVVYmN0TDFGcURZQ2RTbjFjZGFubjA?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
-      "fonte": "Terra",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUm5vc2ROUm5nVFRwamNhLVNURUNJZE9fN25rVGYyY2pZY2xVT18wRVloNG0xZkRjOXJzbE1ja1VrOXBxZGEyaEdDVktlT0pWcGs3Zk5BQWk5RnIzZFJzajdiQ09uMkhfSDhsUlJQZXBJTXVabjZRZ1RSSVYyTTE5ckdwY1BGXzJhNjBuNnJhWFZJamxwS3VmUnRnVS1qTFI4MGtUelJJNTB6eHVCQldEbk0yOFk0SjhCSDJMaklDMWNKMUlCOTcyallLd05hLVJOU3A4YmhkTkJpVkh0Q1p1V3VwTEYwaUZySFBYeW82RHdLcmQ4ZWd0dE9BLWZ0bDRZ?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
+      "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWZrUDlRS0N2ZktYWjlDcjBFby15bW82Q1RYZFlvQ2pYa2M1bVF3amdHV2ZHcElpa3BYNjZsY3RTUDNRT0tCaVdRNzNsX1hIeE92ME5JbUE3VklPemZkdE81M2pQaHlPQUdoWFNTMzFZeHIxQ1pvYTUwemIwV240Z1pFYlhWNDNnSTFCNVRzTEJqRjhDbGkwZllCRGthQnRPQzRoc3lZLWE0QmxoWFVYRmdCTmpaakVMeWZqQTNZR0o?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeG9DOEhIWGV6OEM3TTF0UEdGNkxWVmFrMHB5NXpndTRjUmdGN3dhcWZ6Tjc5ams4UC04Rm5uNDJfTHBFejY3RHhQM01qYTFUTWl3U1V2Nm1ENXExaVZ5ZHRabVdraC1HN2p2Sl80VEI4dVpvRFBZQjNHQjhuUW5aNEgySklIUkV2SEtRZUJ1Szd6SzB6QlIyaG04b3hraHRlQTJPVTlYVWJyTUF6NVBvSGRFU2w5bmlxUEJXSkotbWZwUQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "CCT debate programa nacional de drones – 16/12/26",
-      "fonte": "Senado Federal",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+      "titulo": "Congresso vota hoje orçamento de 2027 e vetos presidenciais",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWlhYb0l3UE1tal9xckZjX20tbFJvZ0p2dTZ6bEdKcUZJSndneXQ3S2JkdGFQQmNCaW5Yb0tZNEkyc3dvRTZaV2hSU0VkNFJpWWIyS3FVMnZJRzAyRk11QlpNZ3gxUEhtRE95ZXRzUEdhcE1UQ3pQMzJ0S1VjWFNBeHlodTB6ME1wVzlDcWQ5cmFJSkR4NlI0T1k1Wk8wQ3dZSWVPR1NTSDZ5dWdLYUVsZW9PMTM5QXMxWndIdUhwR1pCT3FhSXVZZkprclVGWEY0ZENJ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Governo monitora adesão no Congresso enquanto Lula define nova Esplanada",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVZUNm5vbFNXZUExNXNyVjZkVEpDNDdJQWV1SmFhSk5JdnNLVWhjazBBY2VVX1VaeTljdWxLRjdOZG9zTjJKWFNEV2Z3M2xwUDVfcFhEM1JiaC1TYlZYNHlrS3l4OFF0dmtVRmFRZ1lSRHduekNNT0ZTMmVoQ2hSQlVGZGdHSjdXMExJX0dEYkVXZ1VDdWVpWVhOaUhqcDc2Vl9WdjNkVTFXZ1djSWNnLQ?oc=5"
+      "titulo": "Supersalários: líderes do Congresso pediram para governo não enviar projeto",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYTU5M2I1bWt3VzdGOVdQbTQ2WGc3cF9YNHdubjRmZW1HYVU0MG1pZDFRblVuUlpWRDVzcDNQNTlfclRMVFpVS0J1bDl6MVRna0V1V3pzMUdsRW9IZmhJVkxHM1hla2V1azlCUkVkLWYxNnQxRFM2QWZER211QUtOSzRNalZtaTM1WklwTGJmSjFCOFMzUUMtWHpaMS1QRHFRNGxMMGdsTmM5aVU1SDlNeXNxVV82bGowa25QczR5eGdZcGxSUW4wQmZGV3psZ3ZESF9MbnA3blk?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcUNvOHRqUkxRdnlXV3dhXy14WnZvNW1vVFV1aHhTNmlVY0t0YWZqako0WlVwN29yN3diREtEMm5abmZ6LVRqdmNXaEZTeGxqY3hkRERVVVpuWDd4QXNPcDBlZmY0VFptTFVQa1RxeEJZX1huRVYwQnJQSERnNnczVTRtVHZDUjhDbmJHeW1iZm02ZGx6ZDNwQXIyWTFjdm1pYWZHWk1FbXdzY1JxV2lEYVNPZ0JIUnRybmp0R2s4cmRNVkplZ2ZucnpfcEc2TExjMWhPRlpOV1LSAecBQVVfeXFMUDdlY1VDaHYxcGhjU1FQMDhHcktWQXNGNHdaU0ZiRlVRVTQ2N0xWS3dLelczOV9oMkhvOXZ3eDRGNTV0SXRydG5HemhyQW5pejlxd3Nkb0xydDFZS0ZXekxBQWhWUnVXelpVLUdKYmR4cnBvOGdzdEhlUGlVSzRFVkZON21WWGpZaElwY0dFeC1UR2dDME56eTZpQVYtYkRIMEVjWUcwYmEzSWN1MjBWSk51MnBPdWVnRXJpbGhOaHVKeFBfd3lMQUN1Nl9uUVVqazhORE42R2pxVkE3aUVkeWdoMk1MRnhB?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula chama Flávio Bolsonaro de 'mequetrefe' por ter fugido do Brasil após segundo turno das eleições",
+      "fonte": "Rádio Itatiaia",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEJ4Uy0tTEdVQWs0TE91bHJPeUswMzEtSXdUaFBFZkZRTV9WNmhxUk9ZNGJyRzRST3RoVVZfaW1LVENnX2JwUUt0S3JpQ0J1TzJfTTNoeFljc0RuREtKSXFESWlpY3d1aTBqV3RpaWpxbGpDZTRFM29USjJFOGtTdXFsam5RdVRRazhsekdaWDdFMnl3SGZ2d1dNb3gwTlZyQ3B6ellEcFZ6RGtaYXNKM1FjNHREaE9MSlU3QUlqeWxPSFVIVURnOGxwNHd5S0JxNEE?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -368,12 +374,6 @@
       "titulo": "Flávio diz que Lula envergonha o Brasil perante o mundo",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXVVQjY4MHVsMldsdTFvN0lqMm5BR2NNZjZySVdEMm0wcWQ1UVVMbE8waEJHZmpHSlM5cFlpNDQ3VExkZURYcm5XSlVBTW9QazB4WDlWLXZsc25WOXpnNUJmeTVkbW9nbTJ0WGxhOUltSE9Mb3JFOVJXUEU0YXdKTlhaTzNzU2VrRmZ6TXNVdU1xODNZQy0tNlRGSkQ4dw?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmxMMEUzc2NXdU5rXzZobjRCdDJCdDZRMFpzSkRrTFdWQVo2V1dPTERkQkdQLVhCVkVlTFlScWczMWFzZlJFc2VlWll5dWZndnd0eTlSMWxfamZicklwMmEybW42dnN1Z3E4bXFqVVZyME55MTI4bV9nQzllSFV0MGQ2OUhaWE5ZckhRU3hwclpjMnhVTUdCU3R5T1k1eXpJSWpUNGg2VHVSbVpiME91RTM2aEZuYWFqRmJWS3V5UXA0ZHBKeXd5UXZWbmhsN24taFHSAeABQVVfeXFMTkg5bXZzbjRBSHZHci03VjZROHBQWktVd2FWN2hxRGNvUmxvZTRIdU9qWnIwNUlBdmk0MldkczZ6bTdtbkh4aUJSS2FFR2FrampjN2N4YmRlblcwSmdUQnhwb2pWRWZxdFF3RDVLRDZXMVdqM3hoRE1YLTdWVmFJdEM1ZWd3OGJpSjFTYUNZeHJ3bVFDUzdDSGRMQ2JSRHAwajNBcm1veDljcXcxMGpZTFAtUlV5REhWcE1BNFhYRlVMTEpxQVBuX1RadHBHcGtibXUyY0pfUGY1Vi1TdXZJSHo?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,13 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-17T10:13:38-03:00",
+    "atualizadoEm": "2026-12-17T15:29:02-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
+      "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
