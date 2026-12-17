@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 162961.3,
-      "var": 0.31,
+      "pontos": 163610.0,
+      "var": 0.7,
       "anterior": 162465.66,
       "minimo": 162382.34,
-      "maximo": 163470.23,
-      "hora": "16/12 14h59",
-      "ts": 1797443999837
+      "maximo": 164439.08,
+      "hora": "16/12 21h09",
+      "ts": 1797466198860
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 38.87,
-        "var": -0.44
+        "preco": 38.91,
+        "var": -0.33
       },
       {
         "ticker": "VALE3",
-        "preco": 54.46,
-        "var": -1.34
+        "preco": 54.59,
+        "var": -1.11
       },
       {
         "ticker": "ITUB4",
-        "preco": 37.72,
-        "var": 0.29
+        "preco": 37.97,
+        "var": 0.96
       },
       {
         "ticker": "BBDC4",
-        "preco": 13.68,
-        "var": 1.41
+        "preco": 13.81,
+        "var": 2.37
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.24,
-        "var": 2.08
+        "preco": 15.31,
+        "var": 2.55
       },
       {
         "ticker": "WEGE3",
-        "preco": 46.5,
-        "var": -0.09
+        "preco": 46.67,
+        "var": 0.28
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.69,
-        "var": -1.61
+        "preco": 47.92,
+        "var": -1.13
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.0,
-        "var": 2.32
+        "preco": 15.15,
+        "var": 3.34
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7738,
-        "var": -0.11
+        "valor": 5.7623,
+        "var": -0.31
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.1565,
-        "var": -1.15
+        "valor": 6.1576,
+        "var": -1.13
       }
     ],
-    "acoesTs": 1797443999837,
-    "moedasTs": 1797443999837,
+    "acoesTs": 1797466198860,
+    "moedasTs": 1797466198860,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,33 +305,33 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjJyWkZMZnBuaXBaclFjRzc2NVFFTGg4azBjMXI1TFFMd0lmMms3bE9TamJrQ2pFc2pYTnlDNWF1Z3FGUGMxSlBpelRaLXNaR2RyQThieTQyRXNsdVJvZVdrMlJtUHVLQXBmemNCX05mNEZ0TTFhcUxCOXZIaHVJdnhRZFEzd1lycmNSMFpQc0JydWw3OTBFblAtQzBOdlI2TGV2cV9KOEYxZWRSY1plcU8zUEp2cnNPdkY5RHpVV0VLTEJqckVWZl8tV242STVuQm8wcHk1OThYR1VoNm9CY05Ed2hGRVpqQmUwQ3BlTGlYd9IBgAJBVV95cUxPVXdvdTlTdXpjcDR2Qk9McTlyQ2cxMlc2WEV2d3BUczBYYUxGMUJPczhXa3VlcEMyNGhxakQ4TGw5VFhSZDJjYjJsSkxQeDNJQWRDMWJuVXpuVjJyQ2x1R2VYS0NVNWNtSnFSZkI3dlpBdExzcHNwNEl6VWhKakNtQ3A3aDBpLTRITFZ6eXg1ZmRJTUFsM1VJVXNDZ0lYUE5LNXRSc2xHaVBTMi00VnhHWVVlYU4tcmprTUFjamFtWWh3UWcxd0c3akVSUHdJcXhramdqTU9zQkVkT2QwNnJhVVVmajVINHVHMXJWOVpjZTRmMzJCY2UxNzJMQXhOTUoz?oc=5"
+      "titulo": "Ibovespa consegue a 2ª alta de dezembro, com bancos; dólar volta a andar de lado",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWdqbkZDVlRsX29lODJYRlV5WjVNaEY3dHF1RVUtT3k1ak5CeE1kb3d4YVVRbUxVSVUyWHFoZmFoQ0MwX2xsTjNCeFJHTmpMV1haQmx1MVlyMXhCSEwyeS1IX2ZfTmNPdTNBVFRCc1Y4a1pna2YwX0loWTFmVWRJODdFR1RPNWRBR085cUFoWQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Dólar oscila, de olho em dados econômicos e quadro fiscal; Ibovespa sobe",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ucjZtQ2hHWkJpYTM4QWNCVWpGQjlmOFZISURtWUxKUzg4MUJ4QXJyMG9vZG1LMEY3VUNuTDdBdXlsb252Y0FhSWFVTUIwa3duTUotVWVNUG1HY3BwVi0yZ0xuNlNmaWc2TUVTcEpXUGlYcEZma3dUcNIBhwFBVV95cUxQblMwNXNFWVhvQjFBWmlvNUpIUE9DN2pOelJpVnFTRkk2R0VsMlpSNmFqV1VZNVU2eDBFNGZNeE4yQlRIbDl6M3hMVU16SnBhZXNNSVVjMkRReFRCTU9lS2lPV3hPRFFyTWptWC1PY3VkREpuYnNnWkt4ZnNyREtwRkcyVGpZbjQ?oc=5"
+      "titulo": "Senado aprova regulamentação econômica das big techs, e texto segue para sanção de Lula",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ2MTczMmtrb3gtWVQwalhKTzZNTVRlV0pWWXBsaWNkTG5NcDgzQnB5WHFucEJhUHlmRXg2WEtRQVQ4SDAzcTh0SWNtN3ZleTJOSlZoc2x2SHkyQldQZ01YbTlKUDRSbTF5dnJZdWJFWE1XeHRENTF4ek9sTUhJcjhQLVVYRE8xN01aUnBNaUtnRFJkd1NRZi02WDF4eFlITzdaeDh5ekJKTEFWR25mbdIBvwFBVV95cUxNaUdCSjNpZFI3S05URERTMmRWamJuaVVsOXlVTUljZTJ1YndDZGwta2tNZUtIVi1qYVhqLTlHUE9xRkdEUGdfa3ROLTMzMVdVbUhnV0dST0xwdS14NTU3ejNHZjV2T0c3MkxfU3BYei1HOWhfVWlIendxYmtwb1NuVkNoc0dwQk5DU3FZX0Z1MkxJY2VCSk84V0lUcUc4OGxvM3Etel8ybDhOOTd3ZjhnVjM4VG9maVRlNk4zbmppTQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "CEO da Nvidia admite outros casos com estrangeiras, dizem fontes",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdVlBSEstcWlrc0lKMkhRbVBaZWw4LWxRYk1ZOXRhNWdleVpnamVaTHlEUWJ6QU1FeVRTeERTXzdrNTZ1Nktrell3WjlJdzZQdm16cDQ5V18xdjIwR0hkMlBqQ3FWZjI1akpwd3pUY0Q1QVdSWVVzakg0THVOZllVZnI2eDllVDRTTWp6cGtqZ3FRZjNydWhRTGlicXVfTVZzZVdibldHN1ZRTFE?oc=5"
+      "titulo": "Na UTI, BRB busca solução política para salvar o banco da liquidação",
+      "fonte": "NeoFeed",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYWJsQ1o3S0RQaUFiSnVPMzRVN2lLV3d2Y3RBT3lxQVBDLUxXOXduM0FQSlRzbDlXcUV1TGRxRnp6b05YUmNaSi1WUGY3OExsV1ZPV0JQRmxNV3NEOUN0MjlWMEVaUEIxWHE5cGxWME5uZGpYZXZVWmxQbG56THFBZFNBRThXZUlXTG9UUmpFdHhadEpET2MxbWZIeGl5QQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Fux suspende decisão de Dino e libera diplomação de Deltan pela Justiça Eleitoral",
+      "titulo": "Ruas alagadas, rio Tietê transbordando e mais de mil kms de congestionamento durante chuva em SP; acompanhe",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeElXTkRudzlkeUVuSGtHMnlGYzRNN3NtLU9WYldMWUpyUUpjdlpPa2tkOVgtb1pzaVlZVHg5ZHdxNnhHUXh0TFYxY3BLdmhBbm84cTh0VmpDTFB0VTNLYU5VUHRJZk13b1ZDbXF2TXd1WG5tM1pZQUlBNW1kdWN1NlNmNGdFTnBxa1hDT1ZuaU5FX0JC0gGjAUFVX3lxTE80SU1aYWQ2ckJFT2RRRGNVa3RjUGpMRkNuR29acEFFUFZiSkRxN21mMHZWSzRyTlluNnlhQVZIWTZuRGRVMVliamVVc0FQdXRZTGl6eE9uYnpzc293YUlXNXdnQmlYX3d2am1MYjdJMjF4NWhHeTR3WnhzU241ekF3akFYNEVHd1JZN1lBcER1bVZJbnYtMl9iOTkxbnNpSFllekU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0JOdHA5dWxSenczQnR4aHp5X0tNNHZWYkxkTmRLTG1fUXJpMjRIeVBTN2RUVUd6YjgxRXdBdTAtLWxpY3d6NXZiT0hEOEhNRUpSLWJOdHBBYlFZdU9rTWpRUC1iLXBXR0R6WTVUVXpKU0VkZzRDNFdaWm1JdUxUTjJ2V1NZb1FTZ2Y2NGFzVWRiRzZXSFRmU2dPMGRGZw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Enamed 2026: veja lista dos 58 cursos de Medicina com notas 1 e 2, consideradas insatisfatórias pelo MEC",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRm1YQXJHQzltT1o0bjZQeklPdUZrNmJIOWc5bEpFQlBSNkhDcldXWWZMb2x0TE9KeDRGdDI2RXBUWDR1cFVPODBvMllWbTNkS002WEprM2hhVlFJbkZsMVNQTWNkZmVVU1dEanE0Y1dFT0tDWHUtQzJpX0VrYjVrRnA3N2JPd0RUNUNjU0xkTDV5cGhwMXJTbXBSVWVPQVdCT3N3a3lkRXdEci1jd2xuS3Y2NXJLRXNjaGlCaGVRWTY2WkpUbUNJT1hIVDM5V05weGVtdGlBc2VLcXBIaHJNay1kVHlyNWpmM2wwZTNB0gH8AUFVX3lxTE51LUpkWTBQYnVEM2NIaUdzR0FNaGFTWko2NE9IZXgtOVJZWVZSbGQxQUpQU2Nra0o1RnZUODZfMXZ0RWpvY3dGRjBFT2d6OTdKQ3JpelFjeW55S3dKX1BaaTdpZVU4RW5EcXZpd09RdnlVN2taZmNMcmhkX014OWNMSGNTUGNKMlpVZW5kNGxPVmNPbzNkXzFqem5SbUtyTE5nMHFnb3F2LUxMX2xJcWE5cVNRSzY4NmVPRm5rWmxqVVZ4cnhoeXlxdnc5S1hOUFBtU0hKR3d6MUxucEF5b1lneExvOE85Sk0wOGlBei1kRzduM2pVUHVCS21yNQ?oc=5"
+      "titulo": "Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol",
+      "fonte": "CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVTBpMEZZSnF5dmM0eFZuT1pVYXRZOHlzRkdyUGVUTUJQYzd6cUNuX0lLSlJHbW9XZ1BWOVowbTUzaWhrOERRclkzUlctSy1ZMDVRTk9nYUtUc0kxT3ZiY3k5YmNqUXk4LW0zbF9BSnpxMWpoS1NZUDZ1MnRqak1maEMyMkxsZXlEYkFzWnYySS1QZ0UxVTJfRU1HbVM4TFgtMDBiTU8zcTJZWmdpdl9KVnJLbVNBZXRDY1E?oc=5"
     },
     {
       "cat": "brasil",
@@ -341,39 +341,39 @@
     },
     {
       "cat": "politica",
-      "titulo": "Projeto que limita supersalários deve ficar para 2027",
+      "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWZrUDlRS0N2ZktYWjlDcjBFby15bW82Q1RYZFlvQ2pYa2M1bVF3amdHV2ZHcElpa3BYNjZsY3RTUDNRT0tCaVdRNzNsX1hIeE92ME5JbUE3VklPemZkdE81M2pQaHlPQUdoWFNTMzFZeHIxQ1pvYTUwemIwV240Z1pFYlhWNDNnSTFCNVRzTEJqRjhDbGkwZllCRGthQnRPQzRoc3lZLWE0QmxoWFVYRmdCTmpaakVMeWZqQTNZR0o?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Câmara inaugura nova maquete do Congresso, para substituir a que foi quebrada no 8 de janeiro",
+      "fonte": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeDFFWlVlYXI3M3k5dEVpb1NaeUFPc0JtbjdQamQ5M3ZZLVdPN1FvZUZKZ2pVMndVTWU1OEFsQTdmU2lwZXZ4ZlZEVzdVMzhrU3F4TEdVRzNYV3hweHAxLXRURi1QZmktY0hnZFhNQjZ2R1JMNHFNQWtUek1oVzhuUmYyblgwOHItbWdVeFBwWGMtRHZzTzVUVC1Ja2tRWlQtSVU5bDJoZEJUWmRaZUJZbk1vT2hQSkRpSEpOTnlsb241aDA0Nl9NNllDZzFZQVVI?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "CCT debate programa nacional de drones – 16/12/26",
+      "fonte": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa1U2THNUd1JFRU1GV1lwQm1rdHNRam5ySTBTUEt4SlpfUWVBZ19RY0hkUEVEeG9tT1ZJcnJnT3lHWDFsLXFxdHM1R21aUFgzVGxNM3dfc25pUDZxcVFXcWltckJ1b0hjam9TV09wLWxwVEJTSXdXd1kycnhSb24wMTVfMkFfNmFzYTN3MUdXbHZ1SHFBM2R5U3ppek42X1RqMHIwdEpxYVZWQURxaUg2WGl3?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "G20: Entorno de Lula vê incômodo eleitoral por trás do antagonismo a Trump",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEZxdkZRN1R1RDQ0ZS13SlQ1Z3RZQXN0cGdTMVQwbXpWZUZMc3MwTXpTVHFBb2kyWHlybkI3aGtrS1l3UldTeTdDOHJQMUZfc25rT2ZJTUdqbXQyR3d5eEs2elZscUtNZlJoZ1pHQUYwdWdfdV91cVA4bE13dFEwRm5LQW5jdWR3LVRoWlpubUp2SVlWZC1V?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Comissão do Congresso aprova medida provisória que cria o Desenrola Brasil 3.0",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYWZpaUFwT0J2azE0QlFYSlNsclBDdFlBb1RxOFB2QXV6cXZMZVFXWEQ3ZWR4alBMZHhJTVJONEw4T2hlSE1DU3ItckxGNlZmSFNwTVN3OVp5ZFBGYVBDQ3czMVhBaG1mbmlmdnVDM1ZIY2JaOWU1MGthRFFlVV9NeEw2NXNwVjlRVklpSlczMmpPTV8tTEM4OE5neGptUm9ZaU5nYVVmTlJ4SWFuSXlMcURpT3NrWEVsRi0ta1NuUi1rdlR0MW5hS0M3THDSAdsBQVVfeXFMUGEzR2plSTVuZk1heTJtS1hLckhIWUFnNWp5SlhpMlBHbk9Wa2RCSGNueXB5YmdKb3cxdE0zYms5NDRJcHVKRkxrX3BadkFsNm1lOUcxbHYteVp2MHlKd3dwZXJJbVBNU3RVU2l6X0NUWThIZm9QWXBKc1dPQVR4UFFadjg4STg3NFBUdzRPY3lmZ01Ya0pPODh3X0dEbTZYNmVkcXlPZWtZLV9DVWdrZWtwb2tPRWpzMXpYWDNkRzM5Vy01LVFRQm1DeWp0YXl1YWl0WDFUUGRRdjM0?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Podemos negocia comando de empresa pública no Lula 4 além de ministério",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUVHU0NQN1NwaHRhTjliWTcxaUd3endBV2RRNC1HWFEybGJLbGJLb0FOQ2M0TG15bk54dlBCR0w2U0NNeWhVN1ByM1VGdm9YM1FXNEY5RmJVckNsUjl1bXBBYzhvUTlpWGQyaDhBVzhKY0pGUTRpNlZkMGhRUWF6cFprSXJYSTc4LWRfNVBYbW9lZThaTm1nbXFfWVRTYnRZSXlXdW5PZVJHMk1vbE01VjZGTmR0SXNRRTBPVWM4azg?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula diz que não fala com Trump por eleição e critica asilo a Flávio",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjdjNEtTdktESElWVHVOOGNkQ1padmpCYVpXSWZpdVpFcDhzVlJYSVl2aVNRRklURVI0Mk9zM29TejZBS2wxMXE0dzlCb1NNeE5RclZIRHctYlcwUW9PUnNSdFpuOWlvZ1lPRWFsSVBpSFlwQ0xHdHlKZ0hfZzd4WHZZeWdEM045UWxQQkhzRVg4dGZ5c2JuN3dFUVhqM1lYYmdnRmxES19tZzZoelpuWW82VGh6WWZuX1k4Z0RWQ3ZOOVpPMVBpUUdLQkdwaVdDdW40eGlfSlAwdw?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio promete mudar Constituição; entenda caminhos e limites",
-      "fonte": "Migalhas",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkZhTEpUQTBIVmpGeUhzYThEOExfcUROOGNJNGdYSmpmZDJPaDRrXzhVRlNzeVhDUDk2M2p0alpSdGxTMlpEX3UzYlJmNHM3ZmZFYzdSX0RrNlFlOUYzSWlFa1hUSFc2ZVl2dkI5cUx5OFRLSnJLQm5IS0JzV3U4OFRZNVBFQWc1aXlzSzA0Zk85VnNlTTZWUEtfMHZxc3F3R1JnYTJ3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeUhUOHlwT3FaaDZObjVmdXFLS0tpNEptU0djc0cyY2FmOWxzY2ZBV1U2T1h2blpSMnBoT1RtOFZUT0hQRGJ2X3ZjSlRMdmJVNDhZaWxhSDZqWU9OVXI0TjE5TGRJdmhSYzNGRHNycF9ma2dfakN0blI4bzRPT0tpMVZHYnJXdmRpeWxzckpBQUdfWUR6aFZ5MHJFcjhEWVM2cFMyOWVSc3huWTdvMUdVaHM0bG43RHJLR2ZqeXdmdXZKcHp0ckdMTl84d192YlRCSkJQRjBR?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu",
       "fonte": "G1",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmxMMEUzc2NXdU5rXzZobjRCdDJCdDZRMFpzSkRrTFdWQVo2V1dPTERkQkdQLVhCVkVlTFlScWczMWFzZlJFc2VlWll5dWZndnd0eTlSMWxfamZicklwMmEybW42dnN1Z3E4bXFqVVZyME55MTI4bV9nQzllSFV0MGQ2OUhaWE5ZckhRU3hwclpjMnhVTUdCU3R5T1k1eXpJSWpUNGg2VHVSbVpiME91RTM2aEZuYWFqRmJWS3V5UXA0ZHBKeXd5UXZWbmhsN24taFHSAeABQVVfeXFMTkg5bXZzbjRBSHZHci03VjZROHBQWktVd2FWN2hxRGNvUmxvZTRIdU9qWnIwNUlBdmk0MldkczZ6bTdtbkh4aUJSS2FFR2FrampjN2N4YmRlblcwSmdUQnhwb2pWRWZxdFF3RDVLRDZXMVdqM3hoRE1YLTdWVmFJdEM1ZWd3OGJpSjFTYUNZeHJ3bVFDUzdDSGRMQ2JSRHAwajNBcm1veDljcXcxMGpZTFAtUlV5REhWcE1BNFhYRlVMTEpxQVBuX1RadHBHcGtibXUyY0pfUGY1Vi1TdXZJSHo?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Flávio diz que Lula envergonha o Brasil perante o mundo",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXVVQjY4MHVsMldsdTFvN0lqMm5BR2NNZjZySVdEMm0wcWQ1UVVMbE8waEJHZmpHSlM5cFlpNDQ3VExkZURYcm5XSlVBTW9QazB4WDlWLXZsc25WOXpnNUJmeTVkbW9nbTJ0WGxhOUltSE9Mb3JFOVJXUEU0YXdKTlhaTzNzU2VrRmZ6TXNVdU1xODNZQy0tNlRGSkQ4dw?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "14/12/2026",
+        "data": "15/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -406,7 +406,7 @@
       },
       "poup": {
         "valor": 0.6698,
-        "data": "14/12/2026",
+        "data": "15/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,23 +1536,22 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-16T15:00:01-03:00",
+    "atualizadoEm": "2026-12-16T21:10:00-03:00",
     "ok": [
+      "BC selic",
+      "BC cdi",
+      "BC ipca12",
+      "BC ipcam",
+      "BC igpm",
+      "BC poup",
+      "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
       "12 notícias"
     ],
     "falhas": [
-      "BC selic: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?form…: Expecting value: line 1 column 1 (char 0)",
-      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: Expecting value: line 1 column 1 (char 0)",
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: Expecting value: line 1 column 1 (char 0)",
-      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: Expecting value: line 1 column 1 (char 0)",
-      "BC igpm: https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados/ultimos/1?form…: Expecting value: line 1 column 1 (char 0)",
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: Expecting value: line 1 column 1 (char 0)",
-      "BC desemp: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados/ultimos/1?fo…: Expecting value: line 1 column 1 (char 0)",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "PTAX: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?format…: Expecting value: line 1 column 1 (char 0)"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
