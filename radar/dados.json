@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 165026.19,
-      "var": 0.87,
-      "anterior": 163610.0,
-      "minimo": 165026.19,
-      "maximo": 165026.19,
-      "hora": "18/12 06h42",
-      "ts": 1797586953587
+      "pontos": 164957.58,
+      "var": -0.04,
+      "anterior": 165026.19,
+      "minimo": 163721.62,
+      "maximo": 165024.98,
+      "hora": "18/12 13h17",
+      "ts": 1797610632781
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 40.09,
-        "var": 3.03
+        "preco": 40.62,
+        "var": 1.32
       },
       {
         "ticker": "VALE3",
-        "preco": 55.1,
-        "var": 0.93
+        "preco": 54.64,
+        "var": -0.83
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.31,
-        "var": 0.9
+        "preco": 38.28,
+        "var": -0.08
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.1,
-        "var": 2.1
+        "preco": 14.14,
+        "var": 0.28
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.17,
-        "var": -0.91
+        "preco": 14.97,
+        "var": -1.32
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.0,
-        "var": 0.71
+        "preco": 47.48,
+        "var": 1.02
       },
       {
         "ticker": "SUZB3",
-        "preco": 46.67,
-        "var": -2.61
+        "preco": 47.59,
+        "var": 1.97
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.08,
-        "var": -0.46
+        "preco": 15.17,
+        "var": 0.6
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6676,
-        "var": 0.02
+        "valor": 5.6737,
+        "var": 0.13
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0761,
-        "var": -0.15
+        "valor": 6.0592,
+        "var": -0.43
       }
     ],
-    "acoesTs": 1797586953587,
-    "moedasTs": 1797586953587,
+    "acoesTs": 1797610632781,
+    "moedasTs": 1797610632781,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,45 +305,51 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Galípolo diz que solução para crise do BRB deve priorizar clientes e credores",
+      "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWUoySVkwTkNoZjdtaG9tb3JqRkkzWUJwUzhKdHhsMXFNR2pYV0NWYzFxTUVvRlAta0Y3Vmw5dHp0OHlpWXQ2aXo3M2VXYVBnM0tUUktjaFV1dmE4UjRPVVRab0drZ3NzY3QwSHNxcDVWd3hrVjREbDFsd2Y4Y29qY0RXM2hWRkM2dHpyckZ2ODhzUHJuQkFwVmdPYlNXOGs1RXc3VVpUXzJjWFVnWHZDajBSV3c1TE1sZ0RSdS0tQWJBWklXZFF6OEJkS2VOc1pKeUdlcHVkdVh1emwtQlhsS1A0Y2ZMTUM4WXdySzhZTWJWSjjSAYICQVVfeXFMTW1VWHJhM2tPT0ZvbklxYVpNckl2Zm52T3VuUHB2cGJoMUVpa0lLNmFoaEdrbnMtd3VNMUJlcjVfN3hrOTlTUW5kM1BYWk1xQW1MT3h4eDBlRi1pclVpcEJNX0dTVW42eVJ4eFdzeVgxRHFYZ1VkQ3NaV29HMnBLS3RhMlluWWtsNkdGTy1halBxbFpaUS1Nb1loMFNNZkp0U1hiSUt0NHllNGxody02RFdGR3NqX2dDSlVRZzB6enJzSjBNNUd2U0JLelZCVVdwRnRYS3pvdWx2RkRGS08zbjNFSzh6Y252QkpvaVUtckxMbmtGbF9NODhpYk1oSGpVYXlB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOGdGbTlVcFdtMnVHS0dCZWRLdVRNam94a3Y0MXp2VmtFR0NxOGhKSUlLcm5LNkdxZ24yZmxfVHoxcXpGZEwtOXpZVDFXZ1FKWXJYVHRJVXpVVlNFOE13TExMUGdTTF9OMWM5SFl5T2N4dzVXLXdWX3ZEbmRzOWhqdURXS2JuRlJ6R1QzNHdVbVBZcmx0bk1EczFJNHFhR1RWOXdqVV9jdWt6aTV4WDMyeGFqS2c3YkdVR0Zfc2xRa2c0U0Q2UWtrNzhrMnI0X1MtdUI2aUhCUWVnRl9ZZlpfbEI3b9IB8gFBVV95cUxQbzdCWk5BZVJpenk2MERsa1RhUWt5TU45N0VFNGx3TG4tY0lpZVBmUnA3NWdWSVZJLWh5TlRUbWp4UGZfbGFaRnMxVXdyVndFWHllN25zYzhOUENNX01oc1cybTRIWDZjWHlLck5od1hMZHdtMTJGU0xoV0FTR2RYdGhsTHBNbHM0VnQ2Slkzb1JZMHJud2N2REZNSjc5bU42Tl9XLVhhTlp4S2tJUnVrUkNQNHM4VjB1TmdUN1psYmpncmJodUxOaUlldTktWl9JZTVwZ25RSkc4ZXN6ZVJuSVVMQmhJaGg5cjBTRDR5Yjk0dw?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Raízen (RAIZ55) vai devolver R$ 118 milhões a acionistas após aumento de capital; veja quem recebe",
-      "fonte": "Money Times",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQXzZWbWJITnFPeWtMcTM2VnZvU2FUSHJ4S29TRzRseE15ZlB3UVNSNGh6Zlp2R1p2TDNxTTl4dTJLRkx3ZlJNand3a1psUmVKbVhoVnBCNHZuS1dwNGphUHBZS2hFU3NLdkd5VlcyZ1Y2OVFzcmNLMWZfZERTMzdZSTUtM29iWHV6N1BpZk5BaUJESXB5TmtiMmdwckxQSXo5YlRNOWUxOEFsNjFER0xIMzB3dkxial9PRWNnVGVHMzJqaG8?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Ações nos EUA disparam; Nasdaq sobe cerca de 4% com setor de techs impulsionando alta",
+      "titulo": "Morgan Stanley vê Bolsa como “cubo de gelo derretendo” e prevê saída de até US$ 30 bi",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDhIczJuNVpXZTJ4NGpjZFdGb1hKS3QxTFFHRGo0VU5hdmQwdlprWWRzUEVyblN4bFNkLWtYU09HdjItNmFSbEptb3NPOF9CeG5ZWWRBdlhwZ29ra3IteEFzaFlBYkNmeWZXQkt4WVpXNzN2cnJxVVFEdjJEZFhydnNHc0YtYURqaDFieGJYSDQtRUlyQUdpOUhFdHUtZUtPSWU1WW9RbDJRcmZZZlJMVXlqYVnSAboBQVVfeXFMTkZaRTdOSlpoOFVXN3ZJazNsV2E0WFNQUER0eXZsWm1TTUNRaHRsUUtvN19lbjlVS09MWjlUZEZFQk1FOTdLTy1tc0VWTVhwblZUdVVxZVhoekV2YWpWekVpdjF2SDRVYVR3M3g3RU5tbk1JalJ0a2JVZThYY0FPdDBXWHZYaG1HSi1uQWczUXllZkdPMWl0U3FLVVNta25ZTUZkUVpUSjZ3T2g4SldZZHFnVWFnbHFmdXJn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzdObmI4RzExWXVUbTd5ZUQxOXVpeWRzSkdIZlhUV0t5QklRaC0zSHJSdktHOHoyQmVGMzdpSXRCUmQ2Mzg0Y2FRR3Nic2syRHpSMGNOU0lXUFRMMEhtYUZ0NGwycktQdUFzSWVPeUpRczB0ZjdoNmFWeWZrYnZkVEhqdWFjUWZJbkVzSnlDcng3Qzd2OHBQcXgzc3BnVV9rZHhOb2ljdVVGQXN2TmI0M3k0LUFxZzB2Z1o3QkdxSdIBxAFBVV95cUxPdFBlb1otNExSeEFBMElrMnk1TGhQQzlTcldPYUkxTDc1R2ZnSHkzdTJHUjkwcC11SE5HMm1NQ3BhQ3c4X1A5SEIxQVIxeEdHTlZlN2ZTVUZVc0VNUnhwbUNHeGw4cGt0U3hwWU4wUXZrZV94MFhTWS1GbjNtUzZEcDFYZnQ4WmRVVEZTbkNITW1FdHNHX1d0Y09icHlxQmNuMTJjclpzWC1Nc3dqSGQ2dnF3NVozSzdHYWVneDVfMDBsTXVG?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Arrecadação bate recorde em novembro e já supera todo o ano de 2025",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUy1NcG9Ib3JjWnd6Y1Y1NUZTY1pwSGo1MzJ6eG0yVGM4T0tHOG9lUnQtRVFmRWdqVVZ1a3hBSTVDYVYtOWtIZDFFSjFRNnNoT1hCTVY4cVRsU3M0WW14SGlTU0o0RnIxYzctNjJvVGRDaHJlQk5PNEE0R0ZyeXdHUFZZN1ZkQnl1MWNkMXV6RQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
-      "fonte": "Portal da Câmara dos Deputados",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeG9pZzdTYVFsUVE2cWVoNkxmX3cxOFlKSDBXYWZOU0RXdGpqcy1nODFWMzRiVmVpYndTb2JfNUJPTE1reG1sazZ0N2FxTjFBcVRBSE02SF9QenQ0b1c2N3I5Y2pqQmVmZFg1RkZIQ19UTGJWanZnRHJneV9wd1R5RlBKekZlSzlPVkFSZ2RMaWZlelNCU3AxOUgxVk5yelFRcUJ2emRZeWR6VVdoVl96YlpWLUVaVTJNNTdvRWVHTl9DRms2UXhYTzQ5QVZJZUdac3hSRDFvcTlCMmI5V2d1TVBHdlhGcGFMN1prZXlXM2RyUTYz?oc=5"
+      "titulo": "Fachin pede ao STF e ao TSE que encerrem impasse sobre Deltan",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGV0Ri1pN3l3YXFIYkdieXNOUzItbjZLbmxzMVc4dUxsWFE4bS0yRTJtZ0VtWFR4bXNPakV3alpCNHZ3Q3h3VmYwdTRpcmRmUjlGaVlBOFZEVmdQelkxTVZ4LVpwUXFXaDN0aTNRWWRfbnl2Y2diQnh5ZlJwVWlVaXBvYVYycll4c0xTUFlrODlVUEotNWZLdU9MaGk3OE1qT1pPS01zaw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Leonardo Valverde, investigado como elo entre Ibaneis e Vorcaro, é preso em Brasília",
+      "titulo": "Motoristas de ônibus de BH e região fazem nova paralisação nesta sexta",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1haVU5NZGJoc1FzOHVUaVRuRzZ2ZXFEaEh5R3ROX09lRDBPTDBnbU5vcG1LWkdpRVBocExXX2paNjY1dDFHUDZlTG1ZTnUxWXpmenctemRSdWQtQkkwczFkTjFXU2M5aUN3blV0SUxVRXQyVWhaSnA0LWNwUHc1ZjhiZXpVSWRlNDJzZmcxeG5TMWVNUjAyYUtwNWlIcWxrcVJ6SldENWp2bVlWTFdURjE5NGljUnNzUk1XTG82c1ZoNW55b2dQczd6MDlFanFrYjJF0gHiAUFVX3lxTE5XczhfZjlmX1VDTGlaa0t6dzRhRHMzNkZwNmdNT3FTZFpaRDVFUUlWMTZNeEpUYVdlNXdEMnp6M1dETmZnUjZXSWIzOWdWMl91azkwWjY0cVdyV2dObDlFSUJNRUZYdHBfT3k5OHpRMDBkc2JRTkFvV0dWNVpRS2VaSEpvYnl3R1ZyNUdWYWJwaUVURE9taVF3MFNzQnlRQWRCeWZaeDdpNERrQU9OTXVidEQ2M290V0Z0eFRNUnR1Yy1tUzdsTlV5bEFPOUw0R0tuWmhyWDgwbm5iZTNGVUpZX3c?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNalV1QlphVXZJbWw5VFBlN2JUSF83UFE0cEQ3bnIwZnlUWlB2emVBYjFlQmltZnRvd25nZVFDOVlWZzQxVUVzeXZwUWVtYmg2N1NuZ0poN1o2SmhHTE43dFNDalJ0NFdDb3d0Mkc2RHRwbmxkM2s3NFljbzNEdzJ6XzBRUWVzLXN5dFR3VFE4NkZtWS1FcWVXa2NBaDlWMnFQanhGcjdJM2xpR0R6R0ludzFJZ1oyR1JYM2ozUUo0WnIzenRSSnVtMm5tVWzSAdsBQVVfeXFMUGpERmJkR2V2N016SFptUGQ2ekpHeU1QRV9fc3E0RTRHVW9NNWw0YzhWUFJ0blAzT2U2TlpQMkpTRVp0WlRBOS1laVlKOS02ZXlqRk94RHpfSlRFbTVzbzR5c2twNm9fQ2d4b2Nkem5LejBMSDZIWVlieGpCeXNNaVVOTG4zZXpWUzVvUDkybUVZMzNGWXFrNTlGT0NVX1JJeVFBU3FEa1FUQW5JaGVQX3FuNGNzQVgwQVhubVY3TjFmdXBEVUVsQzJWOWItT1RjWVVXb05SRTQxY2lF?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Leia a decisão de Fux que restabeleceu diplomação de Deltan Dallagnol",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXpjb3lsQWd1U1pYb1BVNFo1Q21DUFBrR18xWHppbm1MbktzMF9naXFVMlZwT3NZaUVhY3pIQzhEbENFT2NTSGZBS0xBUGItYWVUa0dUUmFVOXlKMzJLU2xLNTk4bmZWSkVFY0V6QkE3NEN4TExWVEJTd3ppUEM1VFZVdGZrcU1Qa3dVa1N3UjRYbDRkazNWRTMwM2FvUS13M0pXVWdOWVZPdE41N1NV?oc=5"
+      "titulo": "IBGE: 19,2% das mulheres brasileiras de 15 a 49 anos sofreram violência sexual ao longo da vida; 12% tinham menos de 14 anos",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUWI4eUgzS1Fzbi1MaVVUeHY3dEVRLWpwenVaUGViSHNYRHdPeFdMSHFua3hOY1pjUTZXMU52WW43OG1FYzA2ZDE4R0Iybkh3N3hhQWp3RTJrVExiVTBoc3FGSWtYcjI3em9feEIwdTc4eHF1NmpUamtlX2pyMmx1YWx1LVkyYkZRQ2RTSzUwR3IyRndGRC1zS1Y4ekJVQ1lZMlRfdE1vT2kzcy1HOHVGTExsM29lSXd4QV9JSzAxWDRrV2lWSWdQU19LeDZUdHFJbHNYaXBBdEFZRnJ0V1U0Zm1oSGUyWlFIUlVEOEpCSWpJS1Z3UmRUY2lVLXVzQ3c5d0Zud3lRd1HSAZcCQVVfeXFMTXR6N3Y2dlFMVFFkTnNIbUtOVXhEbWFiTjZKQldncEFUUTRMVUpKQmNVSjJRUEVmQWVXME9aN0sxekxpY2RpaHUtUTNxRWtnTEJrS3Z6U3BxeGIzYzRxZVYtZWdJTzdEWjhtZjNRY2RvcHpLNWIwblJRNVpaR1Z0RjZyS0tfWU5nYWstcllTQnpZUUVnWEtPY1NVSW5PcDhHZHlUUzhVSmFDektkbXBOTlVpOHhBVjdvcXF6bzB5MEpOYlRCT1RGQy1zUG5hYUJqS2VFdGg4U2V1WE1EYUxnTDlGV2YwVU5FSWVQQ3o5Rmt1VHFNb0ZUbkhjX0c2WkJVVE9lQ0RBcFFVakIzQnhzaW44N1Q1aG00?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+      "titulo": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3JmNDlnYklfWlN5VVBYdlNPWVJsUEM4SEN4OTRUbExFV0ZiZmF5OU1ZUGNacUcwcFRLeV84aXpKMVN5bFVaUko5dlZJdnFKeVlubC16YVdndE1mNHBQbW9qR1Qzc1dTem5OZ0YxNjhuczdLTVByc0tOU0xndGRuMWRMUEVMcFh6TzZZbC0tQW1MVjVBd2JpMHVuZV82N0RrVWlBa2Q5b3djTTRCZ044UWVXRkEyVjI3cHA2UHJFSDN0QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUW9QN3JkQVpLamVLSjdJMEZRcXR5Ym1QMmx6MHlpV25MT1ZfY050UEZJT3ZPQ0ZfUTg5TDAwRmJtZXlMQzVvMTVWVUc2NTEwVVVteVpaSmxPaS1QbkQ1Vmw2U3FfZzJwOFV5UTJwdlBDSW9RZ2JJU3JON29XbUxzcTE3SFdpeWFQZjNUdDB4TmNjaUFfejhzUTRtbHJLZUN5ZnlvT0RncldLLTFTYWV2dk1sQ2NQRFFpUzN2Y2tTbw?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Após Orçamento, Congresso deve buscar consenso sobre regulamentação da IA",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVhlVjNhV0dudlpVTUpaNVYtZlhxeFRicUMwal9lanFneEJMWkRfWmFFQ01rcXZpZDJHbHZhaE1uYWpwT2dzVUZhN2ZkRkp0ZVdyXzJCUHZiRzFKeGx5SzJKVWpneGlPSmlLYUFrMjRiazdCdkljUmgzdUFjS3RqTWJsZTAtVk1sMzVOZVdwUFVXVlY3ZWFwUVVKYzNxNHV2bnBmenMxWTNScHIyaVFCaA?oc=5"
     },
     {
       "cat": "politica",
@@ -352,22 +358,16 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjBLRml3WWZtYjJLN0NCVWNNbVBQX1ZFQkJyR3NuNllRV0J4dWFaenNTendOcTZjQ0JnTmJKS05vVWx1cVlodGltejd3Z3RjdkVOcWJNeTh6bzFGZnFpbERkMEJ1RUZFNkJXeFlGcTBVc3l4R2hHbUdpZ1NVNmRmdDMxLXdsQUZPNllJSldrR1RBYmRpSC1kVTBrYzl3UFFRMUpuSDFVM2hsQ05sQXV2LW1haHAzWEtnUE51Z0NYR1BHMjQ?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Aproximação entre Lula e Podemos avança, e partido pode comandar Empreendedorismo; veja bastidores",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUpvUDIwSVN4Q1dHZ0J5eUY0Qk85WWFkRUc2Uk5yVXZOM3pRelNCMW9GVklETXl6d0c2LWxweTY3c0k0eWVza0pwU1JHN2FZcXJDamtEdGlvcTZaandmRU8xU2hlU2pOa3RtQWNLSndZQjRnSkZ0TlY4QzdXX2ZhQTNQVkJfckxKMGtZTW9qeEtnY2tRR1VyTDdMdVNxYWZobnFHaGJFQU8xcGRCMHNXZnhMRmZwUUNnM1ZySS1acjFESmVvZGZOZDhXUHRLUdIB0wFBVV95cUxQTUs2eURXUWdnd2JaV2VmV3BLZXBZcWQ5SDdnZGV4Nnc5cGE2SHlJVkFzTExxNjJhd3JEdlJBYkI0WVhfWFloVWpHa2xCVzVVQ285M2hvWkNKSjZmVkk4bHBZd1VQR1dwRGM2Q3ZDRDctZmZxZ1ZieGZ2b1JCQ2VzdHA4YlNnM3lzX3JnX1dsZVFvczJybEFJSTg0T3VKbTlIRjMybklheWZfTW9rckV6ckdNVTQxQ3VGRk40b2VHMG56bzdieU1GTmdGWUFLbWltM05z?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Deputado Luiz Philippe de Orleans e Bragança atribui derrota de Flávio Bolsonaro à atuação do governo Lula",
       "fonte": "Portal VV8",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2w4LU42bGkwZWFvQ1NGOXNyd0ktNzMtdHFWSUVCTjhhQ20yYWNxZ2Rib3BaUzJFa09CZGYwYXV2MUNGR1NVNWM1NjdLZDFtU2N4M2I3SGpVVUpKSjdqRHBsTFBfSDBlTldIcHdHVnNMNXRZX2J1bDVjbU15MG15aVJiQjc3eURYRWloNWxLUjJXbW40Z3pZTUVYdkEwYVpBV3IzSjBRRU9VVHB3ajVuQ1kyTnVlWTd4VnI2SXB4ZDduNE9tSTdlR3ZiUHY2dEF5cTBCM0UtcVpSc0J2eEE?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula chama Flávio Bolsonaro de 'mequetrefe' por ter fugido do Brasil após segundo turno das eleições",
-      "fonte": "Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEJ4Uy0tTEdVQWs0TE91bHJPeUswMzEtSXdUaFBFZkZRTV9WNmhxUk9ZNGJyRzRST3RoVVZfaW1LVENnX2JwUUt0S3JpQ0J1TzJfTTNoeFljc0RuREtKSXFESWlpY3d1aTBqV3RpaWpxbGpDZTRFM29USjJFOGtTdXFsam5RdVRRazhsekdaWDdFMnl3SGZ2d1dNb3gwTlZyQ3B6ellEcFZ6RGtaYXNKM1FjNHREaE9MSlU3QUlqeWxPSFVIVURnOGxwNHd5S0JxNEE?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6697,
-        "data": "16/12/2026",
+        "valor": 0.6424,
+        "data": "17/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,13 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-18T06:42:35-03:00",
+    "atualizadoEm": "2026-12-18T13:17:15-03:00",
     "ok": [
       "BC selic",
-      "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
