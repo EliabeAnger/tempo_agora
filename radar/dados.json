@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 164957.58,
-      "var": -0.04,
+      "pontos": 165029.28,
+      "var": 0.0,
       "anterior": 165026.19,
       "minimo": 163721.62,
-      "maximo": 165024.98,
-      "hora": "18/12 13h17",
-      "ts": 1797610632781
+      "maximo": 165255.08,
+      "hora": "18/12 17h38",
+      "ts": 1797626286664
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 40.62,
-        "var": 1.32
+        "preco": 40.7,
+        "var": 1.52
       },
       {
         "ticker": "VALE3",
-        "preco": 54.64,
-        "var": -0.83
+        "preco": 54.99,
+        "var": -0.2
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.28,
-        "var": -0.08
+        "preco": 38.51,
+        "var": 0.52
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.14,
-        "var": 0.28
+        "preco": 14.18,
+        "var": 0.57
       },
       {
         "ticker": "BBAS3",
-        "preco": 14.97,
-        "var": -1.32
+        "preco": 15.09,
+        "var": -0.53
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.48,
-        "var": 1.02
+        "preco": 47.65,
+        "var": 1.38
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.59,
-        "var": 1.97
+        "preco": 47.56,
+        "var": 1.91
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.17,
-        "var": 0.6
+        "preco": 15.27,
+        "var": 1.26
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6737,
-        "var": 0.13
+        "valor": 5.6665,
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0592,
-        "var": -0.43
+        "valor": 6.0506,
+        "var": -0.57
       }
     ],
-    "acoesTs": 1797610632781,
-    "moedasTs": 1797610632781,
+    "acoesTs": 1797626286664,
+    "moedasTs": 1797626286664,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,27 +305,33 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOGdGbTlVcFdtMnVHS0dCZWRLdVRNam94a3Y0MXp2VmtFR0NxOGhKSUlLcm5LNkdxZ24yZmxfVHoxcXpGZEwtOXpZVDFXZ1FKWXJYVHRJVXpVVlNFOE13TExMUGdTTF9OMWM5SFl5T2N4dzVXLXdWX3ZEbmRzOWhqdURXS2JuRlJ6R1QzNHdVbVBZcmx0bk1EczFJNHFhR1RWOXdqVV9jdWt6aTV4WDMyeGFqS2c3YkdVR0Zfc2xRa2c0U0Q2UWtrNzhrMnI0X1MtdUI2aUhCUWVnRl9ZZlpfbEI3b9IB8gFBVV95cUxQbzdCWk5BZVJpenk2MERsa1RhUWt5TU45N0VFNGx3TG4tY0lpZVBmUnA3NWdWSVZJLWh5TlRUbWp4UGZfbGFaRnMxVXdyVndFWHllN25zYzhOUENNX01oc1cybTRIWDZjWHlLck5od1hMZHdtMTJGU0xoV0FTR2RYdGhsTHBNbHM0VnQ2Slkzb1JZMHJud2N2REZNSjc5bU42Tl9XLVhhTlp4S2tJUnVrUkNQNHM4VjB1TmdUN1psYmpncmJodUxOaUlldTktWl9JZTVwZ25RSkc4ZXN6ZVJuSVVMQmhJaGg5cjBTRDR5Yjk0dw?oc=5"
+      "titulo": "Salário mínimo em 2027 será de R$ 1.743; entenda o cálculo",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTlldmgzVUc5bTg1Tno3eUdoZlc5My0zcWZBT21hM2ZBT0prVEt5VEdNRkFoSldOQVFqc0hhWVA5RllBSVNfV25KNDZ4cGNsbVd4NFd4c0k5OGF4S1pNQW5VSkdneVhnM2Z5WXJyVXkzenVfLWlWbGFWYS1SSzRCdmd1YTZiaWFFd3RtT3ZSM1U1QWMydUIybXRLQUlEMDBVM0E?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Morgan Stanley vê Bolsa como “cubo de gelo derretendo” e prevê saída de até US$ 30 bi",
+      "titulo": "Acordo da União com DF para salvar BRB prevê empréstimo de R$ 3 bi da Caixa",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN1FLUlRnYjI3bHJDWk5jSDVtT2JyX0JNa2FZcFV2aGc3STl2bE1wY2xxYmVxUkItTkR3VExfYnUzbENaTUFxYXlxUGxRVWJ1RkdrNmUxa1lTcWF0c2RGOGVjbFE2WWtSWV95UE1EY19CRDYwaDduOWp2aVNTaGswUmQ2ZFpEbHNKMHMtUXBpMklGXzZQaGQ3ZHd2eERxamlMc2dHa1dMSkNsaUtpNVo0Rk9pUF9MN3J6OXBKR3lCOV9BRGs5ZjhibUdYMzhWZw?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Raízen: novas ações caem até 27% na estreia, enquanto RAIZ55 sobe após recuperação",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzdObmI4RzExWXVUbTd5ZUQxOXVpeWRzSkdIZlhUV0t5QklRaC0zSHJSdktHOHoyQmVGMzdpSXRCUmQ2Mzg0Y2FRR3Nic2syRHpSMGNOU0lXUFRMMEhtYUZ0NGwycktQdUFzSWVPeUpRczB0ZjdoNmFWeWZrYnZkVEhqdWFjUWZJbkVzSnlDcng3Qzd2OHBQcXgzc3BnVV9rZHhOb2ljdVVGQXN2TmI0M3k0LUFxZzB2Z1o3QkdxSdIBxAFBVV95cUxPdFBlb1otNExSeEFBMElrMnk1TGhQQzlTcldPYUkxTDc1R2ZnSHkzdTJHUjkwcC11SE5HMm1NQ3BhQ3c4X1A5SEIxQVIxeEdHTlZlN2ZTVUZVc0VNUnhwbUNHeGw4cGt0U3hwWU4wUXZrZV94MFhTWS1GbjNtUzZEcDFYZnQ4WmRVVEZTbkNITW1FdHNHX1d0Y09icHlxQmNuMTJjclpzWC1Nc3dqSGQ2dnF3NVozSzdHYWVneDVfMDBsTXVG?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Arrecadação bate recorde em novembro e já supera todo o ano de 2025",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUy1NcG9Ib3JjWnd6Y1Y1NUZTY1pwSGo1MzJ6eG0yVGM4T0tHOG9lUnQtRVFmRWdqVVZ1a3hBSTVDYVYtOWtIZDFFSjFRNnNoT1hCTVY4cVRsU3M0WW14SGlTU0o0RnIxYzctNjJvVGRDaHJlQk5PNEE0R0ZyeXdHUFZZN1ZkQnl1MWNkMXV6RQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3lWcGFkWXpmODVkWlQ2T2dZV0VJM0NIOGloTWxic2duSVBzVWZVTkpwamFnX3piUkxULUF0SDJhTmRqM2pRbjMzZHR3dGRXbDZXYVcxWHF3WXdwYWIzdkVKRXVFTTRVZU8zTS14TEtCVXhmeTBCT1pLcFJEem1na0R5Tmx2aXUyMVVpRFNRdE1yU0I5WG9QZmlkMDg2cDJsanhFRk8tZXpMM1JTbXZhYWRmWE9wakNLdkHSAb8BQVVfeXFMTjFzd3Fyb1EtejV4NlRCRDhlVzMyS0VaVmZkMmZnMjZ0LUg0ZzVnelhhYzhpT0NYamhEVE9xdVFVRm1uRkg4YjFkY1puQkdNREhacXU4VElQQjZocTYyYXNuNi11YnlCMXA3YjBpRVNZbzgzb2JUcXlXZ3dQcWptaHZrc2VzWG56cVVUSFpwWThYWFYwS18xdVBqTXFGb3RuUDJXd3ZVakNSaGJXS1AweE9JQi0tRDI4SU8xLWdXcDA?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Fachin pede ao STF e ao TSE que encerrem impasse sobre Deltan",
+      "titulo": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
       "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGV0Ri1pN3l3YXFIYkdieXNOUzItbjZLbmxzMVc4dUxsWFE4bS0yRTJtZ0VtWFR4bXNPakV3alpCNHZ3Q3h3VmYwdTRpcmRmUjlGaVlBOFZEVmdQelkxTVZ4LVpwUXFXaDN0aTNRWWRfbnl2Y2diQnh5ZlJwVWlVaXBvYVYycll4c0xTUFlrODlVUEotNWZLdU9MaGk3OE1qT1pPS01zaw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlVlVm85MHE2N2M1cl9hLW1ZM21VZzcyWnp3RjljUjdDdjR5bkpqcTJ6ZGxnc1RwVGcyR1Azbm5ja3ZVbllIM3AtbnlSVWZFZGZteTZfcS1EUWhva2F5X1g0aXJLWmhlZ0VGMFVpUkw2SExwNW8wTjVKc2xIekdiWXJPVlRzTEpJdjV1bVpBZ1lob0prMmtDV0FnM1RvUG41?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2ZtVmNoYWtuNmJIYzlKay1pZXpGVlFsR0JtYy1ac1FQUlJUZHVHRllqTml6N1k5LVJMd0JGYlpDN3UxUWFuNnVmX2JBdVdiOEFCcEhkN0FFZkNVTlVyUl9hS0U1WmZBeVBsRmhhMVRsZG1ZelBDRDRuRm1Gam4takJ5WGtxNkFwZDNsWl9NWThzZVJqa19leHJfVGR3ZHI5cUtHUVZJY0xodW4zaTVnaFpDTTh2Z25CcEVJM1JCUkx1MUhfV1pRazl1ME50Y2E3MmRZ0gHiAUFVX3lxTE1yS044WGx0dDh5VkFtbm9hTktEeEIwLVFwRFZ5alhiNk80S0RmSnpjUXJJWGlxREliOVp5WGlrUVBxcnB1b1VDY3IydUhJZzAtNFNaLVNiN1dTRHE3Q2Z6V1NJdWV6WVh6dXNKTXFmV0RlZ0hqWjFqNGFHeE4ybjdVY1d1LW1fU1JpUEpucmQydzU0SzhXckxhcnF6S2N4MWJQNmJtU2hTTGtlSHlhVnZKck5KcFFkSVZYYWlxOXN2UHNkVnJaU1JXdmVTX0plOHVvZjRNY3ZGbFRvLXBvYTBSQVE?oc=5"
     },
     {
       "cat": "brasil",
@@ -334,10 +340,10 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNalV1QlphVXZJbWw5VFBlN2JUSF83UFE0cEQ3bnIwZnlUWlB2emVBYjFlQmltZnRvd25nZVFDOVlWZzQxVUVzeXZwUWVtYmg2N1NuZ0poN1o2SmhHTE43dFNDalJ0NFdDb3d0Mkc2RHRwbmxkM2s3NFljbzNEdzJ6XzBRUWVzLXN5dFR3VFE4NkZtWS1FcWVXa2NBaDlWMnFQanhGcjdJM2xpR0R6R0ludzFJZ1oyR1JYM2ozUUo0WnIzenRSSnVtMm5tVWzSAdsBQVVfeXFMUGpERmJkR2V2N016SFptUGQ2ekpHeU1QRV9fc3E0RTRHVW9NNWw0YzhWUFJ0blAzT2U2TlpQMkpTRVp0WlRBOS1laVlKOS02ZXlqRk94RHpfSlRFbTVzbzR5c2twNm9fQ2d4b2Nkem5LejBMSDZIWVlieGpCeXNNaVVOTG4zZXpWUzVvUDkybUVZMzNGWXFrNTlGT0NVX1JJeVFBU3FEa1FUQW5JaGVQX3FuNGNzQVgwQVhubVY3TjFmdXBEVUVsQzJWOWItT1RjWVVXb05SRTQxY2lF?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "IBGE: 19,2% das mulheres brasileiras de 15 a 49 anos sofreram violência sexual ao longo da vida; 12% tinham menos de 14 anos",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUWI4eUgzS1Fzbi1MaVVUeHY3dEVRLWpwenVaUGViSHNYRHdPeFdMSHFua3hOY1pjUTZXMU52WW43OG1FYzA2ZDE4R0Iybkh3N3hhQWp3RTJrVExiVTBoc3FGSWtYcjI3em9feEIwdTc4eHF1NmpUamtlX2pyMmx1YWx1LVkyYkZRQ2RTSzUwR3IyRndGRC1zS1Y4ekJVQ1lZMlRfdE1vT2kzcy1HOHVGTExsM29lSXd4QV9JSzAxWDRrV2lWSWdQU19LeDZUdHFJbHNYaXBBdEFZRnJ0V1U0Zm1oSGUyWlFIUlVEOEpCSWpJS1Z3UmRUY2lVLXVzQ3c5d0Zud3lRd1HSAZcCQVVfeXFMTXR6N3Y2dlFMVFFkTnNIbUtOVXhEbWFiTjZKQldncEFUUTRMVUpKQmNVSjJRUEVmQWVXME9aN0sxekxpY2RpaHUtUTNxRWtnTEJrS3Z6U3BxeGIzYzRxZVYtZWdJTzdEWjhtZjNRY2RvcHpLNWIwblJRNVpaR1Z0RjZyS0tfWU5nYWstcllTQnpZUUVnWEtPY1NVSW5PcDhHZHlUUzhVSmFDektkbXBOTlVpOHhBVjdvcXF6bzB5MEpOYlRCT1RGQy1zUG5hYUJqS2VFdGg4U2V1WE1EYUxnTDlGV2YwVU5FSWVQQ3o5Rmt1VHFNb0ZUbkhjX0c2WkJVVE9lQ0RBcFFVakIzQnhzaW44N1Q1aG00?oc=5"
+      "cat": "politica",
+      "titulo": "Senado Aprova: Desenrola para MEIs — Senado Notícias",
+      "fonte": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
     },
     {
       "cat": "politica",
@@ -352,28 +358,22 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVhlVjNhV0dudlpVTUpaNVYtZlhxeFRicUMwal9lanFneEJMWkRfWmFFQ01rcXZpZDJHbHZhaE1uYWpwT2dzVUZhN2ZkRkp0ZVdyXzJCUHZiRzFKeGx5SzJKVWpneGlPSmlLYUFrMjRiazdCdkljUmgzdUFjS3RqTWJsZTAtVk1sMzVOZVdwUFVXVlY3ZWFwUVVKYzNxNHV2bnBmenMxWTNScHIyaVFCaA?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Congresso Nacional analisa Orçamento e vetos presidenciais – 17/12/26",
-      "fonte": "Senado Federal",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+      "cat": "eleicoes",
+      "titulo": "O presidente Lula (PT) afirmou nesta sexta-feira (18) que Flávio Bolsonaro (PL), derrotado por ele no segundo turno, \"perdeu e se escafedeu\" para os Estados Unidos por medo da investigação sobre o financiamento do filme \"Dark Horse\", cinebiografia de Ja",
+      "fonte": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8teGNaUDFXUkJ6Q1RxREQ1QWdZYTc4SUJ6ckZJVm1tVi1lTDRtb3pMU0tDcGlNaXRVM3R0VUszWEdvLW41dmhIM0VlY3FhQnJ6T3c?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Aproximação entre Lula e Podemos avança, e partido pode comandar Empreendedorismo; veja bastidores",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUpvUDIwSVN4Q1dHZ0J5eUY0Qk85WWFkRUc2Uk5yVXZOM3pRelNCMW9GVklETXl6d0c2LWxweTY3c0k0eWVza0pwU1JHN2FZcXJDamtEdGlvcTZaandmRU8xU2hlU2pOa3RtQWNLSndZQjRnSkZ0TlY4QzdXX2ZhQTNQVkJfckxKMGtZTW9qeEtnY2tRR1VyTDdMdVNxYWZobnFHaGJFQU8xcGRCMHNXZnhMRmZwUUNnM1ZySS1acjFESmVvZGZOZDhXUHRLUdIB0wFBVV95cUxQTUs2eURXUWdnd2JaV2VmV3BLZXBZcWQ5SDdnZGV4Nnc5cGE2SHlJVkFzTExxNjJhd3JEdlJBYkI0WVhfWFloVWpHa2xCVzVVQ285M2hvWkNKSjZmVkk4bHBZd1VQR1dwRGM2Q3ZDRDctZmZxZ1ZieGZ2b1JCQ2VzdHA4YlNnM3lzX3JnX1dsZVFvczJybEFJSTg0T3VKbTlIRjMybklheWZfTW9rckV6ckdNVTQxQ3VGRk40b2VHMG56bzdieU1GTmdGWUFLbWltM05z?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Deputado Luiz Philippe de Orleans e Bragança atribui derrota de Flávio Bolsonaro à atuação do governo Lula",
-      "fonte": "Portal VV8",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2w4LU42bGkwZWFvQ1NGOXNyd0ktNzMtdHFWSUVCTjhhQ20yYWNxZ2Rib3BaUzJFa09CZGYwYXV2MUNGR1NVNWM1NjdLZDFtU2N4M2I3SGpVVUpKSjdqRHBsTFBfSDBlTldIcHdHVnNMNXRZX2J1bDVjbU15MG15aVJiQjc3eURYRWloNWxLUjJXbW40Z3pZTUVYdkEwYVpBV3IzSjBRRU9VVHB3ajVuQ1kyTnVlWTd4VnI2SXB4ZDduNE9tSTdlR3ZiUHY2dEF5cTBCM0UtcVpSc0J2eEE?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio diz que Lula envergonha o Brasil perante o mundo",
+      "titulo": "Lula volta a dizer que Flávio deixou o Brasil por medo de investigação",
       "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXVVQjY4MHVsMldsdTFvN0lqMm5BR2NNZjZySVdEMm0wcWQ1UVVMbE8waEJHZmpHSlM5cFlpNDQ3VExkZURYcm5XSlVBTW9QazB4WDlWLXZsc25WOXpnNUJmeTVkbW9nbTJ0WGxhOUltSE9Mb3JFOVJXUEU0YXdKTlhaTzNzU2VrRmZ6TXNVdU1xODNZQy0tNlRGSkQ4dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEowd1ZtakVxalBNQUtnbG0tZXVTZDdIaVRBdmQ5dG9ta2xvY015cjhrYzhMUDFER1dNWFRjdWpEOU9JaF9POWQydDNZTTBEek9KSVliWFFrZFl3aEUxZWx1OXNmMlNfS1VBc29mcklUZzJrV25xNW9uUkVFT013MGFPTWRMQm9wVDU5SzJWT2NpU1NWb2JNWjdjWms1Z3d1d2poWF9ha1U0Nk9tSVFKZXlUYw?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula diz que Flávio foi buscar proteção de Trump: “Perdeu e se escafedeu”",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVF2RUFnci0zYVRBc3F0d2dnUGE4VEVBTTdhcUZzM09Cc1d4OFdfdV9mSFR2SG00UTl2ZVZhZ3g3TVltOGRGZlRWQjJEeUxxNVVObmNuMjA4SXF2bS1UWHEzcHc2bjgteUo4aXBUOU9JdHJxdzZoYUUwci1FeGRxdldFYXlMcEJPX2hIcEp3NDBvRzB4VHp1cXFNdjVQWmpNb2Z3ZDd4ZFFVZVlhNF9tSEZXS2c?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "16/12/2026",
+        "data": "17/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -1536,10 +1536,10 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-18T13:17:15-03:00",
+    "atualizadoEm": "2026-12-18T17:38:08-03:00",
     "ok": [
       "BC selic",
-      "BC ipca12",
+      "BC cdi",
       "BC ipcam",
       "BC igpm",
       "BC poup",
@@ -1550,7 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
+      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
