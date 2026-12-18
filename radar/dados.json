@@ -167,8 +167,8 @@
       "anterior": 163610.0,
       "minimo": 165026.19,
       "maximo": 165026.19,
-      "hora": "17/12 23h23",
-      "ts": 1797560614735
+      "hora": "18/12 06h42",
+      "ts": 1797586953587
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6648,
-        "var": -0.03
+        "valor": 5.6676,
+        "var": 0.02
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0808,
-        "var": -0.08
+        "valor": 6.0761,
+        "var": -0.15
       }
     ],
-    "acoesTs": 1797560614735,
-    "moedasTs": 1797560614735,
+    "acoesTs": 1797586953587,
+    "moedasTs": 1797586953587,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,63 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "BRB 'continuará 100% público', diz Celina Leão; acordo com governo federal será analisado por Fux",
+      "titulo": "Galípolo diz que solução para crise do BRB deve priorizar clientes e credores",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ3hlNWJzNkR0WVZrcjBJN3QtYTdtU2pqVW1mTUNaUzFsWmhxQzB4dWRkRFFScEtkeDdpcEE4bHRxTTh3eU96UG9SODVrdXUxOTNOcFF5UWRGSnFTSWlzaXU1ekFOSmhGcEdhNDFoS0hKMV92eWlWZnlSMjdna0M5ZE9OTy14Mlh0QjB0SlBaWUdpMHpWZ1Uwd20tQTZjcDlEN3NvelRHUFU5bm1nWUxoS1Y5Qm9sbldCeV8wLXkyWE1zUmJ0S1oyNUVVWWJGeUZ6eEpVX3JfaTNRUC1Rci1mLVZuNTFFMHFoZVRwSEc0Q1hvdk9tUXlfLdIBhwJBVV95cUxQUzBsWU54VjlyTFlZTFJXVUVvSUE5dXJ3Qm91eGppbW9HZjZ6Z3pVYVR0Yklvc2hBYWRGb3NYWDF5dXkyS2hXQlF0YkxCWnk1NTZvaEtfQXZhQzFuUGhqTWVtS1N0SllmOUlJamlFUkxjMVFYcU1hRlVxSFdWNFBVZGlYaElHOWpmQ1VnZEk4R1lRWTRsdVpqaG5nWF82NDJXQjhOZmpveHlEd2duR1hscGtRdDd1YWp4OC1qZTZQSEZ0YmJNWDgzeTEwUTYzOC1wc1JqN200djVaN2lQdkZiVVZzb0daYzgtVzZ1X1FHTElNQVZieTA1TXFwdlV0ZnZQZzFfU2lzWQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWUoySVkwTkNoZjdtaG9tb3JqRkkzWUJwUzhKdHhsMXFNR2pYV0NWYzFxTUVvRlAta0Y3Vmw5dHp0OHlpWXQ2aXo3M2VXYVBnM0tUUktjaFV1dmE4UjRPVVRab0drZ3NzY3QwSHNxcDVWd3hrVjREbDFsd2Y4Y29qY0RXM2hWRkM2dHpyckZ2ODhzUHJuQkFwVmdPYlNXOGs1RXc3VVpUXzJjWFVnWHZDajBSV3c1TE1sZ0RSdS0tQWJBWklXZFF6OEJkS2VOc1pKeUdlcHVkdVh1emwtQlhsS1A0Y2ZMTUM4WXdySzhZTWJWSjjSAYICQVVfeXFMTW1VWHJhM2tPT0ZvbklxYVpNckl2Zm52T3VuUHB2cGJoMUVpa0lLNmFoaEdrbnMtd3VNMUJlcjVfN3hrOTlTUW5kM1BYWk1xQW1MT3h4eDBlRi1pclVpcEJNX0dTVW42eVJ4eFdzeVgxRHFYZ1VkQ3NaV29HMnBLS3RhMlluWWtsNkdGTy1halBxbFpaUS1Nb1loMFNNZkp0U1hiSUt0NHllNGxody02RFdGR3NqX2dDSlVRZzB6enJzSjBNNUd2U0JLelZCVVdwRnRYS3pvdWx2RkRGS08zbjNFSzh6Y252QkpvaVUtckxMbmtGbF9NODhpYk1oSGpVYXlB?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic",
+      "titulo": "Raízen (RAIZ55) vai devolver R$ 118 milhões a acionistas após aumento de capital; veja quem recebe",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQXzZWbWJITnFPeWtMcTM2VnZvU2FUSHJ4S29TRzRseE15ZlB3UVNSNGh6Zlp2R1p2TDNxTTl4dTJLRkx3ZlJNand3a1psUmVKbVhoVnBCNHZuS1dwNGphUHBZS2hFU3NLdkd5VlcyZ1Y2OVFzcmNLMWZfZERTMzdZSTUtM29iWHV6N1BpZk5BaUJESXB5TmtiMmdwckxQSXo5YlRNOWUxOEFsNjFER0xIMzB3dkxial9PRWNnVGVHMzJqaG8?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Ações nos EUA disparam; Nasdaq sobe cerca de 4% com setor de techs impulsionando alta",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjBGQUNMbFZXUkYteDF3cUNDeFgybTUyUW5MNEw5eUJaRGQzUVFsRzhzblJKQ0NIMEtHUFJ6RUFFQXJuUTY5R0xCY2N1NHpCVGVUT0daY2VZcU91VHI3TjFWcERMTk5GZng2QU1XTVF4bGE1UHZkemdHYVpQZXkwenNhSFBmOG91VWQ00gGQAUFVX3lxTFBFVnR2VzFWLVJQYTVtY01oWVdCVEY0SE9kaVMxRTFsTTE5Q2U5R1pyaUhGTFJ3d0dDRzVRR1c2UjNzeWt5MXhxd2dMUmRSeUxGVEplaVpFSi0wSGxTRUpIT1pOTE45cHhhNlg0TXVobWZKMk1jRFpIQ3g0a2lWNXpOazRRQUViSnNSemU5NTBpeg?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnBja2NqQ0tvdnlvcTA5TkpiWGNoV0RtQl9FdjZSa1RjU0JGMEdCSEhOZzBaWXAtQzRrbGFvZlFHOW9hZ1VkZHVTcGpKMXFPMENQT2lNOTh5X2pMSFRkZ3hsVG1oMHFYUHJuZmdZbUpwSzR1ZE9HWnRwbzlNSXVWblpUcjREamQ4Y2x4ckplbmNoVW5Lc2JORlNmUGpGWnNvWVVSMFhzVGZvVFlLaDUxdHM4VldBTmkxUGRYa180T0VaRGZB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDhIczJuNVpXZTJ4NGpjZFdGb1hKS3QxTFFHRGo0VU5hdmQwdlprWWRzUEVyblN4bFNkLWtYU09HdjItNmFSbEptb3NPOF9CeG5ZWWRBdlhwZ29ra3IteEFzaFlBYkNmeWZXQkt4WVpXNzN2cnJxVVFEdjJEZFhydnNHc0YtYURqaDFieGJYSDQtRUlyQUdpOUhFdHUtZUtPSWU1WW9RbDJRcmZZZlJMVXlqYVnSAboBQVVfeXFMTkZaRTdOSlpoOFVXN3ZJazNsV2E0WFNQUER0eXZsWm1TTUNRaHRsUUtvN19lbjlVS09MWjlUZEZFQk1FOTdLTy1tc0VWTVhwblZUdVVxZVhoekV2YWpWekVpdjF2SDRVYVR3M3g3RU5tbk1JalJ0a2JVZThYY0FPdDBXWHZYaG1HSi1uQWczUXllZkdPMWl0U3FLVVNta25ZTUZkUVpUSjZ3T2g4SldZZHFnVWFnbHFmdXJn?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+      "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+      "fonte": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeG9pZzdTYVFsUVE2cWVoNkxmX3cxOFlKSDBXYWZOU0RXdGpqcy1nODFWMzRiVmVpYndTb2JfNUJPTE1reG1sazZ0N2FxTjFBcVRBSE02SF9QenQ0b1c2N3I5Y2pqQmVmZFg1RkZIQ19UTGJWanZnRHJneV9wd1R5RlBKekZlSzlPVkFSZ2RMaWZlelNCU3AxOUgxVk5yelFRcUJ2emRZeWR6VVdoVl96YlpWLUVaVTJNNTdvRWVHTl9DRms2UXhYTzQ5QVZJZUdac3hSRDFvcTlCMmI5V2d1TVBHdlhGcGFMN1prZXlXM2RyUTYz?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Leonardo Valverde, investigado como elo entre Ibaneis e Vorcaro, é preso em Brasília",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUp5eGZXRUJ1X0lqYUVmTWtNYTJxVDc0Wm1XSnZpeVV0dWZQMTdqbUVhemYtTGhlZjFZZVVBblMwUUItN2hsWGE0b29yTUJCY0QxeURhNFRZRkJtUVZPTkxDMkVWZllKVnhWa0l2c0hlTjNJREpSZGJENjlqcHBxeE9ZX0lMclRNZmNSOUtxUHFVSHl1ZzV2NDNaMG5zdTVVc3IydVVkcVhROHB4RTcyX2ZuRklFS2lLWm5CeE1wakJtOHprdlduSVphbTZYYlhqRlZJQnM4UVdPTVdLcXhmNGo2cVg5QkNaOHZQdzdISFF5TzJHT1I4RzI5Q2tGNHMzanfSAZACQVVfeXFMTjY3NFF0SWZtOGtnVzJGZ2MxRUxOeThNRmcwZVBNLVJjVnd1UzBJOHZLX0pabkxRMlUzaktDc09veFNicUFabzBDbzBKUnB2YVdvajgzU1FnQld4dDAzYnVyUnVPOEhGcmcxX09YdW1hVXBOWW9WX3p4VFJpM1pRbGt6czMwSFdwNG1jT1d1eVVUU3BqbllRRW83VktDbW5MeFI1ZE1SSEkzbmN5WGY5bE5QQXZqSzItSjVQS3Nha0p2WW0yOEFNSm12VC10WWNsN1hjQWdiMEZEU3dqMHN0TzNnMXVuY0g5ZDNCeFF3bFZ2a0ZuRENiNU1IdlNmTERrdXVMN0U4S0tFc1RvU094X24?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1haVU5NZGJoc1FzOHVUaVRuRzZ2ZXFEaEh5R3ROX09lRDBPTDBnbU5vcG1LWkdpRVBocExXX2paNjY1dDFHUDZlTG1ZTnUxWXpmenctemRSdWQtQkkwczFkTjFXU2M5aUN3blV0SUxVRXQyVWhaSnA0LWNwUHc1ZjhiZXpVSWRlNDJzZmcxeG5TMWVNUjAyYUtwNWlIcWxrcVJ6SldENWp2bVlWTFdURjE5NGljUnNzUk1XTG82c1ZoNW55b2dQczd6MDlFanFrYjJF0gHiAUFVX3lxTE5XczhfZjlmX1VDTGlaa0t6dzRhRHMzNkZwNmdNT3FTZFpaRDVFUUlWMTZNeEpUYVdlNXdEMnp6M1dETmZnUjZXSWIzOWdWMl91azkwWjY0cVdyV2dObDlFSUJNRUZYdHBfT3k5OHpRMDBkc2JRTkFvV0dWNVpRS2VaSEpvYnl3R1ZyNUdWYWJwaUVURE9taVF3MFNzQnlRQWRCeWZaeDdpNERrQU9OTXVidEQ2M290V0Z0eFRNUnR1Yy1tUzdsTlV5bEFPOUw0R0tuWmhyWDgwbm5iZTNGVUpZX3c?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Quando SP teve a maior chuva da história? Temporal da semana entrou na lista? Veja ranking",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQnZuU2xLZTEtcnJqSVdaWU16Y2pxQU5qb1JVTFZMZjhaaWRwSVlmZHdrTG0xbFpXOE9sTHRZYlV6ekJWWGdZNklCdkw3bVl6U3pkdVR6NUdfN2VlWkxuRnRqM1RXVW1uc2NYTGc3Smxnbng3NmZVa3I0bU05NDFrMlJYc25CZXFwdE0wQ19GcERSdGZSY2xMMWtUcldqZU9UTHhzb1JtamlFLU9lcW42Mml2cUVrOWo5R0xhLUdVYWFUUUlGdHppQ9IBzgFBVV95cUxNWHVEZFJSX05CVm5pTFI1ZEp4eU9PQ0VzZzFPMlFIVk96UjBBdlRJTFZkZV82alBIa2NjRkhFd3M5aFNBa1BCSTRYWDYxbFBENUk1Y0RHVnN2eklhcTdGdjVXMzFNdV9oeGtVNGVTSUhHYzByNWZJa0NlaUdxUlRGaUxiX2dtNkRzcW9rcVpSU0ZiY1hyZExvcndDSUZtbG81RHBDOEUzWkRrYnRxNHBaOXBOZmJlZTFqWGJaTHZpd0FKMllONlk1SHMzMTJIdw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Dino dá 24 horas para TRE-PR explicar diplomação de Deltan Dallagnol",
+      "titulo": "Leia a decisão de Fux que restabeleceu diplomação de Deltan Dallagnol",
       "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUtJbzJLUGltUzJjdVloclVwVkpYa2loeVBwaEhEbXIwYzYwV0E4WHlPQTliZHJPUkVoTjcwZGh1YkNvNERaeldOd0JwOWdmdjBnVHJhV0xCQmN0TDlIclFySUozTGtpV2NwUXVwLTNIUUtDRk9Dd1o0S3V3Y3VmUzdCRmtadGtCa2M4ZXE5Mlh4cmxKRzBJY2JkTHFWenJfOEU0ZHBvZE84YXFDenBz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXpjb3lsQWd1U1pYb1BVNFo1Q21DUFBrR18xWHppbm1MbktzMF9naXFVMlZwT3NZaUVhY3pIQzhEbENFT2NTSGZBS0xBUGItYWVUa0dUUmFVOXlKMzJLU2xLNTk4bmZWSkVFY0V6QkE3NEN4TExWVEJTd3ppUEM1VFZVdGZrcU1Qa3dVa1N3UjRYbDRkazNWRTMwM2FvUS13M0pXVWdOWVZPdE41N1NV?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso derruba 17 vetos restabelece reajustes de servidores",
+      "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGpzVElNOEd2enpsM3FhUUZKVkZFTFJNem80bG5ma2FVVlZJVnNLWVVXV1czbHBiWVY2d1RERXc0amJQVy1qbHI0TkRCNVlQVVpTaHVMd19DbV9XMk1hbWhfenpPN1IxcVpuS0pKTF9rYklpbzItOGo1OUNEaVJoa0JuUGlVa2xabTBmeFZhbUVodGN1SGt4MlEwVGlNTS1LMUtnd3BBYm5MV0cwU2IxQ1pzdkJDNzktdTVtVnVVbw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3JmNDlnYklfWlN5VVBYdlNPWVJsUEM4SEN4OTRUbExFV0ZiZmF5OU1ZUGNacUcwcFRLeV84aXpKMVN5bFVaUko5dlZJdnFKeVlubC16YVdndE1mNHBQbW9qR1Qzc1dTem5OZ0YxNjhuczdLTVByc0tOU0xndGRuMWRMUEVMcFh6TzZZbC0tQW1MVjVBd2JpMHVuZV82N0RrVWlBa2Q5b3djTTRCZ044UWVXRkEyVjI3cHA2UHJFSDN0QQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
+      "titulo": "Congresso Nacional analisa Orçamento e vetos presidenciais – 17/12/26",
+      "fonte": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes",
       "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzI5TWU0RFZLcG5uU1JOTld5bGFtWl9Lc3VDV2ZiWVBjbVg2RDNhVWM4RVhSM2tKSXBmVTVqZVl2QXp5TE9iUjBrLVgzbWkxVk1McGVmdVU4UUN2MTlhcnpQZWFpdWEyLUtnenZfUEJnekpCUXdKMHQzbERZdTJtMXhMTzFRMXJYX3B4bS05R3BvSjRFd2t4YmJqQk9fY3BSazc3NE5kQXlfVklIcUthRXFoSkFHdG1weU9adm5FbWRMa3lPVHl2QllVZnl5cXZpMWlpbTFqNA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjBLRml3WWZtYjJLN0NCVWNNbVBQX1ZFQkJyR3NuNllRV0J4dWFaenNTendOcTZjQ0JnTmJKS05vVWx1cVlodGltejd3Z3RjdkVOcWJNeTh6bzFGZnFpbERkMEJ1RUZFNkJXeFlGcTBVc3l4R2hHbUdpZ1NVNmRmdDMxLXdsQUZPNllJSldrR1RBYmRpSC1kVTBrYzl3UFFRMUpuSDFVM2hsQ05sQXV2LW1haHAzWEtnUE51Z0NYR1BHMjQ?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR0hSYVpQZ0VIOUpUTkxDMFdjaTg4S2RSbE5kdk0xY05hbllWMzJadE5fYmxVVUJUZzFNTVNMQzJTQ2I0RkZpU3BJd2k5aVZHOVl2X1VneGlTbHJ6ZVpZc3Z6emhkWHlmRzhjOTliaHVRYVNRUzhXRG92WHluMTI0Z0Y2alo3OHItUUxzZDhEeWxYdVBkWHM5WjlGOWhoQXU3WW91RG9saE1panNGbVc5YkJuTFZDMUxsdzJScHZnUlR1bmZjdEdFWW82ME42a2VNVTdIbVdSOTJiY0NJal9iM2tZb3d1R3lNTjRvY1dtRFfSAf8BQVVfeXFMUHVTaVRKQnpVR0pYRG9OMUx2VkMxNlhvNjVHbXRxSzVVNlI5YVA2b1EwQ0x2Ri1rMjBlMjJFUWs1YXJaYzZnZUFycGRvNVBxOURXNm1zZVpiamw2WXI4RG9aZTlLMWRUazM5Tm1EVXFsaGU3LUdNdTJ1UTBybXo1Z1BMVG5pNXdES0hXQkhfVTVEV2kxWGM5SVRNdVlLMnRmaUhZVHg5NDVSVWJQZEhOWmhueVhYMi1qdWlVTnhIaWtfWU9PQWlfWDNIcUtyVHRJckJSbEJTSU41a3J1eWQ2YWItMVVRLWh3TVpTSUszckVTQXVCeVQ5R1RPTUQ1TkJz?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Deputado Luiz Philippe de Orleans e Bragança atribui derrota de Flávio Bolsonaro à atuação do governo Lula",
+      "fonte": "Portal VV8",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2w4LU42bGkwZWFvQ1NGOXNyd0ktNzMtdHFWSUVCTjhhQ20yYWNxZ2Rib3BaUzJFa09CZGYwYXV2MUNGR1NVNWM1NjdLZDFtU2N4M2I3SGpVVUpKSjdqRHBsTFBfSDBlTldIcHdHVnNMNXRZX2J1bDVjbU15MG15aVJiQjc3eURYRWloNWxLUjJXbW40Z3pZTUVYdkEwYVpBV3IzSjBRRU9VVHB3ajVuQ1kyTnVlWTd4VnI2SXB4ZDduNE9tSTdlR3ZiUHY2dEF5cTBCM0UtcVpSc0J2eEE?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -368,12 +374,6 @@
       "titulo": "Flávio diz que Lula envergonha o Brasil perante o mundo",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXVVQjY4MHVsMldsdTFvN0lqMm5BR2NNZjZySVdEMm0wcWQ1UVVMbE8waEJHZmpHSlM5cFlpNDQ3VExkZURYcm5XSlVBTW9QazB4WDlWLXZsc25WOXpnNUJmeTVkbW9nbTJ0WGxhOUltSE9Mb3JFOVJXUEU0YXdKTlhaTzNzU2VrRmZ6TXNVdU1xODNZQy0tNlRGSkQ4dw?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro chama Lula de 'presidente fake': 'Você envergonha a nação'",
-      "fonte": "Estado de Minas",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzlFSndoaWRLNkpOenJCVFl2ZUxLZUFkZXNIZUdkTzhHcE5NRHAzREZwUWFRYVhuLWxVemZzU2R2RDN0UVVkZ0Y1Z3V2X0RwOHdnTzFtcUcxN1BfRmNBSS1hQ1Bqa2IzeFp3VXk1UjlSWENYLTR5RVU0R0hhQkx6ZWw4UnpQR1ZUYmNFOHNHM05BOE1ZeWRma2Zxeng3SWFVNlJvSDU4ZDA1dDE5STNOZnc1cDdvbDI3RElDQmd0d9IBxAFBVV95cUxQakVQdmNkZXZ6TUJ6N0MwcWJ5NjRsMUUtcHRQSGMwV3JfWmg2dE1FN0xiX2xxbl91NmpSSGQ3NHVNRnRLMEZBdFBfSzdUcXV4MW9WNlBodTA3amIwWThJUHNRNFBVMzI0Unc3bWgyOEhVYllHdXBOZ0p1NTJYSVR6SFlMTExlTGJZaW1heVg5bnhndFFVTTdBamF5YTJVOHNuSHlXYkdZbFEwMFE4Q0Nmdm1ON0owVmQycGhXTlJMMUd0RHRG?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,14 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-17T23:23:37-03:00",
+    "atualizadoEm": "2026-12-18T06:42:35-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
