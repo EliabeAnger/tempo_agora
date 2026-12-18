@@ -165,10 +165,10 @@
       "pontos": 165026.19,
       "var": 0.87,
       "anterior": 163610.0,
-      "minimo": 163644.16,
-      "maximo": 165829.3,
-      "hora": "17/12 19h50",
-      "ts": 1797547823707
+      "minimo": 165026.19,
+      "maximo": 165026.19,
+      "hora": "17/12 23h23",
+      "ts": 1797560614735
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6664,
-        "var": -1.65
+        "valor": 5.6648,
+        "var": -0.03
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.085,
-        "var": -1.13
+        "valor": 6.0808,
+        "var": -0.08
       }
     ],
-    "acoesTs": 1797547823707,
-    "moedasTs": 1797547823707,
+    "acoesTs": 1797560614735,
+    "moedasTs": 1797560614735,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -323,45 +323,45 @@
     },
     {
       "cat": "brasil",
-      "titulo": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
+      "titulo": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdnl5MGVoRnYzQ1o1MnoxY3BmazlDTWN2ZTFhdFB4aUEyQzJnQzl2emthTXJRc0hFNUpfMlF1bjM2OWROQkJ4ZldFWXFMQmM2Qm5ReGYxX2N0SE5JbDlBTkZyTFR6SWJidWM3T3E2bDE4TVd6VzhRcWotSUVneW1wZjJvMC1wNFl1UEVsRUJFRjkxVUU1d3U2VE56X0hMRThUM2RUc0FESGRnbzJJb3c4VFdSYjd1M0todHNoRzBTTGdNQmVETm1UZ2lyTGh0MXl0X0xpYkxUZzYway1xODRJTDNNQ2MtcVpW0gH3AUFVX3lxTFBHT2JUd1RyaTBLNTBYY04ycUZNV3NJMV9KX1ZuQmlxMlhWQjlObW9tTnd3bFYxazVBXzZTYzZXeGY3X3VhSG9VYVVMN1dsYkZTalJvOUdEYnh5ZWJRcFJmM1JTanA3Mk9QN3RPZWFkdDBxTXBkTnBDOUlRcGt5UnNzbThpamN4WG53ZDJHVm5najhSTk0zcUlqVmlGSTUzcklhNG1nd01yR3A5T3JiZkxzcTF6dzN4bjQ5ZmF3UjRBTGdpRXBUalFrSlFaWlFRWUhYOWl6cmhQd1h6WVJEQ052dVRPM1FyTVp6bnlGaDZCNGxmNWdxWXM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUp5eGZXRUJ1X0lqYUVmTWtNYTJxVDc0Wm1XSnZpeVV0dWZQMTdqbUVhemYtTGhlZjFZZVVBblMwUUItN2hsWGE0b29yTUJCY0QxeURhNFRZRkJtUVZPTkxDMkVWZllKVnhWa0l2c0hlTjNJREpSZGJENjlqcHBxeE9ZX0lMclRNZmNSOUtxUHFVSHl1ZzV2NDNaMG5zdTVVc3IydVVkcVhROHB4RTcyX2ZuRklFS2lLWm5CeE1wakJtOHprdlduSVphbTZYYlhqRlZJQnM4UVdPTVdLcXhmNGo2cVg5QkNaOHZQdzdISFF5TzJHT1I4RzI5Q2tGNHMzanfSAZACQVVfeXFMTjY3NFF0SWZtOGtnVzJGZ2MxRUxOeThNRmcwZVBNLVJjVnd1UzBJOHZLX0pabkxRMlUzaktDc09veFNicUFabzBDbzBKUnB2YVdvajgzU1FnQld4dDAzYnVyUnVPOEhGcmcxX09YdW1hVXBOWW9WX3p4VFJpM1pRbGt6czMwSFdwNG1jT1d1eVVUU3BqbllRRW83VktDbW5MeFI1ZE1SSEkzbmN5WGY5bE5QQXZqSzItSjVQS3Nha0p2WW0yOEFNSm12VC10WWNsN1hjQWdiMEZEU3dqMHN0TzNnMXVuY0g5ZDNCeFF3bFZ2a0ZuRENiNU1IdlNmTERrdXVMN0U4S0tFc1RvU094X24?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcG5qc3d1T1RzWUstY0VCaVloSDhQTGx2dU5EUlIwTU9pSkhlbXVnMmpmcmZGc1FFTFhrekg3NXRISm10c3NRTXpVME1SMDgycm1wRl8ySlJ1bzk2dkJOcHhMaUlHM1ZEQ2xGYjM4S201N0lxMEFmYWVTUmlIY054RjFpR0NoeWVFVUVVYmN0TDFGcURZQ2RTbjFjZGFubjA?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Vai piorar: chuva que gerou caos na 4ª em SP deve se repetir e agravar no verão, diz meteorologista",
+      "titulo": "Quando SP teve a maior chuva da história? Temporal da semana entrou na lista? Veja ranking",
       "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc0JSYmRZZF9KLVFieW9qYkYyVl9TS0JlSEQyLWZlTXpVR2g4OXhCNE5iWjkyZTJsQ1NZV01DOG5hMENNTFdRRUM1R0hsd0NCdG5ubE5qMFpoVFlPZXlsNWUxc0h6a0lieEk5TzVoWWx5Y1RSTm9nMzl3d0NLSUk0LVBSX2ZNS2ZHU0JpZ1hnby1SQ1V5LXhmdzkzOFVnTVo4bDBySUJFRUZZLTNoUWZYU21jOU0zVDJtTFpsUEZ0ZWNvc1ZYRHdLbDZvYkZjS3NXMFpKNNIB2gFBVV95cUxPeUV4RnFBNmg3bDZwN3pmVEU4ejhJZTBsVEhyS3pZQ0FuSFN6Q05qN3RJREJkd1AzLV9Lb3VoRDFJbXpwckNtbUhublIwVm5qSThqNjdqRF9HdjVsYmlBcW5mUEItQ1N4VVdSek1iT0JCdHdpNGV2QjRtX2NuOG1nUWRrUTczS240TW11NFlwZXRYTFhwTkxVemhENWlNS0F4M1hkbElRaE9tZ0dzdUZIM2xtTEVIZEo3QUpFeHEwWTYxcGJYb1FEY2tIVF93VnU4NjRxUGZLQk9zUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQnZuU2xLZTEtcnJqSVdaWU16Y2pxQU5qb1JVTFZMZjhaaWRwSVlmZHdrTG0xbFpXOE9sTHRZYlV6ekJWWGdZNklCdkw3bVl6U3pkdVR6NUdfN2VlWkxuRnRqM1RXVW1uc2NYTGc3Smxnbng3NmZVa3I0bU05NDFrMlJYc25CZXFwdE0wQ19GcERSdGZSY2xMMWtUcldqZU9UTHhzb1JtamlFLU9lcW42Mml2cUVrOWo5R0xhLUdVYWFUUUlGdHppQ9IBzgFBVV95cUxNWHVEZFJSX05CVm5pTFI1ZEp4eU9PQ0VzZzFPMlFIVk96UjBBdlRJTFZkZV82alBIa2NjRkhFd3M5aFNBa1BCSTRYWDYxbFBENUk1Y0RHVnN2eklhcTdGdjVXMzFNdV9oeGtVNGVTSUhHYzByNWZJa0NlaUdxUlRGaUxiX2dtNkRzcW9rcVpSU0ZiY1hyZExvcndDSUZtbG81RHBDOEUzWkRrYnRxNHBaOXBOZmJlZTFqWGJaTHZpd0FKMllONlk1SHMzMTJIdw?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Dino dá 24 horas para TRE-PR explicar diplomação de Deltan Dallagnol",
+      "fonte": "CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUtJbzJLUGltUzJjdVloclVwVkpYa2loeVBwaEhEbXIwYzYwV0E4WHlPQTliZHJPUkVoTjcwZGh1YkNvNERaeldOd0JwOWdmdjBnVHJhV0xCQmN0TDlIclFySUozTGtpV2NwUXVwLTNIUUtDRk9Dd1o0S3V3Y3VmUzdCRmtadGtCa2M4ZXE5Mlh4cmxKRzBJY2JkTHFWenJfOEU0ZHBvZE84YXFDenBz?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário",
+      "titulo": "Congresso derruba 17 vetos restabelece reajustes de servidores",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ254dTRKTFZ6anRHSjlxQndNQUFFWEpmU1RZOE1sdWQ4b0F6VzdXdHQ2UU9GRkpKU1U1dEZxTHZQTUtha2wzOExwNHp2ZnRoajM2X05qbmk2WEVXcHBnT2tOQ05qMno0UzdWTXdGZHJiajAyMFBGMTk5d3kxUXhJVVlQWmdYNW1RNENkUkMtUG9CUXYzUlZPcWtfQi03VWctTzlqX3BEQmVRSF9TaXJOczlMNV91QmlabTh4bzMzejE5Qzl4Ymc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGpzVElNOEd2enpsM3FhUUZKVkZFTFJNem80bG5ma2FVVlZJVnNLWVVXV1czbHBiWVY2d1RERXc0amJQVy1qbHI0TkRCNVlQVVpTaHVMd19DbV9XMk1hbWhfenpPN1IxcVpuS0pKTF9rYklpbzItOGo1OUNEaVJoa0JuUGlVa2xabTBmeFZhbUVodGN1SGt4MlEwVGlNTS1LMUtnd3BBYm5MV0cwU2IxQ1pzdkJDNzktdTVtVnVVbw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Sessão deliberativa ordinária – 17/12/26",
-      "fonte": "Senado Federal",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+      "titulo": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzI5TWU0RFZLcG5uU1JOTld5bGFtWl9Lc3VDV2ZiWVBjbVg2RDNhVWM4RVhSM2tKSXBmVTVqZVl2QXp5TE9iUjBrLVgzbWkxVk1McGVmdVU4UUN2MTlhcnpQZWFpdWEyLUtnenZfUEJnekpCUXdKMHQzbERZdTJtMXhMTzFRMXJYX3B4bS05R3BvSjRFd2t4YmJqQk9fY3BSazc3NE5kQXlfVklIcUthRXFoSkFHdG1weU9adm5FbWRMa3lPVHl2QllVZnl5cXZpMWlpbTFqNA?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Análise: Descolado da realidade, Congresso aumenta emendas",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN1czOXpDTkUyb3kxVlJXNmxuSGpGeHhCTGFzd3ZBbzJjV0h0Q3dhV3M0NERVVXZlV2RoczlOYlpoSTNKRnRzdXVYTU1VdHNDVUtEM1dvS2JoeGItN281MjhESXpIVE1EN3ZFWGdfanp6V0doaFFhTGpfeG5LQUY2cTdRdmluR2FXR2NSYnI1UHU3Ui1HRkdjdzZYMkJRWl9DVU80enF5YWFscWpzTmVOU2xsV1d5Zw?oc=5"
+      "titulo": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR0hSYVpQZ0VIOUpUTkxDMFdjaTg4S2RSbE5kdk0xY05hbllWMzJadE5fYmxVVUJUZzFNTVNMQzJTQ2I0RkZpU3BJd2k5aVZHOVl2X1VneGlTbHJ6ZVpZc3Z6emhkWHlmRzhjOTliaHVRYVNRUzhXRG92WHluMTI0Z0Y2alo3OHItUUxzZDhEeWxYdVBkWHM5WjlGOWhoQXU3WW91RG9saE1panNGbVc5YkJuTFZDMUxsdzJScHZnUlR1bmZjdEdFWW82ME42a2VNVTdIbVdSOTJiY0NJal9iM2tZb3d1R3lNTjRvY1dtRFfSAf8BQVVfeXFMUHVTaVRKQnpVR0pYRG9OMUx2VkMxNlhvNjVHbXRxSzVVNlI5YVA2b1EwQ0x2Ri1rMjBlMjJFUWs1YXJaYzZnZUFycGRvNVBxOURXNm1zZVpiamw2WXI4RG9aZTlLMWRUazM5Tm1EVXFsaGU3LUdNdTJ1UTBybXo1Z1BMVG5pNXdES0hXQkhfVTVEV2kxWGM5SVRNdVlLMnRmaUhZVHg5NDVSVWJQZEhOWmhueVhYMi1qdWlVTnhIaWtfWU9PQWlfWDNIcUtyVHRJckJSbEJTSU41a3J1eWQ2YWItMVVRLWh3TVpTSUszckVTQXVCeVQ5R1RPTUQ1TkJz?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmxMMEUzc2NXdU5rXzZobjRCdDJCdDZRMFpzSkRrTFdWQVo2V1dPTERkQkdQLVhCVkVlTFlScWczMWFzZlJFc2VlWll5dWZndnd0eTlSMWxfamZicklwMmEybW42dnN1Z3E4bXFqVVZyME55MTI4bV9nQzllSFV0MGQ2OUhaWE5ZckhRU3hwclpjMnhVTUdCU3R5T1k1eXpJSWpUNGg2VHVSbVpiME91RTM2aEZuYWFqRmJWS3V5UXA0ZHBKeXd5UXZWbmhsN24taFHSAeABQVVfeXFMTkg5bXZzbjRBSHZHci03VjZROHBQWktVd2FWN2hxRGNvUmxvZTRIdU9qWnIwNUlBdmk0MldkczZ6bTdtbkh4aUJSS2FFR2FrampjN2N4YmRlblcwSmdUQnhwb2pWRWZxdFF3RDVLRDZXMVdqM3hoRE1YLTdWVmFJdEM1ZWd3OGJpSjFTYUNZeHJ3bVFDUzdDSGRMQ2JSRHAwajNBcm1veDljcXcxMGpZTFAtUlV5REhWcE1BNFhYRlVMTEpxQVBuX1RadHBHcGtibXUyY0pfUGY1Vi1TdXZJSHo?oc=5"
+      "titulo": "Lula chama Flávio Bolsonaro de 'mequetrefe' por ter fugido do Brasil após segundo turno das eleições",
+      "fonte": "Rádio Itatiaia",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEJ4Uy0tTEdVQWs0TE91bHJPeUswMzEtSXdUaFBFZkZRTV9WNmhxUk9ZNGJyRzRST3RoVVZfaW1LVENnX2JwUUt0S3JpQ0J1TzJfTTNoeFljc0RuREtKSXFESWlpY3d1aTBqV3RpaWpxbGpDZTRFM29USjJFOGtTdXFsam5RdVRRazhsekdaWDdFMnl3SGZ2d1dNb3gwTlZyQ3B6ellEcFZ6RGtaYXNKM1FjNHREaE9MSlU3QUlqeWxPSFVIVURnOGxwNHd5S0JxNEE?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula Critica Trump por Abrigar Bolsonaros nos EUA e Não Reconhecer Resultado da Eleição",
-      "fonte": "Forbes Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDhGSDBYdDdiMUp2MUdTUUZ0V2lYcTZ2WkZodVZKTnJ1cnlfS2VSMU1teHVXTkt3OTZSMV84WWJGZ0E4SkYyZ2F6R082R0dzY0h0bi15MHJXeUVFRFdEZ0pJcHRGcFBpWVV6RmN1aThIN1ktX2E4bUxxVU1Hd2o3eWRVbjBmSDVsS0FWdkIxN1IwYmRjcjBEMHEzaV8ycVhWZGxSRnZIamlJcEI2OUVGYkhhMWRMMnN5LXhLN1hjYjZUdXpOenlyd3dyVQ?oc=5"
+      "titulo": "Flávio Bolsonaro chama Lula de 'presidente fake': 'Você envergonha a nação'",
+      "fonte": "Estado de Minas",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzlFSndoaWRLNkpOenJCVFl2ZUxLZUFkZXNIZUdkTzhHcE5NRHAzREZwUWFRYVhuLWxVemZzU2R2RDN0UVVkZ0Y1Z3V2X0RwOHdnTzFtcUcxN1BfRmNBSS1hQ1Bqa2IzeFp3VXk1UjlSWENYLTR5RVU0R0hhQkx6ZWw4UnpQR1ZUYmNFOHNHM05BOE1ZeWRma2Zxeng3SWFVNlJvSDU4ZDA1dDE5STNOZnc1cDdvbDI3RElDQmd0d9IBxAFBVV95cUxQakVQdmNkZXZ6TUJ6N0MwcWJ5NjRsMUUtcHRQSGMwV3JfWmg2dE1FN0xiX2xxbl91NmpSSGQ3NHVNRnRLMEZBdFBfSzdUcXV4MW9WNlBodTA3amIwWThJUHNRNFBVMzI0Unc3bWgyOEhVYllHdXBOZ0p1NTJYSVR6SFlMTExlTGJZaW1heVg5bnhndFFVTTdBamF5YTJVOHNuSHlXYkdZbFEwMFE4Q0Nmdm1ON0owVmQycGhXTlJMMUd0RHRG?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-17T19:50:26-03:00",
+    "atualizadoEm": "2026-12-17T23:23:37-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
