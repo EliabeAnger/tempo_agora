@@ -167,8 +167,8 @@
       "anterior": 165026.0,
       "minimo": 163721.62,
       "maximo": 165255.08,
-      "hora": "19/12 10h16",
-      "ts": 1797686199043
+      "hora": "19/12 14h42",
+      "ts": 1797702156964
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.82
       }
     ],
-    "acoesTs": 1797686199043,
-    "moedasTs": 1797686199043,
+    "acoesTs": 1797702156964,
+    "moedasTs": 1797702156964,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Entenda ponto a ponto do acordo entre União, DF e Caixa para tentar salvar o BRB",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbG4wMzlQRTdsbWR2M0RmUGpVVDBfVlJFQjItZENQcWdkbUV5S2ZhLWEzdWxOeTAwTjFpeWRTTXVIZTg5T1BMT2hTUGR3dEZhU2p1a2podnEyLVJoa0tYVEFzLXRlUXNQWjhNYzZ5NTNTV0RqX0tTTGktSE96a18xajBDc0paOFhQR2xaX3hKRU4zdDkya2JYV2h1cWo2UC1WQVpfR3V2X016Y2JieDFLcmoxb2RJc0RHcUt3V1FWVGRTczdJRE5OS1BEcUxRSzVLdWVCRXpmVWx6bzVSOFHSAewBQVVfeXFMTTZUcGJMdUdhZTNacVZRc0dmY3VJQ2F4X3FmVWtTdy1La0tGc21xY0tzZlFNSUhKQVdhaDNOOVZjUnM4WUY5aHhFdnVTY0t0Z0RXYzBWanFFOXNDUVJZSE9GYzU2a2M2elN6V3RjVFBLOWV1X0piOXBqOU9EUnJoV19BMWdWV3kyd3ZNUEVVUHZQdWxxTzYzOVBPS0gxSlJxZ2ZwWDVISVZwU2c4azdPZXphQ3JYTC1iY29xcWlpMmt5X3FEUWYxTVVGVWthaHpabF91VnN3V3hEbkQ2WUNyZlZCRVZGazdQT3pvbjE?oc=5"
+      "titulo": "Fux valida acordo entre DF e governo federal para salvar BRB",
+      "fonte": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCVWQzVGZHS2YxRFRHcV9sRGlpVkZaREJ6ZldHZEc4Y0Y3U3EzTGxFOUY2cWxpM1UtTWl2RWl5ZjItTzJSd1IzU1FDeVFzQ0p2N2tzMmRXcWtVZzZFZ3VST3ozV1F3U1lxWExkMWtNaVNjMXllOHRmQnF0dF9Ydw?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Entenda por que o Congresso dos EUA aprovou proibição de carros chineses",
+      "titulo": "Salário mínimo em 2027 será de R$ 1.743; entenda o cálculo",
       "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTNjUHp5U3dEdjhEbUZUUURVdmJmSGxkbG5LcnpCUkUtWEpDbmU2N1JkOER5WWZtdUNlUzE1VDlVNjVPYnFBSUFiTm03QkxKVXpTQlVyYjg3Rk9QZUpyVGlBU2h0TVExNkJtNjJrQkYzZ196TExQWnRHWXNxclhscmJuZlgtTVQ1QlZHZnJ2ZTl4cGJBNHVHRDh1akVHZjJwMHZOYk9qZDZsamI3R3JzemxnNA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTlldmgzVUc5bTg1Tno3eUdoZlc5My0zcWZBT21hM2ZBT0prVEt5VEdNRkFoSldOQVFqc0hhWVA5RllBSVNfV25KNDZ4cGNsbVd4NFd4c0k5OGF4S1pNQW5VSkdneVhnM2Z5WXJyVXkzenVfLWlWbGFWYS1SSzRCdmd1YTZiaWFFd3RtT3ZSM1U1QWMydUIybXRLQUlEMDBVM0E?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Cenário de estagflação em 2027 ganha força com desaceleração das atividades e inflação pressionada",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd1NtMTdZaFNacDJ3UzJJU0pKaURmOHVrdzVhdlFsVE5tVzhTVEo4cDJUWlBDNGktcGN1Y0lhY3IteXRuLU1kckxlWE5ZMkJyejFXV0VHVlhMWGtJVzU1OUMzV2tjTS1HbnhfeEZGWHo3RTUwSzN1TGNib19Jdi0xWUExVG8yeEJhMDBHQ1ZGbHJrYmxoMGc1cWYyMzUxV1otajUwN3FTN3ZlSzVNbWFlXzhDSGc1ME5wcmVOc2lMNFlnekd6R2Jsc0dWTWczaTJVTTB3cXZTMW9wcHZwZENkSlJwdnpZaHhPb2djNzdB?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Motoristas de ônibus de BH rejeitam proposta patronal após uma semana de paralisações; TRT marca nova audiência",
+      "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd0VkN2lLNjBkX0JKeWFxV05SMXdPZDdkb01Ka2RjRm5kY1J6S2d5S3ZtcERDWTQySmx5d0hkQzhYdUxtSmhpczFTQ2h6b0hXZmlNczZxaDVPNEF6cVhkQmNNdVJ5T3dnX1A0ZGZ1Z2k3d2w1NFc0NUhQaWtZVUw3V2RrOGt6aExzMkRNYzEzMUdscjZ5N2NnTVlrRmVxU240X1dKdzR5V1RJUXctck1QS1dJdmRnY2JfUVJwdG9jcUx4bTJIMlRVQ28yR1pVV1BLcUFwa0lLRVZ6clnSAeoBQVVfeXFMTmtWbDkwSmNnV1N2UExTSVVZRDh6djdtQmZhZTduR0ZuR3dVZjl1UThySXpzanZ6TFBxcy1ha2l3LXNyWUFKV1NuM1NMUmZ1TkVkaTUtQWozcEtDa25QRG5Qak1vbU9vYW9Dem8wQlc0X2ZKYlc0VmhULVU2WWM2bjNLVVVmQ2g1UmNNNWZyNjBVend6YllHdWVGMXR4dWxsWlFkb2xGemxKemozM0kwYWdZWmRmWVZyYlV6cVp2OXQtS2xUWEJHLWM2RW03cWxYbEViMFFTMHNRV0FtdUVmSFE2Y3p5Tzh1V21n?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelVpdmRvVmo2LVF6SUVJOWxvRFFjaTQ1MGRxeFU2VXA5NzIxaWpFcFZyS1FQYTZLMHN2TTdBeFk0V3U5LXpKQTVRV2JkeGQ0TzNwa1QxbnYxdDN1emMzWEZMcnd4LS03WnIyZV9fSUREWUNSVXlqV05vSWNjVFFlUFBwYWJMbG1tUFZXWWJ1NjkyXzBwMFdYTk1IOXBwTmtLZWowbDQ5cnM1d3NCZDJkRXBIdWw0X0nSAcYBQVVfeXFMT3lFNmZXSDdoQ25EUzVjRm5DaXJFOG84NUNoekZ3VlFWUG1EN3pnRUpYaW9fUTNTTnBpNW96Q3QyN3htdFFsQzF3RlNwUDJ6ajU3TVMtcGRBQmhMaHlNdXNWRVN4eTVMOUhBYmJfdXF1WW1wSXVNVWdKTEhYbUxBR3QycVRqTzBDZGFzcWlac3g1UnFuS0cyOERXMVFYUC1vYjk2N2pKRGVzRGhrcFhTTDk2VlpuM0R0NnpCRTRIcktpTXNJLWh3?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Governo inicia fiscalização da 5x2 com déficit de pelo menos 1.000 fiscais",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3Jmb01nc2NYTlkwalhFN3ZkRVZoU1hONzlPX0p5OXRVYlRzOGhoQUJCZl95cV83Y0ZFZk9tN2JwbERpV0FtRzNaOU9TUHU4VjRBRmxhOWl2QXY0dmc5SFdvNWljVTROUFA2WjB0QTNwc1pTcDFmZ19FMkNrR0pNQlhsWHNpSlU2TUtKUUlWZm8ybFFHb0VnY2ZoSWY5RXdsdkE?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Piscinão de R$ 145 milhões no entorno do estádio do Morumbi registra alagamento antes de ser inaugurado",
+      "titulo": "Manifestantes protestam na porta da Prefeitura de BH em apoio à paralisação dos motoristas de ônibus",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb0NfTjBVMTJXZXBHNmtJSW10U3VudUlmcTFyeDN5dzNTWWFfLUI0UkZWQ09ublhnYmhBMlk2ZVdUZGdxWW5uU0Y2WURmbFBpczZFb2h4T2hXblJROTRqeDRHSFVaUDlCdGNyUW5GY3U3MThjZFd0WUhYYkljQ2sxcENkOHhsZGVLQjNHN0RYazFfM2c4anl0dmpldXdZMjR2MWtiUHlJcWdDUHJVbXl6NUNqNHJqMmJxRzVESTY0Ymd0MHp5bjktTVdieFZwSm1POXVBTTZ5Vm5zZmJmVkxFRnYyVW9SUjJZNEtGV0wzSDFIXzjSAYICQVVfeXFMTnFRTlA1d0N2RURvQlZxT2gyc2lrV3lfQ1dxU1pTMG9fRkxNUm1uMURlYlJTODJrWUxYd09MN0NXd2s4Sm84Ymp3Q0d3aDViTEo4VmxKX0VpemE0aGc2Y2FfeE52VWVtU0IyYTBHWTRMUlpWSDJJOXJ3ODBtS2dydUFKeGlIb2hPNEtRXzQ1VlA4VmlxUXR3dTR2Y2Q1R1RCTXBvbGFRTnFkNzNxa1ZDVlJnYWhJZVFCV0xBeXhqMmtZN2xuRzJ0aDhpak4yTzkwVzY4c0FQRlhpOGZUaGlUTjhZa1huSGVBY3FrODZSUVdpclpOVkIzcWQydEFaa25zWVhR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU0w1dGlQLU8wS2tMRnNqMmhvVEZaSGdzX0hRb09MZlRwOFNBbEJta3Q0RmVwWnoxam1Nb2hLaktWaVNsTGF5VWF3ZkN4alZOLWdLRDlVMVB2UlVSMUR0RURIc2xMbGgxenZWNWZxT3BQTm5OYTJYZDFlZ1RkUklpekhxaEhiRWk4Ry10UEVHaHFvN0xuOVJUZE5teDA4OVp0anIxZk43TmUtOHM3d1BLSjJyQk05dEtQV0ZwQzZObnkzR2xpM2FiXzJTVDFqdmx2S0F0ZEJia1pseU9jRUliQ0t6TEtFaGY3VlFGRnBhb3RNVk5J0gGDAkFVX3lxTE5qekp6U1hDTVdoSXNsUkVTa3pLdjkzOG5Sb2tPdTlvNmxUOGh1Nm4wM2VhYnJBOEZvVUhpUHQ0c1N1MTA2Vnc3QVk5MndhU1ozSXdNcGYwREp0RFZScTU0TkZXbXVzeFlqRWxwT3luUHRnZ2lkS3BFNV9GYjc1MklYZnI4MGZWSWdiT19IcGNwZ3I1blFCSmJVdlZFYnBTN0RRR1VUUTVlbEZsckJsUE8wZ3Myc0NkOC1LNnNKQlp6MkFQVVA0ZjlrbHJfRDUxT3gwU2F0aENZMVJKMDEtdXBfbGJ1cUU4eXI3WklPdWFBTmZEWGF6WjRQOHNiVTAwMS1LT3c?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVUSm9PWW9ZS21mTlhQTGl1ZGNQOTZJSXY3aGVheVBPV1RhdTRBZHpNYWZHZUx2X3hzWGRaNjJpZ1NzMlBuS3hYcndJWXQtMzhja0UyYXRxdzZaU0trcXpUNGdIZFRPaEtid3ZjT0VmQVVDUExjWmxiV3RGNmxqVWpiRjBYbW15TEZ5Vk9sVy1GaGQyN1JIZ1puQnBOem1GcHJzeEpSRzZVeUtCcEU3NnlHam5jVmVrNFVjdkRyQm0?oc=5"
+      "cat": "brasil",
+      "titulo": "Lula critica emendas parlamentares e promete reação: ‘Primeira briga no novo mandato’",
+      "fonte": "Partido dos Trabalhadores",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGdZb0lLZmZ6U2tDdEM5UlVtRkU1THhrZnRtaGZfWVFNWTVwSFgzMV9oc2JsTmNxTnJIcDNiOWxUVm82WXQwenJabVdQdzVJbWFiLTdDX1VjSV9rTlVzYWRnR0hLRjVnLUd0N3MzcUFZNmhkOEVJeTlhOUx2eXZSTjdaLTA1TmxoekdhcFlSSW1ISFFfWTFyUm9pdk1TajZoTGZj0gGrAUFVX3lxTE0xblp0S0dVY2ZEeF85b0FNQnFyRHFoUHZtN1NwZ1dFaWFkeXpERUszMUN2RFhrdk51TkpOMjRxYno4RW9nWms4UGUxRzlXWFBMN2hzNGZNUzhpSDBxbFQ3WklMVVRBUUxhMlB2TW51UkdabTN2cG5QUFZyVnh3anlHSDI1TWpSaXc3SDhDNVVhVnA0VVI4d0M2SXhFc3pkUl9GOVh1U25Pa1RSaw?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Senado Aprova: Desenrola para MEIs — Senado Notícias",
-      "fonte": "Senado Federal",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+      "cat": "brasil",
+      "titulo": "Defesa Civil alerta para chuvas fortes em SP para este final de semana após alagamentos",
+      "fonte": "Terra",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPYjFURUJiU0ptakMwQm02OURJbk9CRTY2Q3pmNFpXYnljRFdjVEJkR25oeFZldDVoR0Z6U29KbnhjUWtSR1BySHk5dWhuOG4wVFV5WjZ4QktSaFpyZjNjM1ExZjBMRG43UTMwU0RDSUk3RTVrZF9aRmhrcWU0UlByMWxvZjQ2cEcwWVphMnp4bXNQWWxOMHpiZVNwNU9MajloeFNVTHM2U3pxaWNjNi1qN2FNWnF5UmVPRUgyNXdxeUJoam1Yb3lJSnd0Y0c1WDR4azBWY3pkVlpMMjRxb0tLR0dMZV9CNlE1eE9YNFMtZG0xUk1WQTVJRkdnb096c056d3kzS0QtdmxER0NpRWIw?oc=5"
     },
     {
       "cat": "politica",
       "titulo": "Eleições no Congresso: Hugo tenta travar articulações do PL e Alcolumbre usará recesso para buscar apoio da direita",
       "fonte": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTlRLMjIwUDVJcVExcDMtT3V4b0hnRmNQbHpkTXhlYjRfOURBQ0h6clBldFY5OGlqOHIzcGw3Nno0MGNZZ0kzckNJTkJxWjJZNjlSZEo4empMakVGeVZMREdtWjkxZGtsUzNJcWYya0J6aW1uMlFwREhKVUdBYzZ1UHEzVE45V2hKUFYxdXhVa1dXOE15U2E4NDRsYzkwM1BhbHVJOGFpRHg2UlN0Y1U2YmxubGdvVUNnQVNmZGJ4ZUlneFNRRV9HYXV1d0taeU5uMGVQR2JweVFVemRzbmZiMzJZcmozS08z?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
+      "fonte": "Jornal de Brasília",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMkktZnZnOHRieC1CMS1SZy1YdDFncHlPZU0wU2tnQXYyZjdsT2hzdUxqSlh0cEw1VTRfWnZBRE1Yb2dFblI3SUszMEl1RUdpQ0pWMktOVnZLSk9oU3NfMzcxMTFkOEtibEliXzlmVHhHQnNCMUtqdnlHZFEzdWszS0Z2dFA1VXVlRTRobGY2bzVWa3VSbjFiSlJubWRpa2VlOFFqbGh1aVRVVElBUjdKN0ZPODJQdkFyWlFtRy1SaEJaVkRZanFvbjVMTm9lQnktV216Z29obExQNkxMMFE?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula chama de quase assalto o valor das emendas do Orçamento de 2027",
+      "fonte": "O Cafezinho",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWstNUxpckhRQzNRTGJsdGxsbWJsWFNiZ0RjdDV2dmMxelYxWDZmQ3dfVlFZRmgxYmRNWGtmRXFKZjlBZXUtUUcwWFVReElTODR5U0cxQ2RYZzFUa1dPNkpkYTczcWhCMEhSNkxkcGJJajh1SFkyX25vS1dHRU5keDMwQ3YwSE5aVXpaY3k0bU40UHJpcVB4MFJabzZzZWtUYmppMmFFMDFFYVXSAbABQVVfeXFMTVNrWmJpWnoxT1c2WTJtajd6UmRJNGtNRmNQNGZMRjA2aHVkSC14dy1uamJiUXJMSVpxb0FfU1lQTnk1c01IdVR5czZUSElwdjhKcTZSbkJYbUNOaUtqMDFnWV9PMFczWmhIWmtNQ2VSMVdYaWpSYzlkengxUzBETk9LMmgyb0ZJVEwzbG8zZFFnNXZDSEdwWVZ3M0xaRjZBV2MxU0x5S2FWY0dpd2gydk8?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula diz que Flávio foi buscar proteção de Trump: “Perdeu e se escafedeu”",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVF2RUFnci0zYVRBc3F0d2dnUGE4VEVBTTdhcUZzM09Cc1d4OFdfdV9mSFR2SG00UTl2ZVZhZ3g3TVltOGRGZlRWQjJEeUxxNVVObmNuMjA4SXF2bS1UWHEzcHc2bjgteUo4aXBUOU9JdHJxdzZoYUUwci1FeGRxdldFYXlMcEJPX2hIcEp3NDBvRzB4VHp1cXFNdjVQWmpNb2Z3ZDd4ZFFVZVlhNF9tSEZXS2c?oc=5"
+      "titulo": "Flávio Bolsonaro afirma que Estados Unidos não devem reconhecer legitimidade do governo Lula",
+      "fonte": "Portal VV8",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkNZUkgwVUJuTWFLdlV5elJUcDBBOEc4Q185QVEtWmpDdW8zWjFlZFNvbldqUTdkTDUwc2tySDlXMXBnUXVxa3lCbDNvMjVoZEJJVFhWQU8wVU82ckJKOUxVeHFERVBrSzF3X284ZXA5UlNpV1F6ODdJZ0FQQ3VHa2p4enVmSG1QUk1xcmRJS2NUMmN1eTdVLWU0bHhUZE5wWHV1ME4yd1ItbzV6Qm9MWlhWZEFjOUhteVA0cWZSLXpfNHFLdFF0NnpoQQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-19T10:16:41-03:00",
+    "atualizadoEm": "2026-12-19T14:42:38-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
