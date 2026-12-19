@@ -164,11 +164,11 @@
     "ibov": {
       "pontos": 165061.4,
       "var": 0.02,
-      "anterior": 165026.19,
+      "anterior": 165026.0,
       "minimo": 163721.62,
       "maximo": 165255.08,
-      "hora": "18/12 21h33",
-      "ts": 1797640414785
+      "hora": "19/12 03h18",
+      "ts": 1797661089802
     },
     "acoes": [
       {
@@ -243,8 +243,8 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6522,
-        "var": -0.25
+        "valor": 5.6782,
+        "var": 0.21
       },
       {
         "sigla": "EUR",
@@ -253,8 +253,8 @@
         "var": -0.82
       }
     ],
-    "acoesTs": 1797640414785,
-    "moedasTs": 1797640414785,
+    "acoesTs": 1797661089802,
+    "moedasTs": 1797661089801,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,15 +305,9 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Fux homologa acordo entre União e GDF para socorrer o BRB",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeU5maE5xaklrdV9ZT29qNk15cXVZWXI4U2t6YlNiME1YWmxVQ2twel91RUdQdTYzbGpmMEQ4U0NQRlJPWUlsWk1VdTBPLXFkZ3lGQktRY25kdGtDQWtValhWb1o4cERDbHhJbGkwbWhua2YwcGZQSUZ1TDRWNGtFcG44dHluWlFNMHBrTlFweTI5MlFrT0RabElDU3ljV2ZsQnBJWWVqdUkxVk5kY2VRQzU5M2Y4Rm8?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Salário mínimo em 2027 será de R$ 1.743; entenda o cálculo",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTlldmgzVUc5bTg1Tno3eUdoZlc5My0zcWZBT21hM2ZBT0prVEt5VEdNRkFoSldOQVFqc0hhWVA5RllBSVNfV25KNDZ4cGNsbVd4NFd4c0k5OGF4S1pNQW5VSkdneVhnM2Z5WXJyVXkzenVfLWlWbGFWYS1SSzRCdmd1YTZiaWFFd3RtT3ZSM1U1QWMydUIybXRLQUlEMDBVM0E?oc=5"
+      "titulo": "Entenda ponto a ponto do acordo entre União, DF e Caixa para tentar salvar o BRB",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbG4wMzlQRTdsbWR2M0RmUGpVVDBfVlJFQjItZENQcWdkbUV5S2ZhLWEzdWxOeTAwTjFpeWRTTXVIZTg5T1BMT2hTUGR3dEZhU2p1a2podnEyLVJoa0tYVEFzLXRlUXNQWjhNYzZ5NTNTV0RqX0tTTGktSE96a18xajBDc0paOFhQR2xaX3hKRU4zdDkya2JYV2h1cWo2UC1WQVpfR3V2X016Y2JieDFLcmoxb2RJc0RHcUt3V1FWVGRTczdJRE5OS1BEcUxRSzVLdWVCRXpmVWx6bzVSOFHSAewBQVVfeXFMTTZUcGJMdUdhZTNacVZRc0dmY3VJQ2F4X3FmVWtTdy1La0tGc21xY0tzZlFNSUhKQVdhaDNOOVZjUnM4WUY5aHhFdnVTY0t0Z0RXYzBWanFFOXNDUVJZSE9GYzU2a2M2elN6V3RjVFBLOWV1X0piOXBqOU9EUnJoV19BMWdWV3kyd3ZNUEVVUHZQdWxxTzYzOVBPS0gxSlJxZ2ZwWDVISVZwU2c4azdPZXphQ3JYTC1iY29xcWlpMmt5X3FEUWYxTVVGVWthaHpabF91VnN3V3hEbkQ2WUNyZlZCRVZGazdQT3pvbjE?oc=5"
     },
     {
       "cat": "economia",
@@ -322,10 +316,10 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXFXYzBNLVhRZmlYaXBTX1h1ajItOExwWDc5X2lNU3lzeTFRQXVsRVo0WDBrRGQ3Sk5uUFlTQ0g5U2RQSWU0NmlZNnlrLWktMWQ4azAxeVhUdTZ5NG1TUFBLemptcjBVeG8tcGdrQTRtUHRyTDJQV0FQMU5NM3UyZHVoMmRfcHhVMkZJSkFNVQ?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Lula promete prótese, e mulher diz: \"Em 2005, o senhor falou a mesma coisa\"",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFgxNExfQUxHWW96VjNOSlZCS1lPVllKYWw3WVU2MG4yNXZBcXpLVjdNZjk0MXhLb0lsTGUxdy1vMEhIeldOWVJGaDA5Qi1Ua0xxSThRWUFZLV9jc0FYRUNVTkVrNWVfNTR1Q1RuXzFUeHRlZHEwVVJWRjdlUEhqRzlxN083ZlBJeHFHbFFVOHJ2RjBGSXp0M21KZ1FhaHk4djY5OE14T29wYWF6QThJdmNlMA?oc=5"
+      "cat": "economia",
+      "titulo": "Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGtFRzZUMEhkSG1STjhXdW9nbHZqUUZsR056OGhjaFBnODJ1QXVPUGZXY2xvYXAyQTBwN1ZyUVNENXhoemVXWHJ0UU1zUEhVbEduNENIbWlnNnRBVHA1RjZBdUFYcjFfalZiU0tNTFl1U2JPb2NqNXRTVTV5cVpTMjRYM0ZsdE9CTnJzVGt5WWxYQlpxZEZTZjRIWmFNZllwUkdNNW1WYnJxUENjb1huRVBrNWVUbEY5a3lfMVNIUjJOdmxXVzJEZ3lHWQ?oc=5"
     },
     {
       "cat": "brasil",
@@ -335,9 +329,15 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Cleitinho confirma posse de novo governo em cidade no Norte de Minas",
-      "fonte": "Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQy1ya1MtT1FENnY1M3Jkczc1alduZ2lERXdJOVFScURQQndlYkg3VTZ0d2poR21Oc09PekRhUHU2U1BBSWNycWxOaXlzcFJ3c0hSc2p2S3ZKZlg2RGViLVhMUlZXc1JfTnZCS1NUTXZ4ZjBEUU1DeHlTUVNIV2o4cDdpb3pRYUhxTWlNSEFjQnBEbS1wQV9naW9YdmJESC1TNXY4MExUQnlLTUEtZDZ3VzFsSE4xTGY1NS05dFFR?oc=5"
+      "titulo": "TRE responde Dino e justifica diplomação de Deltan Dallagnol",
+      "fonte": "CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjBrRE9pTUdEeUgwUy1XM2s1bWdVb0NPb3pTRXhsUmZTcGRCaXozUXRvUHJwZHZMbmNianZRcTRIeV95bk9SOXdlZUdzdWpHN3oxWWg5TmFFeG1FaVY0VnEwcFNvTVJGNG1KTkl3azFoODBUNjQ0NlpnLTE1Y3R1OTdSMHpxazRnb0tGZ1AwMDd3SUR3bnRuSEhEVEpicW1Idnk5TA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Fortaleza cria plano para plantar quase 30 mil árvores e 'florestas de bolso'; entenda",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVFIVmVXNXZMM2lfZXZveXFmcTU1U2F3LWh3TklwTXhQNm1QWXRfczBOZ1Zuc2tVc2ItQWxhX3Q2UVFJQzZxU254R09XS3B1NGpRb3MzUS1Bb29WOUxVdlkwS0Vld2pEMl9OQzB2OTZ6aDVnT0hpb01rYjM0X0dzbWhDV2ZCeTU2bnVJMTRCUjdmTUxVN19oaWt4QUtjdVMwYXo1Q2FtYklhNDM3YWsxTkVWelVLZ2VCNUJ4d0dtLTY0QnBibkhzNDN2Y201U05uNGc5QVRVR2Q3eU0?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +347,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+      "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3JmNDlnYklfWlN5VVBYdlNPWVJsUEM4SEN4OTRUbExFV0ZiZmF5OU1ZUGNacUcwcFRLeV84aXpKMVN5bFVaUko5dlZJdnFKeVlubC16YVdndE1mNHBQbW9qR1Qzc1dTem5OZ0YxNjhuczdLTVByc0tOU0xndGRuMWRMUEVMcFh6TzZZbC0tQW1MVjVBd2JpMHVuZV82N0RrVWlBa2Q5b3djTTRCZ044UWVXRkEyVjI3cHA2UHJFSDN0QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVUSm9PWW9ZS21mTlhQTGl1ZGNQOTZJSXY3aGVheVBPV1RhdTRBZHpNYWZHZUx2X3hzWGRaNjJpZ1NzMlBuS3hYcndJWXQtMzhja0UyYXRxdzZaU0trcXpUNGdIZFRPaEtid3ZjT0VmQVVDUExjWmxiV3RGNmxqVWpiRjBYbW15TEZ5Vk9sVy1GaGQyN1JIZ1puQnBOem1GcHJzeEpSRzZVeUtCcEU3NnlHam5jVmVrNFVjdkRyQm0?oc=5"
     },
     {
       "cat": "politica",
       "titulo": "Congresso deve votar remuneração por uso de conteúdo por IA nesta segunda",
       "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbloxOTdqSjV6QjVJb2s3MzR0NndJNTFtN1ZzY200WHFpblZ0UV9LaXR6UE11WG5RbG03c08wTTMxWFlSaFVFejNxR3BaZXpYeW5aUEo2YmRKOVdVY3RFT3Z3ZGlHTXBZcG40d3ExSVFLQU8zbi14UFduaUh0My1PWUhPRjJTSEdEclVIZTJUR2dQcVdmUm9PWnVrR3ZyQ3k3bEZoR1YwTnlBTXJFWHBvanJvNF9Sbl93MUlMMXpjcDRUQ0d1OVE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVlTTWVwaVpQeV9SdlRRYkVqeDl4eUt6dlVkT1VRcnpoZzJPQlRkU01oSl9DYWkyd0VjcE5qM0FkT2d2LWt1YXFwb1hXNTlxTTNrVUQ1UDMydXVXQ2k3MmpPaDZ4cHRCR256am1tV01sdkhsZmwtdmUxeDRoQ2w0Q1J4OXAzcmFra2tZRUJvNmxERzVDQ3RzQVJrYzlzeHVIZ0ZTakJxWWhuUjd0dHlFZHM0LXpHS1A3?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,13 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-18T21:33:37-03:00",
+    "atualizadoEm": "2026-12-19T03:18:12-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
