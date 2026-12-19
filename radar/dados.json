@@ -167,8 +167,8 @@
       "anterior": 165026.0,
       "minimo": 163721.62,
       "maximo": 165255.08,
-      "hora": "19/12 03h18",
-      "ts": 1797661089802
+      "hora": "19/12 10h16",
+      "ts": 1797686199043
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.82
       }
     ],
-    "acoesTs": 1797661089802,
-    "moedasTs": 1797661089801,
+    "acoesTs": 1797686199043,
+    "moedasTs": 1797686199043,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -311,39 +311,33 @@
     },
     {
       "cat": "economia",
-      "titulo": "Ibovespa anda de lado, mas tem 3ª semana negativa seguida; dólar recua novamente",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXFXYzBNLVhRZmlYaXBTX1h1ajItOExwWDc5X2lNU3lzeTFRQXVsRVo0WDBrRGQ3Sk5uUFlTQ0g5U2RQSWU0NmlZNnlrLWktMWQ4azAxeVhUdTZ5NG1TUFBLemptcjBVeG8tcGdrQTRtUHRyTDJQV0FQMU5NM3UyZHVoMmRfcHhVMkZJSkFNVQ?oc=5"
+      "titulo": "Entenda por que o Congresso dos EUA aprovou proibição de carros chineses",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTNjUHp5U3dEdjhEbUZUUURVdmJmSGxkbG5LcnpCUkUtWEpDbmU2N1JkOER5WWZtdUNlUzE1VDlVNjVPYnFBSUFiTm03QkxKVXpTQlVyYjg3Rk9QZUpyVGlBU2h0TVExNkJtNjJrQkYzZ196TExQWnRHWXNxclhscmJuZlgtTVQ1QlZHZnJ2ZTl4cGJBNHVHRDh1akVHZjJwMHZOYk9qZDZsamI3R3JzemxnNA?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGtFRzZUMEhkSG1STjhXdW9nbHZqUUZsR056OGhjaFBnODJ1QXVPUGZXY2xvYXAyQTBwN1ZyUVNENXhoemVXWHJ0UU1zUEhVbEduNENIbWlnNnRBVHA1RjZBdUFYcjFfalZiU0tNTFl1U2JPb2NqNXRTVTV5cVpTMjRYM0ZsdE9CTnJzVGt5WWxYQlpxZEZTZjRIWmFNZllwUkdNNW1WYnJxUENjb1huRVBrNWVUbEY5a3lfMVNIUjJOdmxXVzJEZ3lHWQ?oc=5"
+      "titulo": "Cenário de estagflação em 2027 ganha força com desaceleração das atividades e inflação pressionada",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd1NtMTdZaFNacDJ3UzJJU0pKaURmOHVrdzVhdlFsVE5tVzhTVEo4cDJUWlBDNGktcGN1Y0lhY3IteXRuLU1kckxlWE5ZMkJyejFXV0VHVlhMWGtJVzU1OUMzV2tjTS1HbnhfeEZGWHo3RTUwSzN1TGNib19Jdi0xWUExVG8yeEJhMDBHQ1ZGbHJrYmxoMGc1cWYyMzUxV1otajUwN3FTN3ZlSzVNbWFlXzhDSGc1ME5wcmVOc2lMNFlnekd6R2Jsc0dWTWczaTJVTTB3cXZTMW9wcHZwZENkSlJwdnpZaHhPb2djNzdB?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Paralisação dos motoristas de ônibus na Grande BH impacta cerca de 65 mil passageiros nesta sexta, diz Seinfra",
+      "titulo": "Motoristas de ônibus de BH rejeitam proposta patronal após uma semana de paralisações; TRT marca nova audiência",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMWZlOHRzMjJVeG9PNndHOWRjM2dLSnBiM1hLWmdIdTJnRFYwUjlQcHhxTHFwUFplUEprTDRCVFpGb0ZVV0U1LUMxSENLREVsMzVMT1NlMENWOGFjcFpHdUw0VC1ndlNDTUJiSlN4WG5PS3l1UVFlTW1BaTJqeDNHREs4STFIWk1VMTh2S0ZMWjVKeHFvLWlZc1RPY3FvYjFzS29kemRvQ0lmLVFKcndyWDlYam1jMWJPaGlTeWlIWDNNclFMN3Yza0NfYzJXRmRTU0QxWEM3S1hJWEtVekFFLWJoX3Jyd0J1R3UwVnA5WV96Wnk0TmZZX09jMEJzVjlU0gGPAkFVX3lxTE1zemRpcWpiNWw1MlBSVy1nZjQ3RThJbXlSc0VnYVA0VzB6ZHJ2SjIydTNpb2xrMktPMjYxY3FXeERiV2Fva1piaWlYYnRrVEFvNzhuVS1OTjRYdlZ1VEZEYUc4cXY1dUhsbzluX1lLbWtjVFFQUFhONE5zOWVha2hScVhuMElNUGpNcVhHTVBTak5DckFrdE5UMHFkelh6dTA5cVE1YjVsdWszYi1jWnM5X1NFYW44Q3hvdWZqYWpfSXlNR2V3NDNQYTRrU2lla2cxWk9YMHY5d3IwaUFXUm1vbWFjMHRaMTFHMm5ibWJ3c3VRcFYyY1RVYmk3TGhSdUl4ZTRNaTBqSndjSnFqRWs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd0VkN2lLNjBkX0JKeWFxV05SMXdPZDdkb01Ka2RjRm5kY1J6S2d5S3ZtcERDWTQySmx5d0hkQzhYdUxtSmhpczFTQ2h6b0hXZmlNczZxaDVPNEF6cVhkQmNNdVJ5T3dnX1A0ZGZ1Z2k3d2w1NFc0NUhQaWtZVUw3V2RrOGt6aExzMkRNYzEzMUdscjZ5N2NnTVlrRmVxU240X1dKdzR5V1RJUXctck1QS1dJdmRnY2JfUVJwdG9jcUx4bTJIMlRVQ28yR1pVV1BLcUFwa0lLRVZ6clnSAeoBQVVfeXFMTmtWbDkwSmNnV1N2UExTSVVZRDh6djdtQmZhZTduR0ZuR3dVZjl1UThySXpzanZ6TFBxcy1ha2l3LXNyWUFKV1NuM1NMUmZ1TkVkaTUtQWozcEtDa25QRG5Qak1vbU9vYW9Dem8wQlc0X2ZKYlc0VmhULVU2WWM2bjNLVVVmQ2g1UmNNNWZyNjBVend6YllHdWVGMXR4dWxsWlFkb2xGemxKemozM0kwYWdZWmRmWVZyYlV6cVp2OXQtS2xUWEJHLWM2RW03cWxYbEViMFFTMHNRV0FtdUVmSFE2Y3p5Tzh1V21n?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "TRE responde Dino e justifica diplomação de Deltan Dallagnol",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjBrRE9pTUdEeUgwUy1XM2s1bWdVb0NPb3pTRXhsUmZTcGRCaXozUXRvUHJwZHZMbmNianZRcTRIeV95bk9SOXdlZUdzdWpHN3oxWWg5TmFFeG1FaVY0VnEwcFNvTVJGNG1KTkl3azFoODBUNjQ0NlpnLTE1Y3R1OTdSMHpxazRnb0tGZ1AwMDd3SUR3bnRuSEhEVEpicW1Idnk5TA?oc=5"
+      "titulo": "Governo inicia fiscalização da 5x2 com déficit de pelo menos 1.000 fiscais",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3Jmb01nc2NYTlkwalhFN3ZkRVZoU1hONzlPX0p5OXRVYlRzOGhoQUJCZl95cV83Y0ZFZk9tN2JwbERpV0FtRzNaOU9TUHU4VjRBRmxhOWl2QXY0dmc5SFdvNWljVTROUFA2WjB0QTNwc1pTcDFmZ19FMkNrR0pNQlhsWHNpSlU2TUtKUUlWZm8ybFFHb0VnY2ZoSWY5RXdsdkE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Fortaleza cria plano para plantar quase 30 mil árvores e 'florestas de bolso'; entenda",
-      "fonte": "Diário do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVFIVmVXNXZMM2lfZXZveXFmcTU1U2F3LWh3TklwTXhQNm1QWXRfczBOZ1Zuc2tVc2ItQWxhX3Q2UVFJQzZxU254R09XS3B1NGpRb3MzUS1Bb29WOUxVdlkwS0Vld2pEMl9OQzB2OTZ6aDVnT0hpb01rYjM0X0dzbWhDV2ZCeTU2bnVJMTRCUjdmTUxVN19oaWt4QUtjdVMwYXo1Q2FtYklhNDM3YWsxTkVWelVLZ2VCNUJ4d0dtLTY0QnBibkhzNDN2Y201U05uNGc5QVRVR2Q3eU0?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Senado Aprova: Desenrola para MEIs — Senado Notícias",
-      "fonte": "Senado Federal",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+      "titulo": "Piscinão de R$ 145 milhões no entorno do estádio do Morumbi registra alagamento antes de ser inaugurado",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb0NfTjBVMTJXZXBHNmtJSW10U3VudUlmcTFyeDN5dzNTWWFfLUI0UkZWQ09ublhnYmhBMlk2ZVdUZGdxWW5uU0Y2WURmbFBpczZFb2h4T2hXblJROTRqeDRHSFVaUDlCdGNyUW5GY3U3MThjZFd0WUhYYkljQ2sxcENkOHhsZGVLQjNHN0RYazFfM2c4anl0dmpldXdZMjR2MWtiUHlJcWdDUHJVbXl6NUNqNHJqMmJxRzVESTY0Ymd0MHp5bjktTVdieFZwSm1POXVBTTZ5Vm5zZmJmVkxFRnYyVW9SUjJZNEtGV0wzSDFIXzjSAYICQVVfeXFMTnFRTlA1d0N2RURvQlZxT2gyc2lrV3lfQ1dxU1pTMG9fRkxNUm1uMURlYlJTODJrWUxYd09MN0NXd2s4Sm84Ymp3Q0d3aDViTEo4VmxKX0VpemE0aGc2Y2FfeE52VWVtU0IyYTBHWTRMUlpWSDJJOXJ3ODBtS2dydUFKeGlIb2hPNEtRXzQ1VlA4VmlxUXR3dTR2Y2Q1R1RCTXBvbGFRTnFkNzNxa1ZDVlJnYWhJZVFCV0xBeXhqMmtZN2xuRzJ0aDhpak4yTzkwVzY4c0FQRlhpOGZUaGlUTjhZa1huSGVBY3FrODZSUVdpclpOVkIzcWQydEFaa25zWVhR?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +347,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Congresso deve votar remuneração por uso de conteúdo por IA nesta segunda",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVlTTWVwaVpQeV9SdlRRYkVqeDl4eUt6dlVkT1VRcnpoZzJPQlRkU01oSl9DYWkyd0VjcE5qM0FkT2d2LWt1YXFwb1hXNTlxTTNrVUQ1UDMydXVXQ2k3MmpPaDZ4cHRCR256am1tV01sdkhsZmwtdmUxeDRoQ2w0Q1J4OXAzcmFra2tZRUJvNmxERzVDQ3RzQVJrYzlzeHVIZ0ZTakJxWWhuUjd0dHlFZHM0LXpHS1A3?oc=5"
+      "titulo": "Senado Aprova: Desenrola para MEIs — Senado Notícias",
+      "fonte": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Eleições no Congresso: Hugo tenta travar articulações do PL e Alcolumbre usará recesso para buscar apoio da direita",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTlRLMjIwUDVJcVExcDMtT3V4b0hnRmNQbHpkTXhlYjRfOURBQ0h6clBldFY5OGlqOHIzcGw3Nno0MGNZZ0kzckNJTkJxWjJZNjlSZEo4empMakVGeVZMREdtWjkxZGtsUzNJcWYya0J6aW1uMlFwREhKVUdBYzZ1UHEzVE45V2hKUFYxdXhVa1dXOE15U2E4NDRsYzkwM1BhbHVJOGFpRHg2UlN0Y1U2YmxubGdvVUNnQVNmZGJ4ZUlneFNRRV9HYXV1d0taeU5uMGVQR2JweVFVemRzbmZiMzJZcmozS08z?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-19T03:18:12-03:00",
+    "atualizadoEm": "2026-12-19T10:16:41-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
