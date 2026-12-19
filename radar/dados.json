@@ -167,8 +167,8 @@
       "anterior": 165026.0,
       "minimo": 163721.62,
       "maximo": 165255.08,
-      "hora": "19/12 14h42",
-      "ts": 1797702156964
+      "hora": "19/12 18h23",
+      "ts": 1797715436565
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.82
       }
     ],
-    "acoesTs": 1797702156964,
-    "moedasTs": 1797702156964,
+    "acoesTs": 1797715436565,
+    "moedasTs": 1797715436565,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Fux valida acordo entre DF e governo federal para salvar BRB",
-      "fonte": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCVWQzVGZHS2YxRFRHcV9sRGlpVkZaREJ6ZldHZEc4Y0Y3U3EzTGxFOUY2cWxpM1UtTWl2RWl5ZjItTzJSd1IzU1FDeVFzQ0p2N2tzMmRXcWtVZzZFZ3VST3ozV1F3U1lxWExkMWtNaVNjMXllOHRmQnF0dF9Ydw?oc=5"
+      "titulo": "Josias de Souza: Primeiro condenado do caso Master-BRB é o contribuinte",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejF2NS12VTF3YW14dVNvQkMtVVVib240SlNjclEwbXRuNmdnV3o0ZW5pcV9kY01IckNfNkZzSkk0T2tZeVhiY3gyWDhKdTFjYmNCXzhOem9xWEFmbC1halI4X0FzOFRjMWR2S1ppRDkyNHZUSHdZR1hiamNKal82SFl2TkltR055azFYZGFBWk5Ma0V0TEplbzZrdGxScDZNRVdnUjV6S1hhcXdyRnVpX1BCV2FjOXRJZ29YSWd3?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Salário mínimo em 2027 será de R$ 1.743; entenda o cálculo",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTlldmgzVUc5bTg1Tno3eUdoZlc5My0zcWZBT21hM2ZBT0prVEt5VEdNRkFoSldOQVFqc0hhWVA5RllBSVNfV25KNDZ4cGNsbVd4NFd4c0k5OGF4S1pNQW5VSkdneVhnM2Z5WXJyVXkzenVfLWlWbGFWYS1SSzRCdmd1YTZiaWFFd3RtT3ZSM1U1QWMydUIybXRLQUlEMDBVM0E?oc=5"
+      "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT3ZPcG5vYjRaRkp2VDhXWTdpQXBjRUxaYVVWMy1BcmYtQWkxcThoay11UWVjd2EyWW1jN1JYaE44OVBoellKb1FXeWo2MDhKVnJNMFJXVzVBZVpzdV9MQm9yTjdxcU8tUVNhOVBONW5kaGc4QnZPSjBZU3JqZnhpS2xqYlN1bXB4Tkd6OTVlSzdQa1RiUkw2Sk9QLVVVcXZrTGpOVng2SFhYVGg1RUI1VGR6QTBBcjY5aS12QnI3aUxvQQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+      "titulo": "Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOck5xdG9OLXduaVZnVEpGVHlaU25OR2FVR1VUS1NrTXdFT3JuUzdnWUZreEp1a215d3BEWVBvQ2FOVnBha0Nyd1RsZXJwYzBiRjZjLWh3UHloOVJzMkdlT1VYUmI5MkFKZlYzc3lFdm11YjdzelpRQllnZlpGc1pGTXlzLVM5VDZHbmxLemFBQzRBT1JpMkZ0ei1DZllXcnRONllRNkYya2ZzbHFZbDNXVG4zVWNvd9IBuwFBVV95cUxQTGJld1J0YXgwM25sNlNzRHJTbEZrZHczZG9xeUJvbWg0YU50Y0JlUXZRRkdDTlI0QXA2RU5jWHRRSEVPbHhiUERiZjZUak9Zdmc3dVNVdXM5SFF0bi05TEt5WGd5RXVqZWJZZ3h4VVNyTzUwLVR1RGVzNU9ReEZpaHR5ODhzeURybUJIVVI2QTNvc2o2VWlFQlJ6MUZLV25wQXZ3OFc2aHl2MjRjc0QtWmktNGxyNUJEMkRr?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Governo propõe acordo para adiar início de novos impostos da Reforma Tributária para março",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUW9IYXZwQ2E0eldoblA5b2pFTjlYMFFvZ0RQcXRia0RzX3VZS1BidmhzdUViUXhIZzZrR0xIRzlYYk9jQU5MZWlqeUZYUDBXNzAxY0thY3JKR0V4WjFBZENaZVN3VHhVSW1RQndtcUFSOFNWcllvQUl0R25VU0I2Y0pOckhoeTdkTXVneklUNU1FNC1LWVlqNWlMaG5QdUpyaWJVc2pyWUUxbzF4TE50Q1UzTGxYVUhHOGw4b3NFVHd3dUR3Z1hQNGZlRFdYaDBaRUozNXItZnRZQURuN3lrcGFlRQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Tarcísio visita cidades alagadas e diz não saber como resolver o problema",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYXV6X1JHUGZ3emtVU2hvelJIRUs1UVBEM3Yyd2JLUkpZbmtrVGFPWjRSYy1BSVVMQk9ENkhacWpOWW0zTEk4MmRja2hIbGdFdjl3c2tHMVQ4clFWZElVMlVaY213bUFuUXRWOEl2YnYwREJVTmg4T2hkeGIyYVNZdTZPb3F4endva2tpcHdZY0xlRkg0VDNjNkN6aUxMZ2pYVkNsdlBLOXlRQndZTnZ4QUc3ZTZyN05kaV9OdDFfaGwzVXgxUVpvRzhIaTYweXdnVlktcFdLNktmTTg?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Avião de propaganda cai no mar em Ipanema; vídeo mostra queda",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelVpdmRvVmo2LVF6SUVJOWxvRFFjaTQ1MGRxeFU2VXA5NzIxaWpFcFZyS1FQYTZLMHN2TTdBeFk0V3U5LXpKQTVRV2JkeGQ0TzNwa1QxbnYxdDN1emMzWEZMcnd4LS03WnIyZV9fSUREWUNSVXlqV05vSWNjVFFlUFBwYWJMbG1tUFZXWWJ1NjkyXzBwMFdYTk1IOXBwTmtLZWowbDQ5cnM1d3NCZDJkRXBIdWw0X0nSAcYBQVVfeXFMT3lFNmZXSDdoQ25EUzVjRm5DaXJFOG84NUNoekZ3VlFWUG1EN3pnRUpYaW9fUTNTTnBpNW96Q3QyN3htdFFsQzF3RlNwUDJ6ajU3TVMtcGRBQmhMaHlNdXNWRVN4eTVMOUhBYmJfdXF1WW1wSXVNVWdKTEhYbUxBR3QycVRqTzBDZGFzcWlac3g1UnFuS0cyOERXMVFYUC1vYjk2N2pKRGVzRGhrcFhTTDk2VlpuM0R0NnpCRTRIcktpTXNJLWh3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbTl1T20yVlExMWpQd3dSak8zYTBJay1DQ1NzQW1uOEZEZFpCNEdsY04zRjhRSy1Oc3ZtaHZ4Z2NxOFVabU9ZcHpCU0pTcmttazRWNFlVZEJpSksxb2NzWnRkZFlzWGZULVRFUGJfRW5Sem1sUWtXTEh2S3hsa2hIVjZ3ZUNuYzUzeS10eUZ0ZWJ0RTJTdmpHSGN30gGoAUFVX3lxTE1vTnE3eTdKNmRVd3JpUzM5ekk2ajRuVEJCNUJWNl9DTnZZSk9pQ3ZpMEw1dVIzemI3QzBLbTNmaUt3b21HRy1NMkREYmU5eXQwWGJsZlp4XzIwZXJNbEJJdFc1SThyX09MVUZrVlFZb0dab0NDUXBsYzgxZkJwek1abElzWjhGUzFtektRSmJma2Q2Yjk5NnVNWWF0bloyNU81eGtyVEVwYQ?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Manifestantes protestam na porta da Prefeitura de BH em apoio à paralisação dos motoristas de ônibus",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU0w1dGlQLU8wS2tMRnNqMmhvVEZaSGdzX0hRb09MZlRwOFNBbEJta3Q0RmVwWnoxam1Nb2hLaktWaVNsTGF5VWF3ZkN4alZOLWdLRDlVMVB2UlVSMUR0RURIc2xMbGgxenZWNWZxT3BQTm5OYTJYZDFlZ1RkUklpekhxaEhiRWk4Ry10UEVHaHFvN0xuOVJUZE5teDA4OVp0anIxZk43TmUtOHM3d1BLSjJyQk05dEtQV0ZwQzZObnkzR2xpM2FiXzJTVDFqdmx2S0F0ZEJia1pseU9jRUliQ0t6TEtFaGY3VlFGRnBhb3RNVk5J0gGDAkFVX3lxTE5qekp6U1hDTVdoSXNsUkVTa3pLdjkzOG5Sb2tPdTlvNmxUOGh1Nm4wM2VhYnJBOEZvVUhpUHQ0c1N1MTA2Vnc3QVk5MndhU1ozSXdNcGYwREp0RFZScTU0TkZXbXVzeFlqRWxwT3luUHRnZ2lkS3BFNV9GYjc1MklYZnI4MGZWSWdiT19IcGNwZ3I1blFCSmJVdlZFYnBTN0RRR1VUUTVlbEZsckJsUE8wZ3Myc0NkOC1LNnNKQlp6MkFQVVA0ZjlrbHJfRDUxT3gwU2F0aENZMVJKMDEtdXBfbGJ1cUU4eXI3WklPdWFBTmZEWGF6WjRQOHNiVTAwMS1LT3c?oc=5"
+      "cat": "politica",
+      "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVUSm9PWW9ZS21mTlhQTGl1ZGNQOTZJSXY3aGVheVBPV1RhdTRBZHpNYWZHZUx2X3hzWGRaNjJpZ1NzMlBuS3hYcndJWXQtMzhja0UyYXRxdzZaU0trcXpUNGdIZFRPaEtid3ZjT0VmQVVDUExjWmxiV3RGNmxqVWpiRjBYbW15TEZ5Vk9sVy1GaGQyN1JIZ1puQnBOem1GcHJzeEpSRzZVeUtCcEU3NnlHam5jVmVrNFVjdkRyQm0?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Lula critica emendas parlamentares e promete reação: ‘Primeira briga no novo mandato’",
-      "fonte": "Partido dos Trabalhadores",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGdZb0lLZmZ6U2tDdEM5UlVtRkU1THhrZnRtaGZfWVFNWTVwSFgzMV9oc2JsTmNxTnJIcDNiOWxUVm82WXQwenJabVdQdzVJbWFiLTdDX1VjSV9rTlVzYWRnR0hLRjVnLUd0N3MzcUFZNmhkOEVJeTlhOUx2eXZSTjdaLTA1TmxoekdhcFlSSW1ISFFfWTFyUm9pdk1TajZoTGZj0gGrAUFVX3lxTE0xblp0S0dVY2ZEeF85b0FNQnFyRHFoUHZtN1NwZ1dFaWFkeXpERUszMUN2RFhrdk51TkpOMjRxYno4RW9nWms4UGUxRzlXWFBMN2hzNGZNUzhpSDBxbFQ3WklMVVRBUUxhMlB2TW51UkdabTN2cG5QUFZyVnh3anlHSDI1TWpSaXc3SDhDNVVhVnA0VVI4d0M2SXhFc3pkUl9GOVh1U25Pa1RSaw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Defesa Civil alerta para chuvas fortes em SP para este final de semana após alagamentos",
-      "fonte": "Terra",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPYjFURUJiU0ptakMwQm02OURJbk9CRTY2Q3pmNFpXYnljRFdjVEJkR25oeFZldDVoR0Z6U29KbnhjUWtSR1BySHk5dWhuOG4wVFV5WjZ4QktSaFpyZjNjM1ExZjBMRG43UTMwU0RDSUk3RTVrZF9aRmhrcWU0UlByMWxvZjQ2cEcwWVphMnp4bXNQWWxOMHpiZVNwNU9MajloeFNVTHM2U3pxaWNjNi1qN2FNWnF5UmVPRUgyNXdxeUJoam1Yb3lJSnd0Y0c1WDR4azBWY3pkVlpMMjRxb0tLR0dMZV9CNlE1eE9YNFMtZG0xUk1WQTVJRkdnb096c056d3kzS0QtdmxER0NpRWIw?oc=5"
+      "cat": "politica",
+      "titulo": "O Congresso Nacional apresentou nesta quinta-feira (17) uma proposta para o Orçamento de 2027 com R$ 57,4 bilhões em emendas parlamentares, um recorde. Parlamentares ainda poderão indicar paralelamente outros R$ 11,3 bilhões em negociações c",
+      "fonte": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWi10bkhwMDd0S1hlSFN2ek96SjhxUXRKYUVfbzJsZUtTRTFSVHBCM1BWLW9VQ3RBYmxwQl8xSTVjU1pzbkJjYVJ3U3ZocGNTMXc?oc=5"
     },
     {
       "cat": "politica",
       "titulo": "Eleições no Congresso: Hugo tenta travar articulações do PL e Alcolumbre usará recesso para buscar apoio da direita",
       "fonte": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTlRLMjIwUDVJcVExcDMtT3V4b0hnRmNQbHpkTXhlYjRfOURBQ0h6clBldFY5OGlqOHIzcGw3Nno0MGNZZ0kzckNJTkJxWjJZNjlSZEo4empMakVGeVZMREdtWjkxZGtsUzNJcWYya0J6aW1uMlFwREhKVUdBYzZ1UHEzVE45V2hKUFYxdXhVa1dXOE15U2E4NDRsYzkwM1BhbHVJOGFpRHg2UlN0Y1U2YmxubGdvVUNnQVNmZGJ4ZUlneFNRRV9HYXV1d0taeU5uMGVQR2JweVFVemRzbmZiMzJZcmozS08z?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
-      "fonte": "Jornal de Brasília",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMkktZnZnOHRieC1CMS1SZy1YdDFncHlPZU0wU2tnQXYyZjdsT2hzdUxqSlh0cEw1VTRfWnZBRE1Yb2dFblI3SUszMEl1RUdpQ0pWMktOVnZLSk9oU3NfMzcxMTFkOEtibEliXzlmVHhHQnNCMUtqdnlHZFEzdWszS0Z2dFA1VXVlRTRobGY2bzVWa3VSbjFiSlJubWRpa2VlOFFqbGh1aVRVVElBUjdKN0ZPODJQdkFyWlFtRy1SaEJaVkRZanFvbjVMTm9lQnktV216Z29obExQNkxMMFE?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula chama de quase assalto o valor das emendas do Orçamento de 2027",
-      "fonte": "O Cafezinho",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWstNUxpckhRQzNRTGJsdGxsbWJsWFNiZ0RjdDV2dmMxelYxWDZmQ3dfVlFZRmgxYmRNWGtmRXFKZjlBZXUtUUcwWFVReElTODR5U0cxQ2RYZzFUa1dPNkpkYTczcWhCMEhSNkxkcGJJajh1SFkyX25vS1dHRU5keDMwQ3YwSE5aVXpaY3k0bU40UHJpcVB4MFJabzZzZWtUYmppMmFFMDFFYVXSAbABQVVfeXFMTVNrWmJpWnoxT1c2WTJtajd6UmRJNGtNRmNQNGZMRjA2aHVkSC14dy1uamJiUXJMSVpxb0FfU1lQTnk1c01IdVR5czZUSElwdjhKcTZSbkJYbUNOaUtqMDFnWV9PMFczWmhIWmtNQ2VSMVdYaWpSYzlkengxUzBETk9LMmgyb0ZJVEwzbG8zZFFnNXZDSEdwWVZ3M0xaRjZBV2MxU0x5S2FWY0dpd2gydk8?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,9 +365,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula volta a dizer que Flávio deixou o Brasil por medo de investigação",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEowd1ZtakVxalBNQUtnbG0tZXVTZDdIaVRBdmQ5dG9ta2xvY015cjhrYzhMUDFER1dNWFRjdWpEOU9JaF9POWQydDNZTTBEek9KSVliWFFrZFl3aEUxZWx1OXNmMlNfS1VBc29mcklUZzJrV25xNW9uUkVFT013MGFPTWRMQm9wVDU5SzJWT2NpU1NWb2JNWjdjWms1Z3d1d2poWF9ha1U0Nk9tSVFKZXlUYw?oc=5"
+      "titulo": "Lula diz que Flávio foi buscar proteção de Trump: “Perdeu e se escafedeu”",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVF2RUFnci0zYVRBc3F0d2dnUGE4VEVBTTdhcUZzM09Cc1d4OFdfdV9mSFR2SG00UTl2ZVZhZ3g3TVltOGRGZlRWQjJEeUxxNVVObmNuMjA4SXF2bS1UWHEzcHc2bjgteUo4aXBUOU9JdHJxdzZoYUUwci1FeGRxdldFYXlMcEJPX2hIcEp3NDBvRzB4VHp1cXFNdjVQWmpNb2Z3ZDd4ZFFVZVlhNF9tSEZXS2c?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,14 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-19T14:42:38-03:00",
+    "atualizadoEm": "2026-12-19T18:23:58-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
