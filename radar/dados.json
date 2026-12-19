@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 165029.28,
-      "var": 0.0,
+      "pontos": 165061.4,
+      "var": 0.02,
       "anterior": 165026.19,
       "minimo": 163721.62,
       "maximo": 165255.08,
-      "hora": "18/12 17h38",
-      "ts": 1797626286664
+      "hora": "18/12 21h33",
+      "ts": 1797640414785
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 40.7,
-        "var": 1.52
+        "preco": 40.69,
+        "var": 1.5
       },
       {
         "ticker": "VALE3",
-        "preco": 54.99,
-        "var": -0.2
+        "preco": 55.02,
+        "var": -0.15
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.51,
-        "var": 0.52
+        "preco": 38.39,
+        "var": 0.21
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.18,
-        "var": 0.57
+        "preco": 14.2,
+        "var": 0.71
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.09,
-        "var": -0.53
+        "preco": 15.13,
+        "var": -0.26
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.65,
-        "var": 1.38
+        "preco": 47.31,
+        "var": 0.66
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.56,
-        "var": 1.91
+        "preco": 47.5,
+        "var": 1.78
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.27,
-        "var": 1.26
+        "preco": 15.23,
+        "var": 0.99
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6665,
-        "var": 0.0
+        "valor": 5.6522,
+        "var": -0.25
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0506,
-        "var": -0.57
+        "valor": 6.0359,
+        "var": -0.82
       }
     ],
-    "acoesTs": 1797626286664,
-    "moedasTs": 1797626286664,
+    "acoesTs": 1797640414785,
+    "moedasTs": 1797640414785,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
+      "titulo": "Fux homologa acordo entre União e GDF para socorrer o BRB",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeU5maE5xaklrdV9ZT29qNk15cXVZWXI4U2t6YlNiME1YWmxVQ2twel91RUdQdTYzbGpmMEQ4U0NQRlJPWUlsWk1VdTBPLXFkZ3lGQktRY25kdGtDQWtValhWb1o4cERDbHhJbGkwbWhua2YwcGZQSUZ1TDRWNGtFcG44dHluWlFNMHBrTlFweTI5MlFrT0RabElDU3ljV2ZsQnBJWWVqdUkxVk5kY2VRQzU5M2Y4Rm8?oc=5"
+    },
+    {
+      "cat": "economia",
       "titulo": "Salário mínimo em 2027 será de R$ 1.743; entenda o cálculo",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTlldmgzVUc5bTg1Tno3eUdoZlc5My0zcWZBT21hM2ZBT0prVEt5VEdNRkFoSldOQVFqc0hhWVA5RllBSVNfV25KNDZ4cGNsbVd4NFd4c0k5OGF4S1pNQW5VSkdneVhnM2Z5WXJyVXkzenVfLWlWbGFWYS1SSzRCdmd1YTZiaWFFd3RtT3ZSM1U1QWMydUIybXRLQUlEMDBVM0E?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Acordo da União com DF para salvar BRB prevê empréstimo de R$ 3 bi da Caixa",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN1FLUlRnYjI3bHJDWk5jSDVtT2JyX0JNa2FZcFV2aGc3STl2bE1wY2xxYmVxUkItTkR3VExfYnUzbENaTUFxYXlxUGxRVWJ1RkdrNmUxa1lTcWF0c2RGOGVjbFE2WWtSWV95UE1EY19CRDYwaDduOWp2aVNTaGswUmQ2ZFpEbHNKMHMtUXBpMklGXzZQaGQ3ZHd2eERxamlMc2dHa1dMSkNsaUtpNVo0Rk9pUF9MN3J6OXBKR3lCOV9BRGs5ZjhibUdYMzhWZw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Raízen: novas ações caem até 27% na estreia, enquanto RAIZ55 sobe após recuperação",
+      "titulo": "Ibovespa anda de lado, mas tem 3ª semana negativa seguida; dólar recua novamente",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3lWcGFkWXpmODVkWlQ2T2dZV0VJM0NIOGloTWxic2duSVBzVWZVTkpwamFnX3piUkxULUF0SDJhTmRqM2pRbjMzZHR3dGRXbDZXYVcxWHF3WXdwYWIzdkVKRXVFTTRVZU8zTS14TEtCVXhmeTBCT1pLcFJEem1na0R5Tmx2aXUyMVVpRFNRdE1yU0I5WG9QZmlkMDg2cDJsanhFRk8tZXpMM1JTbXZhYWRmWE9wakNLdkHSAb8BQVVfeXFMTjFzd3Fyb1EtejV4NlRCRDhlVzMyS0VaVmZkMmZnMjZ0LUg0ZzVnelhhYzhpT0NYamhEVE9xdVFVRm1uRkg4YjFkY1puQkdNREhacXU4VElQQjZocTYyYXNuNi11YnlCMXA3YjBpRVNZbzgzb2JUcXlXZ3dQcWptaHZrc2VzWG56cVVUSFpwWThYWFYwS18xdVBqTXFGb3RuUDJXd3ZVakNSaGJXS1AweE9JQi0tRDI4SU8xLWdXcDA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXFXYzBNLVhRZmlYaXBTX1h1ajItOExwWDc5X2lNU3lzeTFRQXVsRVo0WDBrRGQ3Sk5uUFlTQ0g5U2RQSWU0NmlZNnlrLWktMWQ4azAxeVhUdTZ5NG1TUFBLemptcjBVeG8tcGdrQTRtUHRyTDJQV0FQMU5NM3UyZHVoMmRfcHhVMkZJSkFNVQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
+      "titulo": "Lula promete prótese, e mulher diz: \"Em 2005, o senhor falou a mesma coisa\"",
       "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlVlVm85MHE2N2M1cl9hLW1ZM21VZzcyWnp3RjljUjdDdjR5bkpqcTJ6ZGxnc1RwVGcyR1Azbm5ja3ZVbllIM3AtbnlSVWZFZGZteTZfcS1EUWhva2F5X1g0aXJLWmhlZ0VGMFVpUkw2SExwNW8wTjVKc2xIekdiWXJPVlRzTEpJdjV1bVpBZ1lob0prMmtDV0FnM1RvUG41?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFgxNExfQUxHWW96VjNOSlZCS1lPVllKYWw3WVU2MG4yNXZBcXpLVjdNZjk0MXhLb0lsTGUxdy1vMEhIeldOWVJGaDA5Qi1Ua0xxSThRWUFZLV9jc0FYRUNVTkVrNWVfNTR1Q1RuXzFUeHRlZHEwVVJWRjdlUEhqRzlxN083ZlBJeHFHbFFVOHJ2RjBGSXp0M21KZ1FhaHk4djY5OE14T29wYWF6QThJdmNlMA?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
+      "titulo": "Paralisação dos motoristas de ônibus na Grande BH impacta cerca de 65 mil passageiros nesta sexta, diz Seinfra",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2ZtVmNoYWtuNmJIYzlKay1pZXpGVlFsR0JtYy1ac1FQUlJUZHVHRllqTml6N1k5LVJMd0JGYlpDN3UxUWFuNnVmX2JBdVdiOEFCcEhkN0FFZkNVTlVyUl9hS0U1WmZBeVBsRmhhMVRsZG1ZelBDRDRuRm1Gam4takJ5WGtxNkFwZDNsWl9NWThzZVJqa19leHJfVGR3ZHI5cUtHUVZJY0xodW4zaTVnaFpDTTh2Z25CcEVJM1JCUkx1MUhfV1pRazl1ME50Y2E3MmRZ0gHiAUFVX3lxTE1yS044WGx0dDh5VkFtbm9hTktEeEIwLVFwRFZ5alhiNk80S0RmSnpjUXJJWGlxREliOVp5WGlrUVBxcnB1b1VDY3IydUhJZzAtNFNaLVNiN1dTRHE3Q2Z6V1NJdWV6WVh6dXNKTXFmV0RlZ0hqWjFqNGFHeE4ybjdVY1d1LW1fU1JpUEpucmQydzU0SzhXckxhcnF6S2N4MWJQNmJtU2hTTGtlSHlhVnZKck5KcFFkSVZYYWlxOXN2UHNkVnJaU1JXdmVTX0plOHVvZjRNY3ZGbFRvLXBvYTBSQVE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMWZlOHRzMjJVeG9PNndHOWRjM2dLSnBiM1hLWmdIdTJnRFYwUjlQcHhxTHFwUFplUEprTDRCVFpGb0ZVV0U1LUMxSENLREVsMzVMT1NlMENWOGFjcFpHdUw0VC1ndlNDTUJiSlN4WG5PS3l1UVFlTW1BaTJqeDNHREs4STFIWk1VMTh2S0ZMWjVKeHFvLWlZc1RPY3FvYjFzS29kemRvQ0lmLVFKcndyWDlYam1jMWJPaGlTeWlIWDNNclFMN3Yza0NfYzJXRmRTU0QxWEM3S1hJWEtVekFFLWJoX3Jyd0J1R3UwVnA5WV96Wnk0TmZZX09jMEJzVjlU0gGPAkFVX3lxTE1zemRpcWpiNWw1MlBSVy1nZjQ3RThJbXlSc0VnYVA0VzB6ZHJ2SjIydTNpb2xrMktPMjYxY3FXeERiV2Fva1piaWlYYnRrVEFvNzhuVS1OTjRYdlZ1VEZEYUc4cXY1dUhsbzluX1lLbWtjVFFQUFhONE5zOWVha2hScVhuMElNUGpNcVhHTVBTak5DckFrdE5UMHFkelh6dTA5cVE1YjVsdWszYi1jWnM5X1NFYW44Q3hvdWZqYWpfSXlNR2V3NDNQYTRrU2lla2cxWk9YMHY5d3IwaUFXUm1vbWFjMHRaMTFHMm5ibWJ3c3VRcFYyY1RVYmk3TGhSdUl4ZTRNaTBqSndjSnFqRWs?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Motoristas de ônibus de BH e região fazem nova paralisação nesta sexta",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNalV1QlphVXZJbWw5VFBlN2JUSF83UFE0cEQ3bnIwZnlUWlB2emVBYjFlQmltZnRvd25nZVFDOVlWZzQxVUVzeXZwUWVtYmg2N1NuZ0poN1o2SmhHTE43dFNDalJ0NFdDb3d0Mkc2RHRwbmxkM2s3NFljbzNEdzJ6XzBRUWVzLXN5dFR3VFE4NkZtWS1FcWVXa2NBaDlWMnFQanhGcjdJM2xpR0R6R0ludzFJZ1oyR1JYM2ozUUo0WnIzenRSSnVtMm5tVWzSAdsBQVVfeXFMUGpERmJkR2V2N016SFptUGQ2ekpHeU1QRV9fc3E0RTRHVW9NNWw0YzhWUFJ0blAzT2U2TlpQMkpTRVp0WlRBOS1laVlKOS02ZXlqRk94RHpfSlRFbTVzbzR5c2twNm9fQ2d4b2Nkem5LejBMSDZIWVlieGpCeXNNaVVOTG4zZXpWUzVvUDkybUVZMzNGWXFrNTlGT0NVX1JJeVFBU3FEa1FUQW5JaGVQX3FuNGNzQVgwQVhubVY3TjFmdXBEVUVsQzJWOWItT1RjWVVXb05SRTQxY2lF?oc=5"
+      "titulo": "Cleitinho confirma posse de novo governo em cidade no Norte de Minas",
+      "fonte": "Rádio Itatiaia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQy1ya1MtT1FENnY1M3Jkczc1alduZ2lERXdJOVFScURQQndlYkg3VTZ0d2poR21Oc09PekRhUHU2U1BBSWNycWxOaXlzcFJ3c0hSc2p2S3ZKZlg2RGViLVhMUlZXc1JfTnZCS1NUTXZ4ZjBEUU1DeHlTUVNIV2o4cDdpb3pRYUhxTWlNSEFjQnBEbS1wQV9naW9YdmJESC1TNXY4MExUQnlLTUEtZDZ3VzFsSE4xTGY1NS05dFFR?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +347,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
+      "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUW9QN3JkQVpLamVLSjdJMEZRcXR5Ym1QMmx6MHlpV25MT1ZfY050UEZJT3ZPQ0ZfUTg5TDAwRmJtZXlMQzVvMTVWVUc2NTEwVVVteVpaSmxPaS1QbkQ1Vmw2U3FfZzJwOFV5UTJwdlBDSW9RZ2JJU3JON29XbUxzcTE3SFdpeWFQZjNUdDB4TmNjaUFfejhzUTRtbHJLZUN5ZnlvT0RncldLLTFTYWV2dk1sQ2NQRFFpUzN2Y2tTbw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3JmNDlnYklfWlN5VVBYdlNPWVJsUEM4SEN4OTRUbExFV0ZiZmF5OU1ZUGNacUcwcFRLeV84aXpKMVN5bFVaUko5dlZJdnFKeVlubC16YVdndE1mNHBQbW9qR1Qzc1dTem5OZ0YxNjhuczdLTVByc0tOU0xndGRuMWRMUEVMcFh6TzZZbC0tQW1MVjVBd2JpMHVuZV82N0RrVWlBa2Q5b3djTTRCZ044UWVXRkEyVjI3cHA2UHJFSDN0QQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Após Orçamento, Congresso deve buscar consenso sobre regulamentação da IA",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVhlVjNhV0dudlpVTUpaNVYtZlhxeFRicUMwal9lanFneEJMWkRfWmFFQ01rcXZpZDJHbHZhaE1uYWpwT2dzVUZhN2ZkRkp0ZVdyXzJCUHZiRzFKeGx5SzJKVWpneGlPSmlLYUFrMjRiazdCdkljUmgzdUFjS3RqTWJsZTAtVk1sMzVOZVdwUFVXVlY3ZWFwUVVKYzNxNHV2bnBmenMxWTNScHIyaVFCaA?oc=5"
+      "titulo": "Congresso deve votar remuneração por uso de conteúdo por IA nesta segunda",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbloxOTdqSjV6QjVJb2s3MzR0NndJNTFtN1ZzY200WHFpblZ0UV9LaXR6UE11WG5RbG03c08wTTMxWFlSaFVFejNxR3BaZXpYeW5aUEo2YmRKOVdVY3RFT3Z3ZGlHTXBZcG40d3ExSVFLQU8zbi14UFduaUh0My1PWUhPRjJTSEdEclVIZTJUR2dQcVdmUm9PWnVrR3ZyQ3k3bEZoR1YwTnlBTXJFWHBvanJvNF9Sbl93MUlMMXpjcDRUQ0d1OVE?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,13 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-18T17:38:08-03:00",
+    "atualizadoEm": "2026-12-18T21:33:37-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
+      "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
