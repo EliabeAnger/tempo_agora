@@ -167,8 +167,8 @@
       "anterior": 165026.0,
       "minimo": 165061.4,
       "maximo": 165061.4,
-      "hora": "20/12 10h24",
-      "ts": 1797773086388
+      "hora": "20/12 15h28",
+      "ts": 1797791290357
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.82
       }
     ],
-    "acoesTs": 1797773086388,
-    "moedasTs": 1797773086388,
+    "acoesTs": 1797791290357,
+    "moedasTs": 1797791290356,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,45 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUU4SmlVcUVGYTN1MVFHVXRURlFSZkF3UndIRXZxTjVHa2ZTNjZocHhEZ0tOejJCTDBRcXJTcEdrR0dEdE9mY2xKM2ozM2pReTlSdVNRQnREcFF0bXRHbWZOR04yMi1yOEN5WTV3WmZybDh4QW9DZFhyMzdiQmVYR0hUSGJwb0dkeDgzWjBGSVlmdnJ2eENteGEzeGdXS1EtV05jOTlKeXNqR3FMdm0xQnVyYURKR0k5X0J0SFdpcEljUC1NREYxUTZtbTZMMUhoN3I4eGVyUUlzRG1WNEIyS1E3RnRNNk1hMjY0TXRxNFFTdjF4YjByMzVSc9IBigJBVV95cUxNNk14d05FMG9QMk81dlFDYndmRXRXUjlQOHRtMXFMTlJpNkFSaldaVzNENU9uQmZSS2MxM3pvcUtsTDlPXzVORl9KSWdCWUllRlN4UmVYR2VrT3dvYUlUSkNrTlNydVVGeTVHZ2lrN2ZYNkNNTTVIUEpFb1pQZ2NscXkxd1U2d3ZCTDhZR1RudEhOdk5ULURrVjlXblBYUjlSOFprRXVua29Zd01tLXdUVS04QnVVdzNHVnkwV1FoTTVCZ0RnUVR4Y1RlYWtXOExkTFVQQVllVEQ0M01sbHRQN2dGT3laV3FTNFhnRjEwUXFxLTAwNTMxVWcwYTh6cTZUOFlQU1EwdldkUQ?oc=5"
+      "titulo": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXNfNkdBMDlISG5HTzU5VEJZeWYwMnljVWRObHMtZU93UzQxQ2FTZ1NjLXMtUmp6UFA1c3ZGbHY4bF9wdzl5ZEZJeERFYk9tZ3RpR1BtN3VzNU5aYXJFSl9uRDlMUkZZWmJ1OXExWXBCLTdlU2tjNUpZRDZCS0lEUFdTbzloZ1lIRjFjc2ZQYlRGeXlvbno4RnlkQTFkbVh0bHhKNFpIWk1HOXB0ZkVRX240b3VSUdIBuwFBVV95cUxNWVdQNFpJOTd6emo1T2NfLWpZXzVwS0FGeWlXOWtQaDFXOFA5bU1Od0tEOGtRTjVIU21RbFVTQ0hzNEY1TF9ONXBncEFPQXhuaklOVnZPTUdiVllzanVCY1NONU16VzlEYlZxeEZ5TXZUSFV1UU8zLVNRTjU5MHpRZXdwNlQyODNZMldaMzlFY1dNQXpfa1JaUEtYczc0VDNxUC1YbkNPVDBiMmROcHNrWWZCWmdLYmJlZ3hJ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Uber mais caro no ES? Empresa anuncia repasse de custos aos passageiros",
-      "fonte": "Folha Vitória",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmc2ZVBpWmpwNnV4YkFHdXNFMzNoeHYzdklRbHlkbFM0VTduZ185c0RUdTVRUktlempOUFROcnZMV2NkUWxORXczbGlvVkVlWVV5WnNoZHJJWDRLdEp1SDV1RWFLOFJicTMxekdPcTdyZXlMMVNYZF9sWm5ZOEVJM3RxMUoyc0p5eXBsMFpOcXN3Vk1vRVA2ZlRINm9qakYzTnd2R2RkREFWcHZoSmhJYlBlZw?oc=5"
+      "titulo": "Risco de recessão e apetite estrangeiro derrubam juros no Brasil",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmJlMW5jMFZpMGNzd3RUaWwtd2xGWm9CZUZLLXM3d2pobWhtZXRSUG5id2hhY0pUZEVtbWU2TTMzWUphcW41cmFDR3VfNkFzeXpWM0RFMXJzZXRWUGZVenZMWDZWcDJRV1pHT2J2NlBKb0Jsb0xaMG81dGp5Yk13NFRyNFBRaUtDVEpqT3U5Sk9UWkt2eGZldWktSUU0dkdTQ0RVQ2pNUDE1cU1wMlFQLXdkXzRlZkRER3RtQXhmUVloSzDSAdIBQVVfeXFMTkw2NVV6b0tLSTZ5bnZheXgtcFBmMlhhTENrNUVQMlVGNkFwdWROSk9veHNLTTVBQ3pTSjFDS2RwVUVraHhsOGNpYjFZQTNvTE1VYnZhZDNWZ2ZrYU00ZXd5V2NPd2kwOXRycExMMmtsWm9TRFNyNkc1NWlCRzZoLUZ1TGJndGtrRDgxcF9Wd1puUkhDQWwySVFFLW9FTE1ac3lzNlpzckxDaWtYbG5yMFR0UnRxUU9OMW1SY3NKOUJhWXBpWE9YbjNfYWROY1dKU2tR?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Lotofácil 3859 hoje (19/12): veja números e ganhadores deste sábado",
-      "fonte": "Ache Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzRDeTFlNlFHQVE4VHhiR0VjMzl0aWRLelAwM2lQT0lkOVRWVVdSZlFKWW01ZG52QVdzTGpsMDR1SG1yd1NXQUp0dmhwWF9jZEY3Y0FGWlAwM1RQR0N2Q0Nkb0FXbGxRcEdpSXZrTjJOVkJpN2N5cGhVSzQtYUljRFExRUQ4QnBMUHpvUy03OHp0MEZLV0l3VDV4QzZjVlZ2YzROY3JsVEZUTG8?oc=5"
+      "titulo": "Resultado da Loteria Federal 6127 de hoje (20/12/2026): bilhetes sorteados",
+      "fonte": "Brasil 61",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uT1NFSkp4WDZEaVFYZ1R1TFBHa1FhNFBNendLY3Iyd3d4eFBnaFZ0TkZjVmZ5SE4wcEc2SURCaFJEbFZERExKeGF5MXkyRTNVcUlYQTJid0pmejJHVmV4RnZBVFhuZjNyQXRTU0ZmcVhYY0J2eUHSAXtBVV95cUxQa1ZnOUJSTDhBSnd6QTF4a083N0RBaHVEU0IweGpVNGpxTE5MSXQwcHVyWGgwNHR6d1EzcGxueEZOcktjRWJSNWVKZmhFR3Q4RjdkQTRQYk5wM1Awby1oWXV0MTVsQVFmTVItb01jcl9FSmdnRVF4SXF1WTg?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+      "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRVRmNi00NlVwR0otdENia3k1Y0ticDQ4dF9WRTBCRGRYREZTVWowTDJXalB2UTBPUGtWRnNPZkNxN01WbkZiMkpvRDNlcU1sbmlzaERYM19rOVRQYjRUVjFYX3ZBX2QxWmRLdkJrYXRQQVRLY1pOdHJCUUhCMTU3djBwUmY3TllNY0dfVncxU1ZPWHYwMzhIUldCZmxSODItNFdkY3pFSVFYMTdqTnZGRG1rQUhUSDJhUy1qM203X3RCRGkzN1I1OWExWFJkVFFHZEo0ZzJGekVqZnQ4YjF5ckNYOUlQT0l3blNsd2NfVERIYmtBRmtLOHlPNlpReHJIeERSdTEzRWtiQ0VWYTZF0gGeAkFVX3lxTE1Oa2tzc1licjNpM3pHeGJEcGZmenZ3OGtiWFpFZEtoNnB3ZVdfM0ZMTzg2TWw4MWZNMDROVkZPQW0wUHROblFpeDRDX1hRdVh1X3Ixd2RpTUVld2Mzd2dpWFd3dWVrOFo5cHRyb0R0ajB1ZDdMV3YzZ3d0Qnl6em1VUVZSQVlINzVNejI3aDNFLWQ1WXVSbGdjSGt5bHNoWkJtak5mUzFiNVJhYkZYUVVTRGdHSnJVZjRJaV9Gd0tMU3pSWWoyYnpPWklSVmpvbnp0VW52REFHOURBMEYzSU9wM0ZHWTBlZDBZbnBaWVk1V0hiS3k3SkxoQ1kxZFJ1SjRYUUZpSkxZZXFTZS1UOEJHTTRaaWI5ZVpaMFRXSVE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmNDX21DN3pYWHdHZ2xISnVSRVNzbjhueHF6ZUg3Zk1jNEtMbzY5S1FiTFJWMDBmdVdMOUpZcUJUVmtIOUc3LWlIeVBJd3NkdFJBdlhUczdVbVhOcmF2S1BqU0VFTkhJSEZTeUttTzhtYWZjTldHQXM1eTd2VUlEbDVHOVV2NVh4ajc3SFhOMzYwSjhBb2RvNDNhWUo4RHUwQjNOWkVsVDEta3FpSTRNOVpaZC02V1EtN3fSAcgBQVVfeXFMT0huWEdXOHJHOEdvWGhaQTgwbUp0bXNpNW9TaHExNUJsUjFOaVZqcWVsN2ZIc2J1d3AwNlNKM2pEMzFHSUZzUXFHRHZUb0JUMDJmRVRPWFdyYmxGWlhVdkx1V2lvRTB4U25tUXhnRHJKSThhRDNETmJfVTVMWERyTnRZaFdYdk1mSE1aOVd3Rml3Ul9BU0Jaa0lOZnJtME1YSVVPUmlOYkJxWE1BT3owb285UFNqQlJvdGVSOG12ZHhDakJDNDZ3QlQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Tarcísio diz não saber resolver enchentes que atingem a Grande São Paulo: 'Gostaria de ter solução'",
-      "fonte": "Terra",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQURGY3RNMDVwaGV2eDBtbGkyc1RFSDZDdGdTSkdMQWxnbGwwNDhRNTExVmd2VGRkV2Y4a3QwNHJjMnNqcS1JUkpheTlnNHNFQkQ1S3liaDR2SWRzS2ZCaE5GMms0T0Z4N19janpENTdyZUUzdFpFZlFXTHRib2FtQzFQUm9VdzdvcGRjbW9KTDNpSDlkTDl2RHRnM01aRERkOHpTLUlXSnpRVV82cGJ0WXpmMEpvSWVJdEJWT3lVckh3MW1yTVBvUWZxa3p0UlJUa3ZCT0RZWWMtdnlLOFVGTGFSOEMzVGtlT09ub2pQSjRoU3c2VndqNmdwaWgyS0FSbWhISjVpamJVU3ZuV0JRM281UFFMNWJJSzNj?oc=5"
+      "titulo": "O que muda com o possível adiamento da reforma tributária, segundo especialistas",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWXBlZGRhbU5xQmtMZDBmOGxueWZJOXFsRDZEWDFhQ28yYkV5RDdzb3FMRE4wS3A5d3lSX2ZHWGxGUVN1b0tORHJhbkF3S0I5R3h1NWxxdGRWajdIdG9HVk9qRl9Nb1YybjFqczJURk5HMHpQQVZPOUpGODVRTGdzUW5YT3E2ZnREMFllMWFCVE9LMTlqTkFTWkxyblYxYkM5cmZvcG1pTF95WWZxQTR3WEdGaWVOWERobGVqQ2FFbGNXN2wy0gHTAUFVX3lxTE9fbmFLVDZrekstTGhQME5LZVVVOFEtX3lTNklmcGI5ZlFSSFk4ZS1PVC1VSWhrY2JLa1JkVXFsU0QzRExEb2NvSGRYejhHRDhsSEdQbzBSTGNKVTVDWGxvMmNFcHkxQlh2a2IwV0dIUjZuWkpvbUJTRjJrcVZfMGdyd0hWVVFZWGpqVWM2Yy1MRGFWZ2hBOFlETXBHVFAzZ3FDbXZzU0cxellYNWY0UVYtY1l4aXRJMV9PLUpNMlhCTFc2QXhkVkJNc2prMmNTYmE5d0U?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Turista de MG morre e pai é socorrido em estado grave após família ser arrastada por correnteza no litoral de SP",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPS3I1TWZ4MEdFODM1ZnVzbnZRaHNWLWRfMFE1S0NITWM0cDNETm55RUFMWTc4ZVNSd193c0Jfd0hwT196TGNaTHcwUVdBMXRkaTVId2FvaGVWVG5ock5oYlYzdGNoUlF4UnlXOVFidVo3SnRrSDBXeXRoRE9KaEdweWtwTU5DSXhuWHoyU2tBRG9SRTV0QVZWaU9WcHh6Smk0ZUxsZl9Hd05zZ0F5SGdmb0NXNXJrTXpFX3RVUkxraHQ0bmNPUFZvZkNuSXNiUWxzTjRQdVVwSmZQaWF1UXZRYzVJN1NJbC1EZmpxajRMWnJWcHZhdmxiR3VvWUU3QUFYU0txUzln0gGUAkFVX3lxTE50S0FpQnNhelRDTnVLVjlVRllwYmp3MWJKZTZNN0liaWpUVGhqVFZUR2NFX19NVEd2M1E3YWtOdk5BdndQdFN6N19qbk8zaWQzOXl0UTVPZHgyNGl5cmV2SkY0N0NzU3ZWSU8zUnJaVXFPR1hvcVh3X2g1VmFvSjZhclR1TDJlcGFnUGVnc1pUMDZZT3NhMVNiNS12NTliS09NVHVYMkE1a0N4aUFIVWI2U2g5azhtR1BCRkNoYTAwT1BlZGVOMWFuSXllYUJtalc4V2M3R2cxYk9XaWRJYzlha0FmdkVPOEl0OFFwbnZ4a0xmWUc4UUxuajBPeXVEVXc4VFBjQ3NCckhXbG9ndUJlNzdtdg?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Congresso acelera votações, e Constituição tem recorde de alterações na última década",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmFtVE8yN1FLMW85SjdPNFFaQ295VnZjREx3RHRadEhONS1lYXFZbUYtQ2MxcHVxYXZlbUY5ZGppVjMtNVpGc3FWdmdnY2liM0Z3aHE5U01WVU1DT3BJNTFXX25xUEJjeGVSb21SOFBQRlJ5UEpPaDMtMzdjbkZfMTBaT1h2bUdFVFFDT2NseGxjeHJRS3JGVVlMMjEwWFlEOHRQb0pOU3ZrOU5OSTliNWRPdUVDUEt0dDNDQnJYZGQ2RFFORUlFekhWVVJ3cGFWN28tTnZyemlvSG_SAeoBQVVfeXFMTjFOU2ZtZV83Mmc0a3RZYVczTUdieTJSNE5JVGhQTmd4NlhMUU9yMGZfTTBTNFRYV1hyQW5tczNZVVhTckFCQm5hU2djSFE3LTQ2V2I5S2JxekZCbVVzaUhTM1lGVTdWSVRzb1VnOEUtSTZvT3A4SEpuVzIwQnh5aHJjNVlGcXA5QVJodFhQOWh2STNNWVp6czhFSWhQWm5MT3F4cjhUeFpRejhQTWlVdVQ5cHd3bWljekV4TTVJTFNKT3EycDRRdEN6X29sRV9CSGEydkduNzBsWXIzZGJlcTZpUjlVcGVqd0F3?oc=5"
+      "titulo": "\"Não preciso levantar para ninguém, ali somos um bando de iguais\", diz Lula sobre ignorar chegada de Trump no G20",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbGFNaDZia09VU2toRThUbHppLWY1YXp6MDQ3NEo5Qml2OTgyWTBEQlF1Vlg1eFA3MmxPZFVXS1ZZb0ZiX3hmR3RHVHBKQWFVT2o5REdzS1R3NmRpSEdFV1g4cWlCd0Q4WHJWUzhBeXpWdHN4RWNOYlBzWUZxNHhQejBYTGpRRWd1RGZQd3l5a2M0VWg5TDFISWp5TFJZUVFLWnM2SUxhby1GanVhRUc5bGFGNDhpamZsUkNqTXVDQjBlX2pRX1VMa2poVmpONHBPcmFiYTdQdGtpb25PYUFyMmdR?oc=5"
     },
     {
       "cat": "politica",
@@ -353,27 +347,33 @@
     },
     {
       "cat": "politica",
-      "titulo": "Análise: Emendas podem criar tensão Lula-Congresso",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnIyVHlNZGthclBLUWlSMG1pZ1RJTHhfYVFDV2l4VmVZZlNmbng3TFZwcVJmZ0dWdk1pRUZfeHRsbk52eFNWYndTVUt6dDQ4OFcwZnJKQjRYakZUNllrUW1qWDdLTERkX3NQR3BuZjRTVEZ6N00wUzJmTXEwSVA1VzJWeGVjNVNBMk1ldkxVRVViQQ?oc=5"
+      "titulo": "Congresso acelera votações, e Constituição tem recorde de alterações na última década",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmFtVE8yN1FLMW85SjdPNFFaQ295VnZjREx3RHRadEhONS1lYXFZbUYtQ2MxcHVxYXZlbUY5ZGppVjMtNVpGc3FWdmdnY2liM0Z3aHE5U01WVU1DT3BJNTFXX25xUEJjeGVSb21SOFBQRlJ5UEpPaDMtMzdjbkZfMTBaT1h2bUdFVFFDT2NseGxjeHJRS3JGVVlMMjEwWFlEOHRQb0pOU3ZrOU5OSTliNWRPdUVDUEt0dDNDQnJYZGQ2RFFORUlFekhWVVJ3cGFWN28tTnZyemlvSG_SAeoBQVVfeXFMTjFOU2ZtZV83Mmc0a3RZYVczTUdieTJSNE5JVGhQTmd4NlhMUU9yMGZfTTBTNFRYV1hyQW5tczNZVVhTckFCQm5hU2djSFE3LTQ2V2I5S2JxekZCbVVzaUhTM1lGVTdWSVRzb1VnOEUtSTZvT3A4SEpuVzIwQnh5aHJjNVlGcXA5QVJodFhQOWh2STNNWVp6czhFSWhQWm5MT3F4cjhUeFpRejhQTWlVdVQ5cHd3bWljekV4TTVJTFNKT3EycDRRdEN6X29sRV9CSGEydkduNzBsWXIzZGJlcTZpUjlVcGVqd0F3?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWZrbVFLSWZlSm1TNjBLdnktMzdUOEpLZzZTQ01aMnJhdGZUMWVaVU11bXBpRC03ZGtEUXBuNllMWjNCTTQ5eTBVdGFPSVBQcXNPcGMwcHFiWGozQW5LQ2tsM3JYS29uTHN0MG9mbkFKVy1zSlgxVTNnaU5SbXpFYndUSVllRE1DQzNCaFFvcFJ1Rmw2bFp6ZFBpNXdFTkxxdlYwUXBnWlZUUWVfR0FzZTFlLWpIX3g2SGJLX3djcjN3bjU4NlFN?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "O presidente Lula (PT) afirmou nesta sexta-feira (18) que Flávio Bolsonaro (PL), derrotado por ele no segundo turno, \"perdeu e se escafedeu\" para os Estados Unidos por medo da investigação sobre o financiamento do filme \"Dark Horse\", cinebiografia de Ja",
-      "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8teGNaUDFXUkJ6Q1RxREQ1QWdZYTc4SUJ6ckZJVm1tVi1lTDRtb3pMU0tDcGlNaXRVM3R0VUszWEdvLW41dmhIM0VlY3FhQnJ6T3c?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro recebe pelo menos R$ 31 mil em Super Chat nos EUA",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWUtcGs0TXZ5VHdvbjJwREh4YTcwMW1pYk54ZkViX2ItRjM0RDB1MENiV3BPNVNzR3dSbFMzUW5nUHlaeGNJMlhoZmdEdkZuS1ZKb29rU082U1dScVJRb3VnRlVCVUU2Y3ZXX3l6ZVQyTl9TWkcyZWtYQVk5eV9lc1R5SHRyb1JDZldsWlRpckQ4dUV2elRIMVQzMWZ0ZWJ4OHM0SEZDV285Mzg?oc=5"
+      "titulo": "Opinião - Vários autores: Por que prognósticos não captaram virada de Lula nas urnas?",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtGNy1aakhmcFp2b25UVUtEQnJJS2dLYXI1Q0E5azBpdUdRem5yZWtKVUJFTXYzeWphbE5XYWZ2Nm9WMkczdlBReWI5UnlPcUh6SjdOaE5YdGlHMm94bFZ0Q19tVE5Dem1fUnZ2Slpmdl9YUU5NLWhFWW1xSzdESEF6TFhvZmI3MXFWX3VBbmJ6ODZJbTJLVUJHZFNMM2g0UHdvWFg1dzJWWV9rZ2ZKUTZuS0RfZw?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Lula é reprovado por 10% dos que votaram por sua reeleição",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1Rmb2llandnc3R0cjZCcFN2SWlwUlZTaXYwaFpvSjBDVXkwRnFIaDUxdV95R09FUllMdUpZV2NXeU1tQWlDc1hrT24zczJnU2dGNEhhcHBVMXhQLTRiaktlQ1dyYUUyZzB1NHFJWHlvdnpIMExvUU1tRjFBX0xIQkVESXMtaVpfNDYzaTZQcDN2T0dyYjhSTGVXYkc?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula cedeu em campanha e comunicação para virar eleição contra Flávio Bolsonaro",
+      "fonte": "Diário do Centro do Mundo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczF5MUNBdXVraWd6ellteDJDSUxSQ3VBb3MtZmhLY3BQaGpiRUJyNzI3RTYyeHRJbXpTT1BXbHAxTnFuZDBRbnBocGZXSXgwTzBIbDBPc3FRb0RpR09xbU52SWpDd2k3TzZZUFY3X3lHZXhzeDZwZy1hZTN5NWVsZDlQWWRwOFkwSE9hNVY4TGc0c3VaTTJj?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,14 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-20T10:24:49-03:00",
+    "atualizadoEm": "2026-12-20T15:28:13-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
