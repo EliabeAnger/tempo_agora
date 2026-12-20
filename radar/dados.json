@@ -165,10 +165,10 @@
       "pontos": 165061.4,
       "var": 0.02,
       "anterior": 165026.0,
-      "minimo": 163721.62,
-      "maximo": 165255.08,
-      "hora": "20/12 03h26",
-      "ts": 1797747962217
+      "minimo": 165061.4,
+      "maximo": 165061.4,
+      "hora": "20/12 10h24",
+      "ts": 1797773086388
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.82
       }
     ],
-    "acoesTs": 1797747962217,
-    "moedasTs": 1797747962217,
+    "acoesTs": 1797773086388,
+    "moedasTs": 1797773086388,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Lula publica MP após acordo do BRB ser homologado por Fux no STF",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEFSaUVIQ2VuMFhfNzN2cXQweElrMGdQRERMdDc2QnE2MW1wbm4xZ2hwamNwYUl5OFVyRk5HdGY4ektES1A1VWp1MlVRLUJPUl9nLWoyaHBFTW1VZDY4anZueUw4LVpRb2FpNzdSNENJTnctNllITUtxbnBha3UzZnlYN1lZa1VFYmtVcTNPS3VfbVZmdHV1SEFJYm5GZXpSenFuTGprQ0JtX3B6aWtpeS12M2k?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Governo confirma novo salário mínimo para 2027; veja quanto vai cair na conta",
-      "fonte": "Investidor10",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejZVMnllNHhJYTZDbEhNNlFPa29Lak9kTzNQV3FNYnhpQWh3NVE4ZXFjQ29JZEJBTzRBUFhabnpMTWFiWmxsSkNuWGpfMllTYUlTb1NVQVBoTU1yN0k2QXhuMFdPSG44SUlrUVFNM2ZITFNVQkxZRUxvdUh4ZDlkNHV4bE5KZ18ydVAwLTB2aHFlUjFmbUdpNnM1T1NaekdXOVVpV3lKUTdLUmxnSElkQVVNTVRBMFQxaDhJZVBn0gHDAUFVX3lxTE9wWjNDX1R1UVBhZHJjQVFReG9uRnJocUtGVHZUWFZEUVZzcl91NjlOY0FwR1htOUdCV2lvRERyZnE1V3lQekIzY0JZMzJBMUhtRE1XUUtaSlZPQnZKVEk5UFNMYWRzY0ZuU1EwZEIzOWlqcjczZ0hkLWwxR0hOWGRES1cwdVZ3c2FXdER2V2RFem9YMW9ObjFDYjdtUFpudmN1RUQ1RWlHSF9VTXAySzRVYTJNb1lnVzZUM2prTnM1T3V2Zw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Resultado da Loteria Federal 6127 (20/12/2026): bilhetes sorteados",
-      "fonte": "Brasil 61",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1V1dIdkhHTzlkSXdoZ0g5WmtZd05mUmxmN1JiT1YtMFBoQmw4a1BhTXZ5MXlwV1l6bzN4WnFVZ01GcEFwc20wSncwM2FlUXMwNkQzcm5rcjRGbW95b1R6STdUR041SUxwcDUyVjV5d3d3b2NMYXfSAXtBVV95cUxPTjkwNS00U1YwOWpiM3NnbEpGV0Nrd2pJemlvQVI5TjNqYjdMcFg2MHhKTmszX3FkNkl3YnFVX2lCcTVselNIUnlFQnQ5SVpYVjNqRUFNQXlROGhnakNvUUstZ0xaRnJzMEpleElJbWJlWm12ck9QbDR1WU0?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Tarcísio visita Alto Tietê e diz que não há ‘solução mágica’ para alagamentos em SP",
+      "titulo": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVGl2R2pZU0ltQWNXNnBwWG1wV0dNaFVxVkc3Rm4zMS1BdVpUUUZIRkFSZWFLMXpyN0c1bmN0SElwR0hrUW50UEMweWNILTV6bko1VHMxS0gtRXhMQ3BsNVBERDZsTk96cXo5Q2lMYzlWMGZEc0xEREVXZ3dlaUVpUjJEcUJwWlRCZDhWR1JkWDhPakVpSUM5SFE5emRxX1RTREw5Z1YyT1BvQW9RcW11bkowZkIzR0xueV9Ldm1oVy1JSkFnSVp5Nm4wdzJ2ZWF4X2FVOThGb29wM1BNbmFUTTVaMmxTaGZ0Rm9yMk1R0gH8AUFVX3lxTE5OaVZfN2RGdWFKelhjbkVJbFdFLVN0SEZubmFzMFV5N2dTY2F3NnlYSGVsNHNQLXlqSFZYZkVyT1FTb3BuRGNSbVR1RzRFX3l5ZWFSTVNyT19rYmZ3NFliMExHaFo1blRxekQ5NFRWS2U5WVEzY2ZHcTU4V2pnTzlrUlRuR3ZBOUpEZ1g0bTFObDZZX3lERnZ6QXNtUl9McWNnUHhfSlhSNDB4bjNVeFBIVnVuQTZrbjhqUndVaDJTSERpdC1DTUlFam1tbHg4QTdmVWNlZW9JMk1QdlhGa1VJS0pOdjl3RkY1Uy1rc3NieDF6Zl9XaXB2elZYMQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUU4SmlVcUVGYTN1MVFHVXRURlFSZkF3UndIRXZxTjVHa2ZTNjZocHhEZ0tOejJCTDBRcXJTcEdrR0dEdE9mY2xKM2ozM2pReTlSdVNRQnREcFF0bXRHbWZOR04yMi1yOEN5WTV3WmZybDh4QW9DZFhyMzdiQmVYR0hUSGJwb0dkeDgzWjBGSVlmdnJ2eENteGEzeGdXS1EtV05jOTlKeXNqR3FMdm0xQnVyYURKR0k5X0J0SFdpcEljUC1NREYxUTZtbTZMMUhoN3I4eGVyUUlzRG1WNEIyS1E3RnRNNk1hMjY0TXRxNFFTdjF4YjByMzVSc9IBigJBVV95cUxNNk14d05FMG9QMk81dlFDYndmRXRXUjlQOHRtMXFMTlJpNkFSaldaVzNENU9uQmZSS2MxM3pvcUtsTDlPXzVORl9KSWdCWUllRlN4UmVYR2VrT3dvYUlUSkNrTlNydVVGeTVHZ2lrN2ZYNkNNTTVIUEpFb1pQZ2NscXkxd1U2d3ZCTDhZR1RudEhOdk5ULURrVjlXblBYUjlSOFprRXVua29Zd01tLXdUVS04QnVVdzNHVnkwV1FoTTVCZ0RnUVR4Y1RlYWtXOExkTFVQQVllVEQ0M01sbHRQN2dGT3laV3FTNFhnRjEwUXFxLTAwNTMxVWcwYTh6cTZUOFlQU1EwdldkUQ?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Uber mais caro no ES? Empresa anuncia repasse de custos aos passageiros",
+      "fonte": "Folha Vitória",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmc2ZVBpWmpwNnV4YkFHdXNFMzNoeHYzdklRbHlkbFM0VTduZ185c0RUdTVRUktlempOUFROcnZMV2NkUWxORXczbGlvVkVlWVV5WnNoZHJJWDRLdEp1SDV1RWFLOFJicTMxekdPcTdyZXlMMVNYZF9sWm5ZOEVJM3RxMUoyc0p5eXBsMFpOcXN3Vk1vRVA2ZlRINm9qakYzTnd2R2RkREFWcHZoSmhJYlBlZw?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Lotofácil 3859 hoje (19/12): veja números e ganhadores deste sábado",
+      "fonte": "Ache Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzRDeTFlNlFHQVE4VHhiR0VjMzl0aWRLelAwM2lQT0lkOVRWVVdSZlFKWW01ZG52QVdzTGpsMDR1SG1yd1NXQUp0dmhwWF9jZEY3Y0FGWlAwM1RQR0N2Q0Nkb0FXbGxRcEdpSXZrTjJOVkJpN2N5cGhVSzQtYUljRFExRUQ4QnBMUHpvUy03OHp0MEZLV0l3VDV4QzZjVlZ2YzROY3JsVEZUTG8?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "IPVA 2027: veja quais carros estão isentos no Ceará",
-      "fonte": "Diário do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2x3VmdjbkdocUFPWFMxWms2TU5zMFd3NWRoY1A5UmhxWk9pdHNCSjRiSktZNUhqeWRxcHZZaTljcFdkejdnM2hBZzBEVEI5emJLYmZ5d1M4TzZieG56d0hEd3ZqUEVXMy04N2N4Yk1WYmtIWERvelh5VEkxN1p6bjFuTzI0RTE2bVNxeGNWT3ZUeGI3NHcxUnJrTU1fcUd2ZUMtOEU2Z2xPdncyZmwycXZqWW9Mdy1XbURuOVE2OUhXSVJF?oc=5"
+      "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRVRmNi00NlVwR0otdENia3k1Y0ticDQ4dF9WRTBCRGRYREZTVWowTDJXalB2UTBPUGtWRnNPZkNxN01WbkZiMkpvRDNlcU1sbmlzaERYM19rOVRQYjRUVjFYX3ZBX2QxWmRLdkJrYXRQQVRLY1pOdHJCUUhCMTU3djBwUmY3TllNY0dfVncxU1ZPWHYwMzhIUldCZmxSODItNFdkY3pFSVFYMTdqTnZGRG1rQUhUSDJhUy1qM203X3RCRGkzN1I1OWExWFJkVFFHZEo0ZzJGekVqZnQ4YjF5ckNYOUlQT0l3blNsd2NfVERIYmtBRmtLOHlPNlpReHJIeERSdTEzRWtiQ0VWYTZF0gGeAkFVX3lxTE1Oa2tzc1licjNpM3pHeGJEcGZmenZ3OGtiWFpFZEtoNnB3ZVdfM0ZMTzg2TWw4MWZNMDROVkZPQW0wUHROblFpeDRDX1hRdVh1X3Ixd2RpTUVld2Mzd2dpWFd3dWVrOFo5cHRyb0R0ajB1ZDdMV3YzZ3d0Qnl6em1VUVZSQVlINzVNejI3aDNFLWQ1WXVSbGdjSGt5bHNoWkJtak5mUzFiNVJhYkZYUVVTRGdHSnJVZjRJaV9Gd0tMU3pSWWoyYnpPWklSVmpvbnp0VW52REFHOURBMEYzSU9wM0ZHWTBlZDBZbnBaWVk1V0hiS3k3SkxoQ1kxZFJ1SjRYUUZpSkxZZXFTZS1UOEJHTTRaaWI5ZVpaMFRXSVE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc?oc=5"
+      "titulo": "Tarcísio diz não saber resolver enchentes que atingem a Grande São Paulo: 'Gostaria de ter solução'",
+      "fonte": "Terra",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQURGY3RNMDVwaGV2eDBtbGkyc1RFSDZDdGdTSkdMQWxnbGwwNDhRNTExVmd2VGRkV2Y4a3QwNHJjMnNqcS1JUkpheTlnNHNFQkQ1S3liaDR2SWRzS2ZCaE5GMms0T0Z4N19janpENTdyZUUzdFpFZlFXTHRib2FtQzFQUm9VdzdvcGRjbW9KTDNpSDlkTDl2RHRnM01aRERkOHpTLUlXSnpRVV82cGJ0WXpmMEpvSWVJdEJWT3lVckh3MW1yTVBvUWZxa3p0UlJUa3ZCT0RZWWMtdnlLOFVGTGFSOEMzVGtlT09ub2pQSjRoU3c2VndqNmdwaWgyS0FSbWhISjVpamJVU3ZuV0JRM281UFFMNWJJSzNj?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Turista de MG morre e pai é socorrido em estado grave após família ser arrastada por correnteza no litoral de SP",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPS3I1TWZ4MEdFODM1ZnVzbnZRaHNWLWRfMFE1S0NITWM0cDNETm55RUFMWTc4ZVNSd193c0Jfd0hwT196TGNaTHcwUVdBMXRkaTVId2FvaGVWVG5ock5oYlYzdGNoUlF4UnlXOVFidVo3SnRrSDBXeXRoRE9KaEdweWtwTU5DSXhuWHoyU2tBRG9SRTV0QVZWaU9WcHh6Smk0ZUxsZl9Hd05zZ0F5SGdmb0NXNXJrTXpFX3RVUkxraHQ0bmNPUFZvZkNuSXNiUWxzTjRQdVVwSmZQaWF1UXZRYzVJN1NJbC1EZmpxajRMWnJWcHZhdmxiR3VvWUU3QUFYU0txUzln0gGUAkFVX3lxTE50S0FpQnNhelRDTnVLVjlVRllwYmp3MWJKZTZNN0liaWpUVGhqVFZUR2NFX19NVEd2M1E3YWtOdk5BdndQdFN6N19qbk8zaWQzOXl0UTVPZHgyNGl5cmV2SkY0N0NzU3ZWSU8zUnJaVXFPR1hvcVh3X2g1VmFvSjZhclR1TDJlcGFnUGVnc1pUMDZZT3NhMVNiNS12NTliS09NVHVYMkE1a0N4aUFIVWI2U2g5azhtR1BCRkNoYTAwT1BlZGVOMWFuSXllYUJtalc4V2M3R2cxYk9XaWRJYzlha0FmdkVPOEl0OFFwbnZ4a0xmWUc4UUxuajBPeXVEVXc4VFBjQ3NCckhXbG9ndUJlNzdtdg?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso aprova R$ 68,7 bi em emendas, e Lula chama de 'assalto'",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTy1JSFdQN2dnMldVR3VlaHhpRFU2dGgzdXI4WGdOSWI5RXNwZ0ZLNHZ3Q09TWU1ydk13T3lLT0R3UHFwYXRGNlhkV0FvMThrcHVYdGR5eFk3N1BtOGFrNUdaT1FjdlduVmJGTUxkV20xTVotOUpXSTRtMmdUb1JOM0dEZ3FlUmlQQ0pzWlBQa1FrRllCV2JCT2xwcUlXQU5vN1dicXRKNE5OcHJwWFNLUXNR?oc=5"
+      "titulo": "Congresso acelera votações, e Constituição tem recorde de alterações na última década",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmFtVE8yN1FLMW85SjdPNFFaQ295VnZjREx3RHRadEhONS1lYXFZbUYtQ2MxcHVxYXZlbUY5ZGppVjMtNVpGc3FWdmdnY2liM0Z3aHE5U01WVU1DT3BJNTFXX25xUEJjeGVSb21SOFBQRlJ5UEpPaDMtMzdjbkZfMTBaT1h2bUdFVFFDT2NseGxjeHJRS3JGVVlMMjEwWFlEOHRQb0pOU3ZrOU5OSTliNWRPdUVDUEt0dDNDQnJYZGQ2RFFORUlFekhWVVJ3cGFWN28tTnZyemlvSG_SAeoBQVVfeXFMTjFOU2ZtZV83Mmc0a3RZYVczTUdieTJSNE5JVGhQTmd4NlhMUU9yMGZfTTBTNFRYV1hyQW5tczNZVVhTckFCQm5hU2djSFE3LTQ2V2I5S2JxekZCbVVzaUhTM1lGVTdWSVRzb1VnOEUtSTZvT3A4SEpuVzIwQnh5aHJjNVlGcXA5QVJodFhQOWh2STNNWVp6czhFSWhQWm5MT3F4cjhUeFpRejhQTWlVdVQ5cHd3bWljekV4TTVJTFNKT3EycDRRdEN6X29sRV9CSGEydkduNzBsWXIzZGJlcTZpUjlVcGVqd0F3?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "“Quase um assalto”: Lula critica orçamento de R$ 68 bilhões para emendas e promete comprar briga com o Congresso",
-      "fonte": "Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZlRLVkNiSUxyUjRVMUFrcmNxR08xY20tTjN3OVphQjZyZFpfX3k0V192dW5nLUJVMnczUkh3T1BIaDNwRjhmMlQ3amNoM1Fxa1FZYnpZaWU5TFV2eFRiLVllYTdRTDlXaEJkalVQdFRCYllEcmNGUE14NkEyTEI4TDgyOXREeDdvZ2MwVTQ3U28wNWkzQ005RlZ5UGJyZkVaeHQ4ZlNoSWFtRzA1ZUY0dFVwMmlPTHN6dk51LUs3X1BhOTRIS2s1XzM3Tm55dFFrVXZXNWk0VVpIdE50VW4zYkVJZnptOVlkUGVXcQ?oc=5"
+      "titulo": "POLÍTICA | O presidente Luiz Inácio Lula da Silva (PT) inicia o quarto mandato, em 2027, com os desafios de arrumar a economia, enfrentar o Congresso e montar um plano de segurança pública que seja a vitrine do governo. ⁣ ⁣ Aliados observam que o est",
+      "fonte": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZLS14R1hVeXBKTm5TOHBmQ3hZRG90OXZLM3hqdk05OU5nbVBBTUkyZW8wX3lyZ2xVejJVSkxpUXBXc2JxYlJJckRYYUtHeXVZTkE?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "A Esplanada não é uma plataforma de lançamento – Oliveiros Marques",
-      "fonte": "Brasil 247",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUNzdTFTTWU3N0pnUFRKZnBzWjlTY1FqMWktQ1pfcVRhV3FsTUVSNmMzekF4OThnTW53SjNSRkVBMnVnYlhtVEFSOWE2UHRaRVlBdTBfaGhIclAxMDJ6cHlNanFLT1c3U01vZGgyZGpUTDROU01YbWxlQXd2NGdmZExvZTI?oc=5"
+      "titulo": "Análise: Emendas podem criar tensão Lula-Congresso",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnIyVHlNZGthclBLUWlSMG1pZ1RJTHhfYVFDV2l4VmVZZlNmbng3TFZwcVJmZ0dWdk1pRUZfeHRsbk52eFNWYndTVUt6dDQ4OFcwZnJKQjRYakZUNllrUW1qWDdLTERkX3NQR3BuZjRTVEZ6N00wUzJmTXEwSVA1VzJWeGVjNVNBMk1ldkxVRVViQQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula volta a dizer que Flávio deixou o Brasil por medo de investigação",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEowd1ZtakVxalBNQUtnbG0tZXVTZDdIaVRBdmQ5dG9ta2xvY015cjhrYzhMUDFER1dNWFRjdWpEOU9JaF9POWQydDNZTTBEek9KSVliWFFrZFl3aEUxZWx1OXNmMlNfS1VBc29mcklUZzJrV25xNW9uUkVFT013MGFPTWRMQm9wVDU5SzJWT2NpU1NWb2JNWjdjWms1Z3d1d2poWF9ha1U0Nk9tSVFKZXlUYw?oc=5"
+      "titulo": "Flávio Bolsonaro recebe pelo menos R$ 31 mil em Super Chat nos EUA",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWUtcGs0TXZ5VHdvbjJwREh4YTcwMW1pYk54ZkViX2ItRjM0RDB1MENiV3BPNVNzR3dSbFMzUW5nUHlaeGNJMlhoZmdEdkZuS1ZKb29rU082U1dScVJRb3VnRlVCVUU2Y3ZXX3l6ZVQyTl9TWkcyZWtYQVk5eV9lc1R5SHRyb1JDZldsWlRpckQ4dUV2elRIMVQzMWZ0ZWJ4OHM0SEZDV285Mzg?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula diz que Flávio foi buscar proteção de Trump: “Perdeu e se escafedeu”",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVF2RUFnci0zYVRBc3F0d2dnUGE4VEVBTTdhcUZzM09Cc1d4OFdfdV9mSFR2SG00UTl2ZVZhZ3g3TVltOGRGZlRWQjJEeUxxNVVObmNuMjA4SXF2bS1UWHEzcHc2bjgteUo4aXBUOU9JdHJxdzZoYUUwci1FeGRxdldFYXlMcEJPX2hIcEp3NDBvRzB4VHp1cXFNdjVQWmpNb2Z3ZDd4ZFFVZVlhNF9tSEZXS2c?oc=5"
+      "titulo": "Lula é reprovado por 10% dos que votaram por sua reeleição",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1Rmb2llandnc3R0cjZCcFN2SWlwUlZTaXYwaFpvSjBDVXkwRnFIaDUxdV95R09FUllMdUpZV2NXeU1tQWlDc1hrT24zczJnU2dGNEhhcHBVMXhQLTRiaktlQ1dyYUUyZzB1NHFJWHlvdnpIMExvUU1tRjFBX0xIQkVESXMtaVpfNDYzaTZQcDN2T0dyYjhSTGVXYkc?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-20T03:26:05-03:00",
+    "atualizadoEm": "2026-12-20T10:24:49-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
