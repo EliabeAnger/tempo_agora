@@ -167,8 +167,8 @@
       "anterior": 165026.0,
       "minimo": 165061.4,
       "maximo": 165061.4,
-      "hora": "20/12 15h28",
-      "ts": 1797791290357
+      "hora": "20/12 19h27",
+      "ts": 1797805658657
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6782,
-        "var": 0.21
+        "valor": 5.6522,
+        "var": -0.25
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0359,
-        "var": -0.82
+        "valor": 6.039,
+        "var": -0.76
       }
     ],
-    "acoesTs": 1797791290357,
-    "moedasTs": 1797791290356,
+    "acoesTs": 1797805658657,
+    "moedasTs": 1797805658657,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -311,9 +311,9 @@
     },
     {
       "cat": "economia",
-      "titulo": "Risco de recessão e apetite estrangeiro derrubam juros no Brasil",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmJlMW5jMFZpMGNzd3RUaWwtd2xGWm9CZUZLLXM3d2pobWhtZXRSUG5id2hhY0pUZEVtbWU2TTMzWUphcW41cmFDR3VfNkFzeXpWM0RFMXJzZXRWUGZVenZMWDZWcDJRV1pHT2J2NlBKb0Jsb0xaMG81dGp5Yk13NFRyNFBRaUtDVEpqT3U5Sk9UWkt2eGZldWktSUU0dkdTQ0RVQ2pNUDE1cU1wMlFQLXdkXzRlZkRER3RtQXhmUVloSzDSAdIBQVVfeXFMTkw2NVV6b0tLSTZ5bnZheXgtcFBmMlhhTENrNUVQMlVGNkFwdWROSk9veHNLTTVBQ3pTSjFDS2RwVUVraHhsOGNpYjFZQTNvTE1VYnZhZDNWZ2ZrYU00ZXd5V2NPd2kwOXRycExMMmtsWm9TRFNyNkc1NWlCRzZoLUZ1TGJndGtrRDgxcF9Wd1puUkhDQWwySVFFLW9FTE1ac3lzNlpzckxDaWtYbG5yMFR0UnRxUU9OMW1SY3NKOUJhWXBpWE9YbjNfYWROY1dKU2tR?oc=5"
+      "titulo": "Petrobras, Copel, Banrisul, Isa Energia, Multiplan, Banestes e Mitre pagam provento nesta semana. Veja",
+      "fonte": "Finance News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEx3Sk0zb3hmbEZNYjJYQUtSZk1qS0dSX0UzTzREbWhaRF80U0pzNlNkWXFLc1FybF9qbmpWOC11YXVmd0hGVU55cUFaZEtpSFJHdTF2ZFkyMlVBSXhoOUU3MDU3dGwtbHY2amZScmxvMEJoWHk1cnBHeWdQci10U1RIUVBnOVJrNkVMYXc4Vl9wcnFscjhJcmZ3bWU2QTlfREk2M1pPX0ZnalhzTlBfeUdYUW44QWcwRFluYnF1Wld4MTdmaGprczI4aFA?oc=5"
     },
     {
       "cat": "economia",
@@ -329,15 +329,15 @@
     },
     {
       "cat": "brasil",
-      "titulo": "O que muda com o possível adiamento da reforma tributária, segundo especialistas",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWXBlZGRhbU5xQmtMZDBmOGxueWZJOXFsRDZEWDFhQ28yYkV5RDdzb3FMRE4wS3A5d3lSX2ZHWGxGUVN1b0tORHJhbkF3S0I5R3h1NWxxdGRWajdIdG9HVk9qRl9Nb1YybjFqczJURk5HMHpQQVZPOUpGODVRTGdzUW5YT3E2ZnREMFllMWFCVE9LMTlqTkFTWkxyblYxYkM5cmZvcG1pTF95WWZxQTR3WEdGaWVOWERobGVqQ2FFbGNXN2wy0gHTAUFVX3lxTE9fbmFLVDZrekstTGhQME5LZVVVOFEtX3lTNklmcGI5ZlFSSFk4ZS1PVC1VSWhrY2JLa1JkVXFsU0QzRExEb2NvSGRYejhHRDhsSEdQbzBSTGNKVTVDWGxvMmNFcHkxQlh2a2IwV0dIUjZuWkpvbUJTRjJrcVZfMGdyd0hWVVFZWGpqVWM2Yy1MRGFWZ2hBOFlETXBHVFAzZ3FDbXZzU0cxellYNWY0UVYtY1l4aXRJMV9PLUpNMlhCTFc2QXhkVkJNc2prMmNTYmE5d0U?oc=5"
+      "titulo": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTFhbDVTMnlIV0N3NFZKVWh3QU9pdl9lSHpDNXhTQ1htcXFYTUlXTHZoZUxWTTR6WXV4eFByMkRQMFkxZkRJampFOUhlNG51RG5xQkFiSy1YSDV6TFcwSEpaRnBucGZPdmNQVjU4UFNreGdadjEtNC1abWNsdVBONTVEcnRlZE5zV0V6U3llVzR6SV9KejZOaXEtOWdaVTFEM2k5dHRmYUJpZWxSOFZNRnpLLVFlRE5hZEJLSUoyTEplUdIBxwFBVV95cUxOSm95Q3d3Q2I0ZEUzTVFIOGNKUW5VRzBtdWZYbndVM1VLa2xLWkpIbFJmYXJjVElCS0hyY21tWXNmNTdiSFRKb0tMU0lLWXFJZVo2X1F5MzZrcXdxMWNXN0pwNUpaTmhqSGxEcGU3S280VnpzSnVkaklhMGlHWG81NkQ4eTNRdHlGWkhZdXJBTFZKWXF0UEY5cjRNa2E0RUNrcE9nT0R6SVA4VE1sMlpCdW1Od3BXTms4WVJReHp5MzFIWGFLTHUw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "\"Não preciso levantar para ninguém, ali somos um bando de iguais\", diz Lula sobre ignorar chegada de Trump no G20",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbGFNaDZia09VU2toRThUbHppLWY1YXp6MDQ3NEo5Qml2OTgyWTBEQlF1Vlg1eFA3MmxPZFVXS1ZZb0ZiX3hmR3RHVHBKQWFVT2o5REdzS1R3NmRpSEdFV1g4cWlCd0Q4WHJWUzhBeXpWdHN4RWNOYlBzWUZxNHhQejBYTGpRRWd1RGZQd3l5a2M0VWg5TDFISWp5TFJZUVFLWnM2SUxhby1GanVhRUc5bGFGNDhpamZsUkNqTXVDQjBlX2pRX1VMa2poVmpONHBPcmFiYTdQdGtpb25PYUFyMmdR?oc=5"
+      "titulo": "Cleitinho compara reajuste do salário mínimo a cotas parlamentares e promete plebiscito para definir salários do Executivo mineiro",
+      "fonte": "Rádio Itatiaia",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMVpLSUF0NGQ0d3N2eE1SSDNpdTFsMWo5VG9KdUY4QnM2VW15MlZ0UnJJMHVwcGcwelNSTjdlcE1QckNZQnZQdjlhSmRuSHlob0ZRbU1zaXdxejJhb0R3X3Vqc3RBeWtwWHpDa0ZQOHB3WC1nb1llOUJBaUYzRlRDbnNiNDB4UWxXUXdDM1lKQnM0ZUlMRlVNSG9oWTY1LWZlUlJIclpDb2JGaUM5Z1hSQ1FYcFlhSHZDcHFnWWxyUUoycklZcDF4dWhCV3NaZW5GeUpFQ3ZQb2RVeEY5eHBRVGhGX1Z0LUl4TFRKZzlwTUtJeU9Vb2pRM28tdDU?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +347,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Congresso acelera votações, e Constituição tem recorde de alterações na última década",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmFtVE8yN1FLMW85SjdPNFFaQ295VnZjREx3RHRadEhONS1lYXFZbUYtQ2MxcHVxYXZlbUY5ZGppVjMtNVpGc3FWdmdnY2liM0Z3aHE5U01WVU1DT3BJNTFXX25xUEJjeGVSb21SOFBQRlJ5UEpPaDMtMzdjbkZfMTBaT1h2bUdFVFFDT2NseGxjeHJRS3JGVVlMMjEwWFlEOHRQb0pOU3ZrOU5OSTliNWRPdUVDUEt0dDNDQnJYZGQ2RFFORUlFekhWVVJ3cGFWN28tTnZyemlvSG_SAeoBQVVfeXFMTjFOU2ZtZV83Mmc0a3RZYVczTUdieTJSNE5JVGhQTmd4NlhMUU9yMGZfTTBTNFRYV1hyQW5tczNZVVhTckFCQm5hU2djSFE3LTQ2V2I5S2JxekZCbVVzaUhTM1lGVTdWSVRzb1VnOEUtSTZvT3A4SEpuVzIwQnh5aHJjNVlGcXA5QVJodFhQOWh2STNNWVp6czhFSWhQWm5MT3F4cjhUeFpRejhQTWlVdVQ5cHd3bWljekV4TTVJTFNKT3EycDRRdEN6X29sRV9CSGEydkduNzBsWXIzZGJlcTZpUjlVcGVqd0F3?oc=5"
+      "titulo": "O cubo mágico da política brasileira",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHV6bllyR3h4THhETXpGUVJISGhBUmsteGllS0tNcXZYX2stczY2d1F0RkdndjlieS1jZVRjQVRlOElqbEozVGl4WGVCTUp0OHhZd3NvdGRUVkxHYlVkRVdFNDVNQThKdm92djZ0MXFzR0F5Slk0TDdUaTROV0lPeg?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWZrbVFLSWZlSm1TNjBLdnktMzdUOEpLZzZTQ01aMnJhdGZUMWVaVU11bXBpRC03ZGtEUXBuNllMWjNCTTQ5eTBVdGFPSVBQcXNPcGMwcHFiWGozQW5LQ2tsM3JYS29uTHN0MG9mbkFKVy1zSlgxVTNnaU5SbXpFYndUSVllRE1DQzNCaFFvcFJ1Rmw2bFp6ZFBpNXdFTkxxdlYwUXBnWlZUUWVfR0FzZTFlLWpIX3g2SGJLX3djcjN3bjU4NlFN?oc=5"
+      "titulo": "Congresso acelera votações, e Constituição tem recorde de alterações na última década",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmFtVE8yN1FLMW85SjdPNFFaQ295VnZjREx3RHRadEhONS1lYXFZbUYtQ2MxcHVxYXZlbUY5ZGppVjMtNVpGc3FWdmdnY2liM0Z3aHE5U01WVU1DT3BJNTFXX25xUEJjeGVSb21SOFBQRlJ5UEpPaDMtMzdjbkZfMTBaT1h2bUdFVFFDT2NseGxjeHJRS3JGVVlMMjEwWFlEOHRQb0pOU3ZrOU5OSTliNWRPdUVDUEt0dDNDQnJYZGQ2RFFORUlFekhWVVJ3cGFWN28tTnZyemlvSG_SAeoBQVVfeXFMTjFOU2ZtZV83Mmc0a3RZYVczTUdieTJSNE5JVGhQTmd4NlhMUU9yMGZfTTBTNFRYV1hyQW5tczNZVVhTckFCQm5hU2djSFE3LTQ2V2I5S2JxekZCbVVzaUhTM1lGVTdWSVRzb1VnOEUtSTZvT3A4SEpuVzIwQnh5aHJjNVlGcXA5QVJodFhQOWh2STNNWVp6czhFSWhQWm5MT3F4cjhUeFpRejhQTWlVdVQ5cHd3bWljekV4TTVJTFNKT3EycDRRdEN6X29sRV9CSGEydkduNzBsWXIzZGJlcTZpUjlVcGVqd0F3?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula é reprovado por 10% dos que votaram por sua reeleição",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1Rmb2llandnc3R0cjZCcFN2SWlwUlZTaXYwaFpvSjBDVXkwRnFIaDUxdV95R09FUllMdUpZV2NXeU1tQWlDc1hrT24zczJnU2dGNEhhcHBVMXhQLTRiaktlQ1dyYUUyZzB1NHFJWHlvdnpIMExvUU1tRjFBX0xIQkVESXMtaVpfNDYzaTZQcDN2T0dyYjhSTGVXYkc?oc=5"
+      "titulo": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjdIYjgyZGFxZE4temFXS3RselZ2ODFSUUFiWmx2eV9zOTVaRG9hVFEyeFpVMnQtbUlINkFHZWtILThad3o1LWpuRTlvSC00SjY0LWUtSTV0Qk9fVEE4Z3NpdnNTUGdiVlB6NUwzeVdrcDMzUFlfQURTSTNHRlZfZldvRVZOeWFORnlraGRfMmJRdjFxaUVPeVJYckxqTlkxNFltSFlRUkVCTTlaZ1g3aEJjWXhsdklXU3EtUTRqQ1J6T2hGcTlESlhNRdIB0AFBVV95cUxOSGVaQkdockxHbTZjbkZLZDBVNl9aME5SLUcweHhGWUFlWGdCSVdYNWpWUE1vSlRZU2Njci12V3VQNnZUN3BlR2M5ZFI5ckJra0t2QzdGYnZ4V1FiMkh1VTdVZHhERU9nNWwxbHdyVWY5ellqbUVNelRLUjAyREUyN1loT2IxakVzYzRaZ2pILW9JZGV0a0N3dnY4OUZRcHhTSmtSWUVYdEJKXzI1WjVXdnV4dEthenJiYjdJNjM2cDl2TG5JUm9jSC1DODUxLS1M?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula cedeu em campanha e comunicação para virar eleição contra Flávio Bolsonaro",
-      "fonte": "Diário do Centro do Mundo",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczF5MUNBdXVraWd6ellteDJDSUxSQ3VBb3MtZmhLY3BQaGpiRUJyNzI3RTYyeHRJbXpTT1BXbHAxTnFuZDBRbnBocGZXSXgwTzBIbDBPc3FRb0RpR09xbU52SWpDd2k3TzZZUFY3X3lHZXhzeDZwZy1hZTN5NWVsZDlQWWRwOFkwSE9hNVY4TGc0c3VaTTJj?oc=5"
+      "titulo": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdXNKLTFjNnZzZEVsdnM2Qm9OdUlveUEwelMySjFOWmRPWlFTUEVmZmxkTzRPSDdNeGtKQ2dZZG1DbXdnbnh0N3ZxSDl5eHVEY0RKb2dxLThEWktfZXVfamdYR1NjY1ZxTVB2NWhGXzlwZ3R0bjB0Q3hXV1ZxbTlWbk42YUtBZ0JSOW0xSHVzWmhCOEpNeHdXY2tSMGRTZUItYlJUTlpfeFhjNTQ0aTJaYU85MFl0NlQxc3pnVHV1ZFRqTzNyODRrODh6V3FIdnBK?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,13 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-20T15:28:13-03:00",
+    "atualizadoEm": "2026-12-20T19:27:41-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
