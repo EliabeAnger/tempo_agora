@@ -167,8 +167,8 @@
       "anterior": 165026.0,
       "minimo": 163721.62,
       "maximo": 165255.08,
-      "hora": "19/12 22h01",
-      "ts": 1797728515729
+      "hora": "20/12 03h26",
+      "ts": 1797747962217
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.82
       }
     ],
-    "acoesTs": 1797728515729,
-    "moedasTs": 1797728515729,
+    "acoesTs": 1797747962217,
+    "moedasTs": 1797747962217,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,15 +305,9 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTF9jMzl5LWZIZlJxYUotNGdGcDRGYWZyTlNzTGFadTNodDhQakhQTVZjZzlla18wbUVqOV9CZ1oxS1l1aHF4ay1GZmNDRU9NVVhhQ0d4a0stcHU0ZnBOZHRlYUk2a3I5NndEVGR0QnJDNkN6dUVNclVsZGlBY2l1b3dPd281WnRyQnlUQU92dzVBWTB1TmpzSmxncU44eTJQZFBhMmI3alVQR1V20gG7AUFVX3lxTE9Ibm1zQmpjTWtPdzh0U0JVdk9tR2N2NzZmZ0cwNl9jeWV6cl9JaHdVdmxCaFUzdmlLa19LT1VGcXhoQVlBM0NvcUp6UE5nZWJxZEJOSWUwbF8xWm4wNk4wdEVSa19zNWRyNWZETlpjZzNZR2VfckR0MU94M1lOQkFXSXFlYzRhcXhMaHYzcV9WbWpzU0twUXk3MHV6WlFOLVBxSzJvcVV1R1hqYkhVeDhkMUJlb3pTLTQzR2s?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Josias de Souza: Primeiro condenado do caso Master-BRB é o contribuinte",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejF2NS12VTF3YW14dVNvQkMtVVVib240SlNjclEwbXRuNmdnV3o0ZW5pcV9kY01IckNfNkZzSkk0T2tZeVhiY3gyWDhKdTFjYmNCXzhOem9xWEFmbC1halI4X0FzOFRjMWR2S1ppRDkyNHZUSHdZR1hiamNKal82SFl2TkltR055azFYZGFBWk5Ma0V0TEplbzZrdGxScDZNRVdnUjV6S1hhcXdyRnVpX1BCV2FjOXRJZ29YSWd3?oc=5"
+      "titulo": "Lula publica MP após acordo do BRB ser homologado por Fux no STF",
+      "fonte": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEFSaUVIQ2VuMFhfNzN2cXQweElrMGdQRERMdDc2QnE2MW1wbm4xZ2hwamNwYUl5OFVyRk5HdGY4ektES1A1VWp1MlVRLUJPUl9nLWoyaHBFTW1VZDY4anZueUw4LVpRb2FpNzdSNENJTnctNllITUtxbnBha3UzZnlYN1lZa1VFYmtVcTNPS3VfbVZmdHV1SEFJYm5GZXpSenFuTGprQ0JtX3B6aWtpeS12M2k?oc=5"
     },
     {
       "cat": "economia",
@@ -322,22 +316,28 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejZVMnllNHhJYTZDbEhNNlFPa29Lak9kTzNQV3FNYnhpQWh3NVE4ZXFjQ29JZEJBTzRBUFhabnpMTWFiWmxsSkNuWGpfMllTYUlTb1NVQVBoTU1yN0k2QXhuMFdPSG44SUlrUVFNM2ZITFNVQkxZRUxvdUh4ZDlkNHV4bE5KZ18ydVAwLTB2aHFlUjFmbUdpNnM1T1NaekdXOVVpV3lKUTdLUmxnSElkQVVNTVRBMFQxaDhJZVBn0gHDAUFVX3lxTE9wWjNDX1R1UVBhZHJjQVFReG9uRnJocUtGVHZUWFZEUVZzcl91NjlOY0FwR1htOUdCV2lvRERyZnE1V3lQekIzY0JZMzJBMUhtRE1XUUtaSlZPQnZKVEk5UFNMYWRzY0ZuU1EwZEIzOWlqcjczZ0hkLWwxR0hOWGRES1cwdVZ3c2FXdER2V2RFem9YMW9ObjFDYjdtUFpudmN1RUQ1RWlHSF9VTXAySzRVYTJNb1lnVzZUM2prTnM1T3V2Zw?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcUs3TEhNMThaNk5hYm9sWDFiZ0VCM19Qb0tZbkE2cW5DME4tZ2ZXVjBRSVJVdU1GMmFLRDc1OXNPX1FKNW13OVVTd01pdTl3UWJ3ZnhIbU1IWGtHN2hTblRzUF9zclkxMmlEekNZZmFQdzdUQkt4dUpYQ1dBMVFDbTltUHJra0QwdmxsekFoWS16YUk5TzBiLTZhMW9pYkREVzlNWmZFODdYWnZhRVNtRnVYTi0xaENzMVI0SDdERmtHUEtYR2JVLW9SRkR2OGlrNTlidHVjV2VyR2NuWklOZFJqOGg5ZzhCU3VkNDloQjJkVk5PdUtySHppemNMRFE3RHBUaU1FQzFrUWJGanRUeUY0UHXSAaMCQVVfeXFMTzU3aV9uaVBCOWExMjgzQ0NzT19FdDlDRjh2SWlxUGUybnczYnhFMVdBVHBZTHBRVGsxMzByOHZyU0pSOVhQYlAtRzRBM0dfX1FaVDlKNldNLWtDS1RGOG56NE1VQnBMa1JDdXBjMndtV09nWTJSRlJqeDg0dkQtVk5LM1Z0NWlpTklVYWNDbXJ3dkRCeWE4eUZyVnVvdW04NWVuY0pJTXNxR2pKYlR6QTN1cllmaDZnbk0tZUhUVTlGVGl2R1pGUVNBak1haXI1MGpFbjNTQXQzOUR5Y2o5aDJmZU8wQ2tpV0Q0cjRmM2VlQk9nZjc3Y1ByS0FqUHBNUnRENzVSeG9tcktUSm5KY3FFZE1MSy1FRl9td3dnS2w1d3Ew?oc=5"
+      "cat": "economia",
+      "titulo": "Resultado da Loteria Federal 6127 (20/12/2026): bilhetes sorteados",
+      "fonte": "Brasil 61",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1V1dIdkhHTzlkSXdoZ0g5WmtZd05mUmxmN1JiT1YtMFBoQmw4a1BhTXZ5MXlwV1l6bzN4WnFVZ01GcEFwc20wSncwM2FlUXMwNkQzcm5rcjRGbW95b1R6STdUR041SUxwcDUyVjV5d3d3b2NMYXfSAXtBVV95cUxPTjkwNS00U1YwOWpiM3NnbEpGV0Nrd2pJemlvQVI5TjNqYjdMcFg2MHhKTmszX3FkNkl3YnFVX2lCcTVselNIUnlFQnQ5SVpYVjNqRUFNQXlROGhnakNvUUstZ0xaRnJzMEpleElJbWJlWm12ck9QbDR1WU0?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Tarcísio visita Alto Tietê e diz não ter solução imediata para alagamentos em SP: ‘Eu não sei, gostaria de ter a solução’",
+      "titulo": "Tarcísio visita Alto Tietê e diz que não há ‘solução mágica’ para alagamentos em SP",
       "fonte": "G1",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVGl2R2pZU0ltQWNXNnBwWG1wV0dNaFVxVkc3Rm4zMS1BdVpUUUZIRkFSZWFLMXpyN0c1bmN0SElwR0hrUW50UEMweWNILTV6bko1VHMxS0gtRXhMQ3BsNVBERDZsTk96cXo5Q2lMYzlWMGZEc0xEREVXZ3dlaUVpUjJEcUJwWlRCZDhWR1JkWDhPakVpSUM5SFE5emRxX1RTREw5Z1YyT1BvQW9RcW11bkowZkIzR0xueV9Ldm1oVy1JSkFnSVp5Nm4wdzJ2ZWF4X2FVOThGb29wM1BNbmFUTTVaMmxTaGZ0Rm9yMk1R0gH8AUFVX3lxTE5OaVZfN2RGdWFKelhjbkVJbFdFLVN0SEZubmFzMFV5N2dTY2F3NnlYSGVsNHNQLXlqSFZYZkVyT1FTb3BuRGNSbVR1RzRFX3l5ZWFSTVNyT19rYmZ3NFliMExHaFo1blRxekQ5NFRWS2U5WVEzY2ZHcTU4V2pnTzlrUlRuR3ZBOUpEZ1g0bTFObDZZX3lERnZ6QXNtUl9McWNnUHhfSlhSNDB4bjNVeFBIVnVuQTZrbjhqUndVaDJTSERpdC1DTUlFam1tbHg4QTdmVWNlZW9JMk1QdlhGa1VJS0pOdjl3RkY1Uy1rc3NieDF6Zl9XaXB2elZYMQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Dosimetria: Moraes reduz pena de Fátima de Tubarão de 17 anos para 11 anos e 6 meses",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWxCYUFMc3dBWkFzNEM0MFFsc05FS1RsOEp5bnpOZzl2OXBSS0RRajBHdERsSVRSQ05UY2toeUpoVlFVU01ZVnA2OUt3WHdPSGp3eWVVVjVoVzMzYUR2c3UxQmZLSVl4MGk5S1BiS2xzU1hIS3RUVXFZZEpJY2g2aHpfZDRsQnRabXM5ZXdUcjBjcF9zY2lOdEZVR21qaHRUQ1ppV0ZQYktrY0VaT0s3UXJnbmVnRXBoc1Z4QS01TQ?oc=5"
+      "titulo": "IPVA 2027: veja quais carros estão isentos no Ceará",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2x3VmdjbkdocUFPWFMxWms2TU5zMFd3NWRoY1A5UmhxWk9pdHNCSjRiSktZNUhqeWRxcHZZaTljcFdkejdnM2hBZzBEVEI5emJLYmZ5d1M4TzZieG56d0hEd3ZqUEVXMy04N2N4Yk1WYmtIWERvelh5VEkxN1p6bjFuTzI0RTE2bVNxeGNWT3ZUeGI3NHcxUnJrTU1fcUd2ZUMtOEU2Z2xPdncyZmwycXZqWW9Mdy1XbURuOVE2OUhXSVJF?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +347,33 @@
     },
     {
       "cat": "politica",
-      "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVUSm9PWW9ZS21mTlhQTGl1ZGNQOTZJSXY3aGVheVBPV1RhdTRBZHpNYWZHZUx2X3hzWGRaNjJpZ1NzMlBuS3hYcndJWXQtMzhja0UyYXRxdzZaU0trcXpUNGdIZFRPaEtid3ZjT0VmQVVDUExjWmxiV3RGNmxqVWpiRjBYbW15TEZ5Vk9sVy1GaGQyN1JIZ1puQnBOem1GcHJzeEpSRzZVeUtCcEU3NnlHam5jVmVrNFVjdkRyQm0?oc=5"
+      "titulo": "“Quase um assalto”: Lula critica orçamento de R$ 68 bilhões para emendas e promete comprar briga com o Congresso",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZlRLVkNiSUxyUjRVMUFrcmNxR08xY20tTjN3OVphQjZyZFpfX3k0V192dW5nLUJVMnczUkh3T1BIaDNwRjhmMlQ3amNoM1Fxa1FZYnpZaWU5TFV2eFRiLVllYTdRTDlXaEJkalVQdFRCYllEcmNGUE14NkEyTEI4TDgyOXREeDdvZ2MwVTQ3U28wNWkzQ005RlZ5UGJyZkVaeHQ4ZlNoSWFtRzA1ZUY0dFVwMmlPTHN6dk51LUs3X1BhOTRIS2s1XzM3Tm55dFFrVXZXNWk0VVpIdE50VW4zYkVJZnptOVlkUGVXcQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
-      "fonte": "Jornal de Brasília",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMkktZnZnOHRieC1CMS1SZy1YdDFncHlPZU0wU2tnQXYyZjdsT2hzdUxqSlh0cEw1VTRfWnZBRE1Yb2dFblI3SUszMEl1RUdpQ0pWMktOVnZLSk9oU3NfMzcxMTFkOEtibEliXzlmVHhHQnNCMUtqdnlHZFEzdWszS0Z2dFA1VXVlRTRobGY2bzVWa3VSbjFiSlJubWRpa2VlOFFqbGh1aVRVVElBUjdKN0ZPODJQdkFyWlFtRy1SaEJaVkRZanFvbjVMTm9lQnktV216Z29obExQNkxMMFE?oc=5"
+      "titulo": "A Esplanada não é uma plataforma de lançamento – Oliveiros Marques",
+      "fonte": "Brasil 247",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUNzdTFTTWU3N0pnUFRKZnBzWjlTY1FqMWktQ1pfcVRhV3FsTUVSNmMzekF4OThnTW53SjNSRkVBMnVnYlhtVEFSOWE2UHRaRVlBdTBfaGhIclAxMDJ6cHlNanFLT1c3U01vZGgyZGpUTDROU01YbWxlQXd2NGdmZExvZTI?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "O presidente Lula (PT) afirmou nesta sexta-feira (18) que Flávio Bolsonaro (PL), derrotado por ele no segundo turno, \"perdeu e se escafedeu\" para os Estados Unidos por medo da investigação sobre o financiamento do filme \"Dark Horse\", cinebiografia de Ja",
+      "fonte": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8teGNaUDFXUkJ6Q1RxREQ1QWdZYTc4SUJ6ckZJVm1tVi1lTDRtb3pMU0tDcGlNaXRVM3R0VUszWEdvLW41dmhIM0VlY3FhQnJ6T3c?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula volta a dizer que Flávio deixou o Brasil por medo de investigação",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEowd1ZtakVxalBNQUtnbG0tZXVTZDdIaVRBdmQ5dG9ta2xvY015cjhrYzhMUDFER1dNWFRjdWpEOU9JaF9POWQydDNZTTBEek9KSVliWFFrZFl3aEUxZWx1OXNmMlNfS1VBc29mcklUZzJrV25xNW9uUkVFT013MGFPTWRMQm9wVDU5SzJWT2NpU1NWb2JNWjdjWms1Z3d1d2poWF9ha1U0Nk9tSVFKZXlUYw?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula diz que Flávio foi buscar proteção de Trump: “Perdeu e se escafedeu”",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVF2RUFnci0zYVRBc3F0d2dnUGE4VEVBTTdhcUZzM09Cc1d4OFdfdV9mSFR2SG00UTl2ZVZhZ3g3TVltOGRGZlRWQjJEeUxxNVVObmNuMjA4SXF2bS1UWHEzcHc2bjgteUo4aXBUOU9JdHJxdzZoYUUwci1FeGRxdldFYXlMcEJPX2hIcEp3NDBvRzB4VHp1cXFNdjVQWmpNb2Z3ZDd4ZFFVZVlhNF9tSEZXS2c?oc=5"
     }
   ],
   "indicadores": {
@@ -1518,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-19T22:01:57-03:00",
+    "atualizadoEm": "2026-12-20T03:26:05-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
@@ -1530,11 +1548,10 @@
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "9 notícias"
+      "12 notícias"
     ],
     "falhas": [
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "notícias eleicoes: https://news.google.com/rss/search?q=Lula%20Fl%C3%A1vio%20Bolsonaro%20…: HTTP Error 429: Too Many Requests"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
