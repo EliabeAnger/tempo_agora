@@ -167,8 +167,8 @@
       "anterior": 165026.0,
       "minimo": 165061.4,
       "maximo": 165061.4,
-      "hora": "20/12 19h27",
-      "ts": 1797805658657
+      "hora": "20/12 23h12",
+      "ts": 1797819136894
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6522,
-        "var": -0.25
+        "valor": 5.6782,
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.039,
-        "var": -0.76
+        "valor": 6.0676,
+        "var": 0.53
       }
     ],
-    "acoesTs": 1797805658657,
-    "moedasTs": 1797805658657,
+    "acoesTs": 1797819136894,
+    "moedasTs": 1797819136894,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,21 +305,21 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXNfNkdBMDlISG5HTzU5VEJZeWYwMnljVWRObHMtZU93UzQxQ2FTZ1NjLXMtUmp6UFA1c3ZGbHY4bF9wdzl5ZEZJeERFYk9tZ3RpR1BtN3VzNU5aYXJFSl9uRDlMUkZZWmJ1OXExWXBCLTdlU2tjNUpZRDZCS0lEUFdTbzloZ1lIRjFjc2ZQYlRGeXlvbno4RnlkQTFkbVh0bHhKNFpIWk1HOXB0ZkVRX240b3VSUdIBuwFBVV95cUxNWVdQNFpJOTd6emo1T2NfLWpZXzVwS0FGeWlXOWtQaDFXOFA5bU1Od0tEOGtRTjVIU21RbFVTQ0hzNEY1TF9ONXBncEFPQXhuaklOVnZPTUdiVllzanVCY1NONU16VzlEYlZxeEZ5TXZUSFV1UU8zLVNRTjU5MHpRZXdwNlQyODNZMldaMzlFY1dNQXpfa1JaUEtYczc0VDNxUC1YbkNPVDBiMmROcHNrWWZCWmdLYmJlZ3hJ?oc=5"
+      "titulo": "Celina se reunirá com servidores para detalhar acordo de socorro ao BRB",
+      "fonte": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXFuaGJzMW5nNEFEdVNaZ2I3SkgzUGxvb280NjJ6R0gtY3Fta25tWDl3YjNrMzdva2M2b0ktcWwxYmVNTVJaUkpuMVBNZXpnSF9lOXpUcjBQWEZHVkZ6QlB1bi1RMy1pVlBMX2hGek45MjdsNTBkNVZreWRDOENoODRxOWhCQnRFUk9xeGRBQVJOczZITjJlbGo3ZzVXQ05zS3UtZ1lKZG1mMVBDTnBVOHI2a1prN3NoVUE?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Petrobras, Copel, Banrisul, Isa Energia, Multiplan, Banestes e Mitre pagam provento nesta semana. Veja",
-      "fonte": "Finance News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEx3Sk0zb3hmbEZNYjJYQUtSZk1qS0dSX0UzTzREbWhaRF80U0pzNlNkWXFLc1FybF9qbmpWOC11YXVmd0hGVU55cUFaZEtpSFJHdTF2ZFkyMlVBSXhoOUU3MDU3dGwtbHY2amZScmxvMEJoWHk1cnBHeWdQci10U1RIUVBnOVJrNkVMYXc4Vl9wcnFscjhJcmZ3bWU2QTlfREk2M1pPX0ZnalhzTlBfeUdYUW44QWcwRFluYnF1Wld4MTdmaGprczI4aFA?oc=5"
+      "titulo": "Farrmnews Negócios: curva futura do preço do boi gordo para 2027 e a sazonalidade",
+      "fonte": "Farmnews",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSU5Fd0JIS0JnR1ZocDJnYXFwNzk0S2U0Yk0tdnFYczlhZzFkNkpVcjVmMERxemN6QUlWMmFuWmp4NzVSZWVkSExBWlFPaTBRTGNnaVQzMzVYSy1KSDlvSVVOMlRDcVFKWHRxTmtyTUJZVzBNbUtUSzJqZUcyV01ya1Z0Tmd1MjhQQjIydmVPdHMtSlR0eHlQVHg2RTNzZG5JZDVaSlRDYmpaM3RhVm8yM3JaSQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Resultado da Loteria Federal 6127 de hoje (20/12/2026): bilhetes sorteados",
-      "fonte": "Brasil 61",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uT1NFSkp4WDZEaVFYZ1R1TFBHa1FhNFBNendLY3Iyd3d4eFBnaFZ0TkZjVmZ5SE4wcEc2SURCaFJEbFZERExKeGF5MXkyRTNVcUlYQTJid0pmejJHVmV4RnZBVFhuZjNyQXRTU0ZmcVhYY0J2eUHSAXtBVV95cUxQa1ZnOUJSTDhBSnd6QTF4a083N0RBaHVEU0IweGpVNGpxTE5MSXQwcHVyWGgwNHR6d1EzcGxueEZOcktjRWJSNWVKZmhFR3Q4RjdkQTRQYk5wM1Awby1oWXV0MTVsQVFmTVItb01jcl9FSmdnRVF4SXF1WTg?oc=5"
+      "titulo": "Milei compartilha crítica a Lula com informação errada sobre o BC",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcjF2UTZFVU1DMUVkaW8tbmpmV0RiZlZacFg3cndZYmw5MHRNaC1ZZzdaWjVDZEFfV015c2tHamFIZ29ZV1NLQ0NReWtJdHRJblpMeTA3TW5xakxoMmVubUw5cXQtelFhTXdyM29Fb25tR3Q2T3dEb1pkWFNpbWRab2wzS2wtQW9vNnlpQU95Wkhkd19uUTJ0X1h4WTNxY2d2Tk9rbldfc0sxZ3BaQWZUNlcyWmk?oc=5"
     },
     {
       "cat": "brasil",
@@ -335,9 +335,9 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Cleitinho compara reajuste do salário mínimo a cotas parlamentares e promete plebiscito para definir salários do Executivo mineiro",
+      "titulo": "Lula diz que salário mínimo de R$ 1.743 é pouco e promete aumento real",
       "fonte": "Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMVpLSUF0NGQ0d3N2eE1SSDNpdTFsMWo5VG9KdUY4QnM2VW15MlZ0UnJJMHVwcGcwelNSTjdlcE1QckNZQnZQdjlhSmRuSHlob0ZRbU1zaXdxejJhb0R3X3Vqc3RBeWtwWHpDa0ZQOHB3WC1nb1llOUJBaUYzRlRDbnNiNDB4UWxXUXdDM1lKQnM0ZUlMRlVNSG9oWTY1LWZlUlJIclpDb2JGaUM5Z1hSQ1FYcFlhSHZDcHFnWWxyUUoycklZcDF4dWhCV3NaZW5GeUpFQ3ZQb2RVeEY5eHBRVGhGX1Z0LUl4TFRKZzlwTUtJeU9Vb2pRM28tdDU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQlZVb2RIbWMxbzNXS2wyeEZYRl9qT1ROWExxSXZfNjVSRWNwQ0FQb2RyWVNjTXllUUJwbUVvQkxBUWhZRVdILUFwdjk0Sy1OM2h1TTQ3T2NoQWdpVmVSMWRJLTZtVkt4cDU0SlNhdVhSV2xxVExuVk81ZG1ZSnQtdk0wa0lmeVQ0dTROT3JmSEthQ0dJWTZkVFJ5QlFEVkxDSkZEVHdOR0tLUlE?oc=5"
     },
     {
       "cat": "politica",
@@ -359,15 +359,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Opinião - Vários autores: Por que prognósticos não captaram virada de Lula nas urnas?",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtGNy1aakhmcFp2b25UVUtEQnJJS2dLYXI1Q0E5azBpdUdRem5yZWtKVUJFTXYzeWphbE5XYWZ2Nm9WMkczdlBReWI5UnlPcUh6SjdOaE5YdGlHMm94bFZ0Q19tVE5Dem1fUnZ2Slpmdl9YUU5NLWhFWW1xSzdESEF6TFhvZmI3MXFWX3VBbmJ6ODZJbTJLVUJHZFNMM2g0UHdvWFg1dzJWWV9rZ2ZKUTZuS0RfZw?oc=5"
-    },
-    {
-      "cat": "eleicoes",
       "titulo": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
       "fonte": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjdIYjgyZGFxZE4temFXS3RselZ2ODFSUUFiWmx2eV9zOTVaRG9hVFEyeFpVMnQtbUlINkFHZWtILThad3o1LWpuRTlvSC00SjY0LWUtSTV0Qk9fVEE4Z3NpdnNTUGdiVlB6NUwzeVdrcDMzUFlfQURTSTNHRlZfZldvRVZOeWFORnlraGRfMmJRdjFxaUVPeVJYckxqTlkxNFltSFlRUkVCTTlaZ1g3aEJjWXhsdklXU3EtUTRqQ1J6T2hGcTlESlhNRdIB0AFBVV95cUxOSGVaQkdockxHbTZjbkZLZDBVNl9aME5SLUcweHhGWUFlWGdCSVdYNWpWUE1vSlRZU2Njci12V3VQNnZUN3BlR2M5ZFI5ckJra0t2QzdGYnZ4V1FiMkh1VTdVZHhERU9nNWwxbHdyVWY5ellqbUVNelRLUjAyREUyN1loT2IxakVzYzRaZ2pILW9JZGV0a0N3dnY4OUZRcHhTSmtSWUVYdEJKXzI1WjVXdnV4dEthenJiYjdJNjM2cDl2TG5JUm9jSC1DODUxLS1M?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Opinião - Vários autores: Por que prognósticos não captaram virada de Lula nas urnas?",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtGNy1aakhmcFp2b25UVUtEQnJJS2dLYXI1Q0E5azBpdUdRem5yZWtKVUJFTXYzeWphbE5XYWZ2Nm9WMkczdlBReWI5UnlPcUh6SjdOaE5YdGlHMm94bFZ0Q19tVE5Dem1fUnZ2Slpmdl9YUU5NLWhFWW1xSzdESEF6TFhvZmI3MXFWX3VBbmJ6ODZJbTJLVUJHZFNMM2g0UHdvWFg1dzJWWV9rZ2ZKUTZuS0RfZw?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-20T19:27:41-03:00",
+    "atualizadoEm": "2026-12-20T23:12:18-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
