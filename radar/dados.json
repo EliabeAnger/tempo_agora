@@ -167,8 +167,8 @@
       "anterior": 165026.0,
       "minimo": 165061.4,
       "maximo": 165061.4,
-      "hora": "20/12 23h12",
-      "ts": 1797819136894
+      "hora": "21/12 05h59",
+      "ts": 1797843597571
     },
     "acoes": [
       {
@@ -249,12 +249,12 @@
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0676,
-        "var": 0.53
+        "valor": 6.0662,
+        "var": 0.5
       }
     ],
-    "acoesTs": 1797819136894,
-    "moedasTs": 1797819136894,
+    "acoesTs": 1797843597571,
+    "moedasTs": 1797843597571,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,63 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
+      "titulo": "Risco de recessão e apetite estrangeiro derrubam juros no Brasil",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmJlMW5jMFZpMGNzd3RUaWwtd2xGWm9CZUZLLXM3d2pobWhtZXRSUG5id2hhY0pUZEVtbWU2TTMzWUphcW41cmFDR3VfNkFzeXpWM0RFMXJzZXRWUGZVenZMWDZWcDJRV1pHT2J2NlBKb0Jsb0xaMG81dGp5Yk13NFRyNFBRaUtDVEpqT3U5Sk9UWkt2eGZldWktSUU0dkdTQ0RVQ2pNUDE1cU1wMlFQLXdkXzRlZkRER3RtQXhmUVloSzDSAdIBQVVfeXFMTkw2NVV6b0tLSTZ5bnZheXgtcFBmMlhhTENrNUVQMlVGNkFwdWROSk9veHNLTTVBQ3pTSjFDS2RwVUVraHhsOGNpYjFZQTNvTE1VYnZhZDNWZ2ZrYU00ZXd5V2NPd2kwOXRycExMMmtsWm9TRFNyNkc1NWlCRzZoLUZ1TGJndGtrRDgxcF9Wd1puUkhDQWwySVFFLW9FTE1ac3lzNlpzckxDaWtYbG5yMFR0UnRxUU9OMW1SY3NKOUJhWXBpWE9YbjNfYWROY1dKU2tR?oc=5"
+    },
+    {
+      "cat": "economia",
       "titulo": "Celina se reunirá com servidores para detalhar acordo de socorro ao BRB",
       "fonte": "Metrópoles",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXFuaGJzMW5nNEFEdVNaZ2I3SkgzUGxvb280NjJ6R0gtY3Fta25tWDl3YjNrMzdva2M2b0ktcWwxYmVNTVJaUkpuMVBNZXpnSF9lOXpUcjBQWEZHVkZ6QlB1bi1RMy1pVlBMX2hGek45MjdsNTBkNVZreWRDOENoODRxOWhCQnRFUk9xeGRBQVJOczZITjJlbGo3ZzVXQ05zS3UtZ1lKZG1mMVBDTnBVOHI2a1prN3NoVUE?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Farrmnews Negócios: curva futura do preço do boi gordo para 2027 e a sazonalidade",
-      "fonte": "Farmnews",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSU5Fd0JIS0JnR1ZocDJnYXFwNzk0S2U0Yk0tdnFYczlhZzFkNkpVcjVmMERxemN6QUlWMmFuWmp4NzVSZWVkSExBWlFPaTBRTGNnaVQzMzVYSy1KSDlvSVVOMlRDcVFKWHRxTmtyTUJZVzBNbUtUSzJqZUcyV01ya1Z0Tmd1MjhQQjIydmVPdHMtSlR0eHlQVHg2RTNzZG5JZDVaSlRDYmpaM3RhVm8yM3JaSQ?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Milei compartilha crítica a Lula com informação errada sobre o BC",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcjF2UTZFVU1DMUVkaW8tbmpmV0RiZlZacFg3cndZYmw5MHRNaC1ZZzdaWjVDZEFfV015c2tHamFIZ29ZV1NLQ0NReWtJdHRJblpMeTA3TW5xakxoMmVubUw5cXQtelFhTXdyM29Fb25tR3Q2T3dEb1pkWFNpbWRab2wzS2wtQW9vNnlpQU95Wkhkd19uUTJ0X1h4WTNxY2d2Tk9rbldfc0sxZ3BaQWZUNlcyWmk?oc=5"
+      "titulo": "Eventos no radar do mercado nesta semana",
+      "fonte": "Finance News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDR3N09ZRnFLTHdJQVk0dm9TVXFoa0NXbkRwQ2dkMkJNSWJwX05lYURqMHdtLUViX01uOTlYQ2QzSVlWVU81N1lSck43UUlabXpGMjBZUWtsTkhTYlF4d2tBN0lsWVcwalYtZHc2OExkWmYwaHY1S2tSUWxvX3Q0YTFIdmdlUQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmNDX21DN3pYWHdHZ2xISnVSRVNzbjhueHF6ZUg3Zk1jNEtMbzY5S1FiTFJWMDBmdVdMOUpZcUJUVmtIOUc3LWlIeVBJd3NkdFJBdlhUczdVbVhOcmF2S1BqU0VFTkhJSEZTeUttTzhtYWZjTldHQXM1eTd2VUlEbDVHOVV2NVh4ajc3SFhOMzYwSjhBb2RvNDNhWUo4RHUwQjNOWkVsVDEta3FpSTRNOVpaZC02V1EtN3fSAcgBQVVfeXFMT0huWEdXOHJHOEdvWGhaQTgwbUp0bXNpNW9TaHExNUJsUjFOaVZqcWVsN2ZIc2J1d3AwNlNKM2pEMzFHSUZzUXFHRHZUb0JUMDJmRVRPWFdyYmxGWlhVdkx1V2lvRTB4U25tUXhnRHJKSThhRDNETmJfVTVMWERyTnRZaFdYdk1mSE1aOVd3Rml3Ul9BU0Jaa0lOZnJtME1YSVVPUmlOYkJxWE1BT3owb285UFNqQlJvdGVSOG12ZHhDakJDNDZ3QlQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTFhbDVTMnlIV0N3NFZKVWh3QU9pdl9lSHpDNXhTQ1htcXFYTUlXTHZoZUxWTTR6WXV4eFByMkRQMFkxZkRJampFOUhlNG51RG5xQkFiSy1YSDV6TFcwSEpaRnBucGZPdmNQVjU4UFNreGdadjEtNC1abWNsdVBONTVEcnRlZE5zV0V6U3llVzR6SV9KejZOaXEtOWdaVTFEM2k5dHRmYUJpZWxSOFZNRnpLLVFlRE5hZEJLSUoyTEplUdIBxwFBVV95cUxOSm95Q3d3Q2I0ZEUzTVFIOGNKUW5VRzBtdWZYbndVM1VLa2xLWkpIbFJmYXJjVElCS0hyY21tWXNmNTdiSFRKb0tMU0lLWXFJZVo2X1F5MzZrcXdxMWNXN0pwNUpaTmhqSGxEcGU3S280VnpzSnVkaklhMGlHWG81NkQ4eTNRdHlGWkhZdXJBTFZKWXF0UEY5cjRNa2E0RUNrcE9nT0R6SVA4VE1sMlpCdW1Od3BXTms4WVJReHp5MzFIWGFLTHUw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Lula diz que salário mínimo de R$ 1.743 é pouco e promete aumento real",
-      "fonte": "Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQlZVb2RIbWMxbzNXS2wyeEZYRl9qT1ROWExxSXZfNjVSRWNwQ0FQb2RyWVNjTXllUUJwbUVvQkxBUWhZRVdILUFwdjk0Sy1OM2h1TTQ3T2NoQWdpVmVSMWRJLTZtVkt4cDU0SlNhdVhSV2xxVExuVk81ZG1ZSnQtdk0wa0lmeVQ0dTROT3JmSEthQ0dJWTZkVFJ5QlFEVkxDSkZEVHdOR0tLUlE?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "POLÍTICA | O presidente Luiz Inácio Lula da Silva (PT) inicia o quarto mandato, em 2027, com os desafios de arrumar a economia, enfrentar o Congresso e montar um plano de segurança pública que seja a vitrine do governo. ⁣ ⁣ Aliados observam que o est",
-      "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZLS14R1hVeXBKTm5TOHBmQ3hZRG90OXZLM3hqdk05OU5nbVBBTUkyZW8wX3lyZ2xVejJVSkxpUXBXc2JxYlJJckRYYUtHeXVZTkE?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "O cubo mágico da política brasileira",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHV6bllyR3h4THhETXpGUVJISGhBUmsteGllS0tNcXZYX2stczY2d1F0RkdndjlieS1jZVRjQVRlOElqbEozVGl4WGVCTUp0OHhZd3NvdGRUVkxHYlVkRVdFNDVNQThKdm92djZ0MXFzR0F5Slk0TDdUaTROV0lPeg?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Congresso acelera votações, e Constituição tem recorde de alterações na última década",
+      "titulo": "Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões, estima governo",
       "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmFtVE8yN1FLMW85SjdPNFFaQ295VnZjREx3RHRadEhONS1lYXFZbUYtQ2MxcHVxYXZlbUY5ZGppVjMtNVpGc3FWdmdnY2liM0Z3aHE5U01WVU1DT3BJNTFXX25xUEJjeGVSb21SOFBQRlJ5UEpPaDMtMzdjbkZfMTBaT1h2bUdFVFFDT2NseGxjeHJRS3JGVVlMMjEwWFlEOHRQb0pOU3ZrOU5OSTliNWRPdUVDUEt0dDNDQnJYZGQ2RFFORUlFekhWVVJ3cGFWN28tTnZyemlvSG_SAeoBQVVfeXFMTjFOU2ZtZV83Mmc0a3RZYVczTUdieTJSNE5JVGhQTmd4NlhMUU9yMGZfTTBTNFRYV1hyQW5tczNZVVhTckFCQm5hU2djSFE3LTQ2V2I5S2JxekZCbVVzaUhTM1lGVTdWSVRzb1VnOEUtSTZvT3A4SEpuVzIwQnh5aHJjNVlGcXA5QVJodFhQOWh2STNNWVp6czhFSWhQWm5MT3F4cjhUeFpRejhQTWlVdVQ5cHd3bWljekV4TTVJTFNKT3EycDRRdEN6X29sRV9CSGEydkduNzBsWXIzZGJlcTZpUjlVcGVqd0F3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZkJMeUYtUllZbEtBTTFRcWk4N2d3Z1NoVHRmZWp1a003WTcxYXJNcTFjYTFzTkFUUi1XZHNLOVpXOWQ2SDh1ZUNBVDJETlVOS1pHX0tuOWRpY09jY1VPVG1aSDFzUWRpSjRhYlJCUW5IQUhYTm5tVzlBRFhsZFg1LUtnaHZpWmN2S3FrOHM2MndObGRZZzhHNzJkVVB6MWJkY2psM2JTdXUzUjNqSUxhYVFFZUtGQkticUswYU9WTnBfb1Rsc3JKVkl6TndOa0FnUkE3Um1tMVN5QnpjQUhiaklsdzjSAfMBQVVfeXFMT3g5aDA2WkEwRkwxMGliSHdEeDVWUmJJOE15Zkg4X2dtOE5iSmVUUlNibEFlM2hYRTdxcGNyVTdPTE5rLXk3NElBR2EyallJMnN4WVZucWs0N01ES0VkUVhHZXU0MTg1QVFrS2hiTEo2V2NUQ2FybnpvQlR5VEFPWlVfdW04enEyZlJYcXl4M1hCRjMxMVcwWlhGR255aGt1QTRrSWlPMFhwS0xNbGhFVUhNTi05aUZlaElvTDd5aEp1MkNaRmZlM0xZTWxYWnFYcEtWdTctTG9EbkhmS2tvaVNHX05nZjdhc1BOdkFEM2dfcTg4?oc=5"
     },
     {
-      "cat": "eleicoes",
-      "titulo": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjdIYjgyZGFxZE4temFXS3RselZ2ODFSUUFiWmx2eV9zOTVaRG9hVFEyeFpVMnQtbUlINkFHZWtILThad3o1LWpuRTlvSC00SjY0LWUtSTV0Qk9fVEE4Z3NpdnNTUGdiVlB6NUwzeVdrcDMzUFlfQURTSTNHRlZfZldvRVZOeWFORnlraGRfMmJRdjFxaUVPeVJYckxqTlkxNFltSFlRUkVCTTlaZ1g3aEJjWXhsdklXU3EtUTRqQ1J6T2hGcTlESlhNRdIB0AFBVV95cUxOSGVaQkdockxHbTZjbkZLZDBVNl9aME5SLUcweHhGWUFlWGdCSVdYNWpWUE1vSlRZU2Njci12V3VQNnZUN3BlR2M5ZFI5ckJra0t2QzdGYnZ4V1FiMkh1VTdVZHhERU9nNWwxbHdyVWY5ellqbUVNelRLUjAyREUyN1loT2IxakVzYzRaZ2pILW9JZGV0a0N3dnY4OUZRcHhTSmtSWUVYdEJKXzI1WjVXdnV4dEthenJiYjdJNjM2cDl2TG5JUm9jSC1DODUxLS1M?oc=5"
+      "cat": "brasil",
+      "titulo": "Carro em que estava a prefeita de Aracaju é alvo de tiros",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN191YXk5R2ZrWWtmR3NNOWc3cERSQ1d6Z2lCZUVnTzk1WXFlS0dsSnZFS0NnWjA2dVpVby1lZWhuWnhaVkhuRlQ3MGJ4TzJIQWs0T0JVaEUtWUE1VjhuRTBveWJjNmFfeHBvdFVlMmQ3aUh5YnFxQ2dfRlU4SXJaRks2WXVZQUs2NEJuM0FjS0NVbnJwYVU3eV9LZDBMU1pRdWVJdnNqMW40dkZ3aURiVEZEVzLSAcMBQVVfeXFMTjh4M3dWNGVlRURLSFM0TV9Cd2VONkhPZU5YdGRNVkpkQXNYY2FRQkxvYm8zRFAxNjhaX01tN2wxLUl3OWNIT2xjUE4xVy1ZS210NjF5cnhiNnB0T2dSRnEwWjZZeFhoYXRnVmQ2SU42TUQ0M01hY0tFQTB6QkZaYnZaVG03TVhBa3g2OW9KSkIxaTNra0pvUlRlNHdPR3kzazdZWVpaelMzc205dk5zcS1wSEY0ZVhCRWZjUUpwWExKOWow?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Notícias - CGE - Centro de Gerenciamento de Emergências Climáticas",
+      "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wX2NkRUZHb1N6NEgwbXJIT0p5bTJXWDFWRTFGMWRkdERCUmRjeUNTVnRTRXJwamJUNHVrTDR5bUpEcF8wZ3kwaGlUTVdMTm9od2l2Y3lOamZOQQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +347,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdXNKLTFjNnZzZEVsdnM2Qm9OdUlveUEwelMySjFOWmRPWlFTUEVmZmxkTzRPSDdNeGtKQ2dZZG1DbXdnbnh0N3ZxSDl5eHVEY0RKb2dxLThEWktfZXVfamdYR1NjY1ZxTVB2NWhGXzlwZ3R0bjB0Q3hXV1ZxbTlWbk42YUtBZ0JSOW0xSHVzWmhCOEpNeHdXY2tSMGRTZUItYlJUTlpfeFhjNTQ0aTJaYU85MFl0NlQxc3pnVHV1ZFRqTzNyODRrODh6V3FIdnBK?oc=5"
+      "titulo": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjdIYjgyZGFxZE4temFXS3RselZ2ODFSUUFiWmx2eV9zOTVaRG9hVFEyeFpVMnQtbUlINkFHZWtILThad3o1LWpuRTlvSC00SjY0LWUtSTV0Qk9fVEE4Z3NpdnNTUGdiVlB6NUwzeVdrcDMzUFlfQURTSTNHRlZfZldvRVZOeWFORnlraGRfMmJRdjFxaUVPeVJYckxqTlkxNFltSFlRUkVCTTlaZ1g3aEJjWXhsdklXU3EtUTRqQ1J6T2hGcTlESlhNRdIB0AFBVV95cUxOSGVaQkdockxHbTZjbkZLZDBVNl9aME5SLUcweHhGWUFlWGdCSVdYNWpWUE1vSlRZU2Njci12V3VQNnZUN3BlR2M5ZFI5ckJra0t2QzdGYnZ4V1FiMkh1VTdVZHhERU9nNWwxbHdyVWY5ellqbUVNelRLUjAyREUyN1loT2IxakVzYzRaZ2pILW9JZGV0a0N3dnY4OUZRcHhTSmtSWUVYdEJKXzI1WjVXdnV4dEthenJiYjdJNjM2cDl2TG5JUm9jSC1DODUxLS1M?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula é reprovado por 10% dos que votaram por sua reeleição",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1Rmb2llandnc3R0cjZCcFN2SWlwUlZTaXYwaFpvSjBDVXkwRnFIaDUxdV95R09FUllMdUpZV2NXeU1tQWlDc1hrT24zczJnU2dGNEhhcHBVMXhQLTRiaktlQ1dyYUUyZzB1NHFJWHlvdnpIMExvUU1tRjFBX0xIQkVESXMtaVpfNDYzaTZQcDN2T0dyYjhSTGVXYkc?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,22 +1518,23 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-20T23:12:18-03:00",
+    "atualizadoEm": "2026-12-21T05:59:59-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "12 notícias"
+      "9 notícias"
     ],
     "falhas": [
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
+      "notícias politica: https://news.google.com/rss/search?q=pol%C3%ADtica%20Bras%C3%ADlia%20C…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
