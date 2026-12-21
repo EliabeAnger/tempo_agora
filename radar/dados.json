@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 165061.4,
-      "var": 0.02,
-      "anterior": 165026.0,
-      "minimo": 165061.4,
-      "maximo": 165061.4,
-      "hora": "21/12 05h59",
-      "ts": 1797843597571
+      "pontos": 166708.31,
+      "var": 1.0,
+      "anterior": 165061.4,
+      "minimo": 165210.66,
+      "maximo": 167094.45,
+      "hora": "21/12 16h02",
+      "ts": 1797879776755
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 40.69,
-        "var": 1.5
+        "preco": 41.28,
+        "var": 1.45
       },
       {
         "ticker": "VALE3",
-        "preco": 55.02,
-        "var": -0.15
+        "preco": 55.57,
+        "var": 1.0
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.39,
-        "var": 0.21
+        "preco": 39.09,
+        "var": 1.82
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.2,
-        "var": 0.71
+        "preco": 14.18,
+        "var": -0.14
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.13,
-        "var": -0.26
+        "preco": 15.0,
+        "var": -0.86
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.31,
-        "var": 0.66
+        "preco": 47.38,
+        "var": 0.3
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.5,
-        "var": 1.78
+        "preco": 47.74,
+        "var": 0.51
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.23,
-        "var": 0.99
+        "preco": 15.37,
+        "var": 0.92
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6782,
-        "var": 0.0
+        "valor": 5.66,
+        "var": -0.32
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0662,
-        "var": 0.5
+        "valor": 6.0587,
+        "var": 0.38
       }
     ],
-    "acoesTs": 1797843597571,
-    "moedasTs": 1797843597571,
+    "acoesTs": 1797879776755,
+    "moedasTs": 1797879776755,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,63 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Risco de recessão e apetite estrangeiro derrubam juros no Brasil",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmJlMW5jMFZpMGNzd3RUaWwtd2xGWm9CZUZLLXM3d2pobWhtZXRSUG5id2hhY0pUZEVtbWU2TTMzWUphcW41cmFDR3VfNkFzeXpWM0RFMXJzZXRWUGZVenZMWDZWcDJRV1pHT2J2NlBKb0Jsb0xaMG81dGp5Yk13NFRyNFBRaUtDVEpqT3U5Sk9UWkt2eGZldWktSUU0dkdTQ0RVQ2pNUDE1cU1wMlFQLXdkXzRlZkRER3RtQXhmUVloSzDSAdIBQVVfeXFMTkw2NVV6b0tLSTZ5bnZheXgtcFBmMlhhTENrNUVQMlVGNkFwdWROSk9veHNLTTVBQ3pTSjFDS2RwVUVraHhsOGNpYjFZQTNvTE1VYnZhZDNWZ2ZrYU00ZXd5V2NPd2kwOXRycExMMmtsWm9TRFNyNkc1NWlCRzZoLUZ1TGJndGtrRDgxcF9Wd1puUkhDQWwySVFFLW9FTE1ac3lzNlpzckxDaWtYbG5yMFR0UnRxUU9OMW1SY3NKOUJhWXBpWE9YbjNfYWROY1dKU2tR?oc=5"
+      "titulo": "BC cria limite de R$ 7 mil para uso de dinheiro recebido fora do horário comercial",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTno1TE12Zm9yOVdITVE4ZDVvZHM3blpQcVVVcXJ6ajd1bjVwTmZ1SEh5bG81OUYwWHgyeU1zcGRjX2ZpUTk5alp4QVFZOEYyOWIxaGMxendodjh1X18ya2M3X3NxcWdXRHFsZUNNdjRKRllOMVFJNXRGQ2xtc3NqSDk5cnNfeEZDM3ctNnlFRVEydVI1Z0dJdlFLXzNPYWVmckMzLVNiRVBNR2c2VGhMbkUyUkNzQkFFNkHSAb8BQVVfeXFMT1Npb2gxUGc2SFZtdkJrd29CRXdRby1MazBLZ3NCelNSVUVjTUJLYzhuQmNBbk9LTGx3QVlUYlFIREptWDA5bnJucy14Rm11SFVqN0lQT3hCNTlxNHE2LWo5R1lNdl9rTnNyaElheDNyektKQ2RnWFluc2V2RFdlTHpJTTUteWdibERtWk5JaGp6MWxvdnVKay02LThiLW9GN0xlaEFNRVptelZKWGVWTXZmcUw2RnFPR1RNWC1TWG8?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Celina se reunirá com servidores para detalhar acordo de socorro ao BRB",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXFuaGJzMW5nNEFEdVNaZ2I3SkgzUGxvb280NjJ6R0gtY3Fta25tWDl3YjNrMzdva2M2b0ktcWwxYmVNTVJaUkpuMVBNZXpnSF9lOXpUcjBQWEZHVkZ6QlB1bi1RMy1pVlBMX2hGek45MjdsNTBkNVZreWRDOENoODRxOWhCQnRFUk9xeGRBQVJOczZITjJlbGo3ZzVXQ05zS3UtZ1lKZG1mMVBDTnBVOHI2a1prN3NoVUE?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Eventos no radar do mercado nesta semana",
-      "fonte": "Finance News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDR3N09ZRnFLTHdJQVk0dm9TVXFoa0NXbkRwQ2dkMkJNSWJwX05lYURqMHdtLUViX01uOTlYQ2QzSVlWVU81N1lSck43UUlabXpGMjBZUWtsTkhTYlF4d2tBN0lsWVcwalYtZHc2OExkWmYwaHY1S2tSUWxvX3Q0YTFIdmdlUQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões, estima governo",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZkJMeUYtUllZbEtBTTFRcWk4N2d3Z1NoVHRmZWp1a003WTcxYXJNcTFjYTFzTkFUUi1XZHNLOVpXOWQ2SDh1ZUNBVDJETlVOS1pHX0tuOWRpY09jY1VPVG1aSDFzUWRpSjRhYlJCUW5IQUhYTm5tVzlBRFhsZFg1LUtnaHZpWmN2S3FrOHM2MndObGRZZzhHNzJkVVB6MWJkY2psM2JTdXUzUjNqSUxhYVFFZUtGQkticUswYU9WTnBfb1Rsc3JKVkl6TndOa0FnUkE3Um1tMVN5QnpjQUhiaklsdzjSAfMBQVVfeXFMT3g5aDA2WkEwRkwxMGliSHdEeDVWUmJJOE15Zkg4X2dtOE5iSmVUUlNibEFlM2hYRTdxcGNyVTdPTE5rLXk3NElBR2EyallJMnN4WVZucWs0N01ES0VkUVhHZXU0MTg1QVFrS2hiTEo2V2NUQ2FybnpvQlR5VEFPWlVfdW04enEyZlJYcXl4M1hCRjMxMVcwWlhGR255aGt1QTRrSWlPMFhwS0xNbGhFVUhNTi05aUZlaElvTDd5aEp1MkNaRmZlM0xZTWxYWnFYcEtWdTctTG9EbkhmS2tvaVNHX05nZjdhc1BOdkFEM2dfcTg4?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Carro em que estava a prefeita de Aracaju é alvo de tiros",
+      "titulo": "6 anos do PIX: sistema é o mais usado do país",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN191YXk5R2ZrWWtmR3NNOWc3cERSQ1d6Z2lCZUVnTzk1WXFlS0dsSnZFS0NnWjA2dVpVby1lZWhuWnhaVkhuRlQ3MGJ4TzJIQWs0T0JVaEUtWUE1VjhuRTBveWJjNmFfeHBvdFVlMmQ3aUh5YnFxQ2dfRlU4SXJaRks2WXVZQUs2NEJuM0FjS0NVbnJwYVU3eV9LZDBMU1pRdWVJdnNqMW40dkZ3aURiVEZEVzLSAcMBQVVfeXFMTjh4M3dWNGVlRURLSFM0TV9Cd2VONkhPZU5YdGRNVkpkQXNYY2FRQkxvYm8zRFAxNjhaX01tN2wxLUl3OWNIT2xjUE4xVy1ZS210NjF5cnhiNnB0T2dSRnEwWjZZeFhoYXRnVmQ2SU42TUQ0M01hY0tFQTB6QkZaYnZaVG03TVhBa3g2OW9KSkIxaTNra0pvUlRlNHdPR3kzazdZWVpaelMzc205dk5zcS1wSEY0ZVhCRWZjUUpwWExKOWow?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVhaT3pQS1dnUVJQUExNSDZZSU1HNXY5NTEzVmZrOXozcDdzMklVeEdTX3BiN2JLQ0dLZ3dRWjhhdllBSHVScWZ4SkVVbTI1NXhGUFEzQzVVMTF2YXVxcUR4WUFzbms5Qi1VNEVQUTJHX0Rkbm5fSk9iWFRyYTFuUWU5X295c0tEdUZtNDRvTDV1RG1jSTZLQW10Z0dWeXlpN05tR09HTnpTVHdNR29yRlhmVXN1NHBZaDgyYWFVd0NPSXFJemwtdjdn0gHYAUFVX3lxTFBKaVBCeEtRb1pvVUcwVGUtZ0NVZ0hkQ2g1aDNjRGNYd0NqTEJtNEJtZVBxaHZOdk02UUU1ZHFEdzVqYVQ3ZjNXd19ETURGam1lSHFHbGVpdllWam01YmxLRjhQS055Q0pFdkIzLTBPMEVRZUZySlJrYzdpbUlZZGFiMVNJZjBiaFlpQkdDdjYtYXdsS05WMDY5d0dmSVM1enhROFQ5RWo3TUlOTUVTcVdtMEI0S1hXYmxKdm9OVlFvRnBUVHpuX3I5UzdpOWRtM3ZOQjlnbGdEbQ?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Casas Bahia tem prejuízo de quase R$ 4,5 bi no 3º trimestre com transição para recuperação judicial",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOenhpNXBMMl9sQTJCc2dvVnZHVldvWG1VTTVzUlQzR2szX01uYmVoVFF5SVZVSTJGXzN0QkJkd2ZTWWh2X1NoR2JlWmlGMkZHaU1oVTZYdktxdk1WTi1SX2tEN2Ixb3BzTGtOTExOMWhfUVd1SU9TNFY5UGUyWGxXTFV5SEFCZGk0Tm8zb1FUVElMQk9yS0pIRU1xcFdXWDJRdXV2NnhFc2ZGSlg5RDZOOG5TRGw0R05vODZCQ1hIRDBPeE5NeFBTWlQ1b0pPcmFYRk80a2MzelVGYmxETGlQY0ExTkxqZw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Notícias - CGE - Centro de Gerenciamento de Emergências Climáticas",
-      "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wX2NkRUZHb1N6NEgwbXJIT0p5bTJXWDFWRTFGMWRkdERCUmRjeUNTVnRTRXJwamJUNHVrTDR5bUpEcF8wZ3kwaGlUTVdMTm9od2l2Y3lOamZOQQ?oc=5"
+      "titulo": "Ministro Dias Toffoli homologa adiamento da Reforma Tributária para 1º de março de 2027",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUZtcU14UU5Iel83S29JaEluc05ocDhIX2dBNXpRUDFZTG1GMFRfNkNQTGhhS3BBNUx4SUhYVnlYZjRYZWdiRTVna0lmWEN1eVY4bnNrY3pWRHZRUGpCUkZHQXFaTWhWa2xmTTF0WndCSjZxa2lCcnBwdUdFYlJ0RkJOMDIwNTh2YVF4SHRublhOMEVILVVIdVJfR1A1Um9KMlhzVUtaOHBaQnVWYWRSbkpmRGF2Z1pk?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Fachin marca sessão extraordinária para analisar proposta que impede ministros do STF de derrubar decisões de colegas",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONndNUGJnLWF0eHllV296QTE4Z01EV0xueU9GU0FJSDUwRW5BSG9Pa1RGNktheFJubkNOVExiS1lsd0l6MVRmdllFRzRjWk5uTS14TUxidXhnOFllN3VtS2t5Q2NTRVJFVVV0bko4VktTSDljTUE5WWVjbkN3c19LbHNVWUl1eDA5XzBjQUhCMUw0UXBKdnBBRHJETjU2aHFwbmg5LTlaY1Njc1dGcG5uVmtPZlhQSzI1dkFmVWNDOEhWMUNWc2kxb2ZoTkFtVnk3SUJIOHpqUWYxWXA5TzV5a3UzaWVyeUZna0RoVA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
+      "fonte": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWJSXzJXQnNnYmt0bHhtSGFoUWNpWThZS1RYbUV0Vl9IZ2JEQUJzSmdCSXh1M2ZoZ19aQ3J0TS1CcDk4TWR2NTV3LUJIenllaDdRMzhtNGwyOVVCc1V1eWtLMF9SQ1hZcWV3aXJzU2pRTC1pVzd4SVBSWTlCX3pIMHN2VkVRUTBpcl9hSEVoZUpRMzFnczZFVlB3RlJXVmREbTlJMTFJZk1fQ1lPdWZmemcwOGI1TjFsRFozSWFtczlGMXM?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula indica que dará liderança do governo no Congresso ao MDB",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNENZMHZSSERTLUo5ZUMxbTF6RG5ZcnRJRXR0MDlUUFZkTG5pSzZNQW8tSldnQVVPb2QxX05WZmYxQjFJam82RmkxemlLeWR4TnlMUTZKZU8yak1ZcjBGZ1RYY0ZNc0R2bktLTVFhYVBBYlp0cDByY1VnQ1NYdUZrR1lPYjNnR3A4Y3QzTktvcjM4RmJIaUljLXBVcFFhMUNwWHh4RGN0ZXM5QUpZOTkyVWt1QWdVaTZmeDA2aw?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula fecha com MDB 3 ministérios e líder do governo no Congresso",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVDZvN3RIdmVISzhXNGtsWGd0NDVUWDdqUXFwZHdkclloTnczQ1MyY25IYjdMY3JKQXVSNWxSci1oUlJfRFdDOFVxQ1E1T2JMdWd5aVJIdng4alNhSWFwb29aQUVXb1ZGRW8tUWlvX1BXWnREZ3BvVElEdTJLdEF6by1jZkxPTHhCbjFsakozaEgycklQYjNTNzdqVzdFT2lEWmtXdGw4TVJUck9jWTdpSnlCOE0?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "MDB garante 3 ministérios e liderança no Congresso no 4° mandato de Lula",
+      "fonte": "GPS Brasília",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93VDBISWhfWEVTRGdtaVlMaDJyc2JpV2E4YW5JOGRzZzRMa3p3ZFlaeGJZMkdyR1RtcmtwN3owSmpTcjMxSVdsNXgzRlFUS2FocXFTY1ZlejRzOHJ3aG1POERIUE9aRTJ1b2lBUzNibDR2c0ljeUVHZTh3?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula é reprovado por 10% dos que votaram por sua reeleição",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1Rmb2llandnc3R0cjZCcFN2SWlwUlZTaXYwaFpvSjBDVXkwRnFIaDUxdV95R09FUllMdUpZV2NXeU1tQWlDc1hrT24zczJnU2dGNEhhcHBVMXhQLTRiaktlQ1dyYUUyZzB1NHFJWHlvdnpIMExvUU1tRjFBX0xIQkVESXMtaVpfNDYzaTZQcDN2T0dyYjhSTGVXYkc?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -347,15 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjdIYjgyZGFxZE4temFXS3RselZ2ODFSUUFiWmx2eV9zOTVaRG9hVFEyeFpVMnQtbUlINkFHZWtILThad3o1LWpuRTlvSC00SjY0LWUtSTV0Qk9fVEE4Z3NpdnNTUGdiVlB6NUwzeVdrcDMzUFlfQURTSTNHRlZfZldvRVZOeWFORnlraGRfMmJRdjFxaUVPeVJYckxqTlkxNFltSFlRUkVCTTlaZ1g3aEJjWXhsdklXU3EtUTRqQ1J6T2hGcTlESlhNRdIB0AFBVV95cUxOSGVaQkdockxHbTZjbkZLZDBVNl9aME5SLUcweHhGWUFlWGdCSVdYNWpWUE1vSlRZU2Njci12V3VQNnZUN3BlR2M5ZFI5ckJra0t2QzdGYnZ4V1FiMkh1VTdVZHhERU9nNWwxbHdyVWY5ellqbUVNelRLUjAyREUyN1loT2IxakVzYzRaZ2pILW9JZGV0a0N3dnY4OUZRcHhTSmtSWUVYdEJKXzI1WjVXdnV4dEthenJiYjdJNjM2cDl2TG5JUm9jSC1DODUxLS1M?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula é reprovado por 10% dos que votaram por sua reeleição",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1Rmb2llandnc3R0cjZCcFN2SWlwUlZTaXYwaFpvSjBDVXkwRnFIaDUxdV95R09FUllMdUpZV2NXeU1tQWlDc1hrT24zczJnU2dGNEhhcHBVMXhQLTRiaktlQ1dyYUUyZzB1NHFJWHlvdnpIMExvUU1tRjFBX0xIQkVESXMtaVpfNDYzaTZQcDN2T0dyYjhSTGVXYkc?oc=5"
+      "titulo": "Nos EUA, Flávio ainda se diz candidato à Presidência do Brasil",
+      "fonte": "A TARDE",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUkYxeVJVUHlNeGg3b1hoT0EzU3ZYUDBVeXo4OVJkcXFQU3o3cElfb2loX2RGemg5M2E2eDVoZk9FRGsxMkoxcmxHaGpyQ0VWbVEwR25zcm9fS3dGUEtJRTFGWU5LWDJzeG11OWVWZDF0clpoTVd4UEF6V2xLa1RiWHMyUURkdWk2Ml9wOW1YQnBHdllTTEsyb1lEei1venFtekHSAaoBQVVfeXFMUERlWkt4S21iTXlIcFVwZWR1UW84TGJaN1BDMm1oSjhGX1Rpc190NXlQMG5OZ1V6X0J4RF9KaDJjdVlUWTg4NGxGbmZPbGo4MUIyazRHaGZseEEtNUdpNXhYWjBwaUFNX0RLZzlDRW1qTVZQUFB0S3NQSG51bFlNLXUzNXA3VzJERmdDSFhRellDNmUzWmd1NjBlWGtGdGdHZ01KTHF5czVKR2c?oc=5"
     }
   ],
   "indicadores": {
@@ -368,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "17/12/2026",
+        "data": "18/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -387,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6424,
-        "data": "17/12/2026",
+        "valor": 0.6111,
+        "data": "18/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1518,23 +1536,22 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-21T05:59:59-03:00",
+    "atualizadoEm": "2026-12-21T16:02:58-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "9 notícias"
+      "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "notícias politica: https://news.google.com/rss/search?q=pol%C3%ADtica%20Bras%C3%ADlia%20C…: HTTP Error 429: Too Many Requests"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
