@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 166708.31,
-      "var": 1.0,
+      "pontos": 167388.4,
+      "var": 1.41,
       "anterior": 165061.4,
       "minimo": 165210.66,
-      "maximo": 167094.45,
-      "hora": "21/12 16h02",
-      "ts": 1797879776755
+      "maximo": 167786.27,
+      "hora": "21/12 22h29",
+      "ts": 1797902963306
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.28,
-        "var": 1.45
+        "preco": 41.57,
+        "var": 2.16
       },
       {
         "ticker": "VALE3",
-        "preco": 55.57,
-        "var": 1.0
+        "preco": 55.75,
+        "var": 1.33
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.09,
-        "var": 1.82
+        "preco": 39.17,
+        "var": 2.03
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.18,
-        "var": -0.14
+        "preco": 14.2,
+        "var": 0.0
       },
       {
         "ticker": "BBAS3",
-        "preco": 15.0,
-        "var": -0.86
+        "preco": 14.93,
+        "var": -1.32
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.38,
-        "var": 0.3
+        "preco": 47.64,
+        "var": 0.85
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.74,
-        "var": 0.51
+        "preco": 47.87,
+        "var": 0.78
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.37,
-        "var": 0.92
+        "preco": 15.4,
+        "var": 1.12
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.66,
-        "var": -0.32
+        "valor": 5.6419,
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0587,
-        "var": 0.38
+        "valor": 6.0386,
+        "var": 0.0
       }
     ],
-    "acoesTs": 1797879776755,
-    "moedasTs": 1797879776755,
+    "acoesTs": 1797902963306,
+    "moedasTs": 1797902963306,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "BC cria limite de R$ 7 mil para uso de dinheiro recebido fora do horário comercial",
+      "titulo": "Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores?",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTno1TE12Zm9yOVdITVE4ZDVvZHM3blpQcVVVcXJ6ajd1bjVwTmZ1SEh5bG81OUYwWHgyeU1zcGRjX2ZpUTk5alp4QVFZOEYyOWIxaGMxendodjh1X18ya2M3X3NxcWdXRHFsZUNNdjRKRllOMVFJNXRGQ2xtc3NqSDk5cnNfeEZDM3ctNnlFRVEydVI1Z0dJdlFLXzNPYWVmckMzLVNiRVBNR2c2VGhMbkUyUkNzQkFFNkHSAb8BQVVfeXFMT1Npb2gxUGc2SFZtdkJrd29CRXdRby1MazBLZ3NCelNSVUVjTUJLYzhuQmNBbk9LTGx3QVlUYlFIREptWDA5bnJucy14Rm11SFVqN0lQT3hCNTlxNHE2LWo5R1lNdl9rTnNyaElheDNyektKQ2RnWFluc2V2RFdlTHpJTTUteWdibERtWk5JaGp6MWxvdnVKay02LThiLW9GN0xlaEFNRVptelZKWGVWTXZmcUw2RnFPR1RNWC1TWG8?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHBRN2RSSWVFTVVfTGo4MWtTMlQwWmY1WVJsd1ZWQ2tUeFFKZWp4TTdOTVhyRlpFbXB0SkJTNmktaTNiaGI1RXByX3NsdE1oSnBueU04cEZiLVdLeFFkcE1GZXJNbUdSMU9BX014aWY0cHVNSnRzZDVkNjRwSzF1ck85b0VrVUN3b2xteHRhNnhQWC00STZteHhTTEtGZDhOSzdvdTBBQ091cnRmUnJ5VjNXdXRmSXY3REHSAb8BQVVfeXFMTzFSelVwd0ctVE1WUFNBZ0Etbk5LZUkxOVVnQlJMSTQ0WjVKSVJudGJ2S2Z5QWtiWXdJQnBFUEt2V2Zzcmw3VUVTQldLcVhQTl9lOWpfQWZFZFJ0SmtzNk9SdUlQNC01VE1tbUliNzZIWlBmUEV4SUhxM2pVeVdudUlIQ1c3ckhySzJoVlRVdkphTjk5cHBua09fQUs0OUNwV0l5MzVvR0ZvMmRnTUZtT2ctYVVORTVmLUhJUHJWejA?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "6 anos do PIX: sistema é o mais usado do país",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVhaT3pQS1dnUVJQUExNSDZZSU1HNXY5NTEzVmZrOXozcDdzMklVeEdTX3BiN2JLQ0dLZ3dRWjhhdllBSHVScWZ4SkVVbTI1NXhGUFEzQzVVMTF2YXVxcUR4WUFzbms5Qi1VNEVQUTJHX0Rkbm5fSk9iWFRyYTFuUWU5X295c0tEdUZtNDRvTDV1RG1jSTZLQW10Z0dWeXlpN05tR09HTnpTVHdNR29yRlhmVXN1NHBZaDgyYWFVd0NPSXFJemwtdjdn0gHYAUFVX3lxTFBKaVBCeEtRb1pvVUcwVGUtZ0NVZ0hkQ2g1aDNjRGNYd0NqTEJtNEJtZVBxaHZOdk02UUU1ZHFEdzVqYVQ3ZjNXd19ETURGam1lSHFHbGVpdllWam01YmxLRjhQS055Q0pFdkIzLTBPMEVRZUZySlJrYzdpbUlZZGFiMVNJZjBiaFlpQkdDdjYtYXdsS05WMDY5d0dmSVM1enhROFQ5RWo3TUlOTUVTcVdtMEI0S1hXYmxKdm9OVlFvRnBUVHpuX3I5UzdpOWRtM3ZOQjlnbGdEbQ?oc=5"
+      "titulo": "BC limita a R$ 7.000 uso de dinheiro recebido à noite e fins de semana",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUFmUWRTXy1nUFlzdERPQ24tTmhiU05uc19vVzQ2Ym15Z21EZzZDNWhUSzdPU3djSDNhN3JLQ3FORUhNMS1ZZy1paWtZUVRMc29nTHgxWmE3bHFraFhoSmxEUkxkRVRXMmtuMjdhWTZGYjVJa2UwNjlRUmwyWEtrX3ptUnBacXBrSGJUZGlWakxybVQ5b1BYMGI0RVhkVV9DVlhaeFdLemVHb2RMSWlCZGd6aw?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Casas Bahia tem prejuízo de quase R$ 4,5 bi no 3º trimestre com transição para recuperação judicial",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOenhpNXBMMl9sQTJCc2dvVnZHVldvWG1VTTVzUlQzR2szX01uYmVoVFF5SVZVSTJGXzN0QkJkd2ZTWWh2X1NoR2JlWmlGMkZHaU1oVTZYdktxdk1WTi1SX2tEN2Ixb3BzTGtOTExOMWhfUVd1SU9TNFY5UGUyWGxXTFV5SEFCZGk0Tm8zb1FUVElMQk9yS0pIRU1xcFdXWDJRdXV2NnhFc2ZGSlg5RDZOOG5TRGw0R05vODZCQ1hIRDBPeE5NeFBTWlQ1b0pPcmFYRk80a2MzelVGYmxETGlQY0ExTkxqZw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Ministro Dias Toffoli homologa adiamento da Reforma Tributária para 1º de março de 2027",
+      "titulo": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUZtcU14UU5Iel83S29JaEluc05ocDhIX2dBNXpRUDFZTG1GMFRfNkNQTGhhS3BBNUx4SUhYVnlYZjRYZWdiRTVna0lmWEN1eVY4bnNrY3pWRHZRUGpCUkZHQXFaTWhWa2xmTTF0WndCSjZxa2lCcnBwdUdFYlJ0RkJOMDIwNTh2YVF4SHRublhOMEVILVVIdVJfR1A1Um9KMlhzVUtaOHBaQnVWYWRSbkpmRGF2Z1pk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DZ0VZdFRhc29HUkhNY2M0THBDN2ZZZ2tSb0RnTnM4M0o4TnhmODZfYkxpTlZZOHNjSkV4ZHFQSVp6bG9Cbld6YkNNWTIxZTF3SS1YZnRockFHRmQ0M1VfQko0Y19fN2pGbGdMTUU4SEhTZGRJRkxybdIBhwFBVV95cUxNTWQ4RlBCVzlweDdCejZPemRqRFAzX09ta2I1Tno3RVQ3TUMwQlA0bnFSTng3cGswTkUtR3ZZeXRwQjRpc0NXdmczS3JFZW9EbmhEdWlwQS1DaDlwbWE4bk5vd3pteWNycTliN2hfQ2xvTi1GdElwbnJnZFVVUnkwXzUxQ3JkZEE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Fachin marca sessão extraordinária para analisar proposta que impede ministros do STF de derrubar decisões de colegas",
+      "titulo": "Dino pede destaque e leva ao plenário físico julgamento sobre acordo que adia reforma tributária",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONndNUGJnLWF0eHllV296QTE4Z01EV0xueU9GU0FJSDUwRW5BSG9Pa1RGNktheFJubkNOVExiS1lsd0l6MVRmdllFRzRjWk5uTS14TUxidXhnOFllN3VtS2t5Q2NTRVJFVVV0bko4VktTSDljTUE5WWVjbkN3c19LbHNVWUl1eDA5XzBjQUhCMUw0UXBKdnBBRHJETjU2aHFwbmg5LTlaY1Njc1dGcG5uVmtPZlhQSzI1dkFmVWNDOEhWMUNWc2kxb2ZoTkFtVnk3SUJIOHpqUWYxWXA5TzV5a3UzaWVyeUZna0RoVA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcGhIckk3RExTMWVrLWxmaUFtalZ6YVBCcWtGYjVrZmVzbnlLUVlpMmZFMENVUVp0Nm12MnQ3bnNCQTB1QnlSbTJ6OHY1Qk1mbWRZQ3lodG5tVzc1MXFOY2EzbnJXNFVfMnE1aGt1ajdfUGpkXzRrdGFtTy1UWFNxRW9ldEpFaGZuUE95Rm5sV3NOVXdhUjF6YzA0YjRGaldnZUFpaG5ld1hvR3Brbi0tV2s0Rm5hdV9UbDBYVUVDNA?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
-      "fonte": "Portal da Câmara dos Deputados",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWJSXzJXQnNnYmt0bHhtSGFoUWNpWThZS1RYbUV0Vl9IZ2JEQUJzSmdCSXh1M2ZoZ19aQ3J0TS1CcDk4TWR2NTV3LUJIenllaDdRMzhtNGwyOVVCc1V1eWtLMF9SQ1hZcWV3aXJzU2pRTC1pVzd4SVBSWTlCX3pIMHN2VkVRUTBpcl9hSEVoZUpRMzFnczZFVlB3RlJXVmREbTlJMTFJZk1fQ1lPdWZmemcwOGI1TjFsRFozSWFtczlGMXM?oc=5"
+      "titulo": "Supermercado na Bahia aceitou doar 300 cestas básicas, diz manifestante",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ093cWdoczh0Ty1MTlV1QlFJaG9lLWllWHVVWTVGcHRKalRKTmIzZVI5SVNQV1hRTWdrdTAya3M4RFJrN2t5ZWVSZ0ZReG1TU0dWU1Nwbzcyc0NmZ3NMUHhjaUFMYnN4bkFnRDBsT3loZnJmTmxvb1g5bWllaHk1UGVnN2laZVdxQ25Scmg5NDl2b1puZnNOd3p0amxIM1piVGlNYmo5cmxacmF0MlRYLVRn?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmdBSnd6RS16c3BwOEJxUThFVVBySnFrS1NpS0VCakZVX3dDQV9sbnNIQjZndUdnb0pZOExuWk5FTTRnR2xQeGppYnJ6cUJJazIxSFJ1enRmVThuR1V3ajRfck9NMUFzbi15MWdXcnJVN2ZMNlk0TmNZb2V1Sng5NlhkMUppYW1zQi1FMzExcXjSAZ8BQVVfeXFMUHRrMlRGQzh0bHVDd3dqeHBTdTFQSHd5Y3FWY2dzX1RxZzFUSmd6aGlVbjJCaG9YSGJKUm1LOGlCNGxPM21CQVRQMEFuSjBpWFNwaDJhWVJFb3JjSElZcjl4OFJPVFNYUlJBN081eVFUYnRfZkJ2TlU5elpfUTE1Sl90c0I2R2JCOEdKMVhCcWJTSjdLWVpMaEprckdTSG5J?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula indica que dará liderança do governo no Congresso ao MDB",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNENZMHZSSERTLUo5ZUMxbTF6RG5ZcnRJRXR0MDlUUFZkTG5pSzZNQW8tSldnQVVPb2QxX05WZmYxQjFJam82RmkxemlLeWR4TnlMUTZKZU8yak1ZcjBGZ1RYY0ZNc0R2bktLTVFhYVBBYlp0cDByY1VnQ1NYdUZrR1lPYjNnR3A4Y3QzTktvcjM4RmJIaUljLXBVcFFhMUNwWHh4RGN0ZXM5QUpZOTkyVWt1QWdVaTZmeDA2aw?oc=5"
+      "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZTh5ZU42QVRxdzFfVjNlc2FYbTdOOWRoV0tlaDFGTmlnX1VJSGkzOTUzb2s2RUJ3bXh4V2hka2NpZ2VhNTdqaUVVYktkUmkyLWx1Si1MS0V5LW9tUG9lYVhuM3ZqcXFkTE5ZS0lzZS1CUTNzTlhTVkF0bjNyYnk3cmd4QmlyY0pUSF9pcUdwUGF3WkhTUGFXdUhocEpWVVFCRDVqSjdGZC1KcU4wWVpSdG8ycUZlUWRfNlJyX3U1MmxjTVp4?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula fecha com MDB 3 ministérios e líder do governo no Congresso",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVDZvN3RIdmVISzhXNGtsWGd0NDVUWDdqUXFwZHdkclloTnczQ1MyY25IYjdMY3JKQXVSNWxSci1oUlJfRFdDOFVxQ1E1T2JMdWd5aVJIdng4alNhSWFwb29aQUVXb1ZGRW8tUWlvX1BXWnREZ3BvVElEdTJLdEF6by1jZkxPTHhCbjFsakozaEgycklQYjNTNzdqVzdFT2lEWmtXdGw4TVJUck9jWTdpSnlCOE0?oc=5"
+      "titulo": "Acompanhe ao vivo: sessão deliberativa ordinária – 21/12/26",
+      "fonte": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "MDB garante 3 ministérios e liderança no Congresso no 4° mandato de Lula",
-      "fonte": "GPS Brasília",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93VDBISWhfWEVTRGdtaVlMaDJyc2JpV2E4YW5JOGRzZzRMa3p3ZFlaeGJZMkdyR1RtcmtwN3owSmpTcjMxSVdsNXgzRlFUS2FocXFTY1ZlejRzOHJ3aG1POERIUE9aRTJ1b2lBUzNibDR2c0ljeUVHZTh3?oc=5"
+      "titulo": "Fim da reeleição, regras para IA, misoginia e maioridade penal: Congresso adia para 2027 votação de projetos polêmicos",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZkxvZ1VxNUFWbkdodUlMdWJ1U2xhV0dfdU5FaW4xU2d1OFlNaWstNy1JdVhzRHl1VnNONzJEcHFaSzdCeWxDSW9jUmN2TTVJYnN2c1lac2Z0ZlViME9kYU4taXhNeFdXOTI0dmYwNk9xR2FvdEtLZWhoYVF5alY1eEtTczF0X3lJTVVZeU4yNVhCVWRkNXFhNjZ3ZEtqNjd4cXM0Y0ZOLUQ1c0lMUkdFdlhLQnh0cVZUM3BLVndpcUxXazJiWnRFblctT1lXRTdsN3dwYVJrTVFyRzN3QVpfdHQ1ZFRQa2hNQVRqaDdxTnlBbTh5Tk9pVkFfR2RYNlXSAY4CQVVfeXFMTmZadkJ0RGhVT0ZyWGFacDZNQlpPdlRIRUE4ZTNSUVlaNVNwMHJ4YWg5dklIZ01YdFVITWdadDhyb0xSZlhTWDJMa3ZWWXFvYXUxWW5tZ1RTRVlGamxvdzFuMHR1enJQUkhMR2xsZlMwTTlNNVAwbVE1alBfVS15Und1aERFZDRrZm5RRVRUZkxJR29hNm5rYlRtZGE3Nm53QXU0N1pxQUpUTGNxeC1JY0VmVmlMUmVJemtCT05jYXRraWRTbUV2ckEwWHA5OTl5OTVncTJKM3BPcUswZmxyUUlNb0x6TDJWcDdlWUNxckR6NWtIdU1mUXhrV2ttdVhpT3F1QUw5R3d2TFNqaWtR?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Opinião - Vários autores: Por que prognósticos não captaram virada de Lula nas urnas?",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtGNy1aakhmcFp2b25UVUtEQnJJS2dLYXI1Q0E5azBpdUdRem5yZWtKVUJFTXYzeWphbE5XYWZ2Nm9WMkczdlBReWI5UnlPcUh6SjdOaE5YdGlHMm94bFZ0Q19tVE5Dem1fUnZ2Slpmdl9YUU5NLWhFWW1xSzdESEF6TFhvZmI3MXFWX3VBbmJ6ODZJbTJLVUJHZFNMM2g0UHdvWFg1dzJWWV9rZ2ZKUTZuS0RfZw?oc=5"
+      "titulo": "Partido que apoiou Flávio Bolsonaro terá três ministérios no governo Lula",
+      "fonte": "Portal Salvador FM",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVlIU1ZQV09xS0RLYWk0M1B3dlhRYWlZNjlvcXI1eUk5NkxjXzJuOE10cWxWMXVURkxKR0tGY0RxemREYjNYT19Xb3JyTTY5YUp3N2RUbnZWNW1EXzM4MUdwNmJPZXBIcGZUTVFsWGRUR3VDUkQ2MmZOcU40aGxVWDhIbU5hY3lKZlRHcW0yM0ZaMjZxNmhUaDI1UU1HYWRQd1lYTFVnRjdabVdVWXdYYUJxYnBnQXdpejNJ?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Nos EUA, Flávio ainda se diz candidato à Presidência do Brasil",
-      "fonte": "A TARDE",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUkYxeVJVUHlNeGg3b1hoT0EzU3ZYUDBVeXo4OVJkcXFQU3o3cElfb2loX2RGemg5M2E2eDVoZk9FRGsxMkoxcmxHaGpyQ0VWbVEwR25zcm9fS3dGUEtJRTFGWU5LWDJzeG11OWVWZDF0clpoTVd4UEF6V2xLa1RiWHMyUURkdWk2Ml9wOW1YQnBHdllTTEsyb1lEei1venFtekHSAaoBQVVfeXFMUERlWkt4S21iTXlIcFVwZWR1UW84TGJaN1BDMm1oSjhGX1Rpc190NXlQMG5OZ1V6X0J4RF9KaDJjdVlUWTg4NGxGbmZPbGo4MUIyazRHaGZseEEtNUdpNXhYWjBwaUFNX0RLZzlDRW1qTVZQUFB0S3NQSG51bFlNLXUzNXA3VzJERmdDSFhRellDNmUzWmd1NjBlWGtGdGdHZ01KTHF5czVKR2c?oc=5"
+      "titulo": "Opinião - Vários autores: Por que prognósticos não captaram virada de Lula nas urnas?",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtGNy1aakhmcFp2b25UVUtEQnJJS2dLYXI1Q0E5azBpdUdRem5yZWtKVUJFTXYzeWphbE5XYWZ2Nm9WMkczdlBReWI5UnlPcUh6SjdOaE5YdGlHMm94bFZ0Q19tVE5Dem1fUnZ2Slpmdl9YUU5NLWhFWW1xSzdESEF6TFhvZmI3MXFWX3VBbmJ6ODZJbTJLVUJHZFNMM2g0UHdvWFg1dzJWWV9rZ2ZKUTZuS0RfZw?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,9 +1536,8 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-21T16:02:58-03:00",
+    "atualizadoEm": "2026-12-21T22:29:25-03:00",
     "ok": [
-      "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC selic: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
