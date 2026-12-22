@@ -162,34 +162,34 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 164859.12,
-      "var": -1.51,
+      "pontos": 165944.88,
+      "var": -0.86,
       "anterior": 167388.4,
-      "minimo": 164728.69,
+      "minimo": 164591.9,
       "maximo": 167336.45,
-      "hora": "22/12 13h51",
-      "ts": 1797958291761
+      "hora": "22/12 19h01",
+      "ts": 1797976901989
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 40.72,
-        "var": 0.48
+        "preco": 40.8,
+        "var": 0.67
       },
       {
         "ticker": "VALE3",
-        "preco": 54.66,
-        "var": -1.96
+        "preco": 54.94,
+        "var": -1.45
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.56,
-        "var": -1.56
+        "preco": 38.86,
+        "var": -0.79
       },
       {
         "ticker": "BBDC4",
-        "preco": 13.97,
-        "var": -1.62
+        "preco": 14.06,
+        "var": -0.99
       },
       {
         "ticker": "BBAS3",
@@ -198,18 +198,18 @@
       },
       {
         "ticker": "WEGE3",
-        "preco": 46.44,
-        "var": -2.52
+        "preco": 46.93,
+        "var": -1.49
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.6,
-        "var": -0.56
+        "preco": 47.67,
+        "var": -0.42
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.03,
-        "var": -2.4
+        "preco": 15.31,
+        "var": -0.58
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6674,
-        "var": 0.45
+        "valor": 5.6423,
+        "var": 0.01
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0618,
-        "var": 0.38
+        "valor": 6.0464,
+        "var": 0.13
       }
     ],
-    "acoesTs": 1797958291761,
-    "moedasTs": 1797958291760,
+    "acoesTs": 1797976901989,
+    "moedasTs": 1797976901989,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,69 +305,75 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores?",
+      "titulo": "Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHBRN2RSSWVFTVVfTGo4MWtTMlQwWmY1WVJsd1ZWQ2tUeFFKZWp4TTdOTVhyRlpFbXB0SkJTNmktaTNiaGI1RXByX3NsdE1oSnBueU04cEZiLVdLeFFkcE1GZXJNbUdSMU9BX014aWY0cHVNSnRzZDVkNjRwSzF1ck85b0VrVUN3b2xteHRhNnhQWC00STZteHhTTEtGZDhOSzdvdTBBQ091cnRmUnJ5VjNXdXRmSXY3REHSAb8BQVVfeXFMTzFSelVwd0ctVE1WUFNBZ0Etbk5LZUkxOVVnQlJMSTQ0WjVKSVJudGJ2S2Z5QWtiWXdJQnBFUEt2V2Zzcmw3VUVTQldLcVhQTl9lOWpfQWZFZFJ0SmtzNk9SdUlQNC01VE1tbUliNzZIWlBmUEV4SUhxM2pVeVdudUlIQ1c3ckhySzJoVlRVdkphTjk5cHBua09fQUs0OUNwV0l5MzVvR0ZvMmRnTUZtT2ctYVVORTVmLUhJUHJWejA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEdnSEJyTk9aQl9VQ2NaUDFzQ1M0V283bjFXd0lCa1BVYXoyclR0dDJnZ21VQjdXN0phY1V1TTZEX0lzZ1E5d19RWnVmNGhmUDJ6bnJVTGNSVjByVURLbzI5YWl1TXV3bDdvdGFjZWcyRVZEdl9IdkRtaFVFNE5xVTRERlB0N29nUndzdlQ0ZjJmS2PSAZgBQVVfeXFMTjZ6a19vNmVSWmRaZElKSE0wMEx3ZFVXd3M5R2cwTV9qbG52V3R6UTYzVG9BODJfUFd4Y3dGOUJjYmpLTGZURkNEWXJBWnBTdHJkMzNXTFplT24tYTlQQjhPbGRTRUlkYXZ4NElnemkwUllzczhHaTEwbDJTdmEtd0ZnWXdOS0tMUklfNFhFT0s5Vm1mU3BQWkQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Lotofácil 3860 hoje (21/12): veja resultado e ganhadores dos R$ 6 milhões",
-      "fonte": "Ache Concursos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVXVLUFhDMUpCOGJGMTlUYV9WbVF3aVVNemlrMmVib0pwVlQtNldOQXZJWVlTdUVsSmNJUVVYUFdkTDNIaDZWRDZwTjc5bGVwRGRfUHBJMWh6NjdMbXRzYVExTm5lRGxoUkxfaE54ZW45aWVvbFRJdHBlQzBRU1Z6RkFTbVpTQzVBdElVeXJXUFZzZTQxb2l2c0RB?oc=5"
+      "titulo": "Grupo Casas Bahia apresenta plano de recuperação judicial",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzl6UVpYaUo3UVUzcVBlVkFmS002OUlYeVRYZWluSkhiZlg3dzhLSFgtRTNneFY2aVdYTXZNc1h5aWZ3bmhuRjhBajdFQjZsZkVWVFQ0RTk0cTVPdldxcHYwRlRqc2FJOHBkUGk3SDRUano1enJVMXFIV05zb25nTUtGbnhMVUpEbDk1RXZkcERiaUF2TXBhYW8zVFdyRGI2UnB0a0txM1pBYS1QNjB0d2JnTdIBwgFBVV95cUxQUkh4dWY4VnJpaVhTVjJwZXNwNXpQa3M0c0p0TmxET3JkU1BmTkhLc1NzSFQ1Smh0M1QxRW0wQ2llcUhya3JLNG1uaWdQdVhZcE1NdWI0OWVFVUtqYll4elNPR2w3bndGcW5ZQzdYQUF4b09taDN2VzhwSmswMUFlNFVGS2RQemZlTWNJWkFFclBUMHRKcENNM2taLVdxU1lUNUJNcXY3cXB2Q29jNE9EWTNTeDZjZGF4aTZ5dkF3d3RfUQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
+      "titulo": "Bolão de Campo Grande reúne 1.270 pessoas e supera R$ 215 mil na Mega da Virada",
+      "fonte": "Campo Grande News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQWloaFJRdjNEcklORWIwY2Z6T0F1WXFXT2xhY1dVbW1TVGxHSFJkbXRuazFOQWhDWHlQbUx1LUJXOWJjVWxtNXlDZXI2OWZFM3FmaTZaakJHbUtZeGZVLUFCdkVsOUM2dmtkQ2VCMmRyU1hwT0RWXzRUWHZRRjQxWkJFcE01eEpvMGVXeUpIbVk2ZkJVcGVGNDFKS0t4ZE1LWFlzWG9kcXpISy1aanNPaXJ0bThVSGVpV1ZoejE1THNtd1k2cGNpNWRGbEJzdzA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DZ0VZdFRhc29HUkhNY2M0THBDN2ZZZ2tSb0RnTnM4M0o4TnhmODZfYkxpTlZZOHNjSkV4ZHFQSVp6bG9Cbld6YkNNWTIxZTF3SS1YZnRockFHRmQ0M1VfQko0Y19fN2pGbGdMTUU4SEhTZGRJRkxybdIBhwFBVV95cUxNTWQ4RlBCVzlweDdCejZPemRqRFAzX09ta2I1Tno3RVQ3TUMwQlA0bnFSTng3cGswTkUtR3ZZeXRwQjRpc0NXdmczS3JFZW9EbmhEdWlwQS1DaDlwbWE4bk5vd3pteWNycTliN2hfQ2xvTi1GdElwbnJnZFVVUnkwXzUxQ3JkZEE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZmdsMlU1Y2V6UzlXUEdReU1WSFR3VXdyQkViSy0tUGwwNm4tTHpXNzhIMHVpamR0cXZqdENwNnc5d2UzcUhQZThUY2lYeTFWcHZIMmRqdEZUZGUwWGlBQWJrSmpHTzdrNmRNQVQwRHV4ak9LTm5oZnF4RzlLaU42Qk9faGVjN0s0MURlZ250dXVnVmxTZE53dzVoaklFaFFtOW9UZmFaSzJiLWp2U0IwdWtZT2xiZlVkdjRPSWs2VWc4NFA5UnV5eWlXYkptLVhOT055RVhqR1FmME9UYmJJSFZkeUR1SXVnQlHSAfgBQVVfeXFMTzI3Q0F4QzJoOVVCUFI4eG9wUTZYdnFtSU9XZTk3ZlpBZ1dackJXdGJpcmJpWG1QUXloYnF1YkN2RVZKMEVXQjFfVHZEbllJQnVDNEdxbTJpQ0t6enJFVzh0c1BLRkVlSXF1U1VPXzZ3RlJ0TDZlWmRYMEwwUGJSWUpZSnJSWXZ4VElZb2RyaGVvNjFwZjIybkJnU0RwSHZ2Y3dtTGVwTy02WDExR1pjV0RkNTE0azNhNi1zaEw2RmthLVB0Y1k3Q0lCNzZSdXJHWEVwVUtNY29JZG1JUEc5QmZNRG1EM01udXU1a05YeGN0RmhELXN6aGM?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+      "titulo": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica e Santoro para nº 2 da pasta",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2JBVFFPWnBBV1dBbUJYYXdUMVZNVEFpTXpqMTJ5NlQyZlo2Um9YVUN1STZ5Q3hNNEc0NXlERjBpeDV4T0RFYjVRcXJfVGxUYzEtdGg5bDN2NUZuMXY5Mmp3Zk13Rzg2UW5qbWFON2xMR0RsNHI2Rk05TWItM1k0d25GT3NEUTZfYlZ5a2pvZDBwWUdBMWU2VjJaTXTSAaIBQVVfeXFMUHp5alVlZkxPbDRFbXdwYU5zSDIxMjd5UFoyZjZXdGdodjVvTHRXODdKSWRnVno4ek12NjRRZUk1c1d5YkFEeFJGWW43aEd6Q1ExbXpqcGdxR0d4S3g0dmZrQjhGZ0xFODBad2hXQTA3RkZNXzFteUl4UkJnQjduUEFlanJwaWtiRk0yRzRrVmw5RWFJdy1PMUJwdUdHOUhpckZ3?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Papa aceita renúncia de Dom Odilo Scherer da Arquidiocese de São Paulo; Dom Sergio da Rocha assume",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzhXY0M2OHdaelMzNjVaTFBQNGNscnlMVzNhTlNKeXpueVVTQ2F2Y2M2cVNwaVRVZTB0dGhXcUhFME4yNm5uNWpLTVFQU05HX2E0aXlVSFdSd3ZlOWdnOHJ4djJTU0pJd2RZYzJIUXY0VjZOVmVrSElnQTVkWWVWQVdHdjVVbEltQ0ZEN2Q3bW4weGh4cTZxbVJtQVRMTVYza1k5MlJXZkRlZTJZSC10OTdhWHhOY1o0YmRyU3h0Y250eXZ1dGZmd21RQjJ3dWFNS3hELWJPbzZXNlN3dGNiNg?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNG1sUG1JUklONWpnYXBkaFdrTkZreXQ2YTFpNDYwcUNNOXZURTU1RUJwLWQxTFlyczFPRWZJWnRsYUxVU0l2R3kxcm1DWE4wT0FtM2Z2dkFWc3d3dDVkVi1MRGZUaUxKU1BBSUNQUVFwRHdOTmhZQnJveXoycUhvRkQxWWcwNGMwUENVRDMzQTVQSEd1eVREVXFIbUZHSHI1TjZGc3BOMlhGTUllSjdWbXhTZFJGcTlWRm94M21nT3E?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Mendonça autoriza abrir inquérito contra Motta no caso Master",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR2xES0RBZFNrMlBsMGFyamNKMXZaMmdhNjBDX282T3NSbjcwZktXY1BEZHNobzVfVXQzYVFYQV9iZXVNakNkT1V4TkRCbUJ4Z0R5MXZfN2FHRF9iZmR1M3Z6QmtsN3lYRVR1T0NWajVtOUFBMEhJU19GYUs2YUxhVXpGVEJrSFZsWDAtV3FwOTA0RmhJRGRNTlRQcmJqT181NlFxOE4zOA?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "‘Causa perplexidade’: os recados de Gilmar Mendes a Luiz Fux em julgamento no STF",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT0QxTlVTWDg5QndhRHVUdHNmT0EyclhmVDBBVTdFZUJKbHVuSTlyRjZWeWJEaVRZQmNxRFRXYzVhWDlFY3hlRXVzSXk0ZGVNSGlaNzNaS1NnRjM2SzJYMGhUcU54ckk1dl9LOWxFRTJKRXpSemJRVzIzQ2x0djhfeXRUVzhwWHdwUEtJS1cybzNjTTFPSm1jck9IT3N5RFc2d0pfY0hlNUxnNEg2YUhfZ1NIN1BpS2ZzeFdYbQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNnVnMwdTNhb00zYzEzdlZBS2xKRFJhQ0xYWHdsVjExWVYyeXRIRWh2RHkyUGNCNXdneUZRY2huSmhnbUZ2anhtczctWXd3ekUyVWVvX0tHMjZ3NmpxcTk0SWFlWUUyZ2FyUjl2amxtRktkVTlGZkd5MWlTaDAwT1o1QUphQnpXazNXcEtCampFektxU1o1ZDN1UXhhVURJNk1PVFdZV0h1c1ZDZmlGanpTd21Zb2FXR1E?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Retrospectiva 2026: ano foi marcado pelos avanços da democracia",
-      "fonte": "TV Brasil |",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDhkTkJCM1k1alU4dklmNE1YTXBpc3M0TjR5MWUxdW9HOFdyeEo3ajNLWkNtZWJMaWZZZkIzMEZwQ3JxR2xINXd0NGhJMnNoVHp6bmdzYWYxUkRxeEdxeDUyYmpweHRNTDBVVFVjWnBaaG5rbHc0ZU9faDlsSUk3TTBPaGI3NWFfYS1HdW5rNDY1enVxV2hhQUVjZnRILTRtcjlfQ05oU3NvTFZEVFFyeXJQd1g?oc=5"
+      "titulo": "'Quem for para o governo é para ser 100% governo', diz ministro após Lula tirar articulação política do PT",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVWFaTGlmZTJIR2VNTS1IUFRaNnYtdy1kLUJBQmJrZUZBT09rUk9ZdFNlWWJ5aGRpZHc5YjRWWVREQXlGcU9OS2pHZXJzdEJSUGQ5QXFveW9sdE9sVFg3S1k3cFlMNXVoUFJvRlVSYWNPMzNDTUVOTDdlWXV0elVsLV9rZVZuT2dsX3h2UEpUWmxFdXV1RG5XVlphR2ZlUEdwci00dWdnaHh3Y0Z5LUNLTkdMQ3JLeG5XYnUtWHhqZUszUG1tRDlJa3BVV2JKZWhyNHRsanh5WXVRMU03OUVVZFhTcHhQYWc?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Restrições à carne brasileira: Davi defende Lei da Reciprocidade com União Europeia",
+      "titulo": "Sessão não deliberativa – 22/12/26",
       "fonte": "Senado Federal",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Fim da reeleição, regras para IA, misoginia e maioridade penal: Congresso adia para 2027 votação de projetos polêmicos",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZkxvZ1VxNUFWbkdodUlMdWJ1U2xhV0dfdU5FaW4xU2d1OFlNaWstNy1JdVhzRHl1VnNONzJEcHFaSzdCeWxDSW9jUmN2TTVJYnN2c1lac2Z0ZlViME9kYU4taXhNeFdXOTI0dmYwNk9xR2FvdEtLZWhoYVF5alY1eEtTczF0X3lJTVVZeU4yNVhCVWRkNXFhNjZ3ZEtqNjd4cXM0Y0ZOLUQ1c0lMUkdFdlhLQnh0cVZUM3BLVndpcUxXazJiWnRFblctT1lXRTdsN3dwYVJrTVFyRzN3QVpfdHQ1ZFRQa2hNQVRqaDdxTnlBbTh5Tk9pVkFfR2RYNlXSAY4CQVVfeXFMTmZadkJ0RGhVT0ZyWGFacDZNQlpPdlRIRUE4ZTNSUVlaNVNwMHJ4YWg5dklIZ01YdFVITWdadDhyb0xSZlhTWDJMa3ZWWXFvYXUxWW5tZ1RTRVlGamxvdzFuMHR1enJQUkhMR2xsZlMwTTlNNVAwbVE1alBfVS15Und1aERFZDRrZm5RRVRUZkxJR29hNm5rYlRtZGE3Nm53QXU0N1pxQUpUTGNxeC1JY0VmVmlMUmVJemtCT05jYXRraWRTbUV2ckEwWHA5OTl5OTVncTJKM3BPcUswZmxyUUlNb0x6TDJWcDdlWUNxckR6NWtIdU1mUXhrV2ttdVhpT3F1QUw5R3d2TFNqaWtR?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Após fugir para os EUA, Flávio Bolsonaro é alvo de operação contra lavagem de dinheiro no Brasil",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNHp2SmdvMExkTlZaMHppVkVja3ktb3lObjlkN2dDdDBpemhyRU51VkhUY0c1dnlyV1hxNzVOaFJDaGdZbmN5bFNUc08zYU9YQk43RHdjaWMzaEZON1ptUFM5UENuMUhnQ1haMXdmM1VHSW5kVjJzbTltaHE2OGRUQkxMN290V090Z3lQRUhTcGNaUDRMZFBlYUp4MXkwX2R4dFNNazFZMEtUUXVVYzMzZi1sMk1Qd1ZNMnY2cURFRl9rRFNncW1kT01uZzJqWkZzS2VVNEZhNGF4MFpwUkdKclVnY2VDSkE4bHpPRGRqNS0?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula é reprovado por 10% dos que votaram por sua reeleição",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1Rmb2llandnc3R0cjZCcFN2SWlwUlZTaXYwaFpvSjBDVXkwRnFIaDUxdV95R09FUllMdUpZV2NXeU1tQWlDc1hrT24zczJnU2dGNEhhcHBVMXhQLTRiaktlQ1dyYUUyZzB1NHFJWHlvdnpIMExvUU1tRjFBX0xIQkVESXMtaVpfNDYzaTZQcDN2T0dyYjhSTGVXYkc?oc=5"
+      "titulo": "Lula e Alckmin pedem ao TSE suspensão de ação de Flávio Bolsonaro",
+      "fonte": "A Crítica de Campo Grande",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONGVFOVFxZ1dUdXRIQncybkdSU1o3eTFkOHlhY1RZS1RSd1F3UlpQczM1ZlJrTkJOUGZVSU9KMVRSSlAtNGhYR3daVUE3d3BqX3hsRFBqeFdhZ1JSbUI0ekEzSWVBU2cyRm0zcVRBQ1ZLRkdlbEVCcUQ2UXU4d0g2bjVmNl9RUmZSMnhXZXFB?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Opinião - Vários autores: Por que prognósticos não captaram virada de Lula nas urnas?",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtGNy1aakhmcFp2b25UVUtEQnJJS2dLYXI1Q0E5azBpdUdRem5yZWtKVUJFTXYzeWphbE5XYWZ2Nm9WMkczdlBReWI5UnlPcUh6SjdOaE5YdGlHMm94bFZ0Q19tVE5Dem1fUnZ2Slpmdl9YUU5NLWhFWW1xSzdESEF6TFhvZmI3MXFWX3VBbmJ6ODZJbTJLVUJHZFNMM2g0UHdvWFg1dzJWWV9rZ2ZKUTZuS0RfZw?oc=5"
+      "titulo": "Retrospectiva 2026: ano foi marcado pelos avanços da democracia",
+      "fonte": "TV Brasil |",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDhkTkJCM1k1alU4dklmNE1YTXBpc3M0TjR5MWUxdW9HOFdyeEo3ajNLWkNtZWJMaWZZZkIzMEZwQ3JxR2xINXd0NGhJMnNoVHp6bmdzYWYxUkRxeEdxeDUyYmpweHRNTDBVVFVjWnBaaG5rbHc0ZU9faDlsSUk3TTBPaGI3NWFfYS1HdW5rNDY1enVxV2hhQUVjZnRILTRtcjlfQ05oU3NvTFZEVFFyeXJQd1g?oc=5"
     }
   ],
   "indicadores": {
@@ -1530,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-22T13:52:37-03:00",
+    "atualizadoEm": "2026-12-22T19:01:44-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
@@ -1540,16 +1546,12 @@
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
-      "8 de 8 ações"
+      "8 de 8 ações",
+      "12 notícias"
     ],
     "falhas": [
       "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "notícias economia: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&…: HTTP Error 503: Service Unavailable",
-      "notícias brasil: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl…: HTTP Error 503: Service Unavailable",
-      "notícias politica: https://news.google.com/rss/search?q=pol%C3%ADtica%20Bras%C3%ADlia%20C…: HTTP Error 503: Service Unavailable",
-      "notícias eleicoes: https://news.google.com/rss/search?q=Lula%20Fl%C3%A1vio%20Bolsonaro%20…: HTTP Error 503: Service Unavailable",
-      "poucas notícias novas, mantidas as anteriores"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
