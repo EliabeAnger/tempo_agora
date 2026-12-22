@@ -165,10 +165,10 @@
       "pontos": 167388.4,
       "var": 1.41,
       "anterior": 165061.4,
-      "minimo": 165210.66,
-      "maximo": 167786.27,
-      "hora": "21/12 22h29",
-      "ts": 1797902963306
+      "minimo": 167388.4,
+      "maximo": 167388.4,
+      "hora": "22/12 05h59",
+      "ts": 1797929943723
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6419,
-        "var": 0.0
+        "valor": 5.6552,
+        "var": 0.24
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0386,
-        "var": 0.0
+        "valor": 6.0418,
+        "var": 0.05
       }
     ],
-    "acoesTs": 1797902963306,
-    "moedasTs": 1797902963306,
+    "acoesTs": 1797929943723,
+    "moedasTs": 1797929943723,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -311,9 +311,9 @@
     },
     {
       "cat": "economia",
-      "titulo": "BC limita a R$ 7.000 uso de dinheiro recebido à noite e fins de semana",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUFmUWRTXy1nUFlzdERPQ24tTmhiU05uc19vVzQ2Ym15Z21EZzZDNWhUSzdPU3djSDNhN3JLQ3FORUhNMS1ZZy1paWtZUVRMc29nTHgxWmE3bHFraFhoSmxEUkxkRVRXMmtuMjdhWTZGYjVJa2UwNjlRUmwyWEtrX3ptUnBacXBrSGJUZGlWakxybVQ5b1BYMGI0RVhkVV9DVlhaeFdLemVHb2RMSWlCZGd6aw?oc=5"
+      "titulo": "Lotofácil 3860 hoje (21/12): veja resultado e ganhadores dos R$ 6 milhões",
+      "fonte": "Ache Concursos",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVXVLUFhDMUpCOGJGMTlUYV9WbVF3aVVNemlrMmVib0pwVlQtNldOQXZJWVlTdUVsSmNJUVVYUFdkTDNIaDZWRDZwTjc5bGVwRGRfUHBJMWh6NjdMbXRzYVExTm5lRGxoUkxfaE54ZW45aWVvbFRJdHBlQzBRU1Z6RkFTbVpTQzVBdElVeXJXUFZzZTQxb2l2c0RB?oc=5"
     },
     {
       "cat": "economia",
@@ -323,31 +323,31 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Dino pede destaque e leva ao plenário físico julgamento sobre acordo que adia reforma tributária",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcGhIckk3RExTMWVrLWxmaUFtalZ6YVBCcWtGYjVrZmVzbnlLUVlpMmZFMENVUVp0Nm12MnQ3bnNCQTB1QnlSbTJ6OHY1Qk1mbWRZQ3lodG5tVzc1MXFOY2EzbnJXNFVfMnE1aGt1ajdfUGpkXzRrdGFtTy1UWFNxRW9ldEpFaGZuUE95Rm5sV3NOVXdhUjF6YzA0YjRGaldnZUFpaG5ld1hvR3Brbi0tV2s0Rm5hdV9UbDBYVUVDNA?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Supermercado na Bahia aceitou doar 300 cestas básicas, diz manifestante",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ093cWdoczh0Ty1MTlV1QlFJaG9lLWllWHVVWTVGcHRKalRKTmIzZVI5SVNQV1hRTWdrdTAya3M4RFJrN2t5ZWVSZ0ZReG1TU0dWU1Nwbzcyc0NmZ3NMUHhjaUFMYnN4bkFnRDBsT3loZnJmTmxvb1g5bWllaHk1UGVnN2laZVdxQ25Scmg5NDl2b1puZnNOd3p0amxIM1piVGlNYmo5cmxacmF0MlRYLVRn?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmdBSnd6RS16c3BwOEJxUThFVVBySnFrS1NpS0VCakZVX3dDQV9sbnNIQjZndUdnb0pZOExuWk5FTTRnR2xQeGppYnJ6cUJJazIxSFJ1enRmVThuR1V3ajRfck9NMUFzbi15MWdXcnJVN2ZMNlk0TmNZb2V1Sng5NlhkMUppYW1zQi1FMzExcXjSAZ8BQVVfeXFMUHRrMlRGQzh0bHVDd3dqeHBTdTFQSHd5Y3FWY2dzX1RxZzFUSmd6aGlVbjJCaG9YSGJKUm1LOGlCNGxPM21CQVRQMEFuSjBpWFNwaDJhWVJFb3JjSElZcjl4OFJPVFNYUlJBN081eVFUYnRfZkJ2TlU5elpfUTE1Sl90c0I2R2JCOEdKMVhCcWJTSjdLWVpMaEprckdTSG5J?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
+      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZTh5ZU42QVRxdzFfVjNlc2FYbTdOOWRoV0tlaDFGTmlnX1VJSGkzOTUzb2s2RUJ3bXh4V2hka2NpZ2VhNTdqaUVVYktkUmkyLWx1Si1MS0V5LW9tUG9lYVhuM3ZqcXFkTE5ZS0lzZS1CUTNzTlhTVkF0bjNyYnk3cmd4QmlyY0pUSF9pcUdwUGF3WkhTUGFXdUhocEpWVVFCRDVqSjdGZC1KcU4wWVpSdG8ycUZlUWRfNlJyX3U1MmxjTVp4?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNG1sUG1JUklONWpnYXBkaFdrTkZreXQ2YTFpNDYwcUNNOXZURTU1RUJwLWQxTFlyczFPRWZJWnRsYUxVU0l2R3kxcm1DWE4wT0FtM2Z2dkFWc3d3dDVkVi1MRGZUaUxKU1BBSUNQUVFwRHdOTmhZQnJveXoycUhvRkQxWWcwNGMwUENVRDMzQTVQSEd1eVREVXFIbUZHSHI1TjZGc3BOMlhGTUllSjdWbXhTZFJGcTlWRm94M21nT3E?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Mendonça autoriza abrir inquérito contra Motta no caso Master",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR2xES0RBZFNrMlBsMGFyamNKMXZaMmdhNjBDX282T3NSbjcwZktXY1BEZHNobzVfVXQzYVFYQV9iZXVNakNkT1V4TkRCbUJ4Z0R5MXZfN2FHRF9iZmR1M3Z6QmtsN3lYRVR1T0NWajVtOUFBMEhJU19GYUs2YUxhVXpGVEJrSFZsWDAtV3FwOTA0RmhJRGRNTlRQcmJqT181NlFxOE4zOA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "‘Causa perplexidade’: os recados de Gilmar Mendes a Luiz Fux em julgamento no STF",
+      "fonte": "CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT0QxTlVTWDg5QndhRHVUdHNmT0EyclhmVDBBVTdFZUJKbHVuSTlyRjZWeWJEaVRZQmNxRFRXYzVhWDlFY3hlRXVzSXk0ZGVNSGlaNzNaS1NnRjM2SzJYMGhUcU54ckk1dl9LOWxFRTJKRXpSemJRVzIzQ2x0djhfeXRUVzhwWHdwUEtJS1cybzNjTTFPSm1jck9IT3N5RFc2d0pfY0hlNUxnNEg2YUhfZ1NIN1BpS2ZzeFdYbQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Acompanhe ao vivo: sessão deliberativa ordinária – 21/12/26",
+      "titulo": "Retrospectiva 2026: ano foi marcado pelos avanços da democracia",
+      "fonte": "TV Brasil |",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDhkTkJCM1k1alU4dklmNE1YTXBpc3M0TjR5MWUxdW9HOFdyeEo3ajNLWkNtZWJMaWZZZkIzMEZwQ3JxR2xINXd0NGhJMnNoVHp6bmdzYWYxUkRxeEdxeDUyYmpweHRNTDBVVFVjWnBaaG5rbHc0ZU9faDlsSUk3TTBPaGI3NWFfYS1HdW5rNDY1enVxV2hhQUVjZnRILTRtcjlfQ05oU3NvTFZEVFFyeXJQd1g?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Restrições à carne brasileira: Davi defende Lei da Reciprocidade com União Europeia",
       "fonte": "Senado Federal",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
     },
@@ -362,12 +362,6 @@
       "titulo": "Lula é reprovado por 10% dos que votaram por sua reeleição",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1Rmb2llandnc3R0cjZCcFN2SWlwUlZTaXYwaFpvSjBDVXkwRnFIaDUxdV95R09FUllMdUpZV2NXeU1tQWlDc1hrT24zczJnU2dGNEhhcHBVMXhQLTRiaktlQ1dyYUUyZzB1NHFJWHlvdnpIMExvUU1tRjFBX0xIQkVESXMtaVpfNDYzaTZQcDN2T0dyYjhSTGVXYkc?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Partido que apoiou Flávio Bolsonaro terá três ministérios no governo Lula",
-      "fonte": "Portal Salvador FM",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVlIU1ZQV09xS0RLYWk0M1B3dlhRYWlZNjlvcXI1eUk5NkxjXzJuOE10cWxWMXVURkxKR0tGY0RxemREYjNYT19Xb3JyTTY5YUp3N2RUbnZWNW1EXzM4MUdwNmJPZXBIcGZUTVFsWGRUR3VDUkQ2MmZOcU40aGxVWDhIbU5hY3lKZlRHcW0yM0ZaMjZxNmhUaDI1UU1HYWRQd1lYTFVnRjdabVdVWXdYYUJxYnBnQXdpejNJ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,10 +1530,10 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-21T22:29:25-03:00",
+    "atualizadoEm": "2026-12-22T05:59:06-03:00",
     "ok": [
+      "BC selic",
       "BC cdi",
-      "BC ipca12",
       "BC ipcam",
       "BC igpm",
       "BC poup",
@@ -1547,10 +1541,10 @@
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "12 notícias"
+      "11 notícias"
     ],
     "falhas": [
-      "BC selic: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
