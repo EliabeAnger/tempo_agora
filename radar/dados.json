@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 167388.4,
-      "var": 1.41,
-      "anterior": 165061.4,
-      "minimo": 167388.4,
-      "maximo": 167388.4,
-      "hora": "22/12 05h59",
-      "ts": 1797929943723
+      "pontos": 164859.12,
+      "var": -1.51,
+      "anterior": 167388.4,
+      "minimo": 164728.69,
+      "maximo": 167336.45,
+      "hora": "22/12 13h51",
+      "ts": 1797958291761
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.57,
-        "var": 2.16
+        "preco": 40.72,
+        "var": 0.48
       },
       {
         "ticker": "VALE3",
-        "preco": 55.75,
-        "var": 1.33
+        "preco": 54.66,
+        "var": -1.96
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.17,
-        "var": 2.03
+        "preco": 38.56,
+        "var": -1.56
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.2,
-        "var": 0.0
+        "preco": 13.97,
+        "var": -1.62
       },
       {
         "ticker": "BBAS3",
-        "preco": 14.93,
-        "var": -1.32
+        "preco": 14.5,
+        "var": -2.88
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.64,
-        "var": 0.85
+        "preco": 46.44,
+        "var": -2.52
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.87,
-        "var": 0.78
+        "preco": 47.6,
+        "var": -0.56
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.4,
-        "var": 1.12
+        "preco": 15.03,
+        "var": -2.4
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6552,
-        "var": 0.24
+        "valor": 5.6674,
+        "var": 0.45
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0418,
-        "var": 0.05
+        "valor": 6.0618,
+        "var": 0.38
       }
     ],
-    "acoesTs": 1797929943723,
-    "moedasTs": 1797929943723,
+    "acoesTs": 1797958291761,
+    "moedasTs": 1797958291760,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -380,7 +380,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "18/12/2026",
+        "data": "21/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -1530,22 +1530,26 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-22T05:59:06-03:00",
+    "atualizadoEm": "2026-12-22T13:52:37-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
+      "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
-      "8 de 8 ações",
-      "11 notícias"
+      "8 de 8 ações"
     ],
     "falhas": [
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
+      "notícias economia: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&…: HTTP Error 503: Service Unavailable",
+      "notícias brasil: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl…: HTTP Error 503: Service Unavailable",
+      "notícias politica: https://news.google.com/rss/search?q=pol%C3%ADtica%20Bras%C3%ADlia%20C…: HTTP Error 503: Service Unavailable",
+      "notícias eleicoes: https://news.google.com/rss/search?q=Lula%20Fl%C3%A1vio%20Bolsonaro%20…: HTTP Error 503: Service Unavailable",
+      "poucas notícias novas, mantidas as anteriores"
     ]
   }
 }
