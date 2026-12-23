@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 167021.77,
-      "var": 0.65,
+      "pontos": 166987.44,
+      "var": 0.63,
       "anterior": 165944.88,
       "minimo": 165299.12,
-      "maximo": 167055.05,
-      "hora": "23/12 14h23",
-      "ts": 1798046618771
+      "maximo": 167098.38,
+      "hora": "23/12 20h02",
+      "ts": 1798066928967
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.17,
-        "var": 0.91
+        "preco": 41.04,
+        "var": 0.59
       },
       {
         "ticker": "VALE3",
-        "preco": 55.06,
-        "var": 0.22
+        "preco": 55.1,
+        "var": 0.29
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.13,
-        "var": 0.69
+        "preco": 39.23,
+        "var": 0.95
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.15,
-        "var": 0.64
+        "preco": 14.22,
+        "var": 1.14
       },
       {
         "ticker": "BBAS3",
-        "preco": 14.5,
-        "var": 0.0
+        "preco": 14.44,
+        "var": -0.41
       },
       {
         "ticker": "WEGE3",
-        "preco": 46.98,
-        "var": 0.11
+        "preco": 47.09,
+        "var": 0.34
       },
       {
         "ticker": "SUZB3",
-        "preco": 48.13,
-        "var": 0.96
+        "preco": 48.37,
+        "var": 1.47
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.38,
-        "var": 0.46
+        "preco": 15.35,
+        "var": 0.26
       }
     ],
     "juros": [
@@ -243,8 +243,8 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6459,
-        "var": 0.06
+        "valor": 5.642,
+        "var": -0.01
       },
       {
         "sigla": "EUR",
@@ -253,8 +253,8 @@
         "var": -0.3
       }
     ],
-    "acoesTs": 1798046618771,
-    "moedasTs": 1798046618771,
+    "acoesTs": 1798066928967,
+    "moedasTs": 1798066928967,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -311,33 +311,33 @@
     },
     {
       "cat": "economia",
-      "titulo": "Santander anuncia lançamento das ofertas públicas de permuta no Brasil e nos EUA",
-      "fonte": "Finance News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2Fsdjl0d3RLZnRsZ1BRcVhBc3NOTmtBTC1OQ0NZcGlxdVNveE9RbGstLTg4NXlXU0ZlYWlqbG1MY3J2Z0lud3NiSjg0em8yV3A4OVF6TkE2V2Z5aEYtUlZOcW01SWFhZEs2U2R3YjdHZkI0WTJDWjc4U2hXMmllemZ1TEFxa3kyU1lqdS00TzU2NkR1VnVXejhIOGloWS1XZFNvTTgta1RXYUZDNjc2UEtyQWNma0U?oc=5"
+      "titulo": "PF indicia Paulo Guedes em investigação sobre fraude com criptoativos",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1Y0Z0J6Wk50aENmQWxMWmRjN0k5OWJKVER5VzRzTWxUZjZ2VkZ5M1JwVUhQN3RqakZISlRZbUtpQ3E3ZlQ3ZW5FX21ZdDVMdWtsZTlqd1BwZVZwd3pJNVZMRzE4SVdpZkNyWDBabjIwaTMyd3h5M0FmQWhrX0U0czFtX1F3YW9FbmdpTTkycGd3aF9NQkxuZXFjaE1CQkZ5SjE4dno5UURaYXYyWnRETkNn?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "PF indicia Paulo Guedes por ajudar a captar clientes para suposto esquema de fraude em criptoativos",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRmVwZndqc3NLLU0ya2k5ekxGS2diNk1VU21GYjNyZFNsQ2U4SWpQcVVjbE5fWFFQbm15UHJvTkpDRWZRS2tzMVVTRWZJY2tJX3RqYUF3b1BtN0pFM1FocGVQbW1sUkRGUHNxaW5UU21YTXA5cjNqRHAycDEtZ2U1eWVyZEhreHZyVjJTbG5VZlJnT0VFMFpKdWwzLW5lLUR1Um1GNS1sTlJTWEFTSWR3NUlrM1E3eHpGSjg2VmJlQ3pMUHBZV00tOFhZc0xJYXppRmRLNVJFUmMzd1MzN3B5cmpLSEdHRTNvQTNqQTBxMNIB_gFBVV95cUxQb1BwcDI4SGJPQzlOVmY2RFNhNDR0aWFjaXRpZUY1ZHdCZUlwR2tib3FSVEROalBKY3dkTy1qX1huVmJwUkc4V25YR2wtVkhRVHJZRUZ3NlJKUDBieFdSbEdKempmU1lUVWhTYW50NU9saXdxLWxGMFF6dnBlR1RwbmRVTFFDcXhYMFV1N0lUSHk1eTA0SFZkSEdROWliR1BzRHlsSHlXNjlBTV9lVEhYdE9SckdURXZFLWtJRkIzTkRSbzhCN1J5YmV0cHA5TUFWOWxnN2l3SE51M3NUQ1RMY1dncmRYcWgydjRiM3NoUmw1Mk0xMlFpVllsSWd4Zw?oc=5"
+      "titulo": "Empresa brasileira fecha acordo com Mondelez e prevê relançar Ping Pong e Ploc em 2027",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1E0a0dnSUR2bXI4YzJfN2JlbnBQN3dlUzRsSEFHSUVUTk9tWGp4X2NYUENvMFZCODVUY2RpMjJXb2sxTXR0VS1iSGhEaHZDSVgzTzNiVjQzMTFCbHZJUmkwa3FvaWdvR0VFTXpKbHlta0hXeUk4SmMzVTZWZjRRQ0p3MUNPb2RwMS1JUGx1dDMySGxSSjdpNkxzWFcxMkllTXZDdHlkejNsdjN5UVNRM1RJYl90UVBVVTZRdGFJU2FXcWd5Zzlac0hHd05Od3JVU0F6T3BxN0RSUdIB6AFBVV95cUxNYURFN1NGbXlETnRYM0w2OGpKWTk5NFNjSU1kdWRiTGhhMFdUVnZ6YTZsWUdVejVmWENRNzJMYTZWaXltVnpYOXIyOFNkUEZnLVZyNzlYT0NRSlNNbDBuQmNLS1IyQ3pxRmczNFNxSjNsb25aalZVZlFXbi12SWtrZk55dG5ZX0tHcEkzQnRrM1h3eWU0b09TdTF0a3N3QmtTcE5XZkQycXF6c2IzdmlDMkp4c2dMVHItSjQyUldhVW9TcHluOEhiTGJodkJnNDhxYjFyWkZXSjBFMFQ2UG1CckdRb2NyUXJE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na Fazenda",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUVZCNk1ZTVFQS1FCcmoxQ0dFTHVtbHRtY0lYbEs5ZmtBcnp6R2FfVHllR19Ca2VFb0tLMHVvZGNxbENPSmt3QnIzcHllVjNzOHpjTWlmUjRXVWlzY3NNS3ZreWJYV0JTZ2RvQzhlQ0FTTTVhS3QzYldodVZyNTZGZnNhUWxjUEtjdFM0SXNhUG1nRENFYkFxZnB1WklfSElvX2FFdmhGa2REaEVVbkp0ZW93R21pc3FYVUsxdFFnVVVweE5zRldXazk5RDk?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Grupo suspeito de planejar ataques na posse de Lula ameaçava matar ministros e destruir o STF, relata Fachin a colegas",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZE9fZ2tPTm5hVFQyT005d1NINjZtakdDV1pUaEFNb3E2aXVCcS00WWoycEZLZ1FKaHBHQ3I3ZHZ5TXZvZlpMTkJfVFZCN3R4N3F0R25BZmtYNDhaNE9YVWVLQWdzMlpqNVBwTkFsRFN1Qm16MWQ4SmtOT0ZUT293bUI2N3Vycld3Z0tKZDdUNnVmVUtuMXBPR1c5cnJFVWZXV0VNZDBxWjIzcUNURjRSTnVEWHJScUtoc3JLVGV5bW8ydFpuNkdtRzliRXYwWGk5cnFPaHQzV3E0TTRoNVNLRGtyRldFYnpuN08tb09VSWVSM2dxWGx4MjAtMG5CTUlaSmZuWkl0VdIBlgJBVV95cUxOTWRIcHhNSU9iV0x3SDRhVzQzcy1GQWhFMnZhVVB6VVNyNWYwZTNIbF9DdGRtZG5XUnQzUW9FY3JCRmVaS1M4MzU5QjJDOU5iQWJOWk9GX200eUgxakxsV2drX0t4WjVSV1A3Y3ZsbnhSc3Z4Z04xRzNZYkhxM0NLaHZjVUtncHB0LVZ4TVVfa1JmcE13Yzdmckc2dnNSZXNTNHFVX2VKcUpRTDRicTVPNzczUkUwODBGZkhlWDNic1drX24yZUwtRkdFMHpfQ2xDQVVXaF9udTBWLXlwM0JFdkpxZkY2MHBhSi1DMXpaRF9XQzYtWGhEc2daQjI4WjBIREdXcHJWS0pDSFJ6bnA1MGdMUTkyZw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Chuva, peso de piscina e obra podem ter causado deslizamento que derrubou sobrado e matou duas mulheres, dizem bombeiros",
+      "titulo": "Lula anuncia Camilo Santana como novo chefe da Casa Civil e outros oito ministros do governo",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOblVjUjhpbXhCSjQ2LWxXN1ZWM1dSeEoyQUQtcEpBRFlvenAzYmw3Zi1wVllkSWNxY3pockc3aVJ3ck5RZkRzTjJuZDRDekJNcW1iVXAxMzIwUm52bmIyd3hRdm9MdTFiZGNELUdJMzdoZElUSkxHbWRISS1TQWhVNDNLa3ZtOGJqcnVSVUpyZ0Faa0Z6ZmtGZkNHcGtjU1V5ZlJ2c0VDSmpveS05S2QyMkRGOE5YbVVSSUJqbDMyMXRDbERDRFZfVWMtb0t4anBqSEhabF9lYWQ4SXJ6UGk5MEhkUmhBTnhsTnIySElQZy12bVZUQzZ4RXhYd0VyTDQ4UnpLb0ljOVLSAZcCQVVfeXFMT0J3TlREMWE5RjhnSVZuMHJtcVlfZ3I5NWZUZktXQm8zNUpiZUVfWVdmVjdJYWI3QlVBeS1KNGtUVmplNVR5Mmx2QVJJVUc5WDJpWDQ2bDdWV2YzRmQtU3ZINHRpX0JZNUpfWTJZemZDeU1EcWZtOHZNV1cyOWtZOG9KUHZyVlZKYWxDUmV2VGxTUHpLZHJROVBvMHQxLU1yYVhzSWo3b25ldXZ0OVQ1WmhObWxUTmhCSG4xcy1XU1ZvZlRWZWdDY09MX2xJTUlMTnhLU1ZmSFg2WHVJaVI4RkhPMFZBeVhTcFN2UnFEWVhueFNjNTRjR3NjOHU3cWswTFdNVk5IeWJkVVA4RWExWWFkUnJ2dFU0?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZEhGOWFEWlZTTk9tMkctRm12SEw1bTdIWloxVzBFNEFpcUhqSnE4M0N4UnRkbkppbTN3a2E2ejctU1dGUm45UTRXVGtMYmJ5b0lLM2xRaDZ3SV9Hc1JBNkpoakIyNDhjVWNJc2ZHRTlpNHBpSDZIZkJKd2xDWG41c3gwNUNyWG5oT29WM1BSbDB2LTRMYzVFMENETEZkendfN0NhLXFjMWVsNV8tclEzbER0b2pGcXljRG1sRTBsb2xJRUtYNTh3MlRtazN4c3RmSjdGWW41M3FNd9IB6AFBVV95cUxQbDlXTV8tcXhKdFg3VFVmSDR5aWxBdXNILVUweHYzT1EwUUExRlZwWXRIR2hid2w3T2w4N3h5ZWF2TXpXVWQ1VGJaZVFZWEFCR0FHTHBYWFpudUc2XzdVZFF0WVhveHVYbVhxVUtONF9uSWZCaWJ4emNGUUZsVHJRdEdtcHJsazJCTW82ajNhREZVOEI5U1gzS3VUSFhsaWQ1bTJ3Q1I0Q0FFSm9Wbkktc01taEZNdjM1ZEtTOVRTSGxOdUt6ZUdrZkd6R0JfOWxNM01adV90N0FBc1lrbzIzb2NBU0NuRXdN?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Prefeitura do Rio aciona protocolo crítico de calor extremo pela primeira vez na história",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdkptdlFSbzJ1TEM5ajJoS09LOU5Ia05VdUVMWnZWR1pYR05HNmd2MzNJNFVpeVZvQ0RQRGdwbnNuTWJtOUlBZlZiemd5ZGZnQ0Z3MVR6eEVFWXR2YVVHOWVOLUtvcmlvTVhGT1lBQTJsbV9YNG5BM2d0Qms0emMyQ1ZpMldZalY1ZkZvZlFCNGJsSkRxTGd1TE1OYnJzbVpJZ2lnVjBFVS0tR2NPYzBNSUV6cHU4WnQ5Y21oeEZMdE5aWk9sMUIyQnN1dU1CZU5lZXR4Y19n?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Deslizamento de terra na Grande SP deixa 2 mortos e 1 soterrado; adolescente é resgatada com vida",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkhUZHBVSncxN21Hc2JBeW5uODF3aEtyX2VKQ3R1QWdkRnBSTy1VbUVMREFobkdKM01zRXVxMWhhMmFwWFdXNTM0bnY0dTF3dkVzUVo5ME9FRk5hWE1CVGZGb1oxTUNSYmhCT1Z0Wm1LR2h1YXlvYWw1NGRFM3Y2d0l1MzltOFRrWGNWTWt6REwza1Jwb1RmcE9iMDVmOXg3eUcxT05DQkpTTEViaXJyYWRmU0xqUzNfRVJFNU5xSEhYVFFaWURmMkJFRWpRQdIB0wFBVV95cUxNT1Z4Z1dNeTA2UWFZLXBXZVNKMW1IQ09EZUdSQnRtYmVURVloNkljZVN2Zl9QeE5LMzd0a3RHOEhBcEEzOF96Nl9tY3A2SC1tZzVOYVFYTHNEemE2bHRTaXlveVJQSUx1UU0zZ2dvR2NMVzB6YjhpeXFfTTZKQi1GcloxR3BMeXpyVS1hVTRjWDFHbHA5MDZ1cFNQbTZoM1JEYjhGR0hMYkFUa0tGVEMwUWxNNUZ5d1JQWmExZ1ExRHBrd2JkcU1mUFFILVM1UGtsTlF3?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +347,21 @@
     },
     {
       "cat": "politica",
+      "titulo": "Meu lado é o do desenvolvimento nacional e da soberania brasileira",
+      "fonte": "Congresso em Foco",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ204LVF4ejRCUWNwcmdsdktURnFuUktOR2xGeFRFM1Vyem5FVHpWU2lUSllJdTVlMWlfZU9CaVVrblJNSE91a29WOXZwMGNfYjdBVXZhSF9KaUhkTGwwZlZFRk82R3EySktETEtCb3locVlsNnhobnRkVEtEeHBVc3dUUTFXd2ZYc3U5NzZTTmItNWtKbXVJNkNrWHJFVXpwVlJpTlNtUEppUE5KSDN0V1NTdEhZUQ?oc=5"
+    },
+    {
+      "cat": "politica",
       "titulo": "Congresso Nacional e Planalto definem horários da posse de Lula em Brasília",
       "fonte": "Band",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3JkQzFmZDBOVHRrNXN5S1BOQTRTNjdEZzZnMnRBUmpadmZuMjJReHFudFg3eElSYXRWTjZfSlFtMi1Ba21Pek9YM1dJVVNTVUtUakx5TzBxQlJpWlNuUUdOMTFJT0FIbEZqeEFRajFEbmluMXdWNjVzRUw4NHRMY1Zpbk1wMkM1bUxrcEtZdlhDanJ4Zlp4SmJ4QWNkYXR0RmtkVkJxTEg1aWFZ?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Operação em oito estados mira a atuação de grupo suspeito de planejar ataques ao Congresso e Planalto na posse de Lula",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFNfZFkyUTdVUzR4RmdWOUtDR09LdnlmMDEyb3gzQmNXd1FXNFlYNE5qY1pnbjhmQWFFaDZLbGdZS1JsQ014bHhpQUpKVjZPVmhUeTh1SHVfNnZqcVIwN2l2SVMzemtPcnU3YURXTWNQelFZckVINWw3eG42ckIzQ0hwQWlCV1h4YzJRRmNYWTZsTWNwdzdYSEJhcm9lay1kT3c1ampSMW03MmREa2NRd2p0VlVlczdldl9hRzNkRy1ZbzNH0gHTAUFVX3lxTE1NTGdtdTB1M1dsZTJfcUlZX0pfOU5oVkRBZ0JVYmlVOWZkRngtaGtDUzdZU1RQNnliUkc4ejBVUlFKRFhNcnhEbmNpVzRaN0drb2E1VGszMlpYaE05elhxYWlYWmhsd1pzR1U4V0EzTEF2MzJrTGYtaThiOXdfN2YycmZaMjFnek15UFJGcEZJbDdjUVV5SF9QcE55by1QM1M5S2xqNkg0a3pBOXhscGNkLUlCSjl5d0ViYzRGLWEyNUUxXzR4VWRPMTZ6MGs1a2xJMUE?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Flávio compara vitória de Lula a gols de mão: \"não vou aceitar\"",
+      "fonte": "Congresso em Foco",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGpBak9tLWpKR2Vtbk5mWl9EWkxJRDdwS2FCSmpjSWNkUEpwODU1cnpSTmtBQTJwc0h3TVJ0VTR6MmlENlYtXzNCTGJOX0VnWjNSckttM0dXOU9IcWpBRl8wdnk0aDN3dVZ2UGFpLUoyRWhMQXBBaHh0YVpyeW9JTlRfTXZZVElSSllYdTFwNUprVjMxbl9iVVJUa0pja21qSDhZREFmWU9WcHE1amV1MA?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVhSTXcwcXFQbkM0NWNsVjIyaVJpdFhhZWIyZWpmX3FMZ3c4YTlEQVFDdXVwaUxveldwU2h3VkF5YllFd1M2cHhiaW5Oelh3ZzM2aEt1M1N0dzhKSjZhYUpzUTl3Z2c3QTdDQjVhVWV5MFJoNWJlenQ1T3NTQ1k2aTRTMWhWcG0tdjJLLXVlRXJEVlpKTlUweWZZdlloczdZQnhnM0xYdU9lVTVZcm0yTXZqaFoxU2QxbFUtd002X3NQcjBTMVA2VWpLRFY3anNZTnBCRW5WcFZ6ejdJUVZQeExwY2g?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro chama operação da PF de perseguição e critica Alexandre de Moraes",
-      "fonte": "Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMVU4YjdxekUtWjlHdTBQNHpPMVBUT3F2ZUJTb0RMcjNlZUdteS1ETzM3VzVPMFh5Rk5JYjRqeUFaS0ZEOXI0cXRYSHRQZ1JrNlpkUlp3amM1aVNEeUh4WjF5cTlDNl9YeGJYc3NVbTVmRm9YSU8xWlVoby1YbnIwOVNUS2lQV2xSUXhpbmNtZE85Uk1jYm5NcTdsNWR2TFk2TDFVY0dsSkpyejNiQzJUT1YtQVhwTkstaDJ6NjFlckN1VnBLVEFhVEhn?oc=5"
+      "titulo": "Flávio Bolsonaro diz que eleitores votaram em Lula sob ameaça de armas",
+      "fonte": "A TARDE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWi15VHNNMnpwNi1fSnJRdENjSkZHZGNNNDRhMnR1UmozVHZRelJxbnFCQWdhUExkRzJQcU9ZSWNQbTI2OVhkQnJmS0hFdlhnbzl4RlRJRDF5dmg4al9QMTFMQ29Jak9xZzJzQklZbzBLeHkydE9rZnFWZGhjU3dnSnFXTGJhN2JDRmtHTnZDTXNRMUE0ZVJLdzlNcGk0T09GSXJlTUJoSEdqYUwxQXfSAbYBQVVfeXFMTl9yVVZqTHVLQlRDR01hanE5YUxvYkdKVVhfUFM4UlYyVGUzYTJ1QTVrVk9KdUlZUm82NFozanFaZll6S2NRcXlpd1NHdjA4VHliRmU0VGU0MDZKem1hZlk0YUYtNExmWE5DcFc1RHpHSDBsTmY5dWIwOTZ0WEZZbEJyblk0X19KQWdxY1UtWnFhamh3UXo3Wi04SnNHdmVnaFpiU1c5dmxhTURTWGNVM2xQcVREaEE?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-23T14:23:41-03:00",
+    "atualizadoEm": "2026-12-23T20:02:12-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
