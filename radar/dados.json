@@ -165,10 +165,10 @@
       "pontos": 165944.88,
       "var": -0.86,
       "anterior": 167388.4,
-      "minimo": 164591.9,
-      "maximo": 167336.45,
-      "hora": "22/12 19h01",
-      "ts": 1797976901989
+      "minimo": 165944.88,
+      "maximo": 165944.88,
+      "hora": "22/12 23h26",
+      "ts": 1797992801324
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6423,
-        "var": 0.01
+        "valor": 5.6594,
+        "var": 0.3
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0464,
-        "var": 0.13
+        "valor": 6.0517,
+        "var": 0.12
       }
     ],
-    "acoesTs": 1797976901989,
-    "moedasTs": 1797976901989,
+    "acoesTs": 1797992801324,
+    "moedasTs": 1797992801324,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera",
+      "titulo": "Governadora do DF envia à Câmara projeto de urgência para socorrer o BRB",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnYwMVNMeG9IQ3NpODNxX3Ixa2t5bUdsLWw1SnAxN0VlZDhNOWJ6QnlvMjdCLXBHZ1R1S1dzSE9iTVRaMUxYOUdWRFZWZWZxYWtwMGJyNzl3QXBmZjhDamhENzFFdnIzV2NVcHdDODBPZDEyRjI0S3NxTlAwc1VCNTRzcWlacEdYdmRpVkd1S052aUd3dmF4Z0FiVXZkb01La3o1WW5US2V4WnpHeXZUdzRHeHVSZjFGNmEtX1lnX00yY0x6bEFlZHE3NzJyUQ?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Ibovespa cai 0,86%: os fatores que fizeram o índice cair após forte ânimo da véspera",
       "fonte": "InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEdnSEJyTk9aQl9VQ2NaUDFzQ1M0V283bjFXd0lCa1BVYXoyclR0dDJnZ21VQjdXN0phY1V1TTZEX0lzZ1E5d19RWnVmNGhmUDJ6bnJVTGNSVjByVURLbzI5YWl1TXV3bDdvdGFjZWcyRVZEdl9IdkRtaFVFNE5xVTRERlB0N29nUndzdlQ0ZjJmS2PSAZgBQVVfeXFMTjZ6a19vNmVSWmRaZElKSE0wMEx3ZFVXd3M5R2cwTV9qbG52V3R6UTYzVG9BODJfUFd4Y3dGOUJjYmpLTGZURkNEWXJBWnBTdHJkMzNXTFplT24tYTlQQjhPbGRTRUlkYXZ4NElnemkwUllzczhHaTEwbDJTdmEtd0ZnWXdOS0tMUklfNFhFT0s5Vm1mU3BQWkQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Grupo Casas Bahia apresenta plano de recuperação judicial",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzl6UVpYaUo3UVUzcVBlVkFmS002OUlYeVRYZWluSkhiZlg3dzhLSFgtRTNneFY2aVdYTXZNc1h5aWZ3bmhuRjhBajdFQjZsZkVWVFQ0RTk0cTVPdldxcHYwRlRqc2FJOHBkUGk3SDRUano1enJVMXFIV05zb25nTUtGbnhMVUpEbDk1RXZkcERiaUF2TXBhYW8zVFdyRGI2UnB0a0txM1pBYS1QNjB0d2JnTdIBwgFBVV95cUxQUkh4dWY4VnJpaVhTVjJwZXNwNXpQa3M0c0p0TmxET3JkU1BmTkhLc1NzSFQ1Smh0M1QxRW0wQ2llcUhya3JLNG1uaWdQdVhZcE1NdWI0OWVFVUtqYll4elNPR2w3bndGcW5ZQzdYQUF4b09taDN2VzhwSmswMUFlNFVGS2RQemZlTWNJWkFFclBUMHRKcENNM2taLVdxU1lUNUJNcXY3cXB2Q29jNE9EWTNTeDZjZGF4aTZ5dkF3d3RfUQ?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Bolão de Campo Grande reúne 1.270 pessoas e supera R$ 215 mil na Mega da Virada",
-      "fonte": "Campo Grande News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQWloaFJRdjNEcklORWIwY2Z6T0F1WXFXT2xhY1dVbW1TVGxHSFJkbXRuazFOQWhDWHlQbUx1LUJXOWJjVWxtNXlDZXI2OWZFM3FmaTZaakJHbUtZeGZVLUFCdkVsOUM2dmtkQ2VCMmRyU1hwT0RWXzRUWHZRRjQxWkJFcE01eEpvMGVXeUpIbVk2ZkJVcGVGNDFKS0t4ZE1LWFlzWG9kcXpISy1aanNPaXJ0bThVSGVpV1ZoejE1THNtd1k2cGNpNWRGbEJzdzA?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro",
+      "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZmdsMlU1Y2V6UzlXUEdReU1WSFR3VXdyQkViSy0tUGwwNm4tTHpXNzhIMHVpamR0cXZqdENwNnc5d2UzcUhQZThUY2lYeTFWcHZIMmRqdEZUZGUwWGlBQWJrSmpHTzdrNmRNQVQwRHV4ak9LTm5oZnF4RzlLaU42Qk9faGVjN0s0MURlZ250dXVnVmxTZE53dzVoaklFaFFtOW9UZmFaSzJiLWp2U0IwdWtZT2xiZlVkdjRPSWs2VWc4NFA5UnV5eWlXYkptLVhOT055RVhqR1FmME9UYmJJSFZkeUR1SXVnQlHSAfgBQVVfeXFMTzI3Q0F4QzJoOVVCUFI4eG9wUTZYdnFtSU9XZTk3ZlpBZ1dackJXdGJpcmJpWG1QUXloYnF1YkN2RVZKMEVXQjFfVHZEbllJQnVDNEdxbTJpQ0t6enJFVzh0c1BLRkVlSXF1U1VPXzZ3RlJ0TDZlWmRYMEwwUGJSWUpZSnJSWXZ4VElZb2RyaGVvNjFwZjIybkJnU0RwSHZ2Y3dtTGVwTy02WDExR1pjV0RkNTE0azNhNi1zaEw2RmthLVB0Y1k3Q0lCNzZSdXJHWEVwVUtNY29JZG1JUEc5QmZNRG1EM01udXU1a05YeGN0RmhELXN6aGM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXZSaDZub1B4LVhlZ3VWc1FQcFo4MWxpRkxuQ1UtcTdvUklKdVlDZjRhcUVXUlVsRl9abVBIUW16QTNHR2hBa3RUajFMNHZ3LWI5Z01sM3lfTkxYVlc5d0tqY0taNTdWYVZhY0ZnSEYxZWI5Y0ctaEpvOUdQazdiV1hSdzJtZjl3cUlnVFNUUE1IQTI3QW14cDdUMGQ0eTcyWXdEaDZEZlJvNGpYMkN1ODhZOEFnVU40WjN6emlEdTVoZmZYck1WYWtscnVWYjJGVHczSTc5YW0yQVJ3anVJ0gHuAUFVX3lxTE1famE4Wk9CcTdSU3ZBQmtDMjZqVUYtbWJLemVfamZGQlA3S1FMN3RYT3cyRldOTkd0dFNjSnd5a2VmVGQ3UUlKdWVnVXVaWlcxRzlPTEhhYnU4UVQ2R1JlQXVtVkhXTzFaU3dkU0pINUYwSlBRanZETEFnTElMcFo4OWtTeE1FVkM3VXhrWHdmbEZIVzZWLWxnYzBOcGNPOGVISjZxWFhjWG8tVjBLZ1JvUWw0bzUtMFFrbEJXSVNtZzl2TXQ1T0tTSFcxZjRWd1ZyaFQwZmQxejM4RmdhR0NWWWdLdENmSkFua1Z0T2c?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica e Santoro para nº 2 da pasta",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2JBVFFPWnBBV1dBbUJYYXdUMVZNVEFpTXpqMTJ5NlQyZlo2Um9YVUN1STZ5Q3hNNEc0NXlERjBpeDV4T0RFYjVRcXJfVGxUYzEtdGg5bDN2NUZuMXY5Mmp3Zk13Rzg2UW5qbWFON2xMR0RsNHI2Rk05TWItM1k0d25GT3NEUTZfYlZ5a2pvZDBwWUdBMWU2VjJaTXTSAaIBQVVfeXFMUHp5alVlZkxPbDRFbXdwYU5zSDIxMjd5UFoyZjZXdGdodjVvTHRXODdKSWRnVno4ek12NjRRZUk1c1d5YkFEeFJGWW43aEd6Q1ExbXpqcGdxR0d4S3g0dmZrQjhGZ0xFODBad2hXQTA3RkZNXzFteUl4UkJnQjduUEFlanJwaWtiRk0yRzRrVmw5RWFJdy1PMUJwdUdHOUhpckZ3?oc=5"
+      "titulo": "Marinho defende investigar ministros do STF após operação contra Flávio",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWo3Z1JuZHNfNndIZlRGS0MyMHp3dl9IMThmbUpNR1lhN3Uxa1dlNXUtelBUemFsOFVJamVwNjJxNXJRSzJ5SEloMUlUQnNveTk5dU9DTFEzdWpUY3ZqUUVra3JyR3FJZTZmS0EyY29KNElmUDRpV2loS1BQVWp6NTZFUWlvMDhaYk5FOXFuS09ockVLcjdjeVowaWlBOHY0dkdodFJ1aFZGOXlHT2MxU0xIOXpyTHM?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Papa aceita renúncia de Dom Odilo Scherer da Arquidiocese de São Paulo; Dom Sergio da Rocha assume",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzhXY0M2OHdaelMzNjVaTFBQNGNscnlMVzNhTlNKeXpueVVTQ2F2Y2M2cVNwaVRVZTB0dGhXcUhFME4yNm5uNWpLTVFQU05HX2E0aXlVSFdSd3ZlOWdnOHJ4djJTU0pJd2RZYzJIUXY0VjZOVmVrSElnQTVkWWVWQVdHdjVVbEltQ0ZEN2Q3bW4weGh4cTZxbVJtQVRMTVYza1k5MlJXZkRlZTJZSC10OTdhWHhOY1o0YmRyU3h0Y250eXZ1dGZmd21RQjJ3dWFNS3hELWJPbzZXNlN3dGNiNg?oc=5"
+      "titulo": "EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONDFhT0cyVFhrTWhQMkVWSTVHSXlOVloyMjBnS08yeFRRZlVKcmNsYVZQYXFiSzBWVHJUQnJaNzJfc3FmRWdDQ3o5cWt2LVZ1WHdCdlpWdjJMU1lXZ3hLLXlXUEw5Y2JVcWtLVzNFd2puVUNQNm9VdzRJNE1SZDJ2Ty1HSUVDUGc4ZThHV1F1MGpZMFYydVl2NlVuSHlFUVBubjdTOEd3bXRyOTdiRTJQVFJnYmN3YXNxN0hIUHU2TnhMTWtsai1peFNIdWxXcGZCemIyUnpsYmZUeUFRX3YwUnF30gHwAUFVX3lxTFA3ZHYtc2habC02aWxoemdBYmQzMXUyUDI0MUtpUE05S2txN0FwNFVUeEpLTmJSbHVBTVNZMlZfdmpyR3BhemRJLU9Hb1RRSDVKSXVPSFBqaFlIWURidWFZbHFYc3lMZjE3NkdwN2pkQlNqdU9FeXNzdkdrZXA5bWhqRUZpaHNiSEllQWstQWNKODMzRzBKZG15R1RNYmRZa291Y1VYYnBPYWZGZmoyMVQyZ0dHLTl5aXpmU05CdFF6YlNfaUFreDhHdDhabDREQzFHLWxsR2Q3ZlNmeUtLci1Tb3N5U2JyOGJfWDZNYXdVRg?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Samuel Pessôa e George Santoro devem fazer parte da equipe de Trabuco, dizem fontes",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmRvVEVDNVdLWmVmeTBEc2FtcEFBMnQtdTcwVHJTVHVjOTVXTDdUR0tneXI3cC1xT2Y5czBwY0t0OFhUdWs0VnZYeWlyeEg1Q0JEVk9TN3FZbXdRaVRBZnFfTVRLeGNFUXVnQnVVWUdoUExZUC1wVUJaSUtGbGV3SVJPQjJhZHd0XzRkem01Zi1zUDAzZGl4UWtRbWs5T2llbzlXRGgzekNHSDFQZHpVTEU4ampObndWbHdmSTVLdW0xc0d6RGowZNIB1wFBVV95cUxNS3lYdXdvbGE1RVRhUjdnRzRhNlFhV1lQTEY4ZDdheG1hVFZvYzFmbEQxLVktaGNKZF9QU2kxVWNPNHJCMEJlcktQZHpvdVlabk5sbGRzaldPcWpQZXJwcm5CWHBWWW5EZnFZT19jM1NXYnFVNEFBVGMzQXdsOXFBOHJIMVV2M3Bfc1VLQkVyaWFLbHJ6bUJDajRmLXZ3NXcyeE1mUnROQ2tNa3gxZWxFV2lyT0EtcU1TTmFCY2lER2l1bDBxODFrWEM2cnJTT2xOY0VVVEpocw?oc=5"
     },
     {
       "cat": "politica",
@@ -347,33 +347,33 @@
     },
     {
       "cat": "politica",
-      "titulo": "'Quem for para o governo é para ser 100% governo', diz ministro após Lula tirar articulação política do PT",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVWFaTGlmZTJIR2VNTS1IUFRaNnYtdy1kLUJBQmJrZUZBT09rUk9ZdFNlWWJ5aGRpZHc5YjRWWVREQXlGcU9OS2pHZXJzdEJSUGQ5QXFveW9sdE9sVFg3S1k3cFlMNXVoUFJvRlVSYWNPMzNDTUVOTDdlWXV0elVsLV9rZVZuT2dsX3h2UEpUWmxFdXV1RG5XVlphR2ZlUEdwci00dWdnaHh3Y0Z5LUNLTkdMQ3JLeG5XYnUtWHhqZUszUG1tRDlJa3BVV2JKZWhyNHRsanh5WXVRMU03OUVVZFhTcHhQYWc?oc=5"
-    },
-    {
-      "cat": "politica",
       "titulo": "Sessão não deliberativa – 22/12/26",
       "fonte": "Senado Federal",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
     },
     {
-      "cat": "eleicoes",
-      "titulo": "Após fugir para os EUA, Flávio Bolsonaro é alvo de operação contra lavagem de dinheiro no Brasil",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNHp2SmdvMExkTlZaMHppVkVja3ktb3lObjlkN2dDdDBpemhyRU51VkhUY0c1dnlyV1hxNzVOaFJDaGdZbmN5bFNUc08zYU9YQk43RHdjaWMzaEZON1ptUFM5UENuMUhnQ1haMXdmM1VHSW5kVjJzbTltaHE2OGRUQkxMN290V090Z3lQRUhTcGNaUDRMZFBlYUp4MXkwX2R4dFNNazFZMEtUUXVVYzMzZi1sMk1Qd1ZNMnY2cURFRl9rRFNncW1kT01uZzJqWkZzS2VVNEZhNGF4MFpwUkdKclVnY2VDSkE4bHpPRGRqNS0?oc=5"
+      "cat": "politica",
+      "titulo": "'Quem for para o governo é para ser 100% governo', diz ministro após Lula tirar articulação política do PT",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVWFaTGlmZTJIR2VNTS1IUFRaNnYtdy1kLUJBQmJrZUZBT09rUk9ZdFNlWWJ5aGRpZHc5YjRWWVREQXlGcU9OS2pHZXJzdEJSUGQ5QXFveW9sdE9sVFg3S1k3cFlMNXVoUFJvRlVSYWNPMzNDTUVOTDdlWXV0elVsLV9rZVZuT2dsX3h2UEpUWmxFdXV1RG5XVlphR2ZlUEdwci00dWdnaHh3Y0Z5LUNLTkdMQ3JLeG5XYnUtWHhqZUszUG1tRDlJa3BVV2JKZWhyNHRsanh5WXVRMU03OUVVZFhTcHhQYWc?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula e Alckmin pedem ao TSE suspensão de ação de Flávio Bolsonaro",
-      "fonte": "A Crítica de Campo Grande",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONGVFOVFxZ1dUdXRIQncybkdSU1o3eTFkOHlhY1RZS1RSd1F3UlpQczM1ZlJrTkJOUGZVSU9KMVRSSlAtNGhYR3daVUE3d3BqX3hsRFBqeFdhZ1JSbUI0ekEzSWVBU2cyRm0zcVRBQ1ZLRkdlbEVCcUQ2UXU4d0g2bjVmNl9RUmZSMnhXZXFB?oc=5"
+      "titulo": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVhSTXcwcXFQbkM0NWNsVjIyaVJpdFhhZWIyZWpmX3FMZ3c4YTlEQVFDdXVwaUxveldwU2h3VkF5YllFd1M2cHhiaW5Oelh3ZzM2aEt1M1N0dzhKSjZhYUpzUTl3Z2c3QTdDQjVhVWV5MFJoNWJlenQ1T3NTQ1k2aTRTMWhWcG0tdjJLLXVlRXJEVlpKTlUweWZZdlloczdZQnhnM0xYdU9lVTVZcm0yTXZqaFoxU2QxbFUtd002X3NQcjBTMVA2VWpLRFY3anNZTnBCRW5WcFZ6ejdJUVZQeExwY2g?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Retrospectiva 2026: ano foi marcado pelos avanços da democracia",
-      "fonte": "TV Brasil |",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDhkTkJCM1k1alU4dklmNE1YTXBpc3M0TjR5MWUxdW9HOFdyeEo3ajNLWkNtZWJMaWZZZkIzMEZwQ3JxR2xINXd0NGhJMnNoVHp6bmdzYWYxUkRxeEdxeDUyYmpweHRNTDBVVFVjWnBaaG5rbHc0ZU9faDlsSUk3TTBPaGI3NWFfYS1HdW5rNDY1enVxV2hhQUVjZnRILTRtcjlfQ05oU3NvTFZEVFFyeXJQd1g?oc=5"
+      "titulo": "ELEIÇÕES 2026 | Corregedor-geral da Justiça Eleitoral deu prazo para defesas se manifestarem; ele não decide sobre o mérito da ação nesta etapa. Candidato derrotado à Presidência pede apuração por perdão a MEIs, Gás do Povo e desconto na conta de",
+      "fonte": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GekxETFFoOUVmbGpneEM3dDR4ZVo4TW9zQXhob0pPdkdaMnU0eldVS0ZaYTVHdHZhbFgtV1RLQUhxRHNGQUtPR1d5UlRQRHZBNUE?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkJreFpHN1lXcU1MWGpfQ21MVG9yZklVT1VoNWg5QkVJVWxFcDVqRGhYRnFUOVZhal82YVFEVlJkMTcxbTFkTDlYQUxoLVdfM05XdWFGWER6TVdSTUtiMGVVdjhUV2R1WlJuZ2UtTGlOcHZjalU0T3lPSUhoQ0c3NDFEQlZCNHdiejh1eXlUYXVlUUZKNXUwSnhaQ08xUXVWY1NRWFF1WlN3OENPLXJ3TGF1MNIBuAFBVV95cUxORnlKeW41V2Q1QjdKU0xIVmtnOWdvcDNydFZJX1plckhpN3k3WXUzSzh6Ym9WeFFYbnNObVpEdm9hTVNwOEpuTFFzLXFTUXRPUWdTSWlUZUxyZWpsQ25WUk9IN1RQdEljOVZTcTY4YjRhMW1WVWxRalp1a0swSy1KMXBzMHJjaTV4SHZCQ19TLTY1TVVXbHRnNWhkZGNILWR0dWtNUDhjbmxpZEtabU1OSGhlN20yT25w?oc=5"
     }
   ],
   "indicadores": {
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6111,
-        "data": "18/12/2026",
+        "valor": 0.6696,
+        "data": "21/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,13 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-22T19:01:44-03:00",
+    "atualizadoEm": "2026-12-22T23:26:43-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
