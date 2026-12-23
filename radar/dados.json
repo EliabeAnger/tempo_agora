@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 165944.88,
-      "var": -0.86,
-      "anterior": 167388.4,
-      "minimo": 165944.88,
-      "maximo": 165944.88,
-      "hora": "23/12 07h12",
-      "ts": 1798020731509
+      "pontos": 167021.77,
+      "var": 0.65,
+      "anterior": 165944.88,
+      "minimo": 165299.12,
+      "maximo": 167055.05,
+      "hora": "23/12 14h23",
+      "ts": 1798046618771
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 40.8,
-        "var": 0.67
+        "preco": 41.17,
+        "var": 0.91
       },
       {
         "ticker": "VALE3",
-        "preco": 54.94,
-        "var": -1.45
+        "preco": 55.06,
+        "var": 0.22
       },
       {
         "ticker": "ITUB4",
-        "preco": 38.86,
-        "var": -0.79
+        "preco": 39.13,
+        "var": 0.69
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.06,
-        "var": -0.99
+        "preco": 14.15,
+        "var": 0.64
       },
       {
         "ticker": "BBAS3",
         "preco": 14.5,
-        "var": -2.88
+        "var": 0.0
       },
       {
         "ticker": "WEGE3",
-        "preco": 46.93,
-        "var": -1.49
+        "preco": 46.98,
+        "var": 0.11
       },
       {
         "ticker": "SUZB3",
-        "preco": 47.67,
-        "var": -0.42
+        "preco": 48.13,
+        "var": 0.96
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.31,
-        "var": -0.58
+        "preco": 15.38,
+        "var": 0.46
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6562,
-        "var": 0.25
+        "valor": 5.6459,
+        "var": 0.06
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0361,
-        "var": -0.14
+        "valor": 6.0262,
+        "var": -0.3
       }
     ],
-    "acoesTs": 1798020731509,
-    "moedasTs": 1798020731509,
+    "acoesTs": 1798046618771,
+    "moedasTs": 1798046618771,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,63 +305,63 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Ibovespa cai 0,86%: os fatores que fizeram o índice cair após forte ânimo da véspera",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEdnSEJyTk9aQl9VQ2NaUDFzQ1M0V283bjFXd0lCa1BVYXoyclR0dDJnZ21VQjdXN0phY1V1TTZEX0lzZ1E5d19RWnVmNGhmUDJ6bnJVTGNSVjByVURLbzI5YWl1TXV3bDdvdGFjZWcyRVZEdl9IdkRtaFVFNE5xVTRERlB0N29nUndzdlQ0ZjJmS2PSAZgBQVVfeXFMTjZ6a19vNmVSWmRaZElKSE0wMEx3ZFVXd3M5R2cwTV9qbG52V3R6UTYzVG9BODJfUFd4Y3dGOUJjYmpLTGZURkNEWXJBWnBTdHJkMzNXTFplT24tYTlQQjhPbGRTRUlkYXZ4NElnemkwUllzczhHaTEwbDJTdmEtd0ZnWXdOS0tMUklfNFhFT0s5Vm1mU3BQWkQ?oc=5"
+      "titulo": "IPCA-15: \"Prévia da inflação\" tem alta de 0,67% em dezembro e sobe 5,08% no ano, aponta IBGE",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHVZWnIxaVlYNVV3aGg2UlF5YXlNVTM2cWpyLTJQWTJxRW1xR0JneHBYS0Z1T1VVM3V0UlhUY2ZLdk1wMkh3a1hZUzdWQl9ueXl0R2otOW5HWUJGSDVGbHEwTXNCeTFyNDduZlAzNFRYU2VEWnVsWS1heFE0SUJRYzFuQnJULV9zTDZlYm5kVjNhU3BTaENrVC1RczRmWXRI?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFhIeUNEbUJheGFOYkpnMEpkMmx0YzQtQXA2dk1iX0g0TlNidTNfM29sZ3BrTHc5RXZwLWIwXzc3eDdlSEdJaEk4UlR6c3k0dzEwOHlNVjNCNFdlaS10bjI2UWdZNU15N181Ym16b2JZaG9nV3Y3dWR5bWlhRUx4alh1N0JFaWdONjFUNjlPVVFtd2YzdzFzX2dPcjR1S2xHcDd4NmQtU3c0M285aWJR?oc=5"
+      "titulo": "Santander anuncia lançamento das ofertas públicas de permuta no Brasil e nos EUA",
+      "fonte": "Finance News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2Fsdjl0d3RLZnRsZ1BRcVhBc3NOTmtBTC1OQ0NZcGlxdVNveE9RbGstLTg4NXlXU0ZlYWlqbG1MY3J2Z0lud3NiSjg0em8yV3A4OVF6TkE2V2Z5aEYtUlZOcW01SWFhZEs2U2R3YjdHZkI0WTJDWjc4U2hXMmllemZ1TEFxa3kyU1lqdS00TzU2NkR1VnVXejhIOGloWS1XZFNvTTgta1RXYUZDNjc2UEtyQWNma0U?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Resultado Lotofácil hoje (22/12): veja números e ganhadores",
-      "fonte": "Ache Concursos",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlN4dFl6TTVoMGxHU2hHcm1QeTRHeVp3RFlCMHE5cXYwVlpVVXJvN0VoR21EMGZVUDgyNzdnWlZCVXk1UlJCM3dqQUtBNzdkeE84V3VuRzI5YVZ4ckdEVDZ0YVlFNHh4cXEtWmRWVmJPMm00ekc2MW90RkJfWEFvU1E0amdScUFNUXJKNXdkc285dVhkUjhyWFRCaUp5T2xUaktmVlFtSQ?oc=5"
+      "titulo": "PF indicia Paulo Guedes por ajudar a captar clientes para suposto esquema de fraude em criptoativos",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRmVwZndqc3NLLU0ya2k5ekxGS2diNk1VU21GYjNyZFNsQ2U4SWpQcVVjbE5fWFFQbm15UHJvTkpDRWZRS2tzMVVTRWZJY2tJX3RqYUF3b1BtN0pFM1FocGVQbW1sUkRGUHNxaW5UU21YTXA5cjNqRHAycDEtZ2U1eWVyZEhreHZyVjJTbG5VZlJnT0VFMFpKdWwzLW5lLUR1Um1GNS1sTlJTWEFTSWR3NUlrM1E3eHpGSjg2VmJlQ3pMUHBZV00tOFhZc0xJYXppRmRLNVJFUmMzd1MzN3B5cmpLSEdHRTNvQTNqQTBxMNIB_gFBVV95cUxQb1BwcDI4SGJPQzlOVmY2RFNhNDR0aWFjaXRpZUY1ZHdCZUlwR2tib3FSVEROalBKY3dkTy1qX1huVmJwUkc4V25YR2wtVkhRVHJZRUZ3NlJKUDBieFdSbEdKempmU1lUVWhTYW50NU9saXdxLWxGMFF6dnBlR1RwbmRVTFFDcXhYMFV1N0lUSHk1eTA0SFZkSEdROWliR1BzRHlsSHlXNjlBTV9lVEhYdE9SckdURXZFLWtJRkIzTkRSbzhCN1J5YmV0cHA5TUFWOWxnN2l3SE51M3NUQ1RMY1dncmRYcWgydjRiM3NoUmw1Mk0xMlFpVllsSWd4Zw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Brasil dá aval a embaixador dos EUA, que devolvem visto a Maria Luiza Viotti",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObmRhdFhHR0VURmxnd3FtUTA5S3dTOUJTT0lrcmU3WmYzQ2hndFBaX0JTdzZUcVVrVXhkbUt2c1VCRk5zRWYtQzBDeUt1UFZXMlRXSGdYUG1tRE9ObExlNzdPWG40ekJfMHlReklPdWUyYjZYN2MzV3Jpdmh4QUI2SVVmcW9vTmo5S0YwTTRmcFNLc0F0UDRfX0wwcG1aVDJHYmVSa2UtcTI5aGZTRUtqM3JJMXlmSmhsYWc?oc=5"
+      "titulo": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na Fazenda",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUVZCNk1ZTVFQS1FCcmoxQ0dFTHVtbHRtY0lYbEs5ZmtBcnp6R2FfVHllR19Ca2VFb0tLMHVvZGNxbENPSmt3QnIzcHllVjNzOHpjTWlmUjRXVWlzY3NNS3ZreWJYV0JTZ2RvQzhlQ0FTTTVhS3QzYldodVZyNTZGZnNhUWxjUEtjdFM0SXNhUG1nRENFYkFxZnB1WklfSElvX2FFdmhGa2REaEVVbkp0ZW93R21pc3FYVUsxdFFnVVVweE5zRldXazk5RDk?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de quatro pessoas dormia no imóvel",
+      "titulo": "Grupo suspeito de planejar ataques na posse de Lula ameaçava matar ministros e destruir o STF, relata Fachin a colegas",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZE9fZ2tPTm5hVFQyT005d1NINjZtakdDV1pUaEFNb3E2aXVCcS00WWoycEZLZ1FKaHBHQ3I3ZHZ5TXZvZlpMTkJfVFZCN3R4N3F0R25BZmtYNDhaNE9YVWVLQWdzMlpqNVBwTkFsRFN1Qm16MWQ4SmtOT0ZUT293bUI2N3Vycld3Z0tKZDdUNnVmVUtuMXBPR1c5cnJFVWZXV0VNZDBxWjIzcUNURjRSTnVEWHJScUtoc3JLVGV5bW8ydFpuNkdtRzliRXYwWGk5cnFPaHQzV3E0TTRoNVNLRGtyRldFYnpuN08tb09VSWVSM2dxWGx4MjAtMG5CTUlaSmZuWkl0VdIBlgJBVV95cUxOTWRIcHhNSU9iV0x3SDRhVzQzcy1GQWhFMnZhVVB6VVNyNWYwZTNIbF9DdGRtZG5XUnQzUW9FY3JCRmVaS1M4MzU5QjJDOU5iQWJOWk9GX200eUgxakxsV2drX0t4WjVSV1A3Y3ZsbnhSc3Z4Z04xRzNZYkhxM0NLaHZjVUtncHB0LVZ4TVVfa1JmcE13Yzdmckc2dnNSZXNTNHFVX2VKcUpRTDRicTVPNzczUkUwODBGZkhlWDNic1drX24yZUwtRkdFMHpfQ2xDQVVXaF9udTBWLXlwM0JFdkpxZkY2MHBhSi1DMXpaRF9XQzYtWGhEc2daQjI4WjBIREdXcHJWS0pDSFJ6bnA1MGdMUTkyZw?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Chuva, peso de piscina e obra podem ter causado deslizamento que derrubou sobrado e matou duas mulheres, dizem bombeiros",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcXJDa3U5YTYxZWNkTGRQSGp2UldvQkloSjhVQ3lZcV82RmdOTVM0OHJFa0JlYnR3d3Y2eklpSjNFVnBXTEJlbElLWGo3djlaNlYxOGhCUVV6eW45WkF4WXk1dU83a3JKVkhfcVp2U3gzSXMwbEJhTVMwM251X2hvNmhxc19rWmVJaW5aaFIzdC02LVE4YlQzbWNVSlFjS1RGZFZCcldpbThLeWtMeWFncHczWmJSckp1TVV5eUNoYXYzZUtIT0psajZhSzVUVjc4QmpLZG02UjdBMTUtRWpwNUV30gHwAUFVX3lxTFBneldhZVRFZTVUMzVuMlY5cDFTVXFhOERDX1hKSTdadDFFNkMyandZQzBvTkhjYWxyeWEtMVpMM1dPM0NZdlJ5MlBIb24zSjJYeHhxWi1XaW50eks5VjdESlRlc2VfbVQ5ZklWRGJIV0ktUDE0a25PWENZWll0elp6a09aUWcwRGctc3lWdDVpUm9ZUGh4cFctMkhFSzdrX1VkTHhLVzN0X3JTNzhhbnljMUxFbXRCMDc4Q3hmYzlVeU9TNTlRVjJDQ0s5bVFJVWwzeFhwQjI1WHdSQjJjU2VLYXdUMmJOUnhMTGJvYzBFUw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Operação da PF não inclui entre os alvos ex-ministro de Dilma, sócio de Willer Tomaz por 9 anos",
-      "fonte": "Diário do Poder",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVBRWEVGRk8yZmVDOTNKbW8zc1hMRlF3S2ZuR2RIOUx6VE01anIxVTBiRFNjYVR1cDlyX3NKUktCa3hkVTlMUWR0dG9qNW5BcUk1aGJDVDhPQWIzdW1IMFFNM1NOQVdfRjNQTUx4OFhXcW5YdVFBbmh6ekVORW9MdlFxX2xXaHhNR0c5VkFBSzNmbVhvdDRRLTREYjXSAaIBQVVfeXFMT2w4Z1Z0S0hLSUlJa21NR01kck5ua3BSQWtiNEZXU0JqWFlZSGFrWWlMQVdmUHVrdFZJTC02YldrOUk4SXRQTnhVZEp5dU1vQXMzMkJFcGZKMHM3UUh6ME5fdnlubnoxT19sVGMtTHZtTTBGWGRJQ3dpUTdvLWtVSFFEMVA1OGhTdk03eUNHVGp4Z2tTeW41UVA0c29OQzU4M3BB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOblVjUjhpbXhCSjQ2LWxXN1ZWM1dSeEoyQUQtcEpBRFlvenAzYmw3Zi1wVllkSWNxY3pockc3aVJ3ck5RZkRzTjJuZDRDekJNcW1iVXAxMzIwUm52bmIyd3hRdm9MdTFiZGNELUdJMzdoZElUSkxHbWRISS1TQWhVNDNLa3ZtOGJqcnVSVUpyZ0Faa0Z6ZmtGZkNHcGtjU1V5ZlJ2c0VDSmpveS05S2QyMkRGOE5YbVVSSUJqbDMyMXRDbERDRFZfVWMtb0t4anBqSEhabF9lYWQ4SXJ6UGk5MEhkUmhBTnhsTnIySElQZy12bVZUQzZ4RXhYd0VyTDQ4UnpLb0ljOVLSAZcCQVVfeXFMT0J3TlREMWE5RjhnSVZuMHJtcVlfZ3I5NWZUZktXQm8zNUpiZUVfWVdmVjdJYWI3QlVBeS1KNGtUVmplNVR5Mmx2QVJJVUc5WDJpWDQ2bDdWV2YzRmQtU3ZINHRpX0JZNUpfWTJZemZDeU1EcWZtOHZNV1cyOWtZOG9KUHZyVlZKYWxDUmV2VGxTUHpLZHJROVBvMHQxLU1yYVhzSWo3b25ldXZ0OVQ1WmhObWxUTmhCSG4xcy1XU1ZvZlRWZWdDY09MX2xJTUlMTnhLU1ZmSFg2WHVJaVI4RkhPMFZBeVhTcFN2UnFEWVhueFNjNTRjR3NjOHU3cWswTFdNVk5IeWJkVVA4RWExWWFkUnJ2dFU0?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
+      "titulo": "Congresso deve retomar projetos polêmicos em fevereiro de 2027",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNnVnMwdTNhb00zYzEzdlZBS2xKRFJhQ0xYWHdsVjExWVYyeXRIRWh2RHkyUGNCNXdneUZRY2huSmhnbUZ2anhtczctWXd3ekUyVWVvX0tHMjZ3NmpxcTk0SWFlWUUyZ2FyUjl2amxtRktkVTlGZkd5MWlTaDAwT1o1QUphQnpXazNXcEtCampFektxU1o1ZDN1UXhhVURJNk1PVFdZV0h1c1ZDZmlGanpTd21Zb2FXR1E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEhMLVVibUwzXzhsOURyNzJmMTdwaFZ6ZzRraWZuZ1NYZC1sUDgzWTROY3RSdk5GaFZHOTZtVjIzTXUyblliSmxfbzQ2RW9hV1p1Uk5ZT2M1bTAtTVdjQ29VR0tya2duR1VkcTFvYkJRX2NmS0I0Mm5acnNxbVlyVGNLZzJqNVhmclE3bDF2Y1VaTE00RW5INDdzZC1qMUttWmdURW1GZ1hlaF84S2JVM3c3dDVrT1ZSa0xBZHBHTWNCdlVLS0I2eWx3NmpCZzJNa1QtWTlabw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Retrospectiva 2026: Um ano de reviravoltas políticas no Brasil",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGIxOHFfdzlUNXRzd1FtR3l1Y25LZ1dWMlV6UXkyY2VxUW02ZDZiSm9PbjNrLUVHM3ZCZWJ1YnBUazljbXBpekhTT2Fzd0k1eDdNcG5PQ2d2eHVRRm1qRlYxR3VQZ0Z2TWRhUjIxRklYQVd0cGNKSFhMeHJfSXBKLWtnXzhWS0NzQTNwVExYSlVSLVFnRGVOYVQ5Rm1ZMTZpVjM0bm0wTC1PcWwtOF9WRTdlOEZ6Z9IBxAFBVV95cUxQLVJMVm5HR0tmeXFLTUU2cFpEMVVZaFJTZkotVHNVOVZ4YS1NTGpoTzNBaVJFSC1EeUdDbkRHdWo3RHlDbk9Sc0d4eFJ4T2QtZ0lmNnBIOUh5amU0YTdSLXBaT2NPcDdKbWpqTjhnRlpoanFpMHkwMS1adXZBRWFMNkQ5RGJFR011Vi1yV2wtVW5WNHBaeGk0c1RrSHZWcmxXY21ZWk55RzVXaUo2Q0JPUlJTcHFxWGc4Y3NYenA5bHpVNWpE?oc=5"
+      "titulo": "Congresso Nacional e Planalto definem horários da posse de Lula em Brasília",
+      "fonte": "Band",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3JkQzFmZDBOVHRrNXN5S1BOQTRTNjdEZzZnMnRBUmpadmZuMjJReHFudFg3eElSYXRWTjZfSlFtMi1Ba21Pek9YM1dJVVNTVUtUakx5TzBxQlJpWlNuUUdOMTFJT0FIbEZqeEFRajFEbmluMXdWNjVzRUw4NHRMY1Zpbk1wMkM1bUxrcEtZdlhDanJ4Zlp4SmJ4QWNkYXR0RmtkVkJxTEg1aWFZ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Sessão não deliberativa – 22/12/26",
-      "fonte": "Senado Federal",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+      "titulo": "Operação em oito estados mira a atuação de grupo suspeito de planejar ataques ao Congresso e Planalto na posse de Lula",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFNfZFkyUTdVUzR4RmdWOUtDR09LdnlmMDEyb3gzQmNXd1FXNFlYNE5qY1pnbjhmQWFFaDZLbGdZS1JsQ014bHhpQUpKVjZPVmhUeTh1SHVfNnZqcVIwN2l2SVMzemtPcnU3YURXTWNQelFZckVINWw3eG42ckIzQ0hwQWlCV1h4YzJRRmNYWTZsTWNwdzdYSEJhcm9lay1kT3c1ampSMW03MmREa2NRd2p0VlVlczdldl9hRzNkRy1ZbzNH0gHTAUFVX3lxTE1NTGdtdTB1M1dsZTJfcUlZX0pfOU5oVkRBZ0JVYmlVOWZkRngtaGtDUzdZU1RQNnliUkc4ejBVUlFKRFhNcnhEbmNpVzRaN0drb2E1VGszMlpYaE05elhxYWlYWmhsd1pzR1U4V0EzTEF2MzJrTGYtaThiOXdfN2YycmZaMjFnek15UFJGcEZJbDdjUVV5SF9QcE55by1QM1M5S2xqNkg0a3pBOXhscGNkLUlCSjl5d0ViYzRGLWEyNUUxXzR4VWRPMTZ6MGs1a2xJMUE?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "ELEIÇÕES 2026 | Corregedor-geral da Justiça Eleitoral deu prazo para defesas se manifestarem; ele não decide sobre o mérito da ação nesta etapa. Candidato derrotado à Presidência pede apuração por perdão a MEIs, Gás do Povo e desconto na conta de",
-      "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GekxETFFoOUVmbGpneEM3dDR4ZVo4TW9zQXhob0pPdkdaMnU0eldVS0ZaYTVHdHZhbFgtV1RLQUhxRHNGQUtPR1d5UlRQRHZBNUE?oc=5"
+      "titulo": "Flávio Bolsonaro diz que eleitores votaram em Lula com “rifle apontado para suas cabeças” em podcast nos EUA; vídeo",
+      "fonte": "NOVO Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanB3azdFRmJsYy14V0NHZDJPWU83eF9FZ280ZzMzdnpXajFURE5ucEZvUGY4RjljZHI5TXFTaG93Ym0xRGFTQXN5VklsQkhidjRsTmJUYmUxU29GQzhQYkVad1ZhcUk1Q2dsREwxcEJLSkMtZ3NGZEl3eGtyX0ZTTTdmRDhwSWtQZ29EcEJRci16UTRYZjlVdlBhUHZYTFVOUE1VTHNBT0ZLdXVJLUdwRVRJOXdINldOSEplX1VEZzloT1I4dHYyNEhLSFlfLWli?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkJreFpHN1lXcU1MWGpfQ21MVG9yZklVT1VoNWg5QkVJVWxFcDVqRGhYRnFUOVZhal82YVFEVlJkMTcxbTFkTDlYQUxoLVdfM05XdWFGWER6TVdSTUtiMGVVdjhUV2R1WlJuZ2UtTGlOcHZjalU0T3lPSUhoQ0c3NDFEQlZCNHdiejh1eXlUYXVlUUZKNXUwSnhaQ08xUXVWY1NRWFF1WlN3OENPLXJ3TGF1MNIBuAFBVV95cUxORnlKeW41V2Q1QjdKU0xIVmtnOWdvcDNydFZJX1plckhpN3k3WXUzSzh6Ym9WeFFYbnNObVpEdm9hTVNwOEpuTFFzLXFTUXRPUWdTSWlUZUxyZWpsQ25WUk9IN1RQdEljOVZTcTY4YjRhMW1WVWxRalp1a0swSy1KMXBzMHJjaTV4SHZCQ19TLTY1TVVXbHRnNWhkZGNILWR0dWtNUDhjbmxpZEtabU1OSGhlN20yT25w?oc=5"
+      "titulo": "Flávio Bolsonaro chama operação da PF de perseguição e critica Alexandre de Moraes",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMVU4YjdxekUtWjlHdTBQNHpPMVBUT3F2ZUJTb0RMcjNlZUdteS1ETzM3VzVPMFh5Rk5JYjRqeUFaS0ZEOXI0cXRYSHRQZ1JrNlpkUlp3amM1aVNEeUh4WjF5cTlDNl9YeGJYc3NVbTVmRm9YSU8xWlVoby1YbnIwOVNUS2lQV2xSUXhpbmNtZE85Uk1jYm5NcTdsNWR2TFk2TDFVY0dsSkpyejNiQzJUT1YtQVhwTkstaDJ6NjFlckN1VnBLVEFhVEhn?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "21/12/2026",
+        "data": "22/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -406,7 +406,7 @@
       },
       "poup": {
         "valor": 0.6696,
-        "data": "21/12/2026",
+        "data": "22/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-23T07:12:14-03:00",
+    "atualizadoEm": "2026-12-23T14:23:41-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
