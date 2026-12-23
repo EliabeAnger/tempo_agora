@@ -167,8 +167,8 @@
       "anterior": 167388.4,
       "minimo": 165944.88,
       "maximo": 165944.88,
-      "hora": "22/12 23h26",
-      "ts": 1797992801324
+      "hora": "23/12 07h12",
+      "ts": 1798020731509
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6594,
-        "var": 0.3
+        "valor": 5.6562,
+        "var": 0.25
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0517,
-        "var": 0.12
+        "valor": 6.0361,
+        "var": -0.14
       }
     ],
-    "acoesTs": 1797992801324,
-    "moedasTs": 1797992801324,
+    "acoesTs": 1798020731509,
+    "moedasTs": 1798020731509,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Governadora do DF envia à Câmara projeto de urgência para socorrer o BRB",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnYwMVNMeG9IQ3NpODNxX3Ixa2t5bUdsLWw1SnAxN0VlZDhNOWJ6QnlvMjdCLXBHZ1R1S1dzSE9iTVRaMUxYOUdWRFZWZWZxYWtwMGJyNzl3QXBmZjhDamhENzFFdnIzV2NVcHdDODBPZDEyRjI0S3NxTlAwc1VCNTRzcWlacEdYdmRpVkd1S052aUd3dmF4Z0FiVXZkb01La3o1WW5US2V4WnpHeXZUdzRHeHVSZjFGNmEtX1lnX00yY0x6bEFlZHE3NzJyUQ?oc=5"
-    },
-    {
-      "cat": "economia",
       "titulo": "Ibovespa cai 0,86%: os fatores que fizeram o índice cair após forte ânimo da véspera",
       "fonte": "InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEdnSEJyTk9aQl9VQ2NaUDFzQ1M0V283bjFXd0lCa1BVYXoyclR0dDJnZ21VQjdXN0phY1V1TTZEX0lzZ1E5d19RWnVmNGhmUDJ6bnJVTGNSVjByVURLbzI5YWl1TXV3bDdvdGFjZWcyRVZEdl9IdkRtaFVFNE5xVTRERlB0N29nUndzdlQ0ZjJmS2PSAZgBQVVfeXFMTjZ6a19vNmVSWmRaZElKSE0wMEx3ZFVXd3M5R2cwTV9qbG52V3R6UTYzVG9BODJfUFd4Y3dGOUJjYmpLTGZURkNEWXJBWnBTdHJkMzNXTFplT24tYTlQQjhPbGRTRUlkYXZ4NElnemkwUllzczhHaTEwbDJTdmEtd0ZnWXdOS0tMUklfNFhFT0s5Vm1mU3BQWkQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXZSaDZub1B4LVhlZ3VWc1FQcFo4MWxpRkxuQ1UtcTdvUklKdVlDZjRhcUVXUlVsRl9abVBIUW16QTNHR2hBa3RUajFMNHZ3LWI5Z01sM3lfTkxYVlc5d0tqY0taNTdWYVZhY0ZnSEYxZWI5Y0ctaEpvOUdQazdiV1hSdzJtZjl3cUlnVFNUUE1IQTI3QW14cDdUMGQ0eTcyWXdEaDZEZlJvNGpYMkN1ODhZOEFnVU40WjN6emlEdTVoZmZYck1WYWtscnVWYjJGVHczSTc5YW0yQVJ3anVJ0gHuAUFVX3lxTE1famE4Wk9CcTdSU3ZBQmtDMjZqVUYtbWJLemVfamZGQlA3S1FMN3RYT3cyRldOTkd0dFNjSnd5a2VmVGQ3UUlKdWVnVXVaWlcxRzlPTEhhYnU4UVQ2R1JlQXVtVkhXTzFaU3dkU0pINUYwSlBRanZETEFnTElMcFo4OWtTeE1FVkM3VXhrWHdmbEZIVzZWLWxnYzBOcGNPOGVISjZxWFhjWG8tVjBLZ1JvUWw0bzUtMFFrbEJXSVNtZzl2TXQ1T0tTSFcxZjRWd1ZyaFQwZmQxejM4RmdhR0NWWWdLdENmSkFua1Z0T2c?oc=5"
+      "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFhIeUNEbUJheGFOYkpnMEpkMmx0YzQtQXA2dk1iX0g0TlNidTNfM29sZ3BrTHc5RXZwLWIwXzc3eDdlSEdJaEk4UlR6c3k0dzEwOHlNVjNCNFdlaS10bjI2UWdZNU15N181Ym16b2JZaG9nV3Y3dWR5bWlhRUx4alh1N0JFaWdONjFUNjlPVVFtd2YzdzFzX2dPcjR1S2xHcDd4NmQtU3c0M285aWJR?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Resultado Lotofácil hoje (22/12): veja números e ganhadores",
+      "fonte": "Ache Concursos",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlN4dFl6TTVoMGxHU2hHcm1QeTRHeVp3RFlCMHE5cXYwVlpVVXJvN0VoR21EMGZVUDgyNzdnWlZCVXk1UlJCM3dqQUtBNzdkeE84V3VuRzI5YVZ4ckdEVDZ0YVlFNHh4cXEtWmRWVmJPMm00ekc2MW90RkJfWEFvU1E0amdScUFNUXJKNXdkc285dVhkUjhyWFRCaUp5T2xUaktmVlFtSQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Marinho defende investigar ministros do STF após operação contra Flávio",
+      "titulo": "Brasil dá aval a embaixador dos EUA, que devolvem visto a Maria Luiza Viotti",
       "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWo3Z1JuZHNfNndIZlRGS0MyMHp3dl9IMThmbUpNR1lhN3Uxa1dlNXUtelBUemFsOFVJamVwNjJxNXJRSzJ5SEloMUlUQnNveTk5dU9DTFEzdWpUY3ZqUUVra3JyR3FJZTZmS0EyY29KNElmUDRpV2loS1BQVWp6NTZFUWlvMDhaYk5FOXFuS09ockVLcjdjeVowaWlBOHY0dkdodFJ1aFZGOXlHT2MxU0xIOXpyTHM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObmRhdFhHR0VURmxnd3FtUTA5S3dTOUJTT0lrcmU3WmYzQ2hndFBaX0JTdzZUcVVrVXhkbUt2c1VCRk5zRWYtQzBDeUt1UFZXMlRXSGdYUG1tRE9ObExlNzdPWG40ekJfMHlReklPdWUyYjZYN2MzV3Jpdmh4QUI2SVVmcW9vTmo5S0YwTTRmcFNLc0F0UDRfX0wwcG1aVDJHYmVSa2UtcTI5aGZTRUtqM3JJMXlmSmhsYWc?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores",
+      "titulo": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de quatro pessoas dormia no imóvel",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONDFhT0cyVFhrTWhQMkVWSTVHSXlOVloyMjBnS08yeFRRZlVKcmNsYVZQYXFiSzBWVHJUQnJaNzJfc3FmRWdDQ3o5cWt2LVZ1WHdCdlpWdjJMU1lXZ3hLLXlXUEw5Y2JVcWtLVzNFd2puVUNQNm9VdzRJNE1SZDJ2Ty1HSUVDUGc4ZThHV1F1MGpZMFYydVl2NlVuSHlFUVBubjdTOEd3bXRyOTdiRTJQVFJnYmN3YXNxN0hIUHU2TnhMTWtsai1peFNIdWxXcGZCemIyUnpsYmZUeUFRX3YwUnF30gHwAUFVX3lxTFA3ZHYtc2habC02aWxoemdBYmQzMXUyUDI0MUtpUE05S2txN0FwNFVUeEpLTmJSbHVBTVNZMlZfdmpyR3BhemRJLU9Hb1RRSDVKSXVPSFBqaFlIWURidWFZbHFYc3lMZjE3NkdwN2pkQlNqdU9FeXNzdkdrZXA5bWhqRUZpaHNiSEllQWstQWNKODMzRzBKZG15R1RNYmRZa291Y1VYYnBPYWZGZmoyMVQyZ0dHLTl5aXpmU05CdFF6YlNfaUFreDhHdDhabDREQzFHLWxsR2Q3ZlNmeUtLci1Tb3N5U2JyOGJfWDZNYXdVRg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcXJDa3U5YTYxZWNkTGRQSGp2UldvQkloSjhVQ3lZcV82RmdOTVM0OHJFa0JlYnR3d3Y2eklpSjNFVnBXTEJlbElLWGo3djlaNlYxOGhCUVV6eW45WkF4WXk1dU83a3JKVkhfcVp2U3gzSXMwbEJhTVMwM251X2hvNmhxc19rWmVJaW5aaFIzdC02LVE4YlQzbWNVSlFjS1RGZFZCcldpbThLeWtMeWFncHczWmJSckp1TVV5eUNoYXYzZUtIT0psajZhSzVUVjc4QmpLZG02UjdBMTUtRWpwNUV30gHwAUFVX3lxTFBneldhZVRFZTVUMzVuMlY5cDFTVXFhOERDX1hKSTdadDFFNkMyandZQzBvTkhjYWxyeWEtMVpMM1dPM0NZdlJ5MlBIb24zSjJYeHhxWi1XaW50eks5VjdESlRlc2VfbVQ5ZklWRGJIV0ktUDE0a25PWENZWll0elp6a09aUWcwRGctc3lWdDVpUm9ZUGh4cFctMkhFSzdrX1VkTHhLVzN0X3JTNzhhbnljMUxFbXRCMDc4Q3hmYzlVeU9TNTlRVjJDQ0s5bVFJVWwzeFhwQjI1WHdSQjJjU2VLYXdUMmJOUnhMTGJvYzBFUw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Samuel Pessôa e George Santoro devem fazer parte da equipe de Trabuco, dizem fontes",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmRvVEVDNVdLWmVmeTBEc2FtcEFBMnQtdTcwVHJTVHVjOTVXTDdUR0tneXI3cC1xT2Y5czBwY0t0OFhUdWs0VnZYeWlyeEg1Q0JEVk9TN3FZbXdRaVRBZnFfTVRLeGNFUXVnQnVVWUdoUExZUC1wVUJaSUtGbGV3SVJPQjJhZHd0XzRkem01Zi1zUDAzZGl4UWtRbWs5T2llbzlXRGgzekNHSDFQZHpVTEU4ampObndWbHdmSTVLdW0xc0d6RGowZNIB1wFBVV95cUxNS3lYdXdvbGE1RVRhUjdnRzRhNlFhV1lQTEY4ZDdheG1hVFZvYzFmbEQxLVktaGNKZF9QU2kxVWNPNHJCMEJlcktQZHpvdVlabk5sbGRzaldPcWpQZXJwcm5CWHBWWW5EZnFZT19jM1NXYnFVNEFBVGMzQXdsOXFBOHJIMVV2M3Bfc1VLQkVyaWFLbHJ6bUJDajRmLXZ3NXcyeE1mUnROQ2tNa3gxZWxFV2lyT0EtcU1TTmFCY2lER2l1bDBxODFrWEM2cnJTT2xOY0VVVEpocw?oc=5"
+      "titulo": "Operação da PF não inclui entre os alvos ex-ministro de Dilma, sócio de Willer Tomaz por 9 anos",
+      "fonte": "Diário do Poder",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVBRWEVGRk8yZmVDOTNKbW8zc1hMRlF3S2ZuR2RIOUx6VE01anIxVTBiRFNjYVR1cDlyX3NKUktCa3hkVTlMUWR0dG9qNW5BcUk1aGJDVDhPQWIzdW1IMFFNM1NOQVdfRjNQTUx4OFhXcW5YdVFBbmh6ekVORW9MdlFxX2xXaHhNR0c5VkFBSzNmbVhvdDRRLTREYjXSAaIBQVVfeXFMT2w4Z1Z0S0hLSUlJa21NR01kck5ua3BSQWtiNEZXU0JqWFlZSGFrWWlMQVdmUHVrdFZJTC02YldrOUk4SXRQTnhVZEp5dU1vQXMzMkJFcGZKMHM3UUh6ME5fdnlubnoxT19sVGMtTHZtTTBGWGRJQ3dpUTdvLWtVSFFEMVA1OGhTdk03eUNHVGp4Z2tTeW41UVA0c29OQzU4M3BB?oc=5"
     },
     {
       "cat": "politica",
@@ -347,27 +347,27 @@
     },
     {
       "cat": "politica",
-      "titulo": "Sessão não deliberativa – 22/12/26",
-      "fonte": "Senado Federal",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
+      "titulo": "Retrospectiva 2026: Um ano de reviravoltas políticas no Brasil",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGIxOHFfdzlUNXRzd1FtR3l1Y25LZ1dWMlV6UXkyY2VxUW02ZDZiSm9PbjNrLUVHM3ZCZWJ1YnBUazljbXBpekhTT2Fzd0k1eDdNcG5PQ2d2eHVRRm1qRlYxR3VQZ0Z2TWRhUjIxRklYQVd0cGNKSFhMeHJfSXBKLWtnXzhWS0NzQTNwVExYSlVSLVFnRGVOYVQ5Rm1ZMTZpVjM0bm0wTC1PcWwtOF9WRTdlOEZ6Z9IBxAFBVV95cUxQLVJMVm5HR0tmeXFLTUU2cFpEMVVZaFJTZkotVHNVOVZ4YS1NTGpoTzNBaVJFSC1EeUdDbkRHdWo3RHlDbk9Sc0d4eFJ4T2QtZ0lmNnBIOUh5amU0YTdSLXBaT2NPcDdKbWpqTjhnRlpoanFpMHkwMS1adXZBRWFMNkQ5RGJFR011Vi1yV2wtVW5WNHBaeGk0c1RrSHZWcmxXY21ZWk55RzVXaUo2Q0JPUlJTcHFxWGc4Y3NYenA5bHpVNWpE?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "'Quem for para o governo é para ser 100% governo', diz ministro após Lula tirar articulação política do PT",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVWFaTGlmZTJIR2VNTS1IUFRaNnYtdy1kLUJBQmJrZUZBT09rUk9ZdFNlWWJ5aGRpZHc5YjRWWVREQXlGcU9OS2pHZXJzdEJSUGQ5QXFveW9sdE9sVFg3S1k3cFlMNXVoUFJvRlVSYWNPMzNDTUVOTDdlWXV0elVsLV9rZVZuT2dsX3h2UEpUWmxFdXV1RG5XVlphR2ZlUEdwci00dWdnaHh3Y0Z5LUNLTkdMQ3JLeG5XYnUtWHhqZUszUG1tRDlJa3BVV2JKZWhyNHRsanh5WXVRMU03OUVVZFhTcHhQYWc?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVhSTXcwcXFQbkM0NWNsVjIyaVJpdFhhZWIyZWpmX3FMZ3c4YTlEQVFDdXVwaUxveldwU2h3VkF5YllFd1M2cHhiaW5Oelh3ZzM2aEt1M1N0dzhKSjZhYUpzUTl3Z2c3QTdDQjVhVWV5MFJoNWJlenQ1T3NTQ1k2aTRTMWhWcG0tdjJLLXVlRXJEVlpKTlUweWZZdlloczdZQnhnM0xYdU9lVTVZcm0yTXZqaFoxU2QxbFUtd002X3NQcjBTMVA2VWpLRFY3anNZTnBCRW5WcFZ6ejdJUVZQeExwY2g?oc=5"
+      "titulo": "Sessão não deliberativa – 22/12/26",
+      "fonte": "Senado Federal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "ELEIÇÕES 2026 | Corregedor-geral da Justiça Eleitoral deu prazo para defesas se manifestarem; ele não decide sobre o mérito da ação nesta etapa. Candidato derrotado à Presidência pede apuração por perdão a MEIs, Gás do Povo e desconto na conta de",
       "fonte": "Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GekxETFFoOUVmbGpneEM3dDR4ZVo4TW9zQXhob0pPdkdaMnU0eldVS0ZaYTVHdHZhbFgtV1RLQUhxRHNGQUtPR1d5UlRQRHZBNUE?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVhSTXcwcXFQbkM0NWNsVjIyaVJpdFhhZWIyZWpmX3FMZ3c4YTlEQVFDdXVwaUxveldwU2h3VkF5YllFd1M2cHhiaW5Oelh3ZzM2aEt1M1N0dzhKSjZhYUpzUTl3Z2c3QTdDQjVhVWV5MFJoNWJlenQ1T3NTQ1k2aTRTMWhWcG0tdjJLLXVlRXJEVlpKTlUweWZZdlloczdZQnhnM0xYdU9lVTVZcm0yTXZqaFoxU2QxbFUtd002X3NQcjBTMVA2VWpLRFY3anNZTnBCRW5WcFZ6ejdJUVZQeExwY2g?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-22T23:26:43-03:00",
+    "atualizadoEm": "2026-12-23T07:12:14-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
