@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "24/12 08h33",
-      "ts": 1798112023534
+      "hora": "24/12 15h48",
+      "ts": 1798138124485
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6504,
-        "var": 0.07
+        "valor": 5.6474,
+        "var": 0.02
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0363,
-        "var": 0.17
+        "valor": 6.0499,
+        "var": 0.39
       }
     ],
-    "acoesTs": 1798112023534,
-    "moedasTs": 1798112023534,
+    "acoesTs": 1798138124485,
+    "moedasTs": 1798138124485,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,45 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Câmara Legislativa do DF aprova projeto que autoriza criação de estatal para socorrer o BRB",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0hSYmdiYWhSczY4bzk0LXFDYV9NUjRxMUtBUnphOGJOeUNoalFWaDlsSV82NWJ5Z1ZyWEZVWjFuYUNOMDZVYmVZbGJEYnp2bU4zaDl4SHFoUHVadDZpbkoxZUg4a2R0VGRaSU14bjNxd1JrMWpZTnFic3JaUFBEVVpuUVd1LUdySXpMXzNBVENLQnpORGxnU0pXM1B2RHhyOVNRaWpoUjMtSGt3bGVCbVdZWTNsek9xWDhIYUExVUhyZXlTcDRsdmp3?oc=5"
+      "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTkhFLWptWUMxN3BVMUZZS2IxWHdLTXJOcE5XSWprTDNvZEhNYkk2THJoQjFnQW02RF9fTEtxcDlZWXJXR1JUS3ZnVmV5T2FSQ2V4ZG02ZEJLbldlNmRidkpCVUJUVWxsaEpfQnNZb0pWdVFnN0tTeFBnQm1VSFpqM0lnTVE1ZWk1S1E0TkVaVVFRbTJUTkUyMnBGel9od1A2SUc2dndsV0RLYUJxWWtTeDN0RVRjQ2llYmfSAcgBQVVfeXFMUDI2alRPTHJCSWg2R2g5cDVPal9NeXhMZXFFOFBXek0xRFI5M0dIY0hZR3FzbHI0WFVEenlIMDhrOVpnRkNGQUhzLXRpWENDaW01WG82SHE3UTljMWp3UEZJLW9QWlJ3U0VrNUtEZjdVRk9BVjZIb3FwdHQyRHlIQzdzOE5PdEhmTWE2OVJKTE5Vc3pjaXBpdDQ3eHlSQVZWb1FhcWdKOG9mSnRCaDQxR1lpVXBxWWV5ZDBSMXhyZTVVMzNMTXEydjE?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Agentes da Anthropic podem agir por conta própria - e isso pode ser catastrófico",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUEMzYjcyZnhrVnN3dXNaam8wRHFLbVJOdXlJU2RQaWVQbGlRckhValhHZ1ZDdTRkckVLb1FEYl9VTTJ5LUJRZW9NRGtlU2YtbWNSNkV0SkdvQXB4N193NE5iQ0FuZVVTU21ibkt5SkYwVUxmT0xXRUhRTmRsVk9rOHBfbTV0aHEwRlNtTWdGTWZEbnFTYnIwajJxSng4WGpScnpXc0o1SmlGamw4SHJCRFB4NXZWenNwMXViYVNmMkRpam5vX3NtWG9sbnlsUjVKd2picHp5VjhuNzJTcldrZg?oc=5"
+      "titulo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHB5V1FUWmwyRm4yQTdzcXVCQ2toZWF3T3JGLU9FMFVfTTRJMXFjSXNPSjd5QkRNX0VFWm0zbkFwakNIT2R4R0NoZmhKT0ZIVHhEbnM3RmJ5aEZwZ0NHTjlSWXhaQTVta2ZGeHFKTDcwNExwTE9MTThtVUZWc1RSRFJvTDRZMDkwcnoySHc5SjRfdE9qVU1jX3ROZS3SAaIBQVVfeXFMTmZGaEtoMF9rbWM5blpiMlRkbGdhVlp6Ry1tc0RTSF9tWFBRUERvQS1HRGJuRjhTSHhFenBBTGU0OVBoQV9LMC15UTN2b1RFbGxVc2dsalFPUk9BZVFRMzVSZHFRRVdzZ2hDNnp3bVdkLW9hdkQ0bkNuRGJVMGZtV01MejdpUmRzMHNZU0wzdjFqMExkTklhXzRkVG5jSzRIMnhR?oc=5"
+      "titulo": "Lula deve encerrar terceiro mandato com a menor inflação acumulada desde o Plano Real",
+      "fonte": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3UkxiTnJNN0dQWjFmeVR6MUR1bTdPUG1yMkJndG9IRVpoLWRydVpESkJMeklkT0pHczhpaXJ4SHJQWnllZzN0X0d2NDJqWWNIYmVOY1pEazdGVHk0T280b2Z6Rnd3VG55S09BQWtPZDNRN19RN3l0cTBwTlA?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Trabuco terá na equipe economista ligada à Open Society",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdkJYN3FHTjhVODlSWTItUlhxUmxHV256Tmcxc1dQVExDMWl5SzZaeWhuWGN4bjFvZ0pRQWYwS20yMWN5cGxYdGtjYWFpbnJWVkRFZVhJcWN2M3BUNlp2QTBzel80YVVROW5sTHZyZHEyX0IyblB1ZDFKNVlFR094NFFzX29ZdzdBRnlPRlJOSnZxUHRFdlhmSHRxX0JXTkh2?oc=5"
+      "titulo": "Ajustes fiscais ou gastos como solução? Como se divide a equipe de Trabuco",
+      "fonte": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTUhTbXp3QXYwdEItWjNId1AtelBpSHhKakZYcXE0MElZM2dVaV9kNXNqV2JfQ0Y3YjJsY3pCXy1Wdmd1aS1iUXUzcEpNdTZYRVE5VWFhMlF6TkNZNWZtbk1fUdIBaEFVX3lxTFBTZ2pHQm5jRFBZeC1ZUENBMmRraVdiZWNQMkc2YlNoQlNWRm5oRWphb2thc1RWeGVyeDdzYmVNSmpQRUJHTVpIYTJLdmJvM0VJUVdTZ0VKUlZOWS1uQUtwRmhGbHdxc05m?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha, na Grande SP",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEtBb2xpMEtHR2lsRnNxN1hXRlRtSmdQNjJaWjBnbGdXYVNCTUo0YjQyNTl0aWp1OUVjZy04WE42cHp4T3JIQm5BQU1vMkJnZVNuZjBoU0pqeDk3UG1XUkVkd29XaS1pdUFGd1ZNMGdYYkRGNjJmdHJqS1ZUU1pkNDNxQi1yZ3BlMnV6ZkltWF80TXdZVnpaSWxBcnJleFJTOHVJeVJLUlpOV01ZZGdDWFh5OEgzZ3dxc19URmlhRFpsSjYyRTgxQ2V6bw?oc=5"
+      "titulo": "Justiça decreta prisão de responsável por obra irregular ao lado de imóvel que desabou e matou três pessoas em Franco da Rocha",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORDd1c2cyQng1bE1xaHd5UjVKOXlVOU1IN2tNX0dnZDlabTY5aU1UZkdaR25RQmRFVU9qR0JXczFwd05RWHNfWkx0MnU5VUtBOXV5Zmw2ZzQzYkhmTFMtbTVwQ1VxT2JuZ2YtR2h3UGZDRTEydEJVWE9fR0xMVW1CdXpPWjl6QTVTa3dlMnB4bVQxRTBDTmNkcjFIcDZKV2JSaVZRNUktM2NjbTVjc1FrcFJRTEp2emxnMllvLUtqTzl4NUxCdkFoYkNHS1NKWmdYVG1KdU9IU0NpaTlfalZDQzBTMXIzZ21BLVQ4UE12UDl3bFRqSEFnV29kb2sweUU5SUU4WTZhTGp5ZjExa1NkT1lmRdIBogJBVV95cUxPMGQtOHhMcmxBbGhXU2NUaEFwMmttdkxJRlN4WmtCSnZ3QUxra2tDNjFidXNpV0M5bVhNUWRJeGViS2k4NVRlbEtJbVVHb3p3U0ZuQ3ZRVy05OTZtWTdocDdRbkM1TWtHZDZHdTlIYmQyX2tPOXhaWmYtN2JiSVdsMW5PUlFNSXRGQ1BVT3pfUFFtVjVWVVBMRnBXaW5RaUtBQWQwclFHYml3MG9JcklBRjN0eDZOSkRMOUQzUmRKN01WTG1IX29iRy16QXpzUFJCaDhXVzlDajgxTHpyLW04aThzX1V2YVNyOE4tSTRmRnRIUkpSM2lxQ2hGTkhxdGxpTXZCUmhhY0xIdEdqZGJwejZMM3ZMbWxrUGI5OGJEZ3dKUQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnMzVTNlZ1pIaVZabExxa2daVUd1bXloZ3E5RVlrZjBuTkY0Ul9IRTFiRWV3dDhNVnVHM2xjeWhRQXVGVVF3ZldCejFaamU4NEw5NFhpcGtReVhJQUM4SmxncDhzTmxNQk5VS3FnWlRTeXhMLTAtbmJqeTBIMFp0d1lB?oc=5"
+      "titulo": "Lula anuncia Camilo na Casa Civil; Gleisi e Benedita também ganham ministérios",
+      "fonte": "CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWEp6dFl2YmctY0JKMWl3blZieGNZOEZyc0NaZkt1ZE85NUFOWGlwX18ydkMtV3l2Z3l3UXhhRjZocV9VbDR4MkhrU1VfQ1dacEFhS0F6eEFZbWxHWWVvVGxSOExiTGRSaVNqcDJPbktVUHU5eFJFNHhnX3NQMVF1VU9fa1pURk5WVXA5U1NWanNrNXQwNHQ4QzF0Znp5N25IVE9WV21vX2U5MkNJQlZNaUhHNVRWajBFTlB3?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Contra retrocessos do Congresso, ambientalistas esperam continuidade de políticas de Lula e Marina no Ministério",
+      "fonte": "Brasil de Fato",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd094Rm1waUJjTDdQUlZQZHpUVWRpeHpCUEl2YmdVU09va2JoYmR1UTVzR3AzZFFuZks0YTVIQ18yLW5CZ1k1RS1jM0pTV2ZCdTBjV3RxaUs1R0dmMFh5bjhoS1B1X3BWX3dVT1Z6UlZNVWRUc29TZGRjdHB1Q1ZRR3V4VkJNNWhaTVNWZ0ZFQTJZMU9Ba1dMRjYtaVdrRjk1T3BmTmhwWl80OGF0WVo2YmptRG1sQ2VuMHQ4MlNia04tWjdLc0lpZVBobG42RTNTN1ptTkJUZEZjUE5zUkVWLWQ1SjFJVnBuWDBj?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "Meu lado é o do desenvolvimento nacional e da soberania brasileira",
-      "fonte": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ204LVF4ejRCUWNwcmdsdktURnFuUktOR2xGeFRFM1Vyem5FVHpWU2lUSllJdTVlMWlfZU9CaVVrblJNSE91a29WOXZwMGNfYjdBVXZhSF9KaUhkTGwwZlZFRk82R3EySktETEtCb3locVlsNnhobnRkVEtEeHBVc3dUUTFXd2ZYc3U5NzZTTmItNWtKbXVJNkNrWHJFVXpwVlJpTlNtUEppUE5KSDN0V1NTdEhZUQ?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "\"Não é o Centrão na lateral, é no coração do governo\", diz especialista sobre Lula 4",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2NFZkZEUjZ3SzVBeUhZT05OdmlydVUyYnpkRHNtZ1NOV2RTS1ZibGdKSzdqR19iRzg3N1loN01qYVdNZVE3TjhaZTVpbHdGMkF3UHhvN09PQ3R3akQwZm03cHd4RkFNR2ZHSzVYVVdMeGFoX2JSWXVVTkRKT3Z2QVl5OXo1dnJSX2ozV2w4MEpraVYxdktQdnZSazJDRGMxMzVGaFJwNHlNTU83TC1EVWNEcDN1T01ZSlVj?oc=5"
+      "titulo": "Congresso suspende resolução do Conanda sobre atendimento a vítimas de estupro",
+      "fonte": "PDNews",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMlNVRGFUbDc1b1VNZ3p1aE5aQmtoSGNLYUV2NnZuOC1sMUpkcGJ0Mml0bGJ0SG5KRWlhMHNWMURfMTdlM2dXbXZNazBDUWRrSkYyTmhyNXlFWXF5LWVWZGtpY0h3Nm1Lb1hFT3p3eGt1c3ZDWUo4SHhqdWFlWXVrdjFFOHVIX1BZWEd1b1EwUFlDRU50YUlLZVB1dnNqUEllUkN2TWlETDJrWHFwNjNWdmstcWd4S3M?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro diz que eleitores votaram em Lula com “rifle apontado para suas cabeças” em podcast nos EUA; vídeo",
-      "fonte": "NOVO Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanB3azdFRmJsYy14V0NHZDJPWU83eF9FZ280ZzMzdnpXajFURE5ucEZvUGY4RjljZHI5TXFTaG93Ym0xRGFTQXN5VklsQkhidjRsTmJUYmUxU29GQzhQYkVad1ZhcUk1Q2dsREwxcEJLSkMtZ3NGZEl3eGtyX0ZTTTdmRDhwSWtQZ29EcEJRci16UTRYZjlVdlBhUHZYTFVOUE1VTHNBT0ZLdXVJLUdwRVRJOXdINldOSEplX1VEZzloT1I4dHYyNEhLSFlfLWli?oc=5"
-    },
-    {
-      "cat": "eleicoes",
       "titulo": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
       "fonte": "Folha de S.Paulo",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVhSTXcwcXFQbkM0NWNsVjIyaVJpdFhhZWIyZWpmX3FMZ3c4YTlEQVFDdXVwaUxveldwU2h3VkF5YllFd1M2cHhiaW5Oelh3ZzM2aEt1M1N0dzhKSjZhYUpzUTl3Z2c3QTdDQjVhVWV5MFJoNWJlenQ1T3NTQ1k2aTRTMWhWcG0tdjJLLXVlRXJEVlpKTlUweWZZdlloczdZQnhnM0xYdU9lVTVZcm0yTXZqaFoxU2QxbFUtd002X3NQcjBTMVA2VWpLRFY3anNZTnBCRW5WcFZ6ejdJUVZQeExwY2g?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Retrospectiva: Lula vira eleição, PL avança no Congresso e Flávio Bolsonaro deixa o Brasil",
+      "fonte": "A TARDE",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWp4anpJTzhIT0wzdVlkMFgxSEZ4Q0t5anAyX2ZTdGdCSHNiRUJ3eWJzWkphY19BODhJLUVvSlpfRnU0eTYzMks5dXVnVXFpWEhfaV9xMW42Z04xajV4aVlrNFdfZHZjSGZ5MHc5OV91TVpxS1hWZGhySzVuaE9nZ0ROaU9TYWZJRUwxY1lWcDZPbUxxTEF0RWFYbjI2d1g5YWkzekEzeDQzbVF2Z3FuRGZyM3Fsa2dJYVlUZ0xFRFlqZHBMVkHSAc4BQVVfeXFMTklVaUR0VmRaTlNtOGRSOHZEYnBtcFJ1VHZQeGs3TTFGT3BCVzR5YXFFdy1RcWRZSm1fUzFrcVJFbkpjS3cyMmk5bEVObVF4YlRtM201Ykp2eW1ydTdiT0JoVGw2QWhRUTZlT3pjb1NMT0JpS29GUlVUcHRKRU1TaV9xQjd5VFV0X1FGYS05akd0SG5qUDlUTmtDUkE5MC15c1RFRTB2b3ZaaFU3RkVMOWlWTHRwaGdPa2lsNllFR3V4SV9MUXRqVDJUN2ZPa0E?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "22/12/2026",
+        "data": "23/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -405,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6696,
-        "data": "22/12/2026",
+        "valor": 0.6694,
+        "data": "23/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1536,12 +1536,11 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-24T08:33:45-03:00",
+    "atualizadoEm": "2026-12-24T15:48:47-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
-      "BC ipcam",
       "BC igpm",
       "BC poup",
       "BC desemp",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
