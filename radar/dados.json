@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "24/12 15h48",
-      "ts": 1798138124485
+      "hora": "24/12 20h29",
+      "ts": 1798154975132
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6474,
-        "var": 0.02
+        "valor": 5.642,
+        "var": -0.08
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0499,
-        "var": 0.39
+        "valor": 6.0459,
+        "var": 0.33
       }
     ],
-    "acoesTs": 1798138124485,
-    "moedasTs": 1798138124485,
+    "acoesTs": 1798154975132,
+    "moedasTs": 1798154975132,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,21 +305,21 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTkhFLWptWUMxN3BVMUZZS2IxWHdLTXJOcE5XSWprTDNvZEhNYkk2THJoQjFnQW02RF9fTEtxcDlZWXJXR1JUS3ZnVmV5T2FSQ2V4ZG02ZEJLbldlNmRidkpCVUJUVWxsaEpfQnNZb0pWdVFnN0tTeFBnQm1VSFpqM0lnTVE1ZWk1S1E0TkVaVVFRbTJUTkUyMnBGel9od1A2SUc2dndsV0RLYUJxWWtTeDN0RVRjQ2llYmfSAcgBQVVfeXFMUDI2alRPTHJCSWg2R2g5cDVPal9NeXhMZXFFOFBXek0xRFI5M0dIY0hZR3FzbHI0WFVEenlIMDhrOVpnRkNGQUhzLXRpWENDaW01WG82SHE3UTljMWp3UEZJLW9QWlJ3U0VrNUtEZjdVRk9BVjZIb3FwdHQyRHlIQzdzOE5PdEhmTWE2OVJKTE5Vc3pjaXBpdDQ3eHlSQVZWb1FhcWdKOG9mSnRCaDQxR1lpVXBxWWV5ZDBSMXhyZTVVMzNMTXEydjE?oc=5"
-    },
-    {
-      "cat": "economia",
       "titulo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
       "fonte": "Valor Econômico",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Lula deve encerrar terceiro mandato com a menor inflação acumulada desde o Plano Real",
-      "fonte": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3UkxiTnJNN0dQWjFmeVR6MUR1bTdPUG1yMkJndG9IRVpoLWRydVpESkJMeklkT0pHczhpaXJ4SHJQWnllZzN0X0d2NDJqWWNIYmVOY1pEazdGVHk0T280b2Z6Rnd3VG55S09BQWtPZDNRN19RN3l0cTBwTlA?oc=5"
+      "titulo": "Projeto na Câmara quer tirar de circulação notas de R$ 50, R$ 100 e R$ 200 no Brasil",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa3dJaUtGMGxwTUs1MUxaNDRGZkJlVWN4UlpwZFZCN093ck82VC1Edko1LWpkdlM5T2U5elNvbHNjRkltdXZaSjlNZENFYmNxTDJNWWlyaU5RSk01WTFhU3FObHdHS0FEVlZMczExMmtQc3VGTkR2SFBXQ2hpd1VqQWQ3Wk40N21JeEIwaTI4dzE2X1VfbXQ0MzJGYjRjeE1aYm9QSGhyZEg4R0hvcmtaSTZpMkZpYl9XUC16UXBkZlhLYWNtTlZac2NiTWo0SlhtNDItekZYZTR5dWM?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Governo do DF criará empresa para socorrer BRB ainda em 2026, diz Celina Leão",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHFrYU0wQTZZUnA1WXhjVXBTNDNtR1Zia0t5aTJqZktvU3NtSllqMmZ0VXdKbnlLaG4zZHl0VXp4eDZSLTZsSUNMZEpCVDY0UkR6dUs4Q2p0aFBBNTRsbC1wQlZ2ZE9GSVMwUUNVb2dvQUE5ZGVXM29qdGppWWRjNmk3XzZXemlWUXc5bVJTTURtVjZ4eW1XaGM4SFVLUTdOWUZKUTM3THFpSjZGQW9QUTIxWXc2ZWpvZVMtUUZnQjRiS3lfbzhtdXdJSXlIOGQ0V1ZjQkd3YnVMUQ?oc=5"
     },
     {
       "cat": "brasil",
@@ -329,15 +329,15 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Justiça decreta prisão de responsável por obra irregular ao lado de imóvel que desabou e matou três pessoas em Franco da Rocha",
+      "titulo": "Cancelamento de voos em Guarulhos deixa aeroporto lotado, revolta passageiros e tem presença da PF em SP",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORDd1c2cyQng1bE1xaHd5UjVKOXlVOU1IN2tNX0dnZDlabTY5aU1UZkdaR25RQmRFVU9qR0JXczFwd05RWHNfWkx0MnU5VUtBOXV5Zmw2ZzQzYkhmTFMtbTVwQ1VxT2JuZ2YtR2h3UGZDRTEydEJVWE9fR0xMVW1CdXpPWjl6QTVTa3dlMnB4bVQxRTBDTmNkcjFIcDZKV2JSaVZRNUktM2NjbTVjc1FrcFJRTEp2emxnMllvLUtqTzl4NUxCdkFoYkNHS1NKWmdYVG1KdU9IU0NpaTlfalZDQzBTMXIzZ21BLVQ4UE12UDl3bFRqSEFnV29kb2sweUU5SUU4WTZhTGp5ZjExa1NkT1lmRdIBogJBVV95cUxPMGQtOHhMcmxBbGhXU2NUaEFwMmttdkxJRlN4WmtCSnZ3QUxra2tDNjFidXNpV0M5bVhNUWRJeGViS2k4NVRlbEtJbVVHb3p3U0ZuQ3ZRVy05OTZtWTdocDdRbkM1TWtHZDZHdTlIYmQyX2tPOXhaWmYtN2JiSVdsMW5PUlFNSXRGQ1BVT3pfUFFtVjVWVVBMRnBXaW5RaUtBQWQwclFHYml3MG9JcklBRjN0eDZOSkRMOUQzUmRKN01WTG1IX29iRy16QXpzUFJCaDhXVzlDajgxTHpyLW04aThzX1V2YVNyOE4tSTRmRnRIUkpSM2lxQ2hGTkhxdGxpTXZCUmhhY0xIdEdqZGJwejZMM3ZMbWxrUGI5OGJEZ3dKUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeXh6ZzVlaTJvdzE1ODRXQVdPeWJRaE5xWTE5OFQzOVBhOFYxR28wSXU4M00tUFdrYVdIUWRjSHYxRDZKeUVDU3R5OUc0ZUV2QWltaXpIY1N4U01CeFM3OTBOMWJNT3doWjM1RWJtUXpocHpPeVlvc1B3RnBFMFUzaC12NFJKSnRUdm9ybk02UUpIbFRFYmNBcWZncUlwcDkzckw5UFYzSWVZMl9IOVdubmtibk40TzhpMXRNWnJyVXNJSjVIcktNcklOR2k0bFF0bThid2J0SzAzZDM2SmFZaXlOcEhpcmxDcEI0RnBfY01hU3c50gGDAkFVX3lxTE5lcWROUkJpbE1PX3RFbjBCQmxVWVdqa1JOd21VOTJmcG1RTFRNd1VQOFZGRlpQMTZFWE1MV210eURJRVd6ZUJzVTl5RERreWdNUTYzQlhwS3pOWnBfb0wwdnh2d1VqX1NGUEF6N2JTTGsxaGRNZWtMQXcxQ3NWUzd6YXFzbG85eGJjcG9Fclk5Rlh1bURGMHgtbTM0alg3SWRJOTk2T1MtdnpYOUtxWW5IVE9fclI3bjBIc1FCNE1TSkZidWl6dGM2LU9MdFlSczVOZ1RiMHlPZmlqNFlYcTF4RG40MUR3TENFd2lJcnktTy03Nm1IZHhVX3dyMGUxeTBmTms?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula anuncia Camilo na Casa Civil; Gleisi e Benedita também ganham ministérios",
-      "fonte": "CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWEp6dFl2YmctY0JKMWl3blZieGNZOEZyc0NaZkt1ZE85NUFOWGlwX18ydkMtV3l2Z3l3UXhhRjZocV9VbDR4MkhrU1VfQ1dacEFhS0F6eEFZbWxHWWVvVGxSOExiTGRSaVNqcDJPbktVUHU5eFJFNHhnX3NQMVF1VU9fa1pURk5WVXA5U1NWanNrNXQwNHQ4QzF0Znp5N25IVE9WV21vX2U5MkNJQlZNaUhHNVRWajBFTlB3?oc=5"
+      "titulo": "Na véspera de Natal, queda de estrutura metálica interrompe linha de trem que liga SP ao Aeroporto de Guarulhos",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYmV3OWFXcWd2U1ZfQk1pZ3pGQjJCd2ZtNldqUl94alhmYnctZ1pRd0cyOEF6c0FZUE42RUFmSnFULWFhcDFWT3VPZ3BvM3BHV0VZQlZwNTlfT2F3eXpzZDVDTzhXeGk3X1ZYWEJGQmdVQzhjWWZDY0k1WTVSRVBZNUY3MGVLZHd0ZUdWMFBPQWs1MlUwcXRvZlNhLW5WSjRYT25pR0ZLWXJ0WHlmeUtnMC0xeThyUTdjYU5aTTJuRlBYdmJIUVJTbkw2MWNNMXAzWW9iRUpoYVRNbWtDZXRTNHJKejEtTTF2eDMzanpnU3gyV1NERlVNeGIwb1hPQdIBjAJBVV95cUxPZTNKeEdjQnpNZ0RtTkdMWlp1MmtVMHlrekEzM2hMdmlvNjRJLVRiU19YaHFpTXY3OXpsbmxBckZOc1dma1AzM3VOUkg1X19WcGtfMHZwc095VGZlTDk0dV9za0NwWmlfOUYwREJ1cllrSXRqSFQtOEUzN19kTDY4U1FLWDdmelVDTnZOT2ZkMGlTRko5TXJDbmJyRW5IMXkwbHkxaC1GUkpxbmVtWEF3UHRtQjJRTml6UjNIUHc1Vm5Tcl8wcGI5cG5wdHl4T29nR0k5cklhMzFzRmh6N3lkZGoyVVphQ0M2VVg2dGVpQ21hVF92cTI1eUFZa2VjZ2d0WlhfeHZsVnVhOV9D?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +347,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1NYNVBDZ2lNR1ctVm1yR3hmMG84UHVmTVNtamdTblhYTTNiZWlkOHBiUTk0c1VmZDBCWTVDcklqUGFtUG5GS3ZnSlFCeGUtZ2lDY1hPeEtXeUlzbll3SUxrX0lyUHhPVnVDSnVITDZnamJfNFlRbUlNWUFLWXpaQUhhZjdZODQyelBxY2NUUXhuby0xYTJTbUdBb05oQ2xKbHVNVE1VYzBNMDhOclJZdE9qczJhLWpUeHNxOFlQTjVqLWc?oc=5"
+      "titulo": "Ministros do STF falam em vetar instituto a Flávio ou a Eduardo",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWms5OEJlci14MEZ3a1hvQkhXYm5vZ2NjR0FVMHprdUZFLS14OGpRZ3JDNDl6dEhqYjN4M1R2NTdDYVcxQUh2N0I3a2RiY2RpbFN3ZXRKOHNvdlBaVVdtaTNyZlNKdWp0TE9TSEVNeWRiam1yT0xkOEtmRWdGTUVMSHdheXhtdElZLUViTVVrdG1MbVZSaHNsSXNQSjdtOWI1SzlRWU9ibG05WTB2ZHhxX0Y1RHNmY3BhQUE?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso suspende resolução do Conanda sobre atendimento a vítimas de estupro",
-      "fonte": "PDNews",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMlNVRGFUbDc1b1VNZ3p1aE5aQmtoSGNLYUV2NnZuOC1sMUpkcGJ0Mml0bGJ0SG5KRWlhMHNWMURfMTdlM2dXbXZNazBDUWRrSkYyTmhyNXlFWXF5LWVWZGtpY0h3Nm1Lb1hFT3p3eGt1c3ZDWUo4SHhqdWFlWXVrdjFFOHVIX1BZWEd1b1EwUFlDRU50YUlLZVB1dnNqUEllUkN2TWlETDJrWHFwNjNWdmstcWd4S3M?oc=5"
+      "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1NYNVBDZ2lNR1ctVm1yR3hmMG84UHVmTVNtamdTblhYTTNiZWlkOHBiUTk0c1VmZDBCWTVDcklqUGFtUG5GS3ZnSlFCeGUtZ2lDY1hPeEtXeUlzbll3SUxrX0lyUHhPVnVDSnVITDZnamJfNFlRbUlNWUFLWXpaQUhhZjdZODQyelBxY2NUUXhuby0xYTJTbUdBb05oQ2xKbHVNVE1VYzBNMDhOclJZdE9qczJhLWpUeHNxOFlQTjVqLWc?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVhSTXcwcXFQbkM0NWNsVjIyaVJpdFhhZWIyZWpmX3FMZ3c4YTlEQVFDdXVwaUxveldwU2h3VkF5YllFd1M2cHhiaW5Oelh3ZzM2aEt1M1N0dzhKSjZhYUpzUTl3Z2c3QTdDQjVhVWV5MFJoNWJlenQ1T3NTQ1k2aTRTMWhWcG0tdjJLLXVlRXJEVlpKTlUweWZZdlloczdZQnhnM0xYdU9lVTVZcm0yTXZqaFoxU2QxbFUtd002X3NQcjBTMVA2VWpLRFY3anNZTnBCRW5WcFZ6ejdJUVZQeExwY2g?oc=5"
-    },
-    {
-      "cat": "eleicoes",
       "titulo": "Retrospectiva: Lula vira eleição, PL avança no Congresso e Flávio Bolsonaro deixa o Brasil",
       "fonte": "A TARDE",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWp4anpJTzhIT0wzdVlkMFgxSEZ4Q0t5anAyX2ZTdGdCSHNiRUJ3eWJzWkphY19BODhJLUVvSlpfRnU0eTYzMks5dXVnVXFpWEhfaV9xMW42Z04xajV4aVlrNFdfZHZjSGZ5MHc5OV91TVpxS1hWZGhySzVuaE9nZ0ROaU9TYWZJRUwxY1lWcDZPbUxxTEF0RWFYbjI2d1g5YWkzekEzeDQzbVF2Z3FuRGZyM3Fsa2dJYVlUZ0xFRFlqZHBMVkHSAc4BQVVfeXFMTklVaUR0VmRaTlNtOGRSOHZEYnBtcFJ1VHZQeGs3TTFGT3BCVzR5YXFFdy1RcWRZSm1fUzFrcVJFbkpjS3cyMmk5bEVObVF4YlRtM201Ykp2eW1ydTdiT0JoVGw2QWhRUTZlT3pjb1NMT0JpS29GUlVUcHRKRU1TaV9xQjd5VFV0X1FGYS05akd0SG5qUDlUTmtDUkE5MC15c1RFRTB2b3ZaaFU3RkVMOWlWTHRwaGdPa2lsNllFR3V4SV9MUXRqVDJUN2ZPa0E?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Flávio Bolsonaro diz que eleitores votaram em Lula com “rifle apontado para suas cabeças” em podcast nos EUA; vídeo",
+      "fonte": "NOVO Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanB3azdFRmJsYy14V0NHZDJPWU83eF9FZ280ZzMzdnpXajFURE5ucEZvUGY4RjljZHI5TXFTaG93Ym0xRGFTQXN5VklsQkhidjRsTmJUYmUxU29GQzhQYkVad1ZhcUk1Q2dsREwxcEJLSkMtZ3NGZEl3eGtyX0ZTTTdmRDhwSWtQZ29EcEJRci16UTRYZjlVdlBhUHZYTFVOUE1VTHNBT0ZLdXVJLUdwRVRJOXdINldOSEplX1VEZzloT1I4dHYyNEhLSFlfLWli?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,11 +1536,11 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-24T15:48:47-03:00",
+    "atualizadoEm": "2026-12-24T20:29:36-03:00",
     "ok": [
       "BC selic",
-      "BC cdi",
       "BC ipca12",
+      "BC ipcam",
       "BC igpm",
       "BC poup",
       "BC desemp",
@@ -1550,7 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
