@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "24/12 00h20",
-      "ts": 1798082417012
+      "hora": "24/12 08h33",
+      "ts": 1798112023534
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6463,
-        "var": 0.0
+        "valor": 5.6504,
+        "var": 0.07
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0329,
-        "var": 0.11
+        "valor": 6.0363,
+        "var": 0.17
       }
     ],
-    "acoesTs": 1798082417012,
-    "moedasTs": 1798082417012,
+    "acoesTs": 1798112023534,
+    "moedasTs": 1798112023534,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,27 +305,21 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Câmara do DF aprova criação de empresa pública para assumir dívidas do BRB",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSEpabXpaaVdjdWtyaW5FYkRzTjZtZkh3TGRENHJRa1NaQVBZTFJjN2tnZHg2RGEyd09XU0Z6cXFZMGRWMkJWYWh2WFVmdi01bTFPNjhFRGs1dW9EV2Z2aGRyZ0F1enBRZFVuYml4YXVXczc2bmJUUnM0TWNhdjFxQnBKclZjWXI5TDA4aVpuQkZyb3VVbXNzeGl3aUNIR0o1a1Vxa1JvTDEzcGdFRlhkU2EzZ0tMUTdBbkg0czJtMmhpSXJTa3JuYWI1Z0lERUtxYlpIU0JsUdIB5gFBVV95cUxPVkNnODFmSm1SSmJUMmhMZ2tYelpmYi02QUxkZlFrUUh3MEhhUmRRUUFORDBFSFlhSjVfMlRvV1p0MXplQWlyTG1UV19aUlN2X3JBV0hTNjhsc2pDY2RseE9qVjk4NWJLX1NHMTN4djY2a1Y3NjZFdnRhMEd1YlVDeGVacGlOVnRjVjNWQnJ5VWhYT2Z4ZGNOcGx0X0xGWTR5SGh3eVRISUZpUklCOUNaai1wb3otVENqeWIzLWlpSXVlbWUxSWhRekJ5ODhBZkR5X1JoTndVSzZVR2tnY2NLSnpZeFBVUQ?oc=5"
+      "titulo": "Câmara Legislativa do DF aprova projeto que autoriza criação de estatal para socorrer o BRB",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0hSYmdiYWhSczY4bzk0LXFDYV9NUjRxMUtBUnphOGJOeUNoalFWaDlsSV82NWJ5Z1ZyWEZVWjFuYUNOMDZVYmVZbGJEYnp2bU4zaDl4SHFoUHVadDZpbkoxZUg4a2R0VGRaSU14bjNxd1JrMWpZTnFic3JaUFBEVVpuUVd1LUdySXpMXzNBVENLQnpORGxnU0pXM1B2RHhyOVNRaWpoUjMtSGt3bGVCbVdZWTNsek9xWDhIYUExVUhyZXlTcDRsdmp3?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Agentes da Anthropic podem agir por conta própria - e isso pode ser catastrófico",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUEMzYjcyZnhrVnN3dXNaam8wRHFLbVJOdXlJU2RQaWVQbGlRckhValhHZ1ZDdTRkckVLb1FEYl9VTTJ5LUJRZW9NRGtlU2YtbWNSNkV0SkdvQXB4N193NE5iQ0FuZVVTU21ibkt5SkYwVUxmT0xXRUhRTmRsVk9rOHBfbTV0aHEwRlNtTWdGTWZEbnFTYnIwajJxSng4WGpScnpXc0o1SmlGamw4SHJCRFB4NXZWenNwMXViYVNmMkRpam5vX3NtWG9sbnlsUjVKd2picHp5VjhuNzJTcldrZg?oc=5"
     },
     {
       "cat": "economia",
       "titulo": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica",
       "fonte": "InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHB5V1FUWmwyRm4yQTdzcXVCQ2toZWF3T3JGLU9FMFVfTTRJMXFjSXNPSjd5QkRNX0VFWm0zbkFwakNIT2R4R0NoZmhKT0ZIVHhEbnM3RmJ5aEZwZ0NHTjlSWXhaQTVta2ZGeHFKTDcwNExwTE9MTThtVUZWc1RSRFJvTDRZMDkwcnoySHc5SjRfdE9qVU1jX3ROZS3SAaIBQVVfeXFMTmZGaEtoMF9rbWM5blpiMlRkbGdhVlp6Ry1tc0RTSF9tWFBRUERvQS1HRGJuRjhTSHhFenBBTGU0OVBoQV9LMC15UTN2b1RFbGxVc2dsalFPUk9BZVFRMzVSZHFRRVdzZ2hDNnp3bVdkLW9hdkQ0bkNuRGJVMGZtV01MejdpUmRzMHNZU0wzdjFqMExkTklhXzRkVG5jSzRIMnhR?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Confira o resultado da Quina, concurso 7194, desta quarta-feira (23/12); prêmio é de R$ 600 mil",
-      "fonte": "Diário do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQWdZM25DQVkzUFVLNms4MDdSZjZYTnFxcGppZFJjc1VyaGVfb24zQm51OWZEOHZqRmdxSUhaT3I3U3pJeDFlcnIyWlJ6R0Rqc0dxRGhjYnZUWm56SDBqdnJrU2YySGdGN0M1T203MWhQQU5IS0tKaFBZMnFmRDh6cUxMWmhoQklOZTJMUlVieDdkYldiWlYtVEZwcm14UHJTZWVQQlVnMEt3WEZlUWpPMFQtT05qUEVPR3BiV3J5UzZsazNlNmEwcURycWE5QURlbW5BU2FIMzZDbTZRRnVLZWIzQ2N5dw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Lula anuncia Camilo Santana como novo chefe da Casa Civil e outros oito ministros do governo",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZEhGOWFEWlZTTk9tMkctRm12SEw1bTdIWloxVzBFNEFpcUhqSnE4M0N4UnRkbkppbTN3a2E2ejctU1dGUm45UTRXVGtMYmJ5b0lLM2xRaDZ3SV9Hc1JBNkpoakIyNDhjVWNJc2ZHRTlpNHBpSDZIZkJKd2xDWG41c3gwNUNyWG5oT29WM1BSbDB2LTRMYzVFMENETEZkendfN0NhLXFjMWVsNV8tclEzbER0b2pGcXljRG1sRTBsb2xJRUtYNTh3MlRtazN4c3RmSjdGWW41M3FNd9IB6AFBVV95cUxQbDlXTV8tcXhKdFg3VFVmSDR5aWxBdXNILVUweHYzT1EwUUExRlZwWXRIR2hid2w3T2w4N3h5ZWF2TXpXVWQ1VGJaZVFZWEFCR0FHTHBYWFpudUc2XzdVZFF0WVhveHVYbVhxVUtONF9uSWZCaWJ4emNGUUZsVHJRdEdtcHJsazJCTW82ajNhREZVOEI5U1gzS3VUSFhsaWQ1bTJ3Q1I0Q0FFSm9Wbkktc01taEZNdjM1ZEtTOVRTSGxOdUt6ZUdrZkd6R0JfOWxNM01adV90N0FBc1lrbzIzb2NBU0NuRXdN?oc=5"
     },
     {
       "cat": "brasil",
@@ -335,9 +329,15 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Rio entra no nível de calor 5, o mais alto da escala, pela primeira vez",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWklOcS1aMHZHZlNCaHVlVnhUazBJb2pjMlBBODMzT0s2M0NIQVhWWHJtTDJyanQ1NFU3LVA1MEcwcHp6OWZhcDNLalcxMkI4VnByNmJpSUIxZUNiazIzeEFwNnctRHpvNG1tbjdiTWtOTG1tbXVlNWs2REIxRkVyUm9WZlBxS1NqclFCVjl1akpGRUJ1SkpzONIBpwFBVV95cUxQWE9Kc19tUGQ4TmxWbmk3eWkxcWVRdk8xNXVscEFLZV9ERjBMMTRFUk9lZE9uTkF1Z0pqTkU4eTU3cnVyMG4zRUxsT002aXh0ZlBmQlh0Z3hDOUcwOTZGd3VmRnBYMUFGTHlQaFUtRmd5elBpQjhyTE9vWE1kT0lnakNLS0tpMUNnUXZBa1lBUy1xNkU1X3BUd01HdHlWRzQ3RGZSMUhmaw?oc=5"
+      "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha, na Grande SP",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEtBb2xpMEtHR2lsRnNxN1hXRlRtSmdQNjJaWjBnbGdXYVNCTUo0YjQyNTl0aWp1OUVjZy04WE42cHp4T3JIQm5BQU1vMkJnZVNuZjBoU0pqeDk3UG1XUkVkd29XaS1pdUFGd1ZNMGdYYkRGNjJmdHJqS1ZUU1pkNDNxQi1yZ3BlMnV6ZkltWF80TXdZVnpaSWxBcnJleFJTOHVJeVJLUlpOV01ZZGdDWFh5OEgzZ3dxc19URmlhRFpsSjYyRTgxQ2V6bw?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnMzVTNlZ1pIaVZabExxa2daVUd1bXloZ3E5RVlrZjBuTkY0Ul9IRTFiRWV3dDhNVnVHM2xjeWhRQXVGVVF3ZldCejFaamU4NEw5NFhpcGtReVhJQUM4SmxncDhzTmxNQk5VS3FnWlRTeXhMLTAtbmJqeTBIMFp0d1lB?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "Congresso Nacional e Planalto definem horários da posse de Lula em Brasília",
-      "fonte": "Band",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3JkQzFmZDBOVHRrNXN5S1BOQTRTNjdEZzZnMnRBUmpadmZuMjJReHFudFg3eElSYXRWTjZfSlFtMi1Ba21Pek9YM1dJVVNTVUtUakx5TzBxQlJpWlNuUUdOMTFJT0FIbEZqeEFRajFEbmluMXdWNjVzRUw4NHRMY1Zpbk1wMkM1bUxrcEtZdlhDanJ4Zlp4SmJ4QWNkYXR0RmtkVkJxTEg1aWFZ?oc=5"
+      "titulo": "\"Não é o Centrão na lateral, é no coração do governo\", diz especialista sobre Lula 4",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2NFZkZEUjZ3SzVBeUhZT05OdmlydVUyYnpkRHNtZ1NOV2RTS1ZibGdKSzdqR19iRzg3N1loN01qYVdNZVE3TjhaZTVpbHdGMkF3UHhvN09PQ3R3akQwZm03cHd4RkFNR2ZHSzVYVVdMeGFoX2JSWXVVTkRKT3Z2QVl5OXo1dnJSX2ozV2w4MEpraVYxdktQdnZSazJDRGMxMzVGaFJwNHlNTU83TC1EVWNEcDN1T01ZSlVj?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-24T00:20:20-03:00",
+    "atualizadoEm": "2026-12-24T08:33:45-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
