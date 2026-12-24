@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "23/12 20h02",
-      "ts": 1798066928967
+      "hora": "24/12 00h20",
+      "ts": 1798082417012
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.642,
-        "var": -0.01
+        "valor": 5.6463,
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0262,
-        "var": -0.3
+        "valor": 6.0329,
+        "var": 0.11
       }
     ],
-    "acoesTs": 1798066928967,
-    "moedasTs": 1798066928967,
+    "acoesTs": 1798082417012,
+    "moedasTs": 1798082417012,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,21 +305,21 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "IPCA-15: \"Prévia da inflação\" tem alta de 0,67% em dezembro e sobe 5,08% no ano, aponta IBGE",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHVZWnIxaVlYNVV3aGg2UlF5YXlNVTM2cWpyLTJQWTJxRW1xR0JneHBYS0Z1T1VVM3V0UlhUY2ZLdk1wMkh3a1hZUzdWQl9ueXl0R2otOW5HWUJGSDVGbHEwTXNCeTFyNDduZlAzNFRYU2VEWnVsWS1heFE0SUJRYzFuQnJULV9zTDZlYm5kVjNhU3BTaENrVC1RczRmWXRI?oc=5"
+      "titulo": "Câmara do DF aprova criação de empresa pública para assumir dívidas do BRB",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSEpabXpaaVdjdWtyaW5FYkRzTjZtZkh3TGRENHJRa1NaQVBZTFJjN2tnZHg2RGEyd09XU0Z6cXFZMGRWMkJWYWh2WFVmdi01bTFPNjhFRGs1dW9EV2Z2aGRyZ0F1enBRZFVuYml4YXVXczc2bmJUUnM0TWNhdjFxQnBKclZjWXI5TDA4aVpuQkZyb3VVbXNzeGl3aUNIR0o1a1Vxa1JvTDEzcGdFRlhkU2EzZ0tMUTdBbkg0czJtMmhpSXJTa3JuYWI1Z0lERUtxYlpIU0JsUdIB5gFBVV95cUxPVkNnODFmSm1SSmJUMmhMZ2tYelpmYi02QUxkZlFrUUh3MEhhUmRRUUFORDBFSFlhSjVfMlRvV1p0MXplQWlyTG1UV19aUlN2X3JBV0hTNjhsc2pDY2RseE9qVjk4NWJLX1NHMTN4djY2a1Y3NjZFdnRhMEd1YlVDeGVacGlOVnRjVjNWQnJ5VWhYT2Z4ZGNOcGx0X0xGWTR5SGh3eVRISUZpUklCOUNaai1wb3otVENqeWIzLWlpSXVlbWUxSWhRekJ5ODhBZkR5X1JoTndVSzZVR2tnY2NLSnpZeFBVUQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "PF indicia Paulo Guedes em investigação sobre fraude com criptoativos",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1Y0Z0J6Wk50aENmQWxMWmRjN0k5OWJKVER5VzRzTWxUZjZ2VkZ5M1JwVUhQN3RqakZISlRZbUtpQ3E3ZlQ3ZW5FX21ZdDVMdWtsZTlqd1BwZVZwd3pJNVZMRzE4SVdpZkNyWDBabjIwaTMyd3h5M0FmQWhrX0U0czFtX1F3YW9FbmdpTTkycGd3aF9NQkxuZXFjaE1CQkZ5SjE4dno5UURaYXYyWnRETkNn?oc=5"
+      "titulo": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHB5V1FUWmwyRm4yQTdzcXVCQ2toZWF3T3JGLU9FMFVfTTRJMXFjSXNPSjd5QkRNX0VFWm0zbkFwakNIT2R4R0NoZmhKT0ZIVHhEbnM3RmJ5aEZwZ0NHTjlSWXhaQTVta2ZGeHFKTDcwNExwTE9MTThtVUZWc1RSRFJvTDRZMDkwcnoySHc5SjRfdE9qVU1jX3ROZS3SAaIBQVVfeXFMTmZGaEtoMF9rbWM5blpiMlRkbGdhVlp6Ry1tc0RTSF9tWFBRUERvQS1HRGJuRjhTSHhFenBBTGU0OVBoQV9LMC15UTN2b1RFbGxVc2dsalFPUk9BZVFRMzVSZHFRRVdzZ2hDNnp3bVdkLW9hdkQ0bkNuRGJVMGZtV01MejdpUmRzMHNZU0wzdjFqMExkTklhXzRkVG5jSzRIMnhR?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Empresa brasileira fecha acordo com Mondelez e prevê relançar Ping Pong e Ploc em 2027",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1E0a0dnSUR2bXI4YzJfN2JlbnBQN3dlUzRsSEFHSUVUTk9tWGp4X2NYUENvMFZCODVUY2RpMjJXb2sxTXR0VS1iSGhEaHZDSVgzTzNiVjQzMTFCbHZJUmkwa3FvaWdvR0VFTXpKbHlta0hXeUk4SmMzVTZWZjRRQ0p3MUNPb2RwMS1JUGx1dDMySGxSSjdpNkxzWFcxMkllTXZDdHlkejNsdjN5UVNRM1RJYl90UVBVVTZRdGFJU2FXcWd5Zzlac0hHd05Od3JVU0F6T3BxN0RSUdIB6AFBVV95cUxNYURFN1NGbXlETnRYM0w2OGpKWTk5NFNjSU1kdWRiTGhhMFdUVnZ6YTZsWUdVejVmWENRNzJMYTZWaXltVnpYOXIyOFNkUEZnLVZyNzlYT0NRSlNNbDBuQmNLS1IyQ3pxRmczNFNxSjNsb25aalZVZlFXbi12SWtrZk55dG5ZX0tHcEkzQnRrM1h3eWU0b09TdTF0a3N3QmtTcE5XZkQycXF6c2IzdmlDMkp4c2dMVHItSjQyUldhVW9TcHluOEhiTGJodkJnNDhxYjFyWkZXSjBFMFQ2UG1CckdRb2NyUXJE?oc=5"
+      "titulo": "Confira o resultado da Quina, concurso 7194, desta quarta-feira (23/12); prêmio é de R$ 600 mil",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQWdZM25DQVkzUFVLNms4MDdSZjZYTnFxcGppZFJjc1VyaGVfb24zQm51OWZEOHZqRmdxSUhaT3I3U3pJeDFlcnIyWlJ6R0Rqc0dxRGhjYnZUWm56SDBqdnJrU2YySGdGN0M1T203MWhQQU5IS0tKaFBZMnFmRDh6cUxMWmhoQklOZTJMUlVieDdkYldiWlYtVEZwcm14UHJTZWVQQlVnMEt3WEZlUWpPMFQtT05qUEVPR3BiV3J5UzZsazNlNmEwcURycWE5QURlbW5BU2FIMzZDbTZRRnVLZWIzQ2N5dw?oc=5"
     },
     {
       "cat": "brasil",
@@ -329,21 +329,21 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Prefeitura do Rio aciona protocolo crítico de calor extremo pela primeira vez na história",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdkptdlFSbzJ1TEM5ajJoS09LOU5Ia05VdUVMWnZWR1pYR05HNmd2MzNJNFVpeVZvQ0RQRGdwbnNuTWJtOUlBZlZiemd5ZGZnQ0Z3MVR6eEVFWXR2YVVHOWVOLUtvcmlvTVhGT1lBQTJsbV9YNG5BM2d0Qms0emMyQ1ZpMldZalY1ZkZvZlFCNGJsSkRxTGd1TE1OYnJzbVpJZ2lnVjBFVS0tR2NPYzBNSUV6cHU4WnQ5Y21oeEZMdE5aWk9sMUIyQnN1dU1CZU5lZXR4Y19n?oc=5"
+      "titulo": "Trabuco terá na equipe economista ligada à Open Society",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdkJYN3FHTjhVODlSWTItUlhxUmxHV256Tmcxc1dQVExDMWl5SzZaeWhuWGN4bjFvZ0pRQWYwS20yMWN5cGxYdGtjYWFpbnJWVkRFZVhJcWN2M3BUNlp2QTBzel80YVVROW5sTHZyZHEyX0IyblB1ZDFKNVlFR094NFFzX29ZdzdBRnlPRlJOSnZxUHRFdlhmSHRxX0JXTkh2?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Deslizamento de terra na Grande SP deixa 2 mortos e 1 soterrado; adolescente é resgatada com vida",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkhUZHBVSncxN21Hc2JBeW5uODF3aEtyX2VKQ3R1QWdkRnBSTy1VbUVMREFobkdKM01zRXVxMWhhMmFwWFdXNTM0bnY0dTF3dkVzUVo5ME9FRk5hWE1CVGZGb1oxTUNSYmhCT1Z0Wm1LR2h1YXlvYWw1NGRFM3Y2d0l1MzltOFRrWGNWTWt6REwza1Jwb1RmcE9iMDVmOXg3eUcxT05DQkpTTEViaXJyYWRmU0xqUzNfRVJFNU5xSEhYVFFaWURmMkJFRWpRQdIB0wFBVV95cUxNT1Z4Z1dNeTA2UWFZLXBXZVNKMW1IQ09EZUdSQnRtYmVURVloNkljZVN2Zl9QeE5LMzd0a3RHOEhBcEEzOF96Nl9tY3A2SC1tZzVOYVFYTHNEemE2bHRTaXlveVJQSUx1UU0zZ2dvR2NMVzB6YjhpeXFfTTZKQi1GcloxR3BMeXpyVS1hVTRjWDFHbHA5MDZ1cFNQbTZoM1JEYjhGR0hMYkFUa0tGVEMwUWxNNUZ5d1JQWmExZ1ExRHBrd2JkcU1mUFFILVM1UGtsTlF3?oc=5"
+      "titulo": "Rio entra no nível de calor 5, o mais alto da escala, pela primeira vez",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWklOcS1aMHZHZlNCaHVlVnhUazBJb2pjMlBBODMzT0s2M0NIQVhWWHJtTDJyanQ1NFU3LVA1MEcwcHp6OWZhcDNLalcxMkI4VnByNmJpSUIxZUNiazIzeEFwNnctRHpvNG1tbjdiTWtOTG1tbXVlNWs2REIxRkVyUm9WZlBxS1NqclFCVjl1akpGRUJ1SkpzONIBpwFBVV95cUxQWE9Kc19tUGQ4TmxWbmk3eWkxcWVRdk8xNXVscEFLZV9ERjBMMTRFUk9lZE9uTkF1Z0pqTkU4eTU3cnVyMG4zRUxsT002aXh0ZlBmQlh0Z3hDOUcwOTZGd3VmRnBYMUFGTHlQaFUtRmd5elBpQjhyTE9vWE1kT0lnakNLS0tpMUNnUXZBa1lBUy1xNkU1X3BUd01HdHlWRzQ3RGZSMUhmaw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Congresso deve retomar projetos polêmicos em fevereiro de 2027",
+      "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEhMLVVibUwzXzhsOURyNzJmMTdwaFZ6ZzRraWZuZ1NYZC1sUDgzWTROY3RSdk5GaFZHOTZtVjIzTXUyblliSmxfbzQ2RW9hV1p1Uk5ZT2M1bTAtTVdjQ29VR0tya2duR1VkcTFvYkJRX2NmS0I0Mm5acnNxbVlyVGNLZzJqNVhmclE3bDF2Y1VaTE00RW5INDdzZC1qMUttWmdURW1GZ1hlaF84S2JVM3c3dDVrT1ZSa0xBZHBHTWNCdlVLS0I2eWx3NmpCZzJNa1QtWTlabw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1NYNVBDZ2lNR1ctVm1yR3hmMG84UHVmTVNtamdTblhYTTNiZWlkOHBiUTk0c1VmZDBCWTVDcklqUGFtUG5GS3ZnSlFCeGUtZ2lDY1hPeEtXeUlzbll3SUxrX0lyUHhPVnVDSnVITDZnamJfNFlRbUlNWUFLWXpaQUhhZjdZODQyelBxY2NUUXhuby0xYTJTbUdBb05oQ2xKbHVNVE1VYzBNMDhOclJZdE9qczJhLWpUeHNxOFlQTjVqLWc?oc=5"
     },
     {
       "cat": "politica",
@@ -371,9 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro diz que eleitores votaram em Lula sob ameaça de armas",
-      "fonte": "A TARDE",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWi15VHNNMnpwNi1fSnJRdENjSkZHZGNNNDRhMnR1UmozVHZRelJxbnFCQWdhUExkRzJQcU9ZSWNQbTI2OVhkQnJmS0hFdlhnbzl4RlRJRDF5dmg4al9QMTFMQ29Jak9xZzJzQklZbzBLeHkydE9rZnFWZGhjU3dnSnFXTGJhN2JDRmtHTnZDTXNRMUE0ZVJLdzlNcGk0T09GSXJlTUJoSEdqYUwxQXfSAbYBQVVfeXFMTl9yVVZqTHVLQlRDR01hanE5YUxvYkdKVVhfUFM4UlYyVGUzYTJ1QTVrVk9KdUlZUm82NFozanFaZll6S2NRcXlpd1NHdjA4VHliRmU0VGU0MDZKem1hZlk0YUYtNExmWE5DcFc1RHpHSDBsTmY5dWIwOTZ0WEZZbEJyblk0X19KQWdxY1UtWnFhamh3UXo3Wi04SnNHdmVnaFpiU1c5dmxhTURTWGNVM2xQcVREaEE?oc=5"
+      "titulo": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVhSTXcwcXFQbkM0NWNsVjIyaVJpdFhhZWIyZWpmX3FMZ3c4YTlEQVFDdXVwaUxveldwU2h3VkF5YllFd1M2cHhiaW5Oelh3ZzM2aEt1M1N0dzhKSjZhYUpzUTl3Z2c3QTdDQjVhVWV5MFJoNWJlenQ1T3NTQ1k2aTRTMWhWcG0tdjJLLXVlRXJEVlpKTlUweWZZdlloczdZQnhnM0xYdU9lVTVZcm0yTXZqaFoxU2QxbFUtd002X3NQcjBTMVA2VWpLRFY3anNZTnBCRW5WcFZ6ejdJUVZQeExwY2g?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-23T20:02:12-03:00",
+    "atualizadoEm": "2026-12-24T00:20:20-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
