@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "25/12 03h10",
-      "ts": 1798179003198
+      "hora": "25/12 10h55",
+      "ts": 1798206900566
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.642,
-        "var": 0.0
+        "valor": 5.6474,
+        "var": 0.1
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0451,
-        "var": -0.02
+        "valor": 6.0431,
+        "var": -0.05
       }
     ],
-    "acoesTs": 1798179003198,
-    "moedasTs": 1798179003198,
+    "acoesTs": 1798206900566,
+    "moedasTs": 1798206900566,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,51 @@
   "noticias": [
     {
       "cat": "economia",
+      "titulo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "China ameaça EUA com \"contramedidas resolutas\" após Trump sinalizar apoio ao controle de venda de chips",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQazZ6Tm1CMjg5MTR1UHc5T2Q4Wi16YU9yYnNraEpjbV9peWRFODZ5eEgxNVBSdllWS2RvN3lCbTZJM2hwNC1YMjU2QlVxY0V1RW1ZejdyT0U5MlRFbEVVMUR4WVFKTVZtT1llM205em0zdU1qV2pxaU9Eb3R2LUtFaDV5T1o5UWp1QWhkemdvYWc4alVZWXlLamZ3YlpQeHZDelNqOVdhbHBsQzBhbFQyb2RiZnlCQWZ3cWRzSV9yYXVPUDczMW5FeVJkZHYtdUxGUnlBMS10NHBDRnMwOGZpaE0tQWMwc2p3ZGZqODMtWE5fQQ?oc=5"
+    },
+    {
+      "cat": "economia",
       "titulo": "Celina sanciona lei e criará estatal para gerir depósitos e ativos do BRB",
       "fonte": "Metrópoles",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMzNhWlNaUXg5WXlIYkU5bVJPQTZyVW44VEpjam9SNTFJWk5mb2pQdjZ4UW9McU9NN01YdkxENzJsVjhGeTJLQk1yTFEycUFhSl9tQTdSVjBndnhSQ2M4YmdJdUpSbENxaTZVV2owLVhtVDNhRzFMYXRlUG5OVXVJY2NubUlZTXZuMkp2RFJHelZrdzd5aWd3RnVxeDg3RTVJT2IwUW1nVlk3djktcE92aHhUZEljYTd1UEdEYzU0Snc?oc=5"
     },
     {
-      "cat": "economia",
-      "titulo": "Trump diz que assinará lei que restringe exportação de chips avançados de IA",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR3BVcTNONTFiUV9rVDBnd011TEdrMHlBQUUwMlZhSVVpYmxKckhneEFsZDV2Sng2cVhzWUxvVnVzR1h5MmhmX1ZoYUJQeThncWE2UkF6dW5jQUxUMWFjNUt1LWlDNEpaX1Y5eHlJQXFWUC10b1dRNlF1YWY3QWtlNG9RdU54Z1lnOWRpb1J3S25wRUdzQ2JMNDJ1Nlh4NlpjUG5WWkdLN05jNWNrM3pWNEFobThlNFNaUFIxQ1ZlSWVtNE5WSnBwMzdUMWw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Aposta feita em Salvador fatura mais de R$ 412 mil na Lotofácil",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXpSOXFaNHhCMHk5bURxTG5JbjNJRllCQUxfZkV5aW1tT2llem1ZN016VTVFd2gyVzFmcjZoWHlDU1BQVGs1RWhOaGkzWFhZU2xwV2o5LWdBNlRWd2tvXzFhVDY2aVNORWdtTGdfM2I0WlY5bVgxYWJKdXdZR1hCTGdreGZIcmNuSXNuRzdabl9pLXfSAaIBQVVfeXFMTnZmN1FrNXVscHVfUE9LWUpVVlpId2NHenVzcTJUSXNTUDBwMXZXMUMyYnMya2t5dUJJbDRoaHNhN0lCRlV4UmhwbGdJOGxHczhWYl9xdUJiRUNxUGJ4TnBuUThSQmlWOEVXTC1MOHFEQmVVbDhJQUJEMzh2bjhCTTNRMjBxUlZEbFpBZ1BFbDFKZWNPdkxQZWNuVnk3Tnp2aEJR?oc=5"
+      "cat": "brasil",
+      "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUNJcjc4dHg0RVRqSFQ2U1RqdkxRbGhsLXY2bC1LQ3dTaEFJOEl0M3Y4LU9uOGtJMU5ZTjJUdGpMdkpqb0xRaExCWnBXM2kxTXc1Q0hCeVpVeDhSNmVTRElQM1NnMVAzamEtYy1NMERlX3BuY0JYTmJEMWVqdUNQZzZJNXI4WVNwWmNfM2pVSkItUmp6ampxTjd6bEVxVHB4aFE1em44UG9lNkIxX2xRSUlhUXNuSm0zcm1GUjdn?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Em pronunciamento, Lula admite custo de vida \"alto\" e reconhece desafios na segurança, saúde e qualidade do emprego",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWktVQ1d5ZVJLU0l3M09CU0tpYmh6RnZKYkhteEFUTlZSZGdONENEZEF1NnQ0R194RFZGU24yaFB3RGxDU3dfcjRJTmRtdE1UUVZ1MEN5b1pNR3gzZkJweDVRSGpvX1lRcGpmcHdJcm96UnhzM1dwOVMzeWp0TVJXQW8tOWVSQkRWaDdSTWpDTTFpcXptYTdlWUZxNjBQMExQSUUwTjJ0YzU0bzhxTjNUQzcxeURXMzZ1UHl6SkEySlhZcldmMXc?oc=5"
+      "titulo": "Alinhada ao governo, Laura Carvalho defende ajuste com aumento de arrecadação",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXVPdjBwOTFLOWhvSmF4ZFlXc3ZfNWpuWW1HQU9wQXlpcHVRSF8xUWU2bVBMWHVYcVJLZXFfUjBTbHNNelVfWUlwdkQ0clAzY2RfU0FHZmdEZlhKSUlWaks3WGh2aVQ1R3N5NS13NkF3ODFRcnZhdVJ5V1UtU1hSVU1aZEhFbURtSXREV2RxcV9FWC11aXBIVHhBYXc4VjBpOTRvV1NiZ2tZWlk4ckVRcFdodmdWYThfWHNvbQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Papa Leão XIV celebra Missa do Galo no Vaticano e pede que 'paz do Natal' chegue a todo o mundo",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWG0yMmowUnJpdTNZdnJWdUg0b21yOXRwa3JHNzA5LXZzaEhNbXNxT04zQUxMMEtYeEEwMUFzWktQQ3VzYmVuNzJQR2VMMkRhZndBSTE3MWM5cFNjOU9UN0c1N2dBR2hCaUNaWWs2TzlJOU8ya1l3Tm5LeThLdDNqUDlPMWZMbl95NWtKNnU0d1VtUmhKN19uYlgwMmNxeDNfMkhMT3Z2LUFqUkt6ZWllWFI2dS1aZDRCcWtHRldOc0dvcElrN0gwNGUzVW9UeHUzWGUyRjliNEFGNkpwcC1LSTRR0gHwAUFVX3lxTFBfZFRxRmVUUmo2XzZ4Z3RuYlNQWmlkTkN3dHFVeHZEZDZEZEphalpSZ1lNVHBiZ2xJV3JBcHlRQzRxSjlsWHRKTjBsRmVZRUI5MThlR3BzZzJnYlBzRFRJQXJnbGxUWnVobE9zdmxmaVVfU1V4TFJOckU2VTgwR3ZmYVlSYzlfUFdDU18zd2xsYzA1WE9OX2RmaC1IeUdCODlBVy16MnlLcE5oMWgwMk0wOHlyMWxBMnBaUWFfeXR5YUh1cFh2SVpGbklEWFM0amVrMmdLblVSZUhTUlhRNUNsMmNNLWxHQWlTZU01NGtheQ?oc=5"
+      "titulo": "Desabamento de casa deixa pai e filho adolescente feridos em São Paulo",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXBnVTdyX1llMlJTREpkZFRDSVpRbm1mODRjNHFVdXRYTFFicFd6TmRXUVk1d2VZdXZ2blVPanFsbjEwbVhOY25VRDYzb0F6VDNzeFFxTDRxMEEwdkZKNUVsZUhWMGdVYWY2ZlQ3Ukh6amdkb3FRQlZ1Q1dFNHhldHZndWlSVTRQZ0dkN0tSZktPOGUtSEd5ZnE5T01iTlV4R2lNNnR6WVFrTm1nRWZLS2hidC0xTG55aV9VcmZ0TlgtakpidTF5Y2otblJtSngxV1dzMGNmNlE?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Cancelamentos e atrasos de voos provocam tumulto no Aeroporto de Guarulhos na véspera de Natal",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3ptZURpRDdtYnEybzg5MzJzS2N2aGxTa2dqMWRYckduMXIzQ0lIeXlfbXNBWU5LY0l2dTNDSDAtU0UtaHJXMlhfQUFpaEdxV0VPVTNuYVVPMFZwNXVDZWhHeVhyMU43bFc4SzhfbkJvdWV5Y3pJRW05dnM3ajJVS1lNOUFKS1EwTER3dmVlTFFPV1YtQVVHS1FOV1hrUDlNWmRHNUdPZ1pHWGM4UmljRUdPRzB5SWh3STdQYlhGMlZBcWk0dXpv0gHMAUFVX3lxTE1fY0xmU2hVc3RLZTVjamx6ZTVYWTBTUlEzbng2bk9KTEpieXJIakRjTVN4THA5NDlFX1hHejF2U0VIT3ZYRUhvdjYwWXU2RXVNeTZaaTUyQTgtZjYtV0FJMFBzcTZRbDFkQTdqYjFqZy13WHhzNlhBYlNRM1dXZ2J5dkRCYkdlUVdWWW9RYy03bTU3ZzhETjVYR05jRW1KVjRuWU1uVXFnd2ZlT1F3ak5iV0JDSkVEcWpCdEJ3SjltNVFNYWpuSnFuaGYxcw?oc=5"
+      "cat": "politica",
+      "titulo": "Lula acolhe deputados em ministérios e aposta na Câmara para blindar governo da oposição no Congresso",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTGZfLXNfcEdJWndkQXBWVG04VW10dVJBOEgzTXBvbmlNc24zTjM0Ump5RW5vZEZvWlBJTGlyQ0FYLTBERDRvc0tQcmVoSzUwQU90TE1BUUFkUlpubkYtVk9STnBlN2FndE50OXVXU2otYWJLdXNFRUl2U0dSMHRzcWRYcHRfVDd0YmRjYWczeFhabDJEYVZXTk84ckRxcU8tSWdKcVg0VFFBSEhYYWc3NmczSk1KVnBLbEQxbkRoNjVCOGNXUkMtMElsYi1KQkJZMG5lUUpEMlY3aUhVWU5lVGR6aTRVaU5wQjZabkdDN3Zhd9IBgAJBVV95cUxNa0tUTEVOTWFwOWg2VlgtWUVZYVI3S2JJUVRySkdIU25tUzZJVmFDU2RtanlMVTY0Q1dOQWQ4T1U5SlB3eXpOeExUY3R1Nm1pX3NmckQyVS02dUdaSHFnNDBaRDM1endJaTZkYmFyZ3ZkMTFBeS1MUmVVekQ2cDlhR0xwemt2OHNFdGpHRDB4emtQOTVSbnBBN1Zoemp6NDZQeWJNY05YMFBmMHpkRU9KLUpoQTRnX0lOQnROSXBvN0pIVVR1aW1VbktnNnpjSzBQSmpIRU1weWtwSy1OT01yR2Ztb1hDbUUyXy1FNHVHOEZwbnRoQ1picEE0VVk3a1RG?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "PL salta para 121 deputados, e Lula terá Congresso mais à direita",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0JXRjE4NUxsX0twZi1ncURBd2t1QzJ1RmNma3RaVGJ0Y0VxT3U3eGZ2YnM2Y0dFaTljSy1STF92QnY5QmYtTlRxaWdKb3RvVWVTTTR1ZEJFTHUtdVlMZ2RqaUdZX2hYcEN1RGZFTGJ4NWN5UnlBYXJDYzZWcFNtcXQ1XzNtUlR5QVpabXpRWWJ0VHdVT3FrT3pFRUxvNXVYa3d6LUQ1TTlBS05aa2tzd3VHUE5RYldQ?oc=5"
     },
     {
       "cat": "politica",
@@ -346,28 +358,16 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd094Rm1waUJjTDdQUlZQZHpUVWRpeHpCUEl2YmdVU09va2JoYmR1UTVzR3AzZFFuZks0YTVIQ18yLW5CZ1k1RS1jM0pTV2ZCdTBjV3RxaUs1R0dmMFh5bjhoS1B1X3BWX3dVT1Z6UlZNVWRUc29TZGRjdHB1Q1ZRR3V4VkJNNWhaTVNWZ0ZFQTJZMU9Ba1dMRjYtaVdrRjk1T3BmTmhwWl80OGF0WVo2YmptRG1sQ2VuMHQ4MlNia04tWjdLc0lpZVBobG42RTNTN1ptTkJUZEZjUE5zUkVWLWQ1SjFJVnBuWDBj?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Ministros do STF falam em vetar instituto a Flávio ou a Eduardo",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWms5OEJlci14MEZ3a1hvQkhXYm5vZ2NjR0FVMHprdUZFLS14OGpRZ3JDNDl6dEhqYjN4M1R2NTdDYVcxQUh2N0I3a2RiY2RpbFN3ZXRKOHNvdlBaVVdtaTNyZlNKdWp0TE9TSEVNeWRiam1yT0xkOEtmRWdGTUVMSHdheXhtdElZLUViTVVrdG1MbVZSaHNsSXNQSjdtOWI1SzlRWU9ibG05WTB2ZHhxX0Y1RHNmY3BhQUE?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "OS \"JABUTIS\" DA POLÍTICA E O DISTANCIAMENTO ENTRE O CONGRESSO E A SOCIEDADE",
-      "fonte": "Correio de Corumbá",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR3kwSl9JQkpoOWJtZE81SkhidmdKZXczZmZsNlBNNDhwTFpMS2tKeVNFSGpHbzRLRGRVcWo1WGpmb1F0a2pMWldBQXN0My1lNmtISjZCemJfeXNmT3pCVHhRSUtMXy1pNkFGZHZTY1YwNGF0aW5aQnhQZy02MWpiN0F3Wl8xUm5wMUVqMHVnNHV5MzZHOG1CZVJxc0lOY0dkUUZzMnpnVzBDUTNiOVcyanA3ZWhZWGp3VzBJNWVKZzVDZ2Ew0gHEAUFVX3lxTE9kYjFOTWNxSEZYVjhkRUhwci1qcVRHcFdKc0Z3eDc0a1YteDZWWXZMbmY1NWh0R2s4cG5WdXk5dWo2bGQ1RkM1b0s0RVF1OEdXSWg3dkZPWGt6NHI4d2NUZURkWS1mcHBzLXczVlkyR2UxYnZGbVAtVGtwblpnTDdDVnlLVTR1SmZOelB3bzNMU1BHNDR2RjJNQUZHMWtZdXpaTF85NkFFbmd4ejI4NThVZUNpaE1ycjhobjRsQmtoZFhqdHQ?oc=5"
+      "cat": "eleicoes",
+      "titulo": "A Hora: Quem mais ajudou Lula a virar o jogo contra Flávio Bolsonaro",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYktSdXhXTEphdlFER0ktMWpHMm9IU0I0STRpeVNKamVfN1pDdnFETUdUVUdrRGxzeG1ldVhGVHZ2RkhwRTJENUpqeURlRHZtak5QRjhQY0Nzcnk0YlVEYm00U1ppTnlLd3NFSk4yMU5ZMmtDcWNUdVVVUmd5ZlNFR1RDWG9Uc21fOFhLRzNoT3FhaHliR2ZxN3FIYkpuendXNEMwZUdfcUduOXV4YVhCNjA1U3o0NUNxa3cxT29TbHZOc2lKcnp5bg?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Flávio compara vitória de Lula a gols de mão: \"não vou aceitar\"",
       "fonte": "Congresso em Foco",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGpBak9tLWpKR2Vtbk5mWl9EWkxJRDdwS2FCSmpjSWNkUEpwODU1cnpSTmtBQTJwc0h3TVJ0VTR6MmlENlYtXzNCTGJOX0VnWjNSckttM0dXOU9IcWpBRl8wdnk0aDN3dVZ2UGFpLUoyRWhMQXBBaHh0YVpyeW9JTlRfTXZZVElSSllYdTFwNUprVjMxbl9iVVJUa0pja21qSDhZREFmWU9WcHE1amV1MA?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Corregedor do TSE admite ação de Flávio Bolsonaro contra Lula e Alckmin",
-      "fonte": "sentidohorario.com.br",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUjNESHNtQVZBOFhxbzduNTVwLVRVYzE3UFFibDN3X2dBblFoUzBnaU9LazRHTHg5RDF5VjZKbmRDTHhMemlsTjZQS1NqckltazJRemxVREJwaDlVM1VXMjJQU0R5OVhPZHVpY1d5VTAzNjd0VXhjMVhlVTFLT09VLVZrTkdkLUh2N0JCWWx3cnZJN0NHdnNpbXVDQ0lZdDR5aGlWbw?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-25T03:10:05-03:00",
+    "atualizadoEm": "2026-12-25T10:55:03-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
