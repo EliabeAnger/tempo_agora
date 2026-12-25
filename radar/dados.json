@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "24/12 20h29",
-      "ts": 1798154975132
+      "hora": "25/12 03h10",
+      "ts": 1798179003198
     },
     "acoes": [
       {
@@ -244,17 +244,17 @@
         "sigla": "USD",
         "nome": "Dólar Americano",
         "valor": 5.642,
-        "var": -0.08
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0459,
-        "var": 0.33
+        "valor": 6.0451,
+        "var": -0.02
       }
     ],
-    "acoesTs": 1798154975132,
-    "moedasTs": 1798154975132,
+    "acoesTs": 1798179003198,
+    "moedasTs": 1798179003198,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5"
+      "titulo": "Celina sanciona lei e criará estatal para gerir depósitos e ativos do BRB",
+      "fonte": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMzNhWlNaUXg5WXlIYkU5bVJPQTZyVW44VEpjam9SNTFJWk5mb2pQdjZ4UW9McU9NN01YdkxENzJsVjhGeTJLQk1yTFEycUFhSl9tQTdSVjBndnhSQ2M4YmdJdUpSbENxaTZVV2owLVhtVDNhRzFMYXRlUG5OVXVJY2NubUlZTXZuMkp2RFJHelZrdzd5aWd3RnVxeDg3RTVJT2IwUW1nVlk3djktcE92aHhUZEljYTd1UEdEYzU0Snc?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Projeto na Câmara quer tirar de circulação notas de R$ 50, R$ 100 e R$ 200 no Brasil",
-      "fonte": "Diário do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa3dJaUtGMGxwTUs1MUxaNDRGZkJlVWN4UlpwZFZCN093ck82VC1Edko1LWpkdlM5T2U5elNvbHNjRkltdXZaSjlNZENFYmNxTDJNWWlyaU5RSk01WTFhU3FObHdHS0FEVlZMczExMmtQc3VGTkR2SFBXQ2hpd1VqQWQ3Wk40N21JeEIwaTI4dzE2X1VfbXQ0MzJGYjRjeE1aYm9QSGhyZEg4R0hvcmtaSTZpMkZpYl9XUC16UXBkZlhLYWNtTlZac2NiTWo0SlhtNDItekZYZTR5dWM?oc=5"
+      "titulo": "Trump diz que assinará lei que restringe exportação de chips avançados de IA",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR3BVcTNONTFiUV9rVDBnd011TEdrMHlBQUUwMlZhSVVpYmxKckhneEFsZDV2Sng2cVhzWUxvVnVzR1h5MmhmX1ZoYUJQeThncWE2UkF6dW5jQUxUMWFjNUt1LWlDNEpaX1Y5eHlJQXFWUC10b1dRNlF1YWY3QWtlNG9RdU54Z1lnOWRpb1J3S25wRUdzQ2JMNDJ1Nlh4NlpjUG5WWkdLN05jNWNrM3pWNEFobThlNFNaUFIxQ1ZlSWVtNE5WSnBwMzdUMWw?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Governo do DF criará empresa para socorrer BRB ainda em 2026, diz Celina Leão",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHFrYU0wQTZZUnA1WXhjVXBTNDNtR1Zia0t5aTJqZktvU3NtSllqMmZ0VXdKbnlLaG4zZHl0VXp4eDZSLTZsSUNMZEpCVDY0UkR6dUs4Q2p0aFBBNTRsbC1wQlZ2ZE9GSVMwUUNVb2dvQUE5ZGVXM29qdGppWWRjNmk3XzZXemlWUXc5bVJTTURtVjZ4eW1XaGM4SFVLUTdOWUZKUTM3THFpSjZGQW9QUTIxWXc2ZWpvZVMtUUZnQjRiS3lfbzhtdXdJSXlIOGQ0V1ZjQkd3YnVMUQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Ajustes fiscais ou gastos como solução? Como se divide a equipe de Trabuco",
-      "fonte": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTUhTbXp3QXYwdEItWjNId1AtelBpSHhKakZYcXE0MElZM2dVaV9kNXNqV2JfQ0Y3YjJsY3pCXy1Wdmd1aS1iUXUzcEpNdTZYRVE5VWFhMlF6TkNZNWZtbk1fUdIBaEFVX3lxTFBTZ2pHQm5jRFBZeC1ZUENBMmRraVdiZWNQMkc2YlNoQlNWRm5oRWphb2thc1RWeGVyeDdzYmVNSmpQRUJHTVpIYTJLdmJvM0VJUVdTZ0VKUlZOWS1uQUtwRmhGbHdxc05m?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Cancelamento de voos em Guarulhos deixa aeroporto lotado, revolta passageiros e tem presença da PF em SP",
+      "titulo": "Aposta feita em Salvador fatura mais de R$ 412 mil na Lotofácil",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeXh6ZzVlaTJvdzE1ODRXQVdPeWJRaE5xWTE5OFQzOVBhOFYxR28wSXU4M00tUFdrYVdIUWRjSHYxRDZKeUVDU3R5OUc0ZUV2QWltaXpIY1N4U01CeFM3OTBOMWJNT3doWjM1RWJtUXpocHpPeVlvc1B3RnBFMFUzaC12NFJKSnRUdm9ybk02UUpIbFRFYmNBcWZncUlwcDkzckw5UFYzSWVZMl9IOVdubmtibk40TzhpMXRNWnJyVXNJSjVIcktNcklOR2k0bFF0bThid2J0SzAzZDM2SmFZaXlOcEhpcmxDcEI0RnBfY01hU3c50gGDAkFVX3lxTE5lcWROUkJpbE1PX3RFbjBCQmxVWVdqa1JOd21VOTJmcG1RTFRNd1VQOFZGRlpQMTZFWE1MV210eURJRVd6ZUJzVTl5RERreWdNUTYzQlhwS3pOWnBfb0wwdnh2d1VqX1NGUEF6N2JTTGsxaGRNZWtMQXcxQ3NWUzd6YXFzbG85eGJjcG9Fclk5Rlh1bURGMHgtbTM0alg3SWRJOTk2T1MtdnpYOUtxWW5IVE9fclI3bjBIc1FCNE1TSkZidWl6dGM2LU9MdFlSczVOZ1RiMHlPZmlqNFlYcTF4RG40MUR3TENFd2lJcnktTy03Nm1IZHhVX3dyMGUxeTBmTms?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXpSOXFaNHhCMHk5bURxTG5JbjNJRllCQUxfZkV5aW1tT2llem1ZN016VTVFd2gyVzFmcjZoWHlDU1BQVGs1RWhOaGkzWFhZU2xwV2o5LWdBNlRWd2tvXzFhVDY2aVNORWdtTGdfM2I0WlY5bVgxYWJKdXdZR1hCTGdreGZIcmNuSXNuRzdabl9pLXfSAaIBQVVfeXFMTnZmN1FrNXVscHVfUE9LWUpVVlpId2NHenVzcTJUSXNTUDBwMXZXMUMyYnMya2t5dUJJbDRoaHNhN0lCRlV4UmhwbGdJOGxHczhWYl9xdUJiRUNxUGJ4TnBuUThSQmlWOEVXTC1MOHFEQmVVbDhJQUJEMzh2bjhCTTNRMjBxUlZEbFpBZ1BFbDFKZWNPdkxQZWNuVnk3Tnp2aEJR?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Na véspera de Natal, queda de estrutura metálica interrompe linha de trem que liga SP ao Aeroporto de Guarulhos",
+      "titulo": "Em pronunciamento, Lula admite custo de vida \"alto\" e reconhece desafios na segurança, saúde e qualidade do emprego",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWktVQ1d5ZVJLU0l3M09CU0tpYmh6RnZKYkhteEFUTlZSZGdONENEZEF1NnQ0R194RFZGU24yaFB3RGxDU3dfcjRJTmRtdE1UUVZ1MEN5b1pNR3gzZkJweDVRSGpvX1lRcGpmcHdJcm96UnhzM1dwOVMzeWp0TVJXQW8tOWVSQkRWaDdSTWpDTTFpcXptYTdlWUZxNjBQMExQSUUwTjJ0YzU0bzhxTjNUQzcxeURXMzZ1UHl6SkEySlhZcldmMXc?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Papa Leão XIV celebra Missa do Galo no Vaticano e pede que 'paz do Natal' chegue a todo o mundo",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYmV3OWFXcWd2U1ZfQk1pZ3pGQjJCd2ZtNldqUl94alhmYnctZ1pRd0cyOEF6c0FZUE42RUFmSnFULWFhcDFWT3VPZ3BvM3BHV0VZQlZwNTlfT2F3eXpzZDVDTzhXeGk3X1ZYWEJGQmdVQzhjWWZDY0k1WTVSRVBZNUY3MGVLZHd0ZUdWMFBPQWs1MlUwcXRvZlNhLW5WSjRYT25pR0ZLWXJ0WHlmeUtnMC0xeThyUTdjYU5aTTJuRlBYdmJIUVJTbkw2MWNNMXAzWW9iRUpoYVRNbWtDZXRTNHJKejEtTTF2eDMzanpnU3gyV1NERlVNeGIwb1hPQdIBjAJBVV95cUxPZTNKeEdjQnpNZ0RtTkdMWlp1MmtVMHlrekEzM2hMdmlvNjRJLVRiU19YaHFpTXY3OXpsbmxBckZOc1dma1AzM3VOUkg1X19WcGtfMHZwc095VGZlTDk0dV9za0NwWmlfOUYwREJ1cllrSXRqSFQtOEUzN19kTDY4U1FLWDdmelVDTnZOT2ZkMGlTRko5TXJDbmJyRW5IMXkwbHkxaC1GUkpxbmVtWEF3UHRtQjJRTml6UjNIUHc1Vm5Tcl8wcGI5cG5wdHl4T29nR0k5cklhMzFzRmh6N3lkZGoyVVphQ0M2VVg2dGVpQ21hVF92cTI1eUFZa2VjZ2d0WlhfeHZsVnVhOV9D?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWG0yMmowUnJpdTNZdnJWdUg0b21yOXRwa3JHNzA5LXZzaEhNbXNxT04zQUxMMEtYeEEwMUFzWktQQ3VzYmVuNzJQR2VMMkRhZndBSTE3MWM5cFNjOU9UN0c1N2dBR2hCaUNaWWs2TzlJOU8ya1l3Tm5LeThLdDNqUDlPMWZMbl95NWtKNnU0d1VtUmhKN19uYlgwMmNxeDNfMkhMT3Z2LUFqUkt6ZWllWFI2dS1aZDRCcWtHRldOc0dvcElrN0gwNGUzVW9UeHUzWGUyRjliNEFGNkpwcC1LSTRR0gHwAUFVX3lxTFBfZFRxRmVUUmo2XzZ4Z3RuYlNQWmlkTkN3dHFVeHZEZDZEZEphalpSZ1lNVHBiZ2xJV3JBcHlRQzRxSjlsWHRKTjBsRmVZRUI5MThlR3BzZzJnYlBzRFRJQXJnbGxUWnVobE9zdmxmaVVfU1V4TFJOckU2VTgwR3ZmYVlSYzlfUFdDU18zd2xsYzA1WE9OX2RmaC1IeUdCODlBVy16MnlLcE5oMWgwMk0wOHlyMWxBMnBaUWFfeXR5YUh1cFh2SVpGbklEWFM0amVrMmdLblVSZUhTUlhRNUNsMmNNLWxHQWlTZU01NGtheQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Cancelamentos e atrasos de voos provocam tumulto no Aeroporto de Guarulhos na véspera de Natal",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3ptZURpRDdtYnEybzg5MzJzS2N2aGxTa2dqMWRYckduMXIzQ0lIeXlfbXNBWU5LY0l2dTNDSDAtU0UtaHJXMlhfQUFpaEdxV0VPVTNuYVVPMFZwNXVDZWhHeVhyMU43bFc4SzhfbkJvdWV5Y3pJRW05dnM3ajJVS1lNOUFKS1EwTER3dmVlTFFPV1YtQVVHS1FOV1hrUDlNWmRHNUdPZ1pHWGM4UmljRUdPRzB5SWh3STdQYlhGMlZBcWk0dXpv0gHMAUFVX3lxTE1fY0xmU2hVc3RLZTVjamx6ZTVYWTBTUlEzbng2bk9KTEpieXJIakRjTVN4THA5NDlFX1hHejF2U0VIT3ZYRUhvdjYwWXU2RXVNeTZaaTUyQTgtZjYtV0FJMFBzcTZRbDFkQTdqYjFqZy13WHhzNlhBYlNRM1dXZ2J5dkRCYkdlUVdWWW9RYy03bTU3ZzhETjVYR05jRW1KVjRuWU1uVXFnd2ZlT1F3ak5iV0JDSkVEcWpCdEJ3SjltNVFNYWpuSnFuaGYxcw?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1NYNVBDZ2lNR1ctVm1yR3hmMG84UHVmTVNtamdTblhYTTNiZWlkOHBiUTk0c1VmZDBCWTVDcklqUGFtUG5GS3ZnSlFCeGUtZ2lDY1hPeEtXeUlzbll3SUxrX0lyUHhPVnVDSnVITDZnamJfNFlRbUlNWUFLWXpaQUhhZjdZODQyelBxY2NUUXhuby0xYTJTbUdBb05oQ2xKbHVNVE1VYzBNMDhOclJZdE9qczJhLWpUeHNxOFlQTjVqLWc?oc=5"
+      "titulo": "OS \"JABUTIS\" DA POLÍTICA E O DISTANCIAMENTO ENTRE O CONGRESSO E A SOCIEDADE",
+      "fonte": "Correio de Corumbá",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR3kwSl9JQkpoOWJtZE81SkhidmdKZXczZmZsNlBNNDhwTFpMS2tKeVNFSGpHbzRLRGRVcWo1WGpmb1F0a2pMWldBQXN0My1lNmtISjZCemJfeXNmT3pCVHhRSUtMXy1pNkFGZHZTY1YwNGF0aW5aQnhQZy02MWpiN0F3Wl8xUm5wMUVqMHVnNHV5MzZHOG1CZVJxc0lOY0dkUUZzMnpnVzBDUTNiOVcyanA3ZWhZWGp3VzBJNWVKZzVDZ2Ew0gHEAUFVX3lxTE9kYjFOTWNxSEZYVjhkRUhwci1qcVRHcFdKc0Z3eDc0a1YteDZWWXZMbmY1NWh0R2s4cG5WdXk5dWo2bGQ1RkM1b0s0RVF1OEdXSWg3dkZPWGt6NHI4d2NUZURkWS1mcHBzLXczVlkyR2UxYnZGbVAtVGtwblpnTDdDVnlLVTR1SmZOelB3bzNMU1BHNDR2RjJNQUZHMWtZdXpaTF85NkFFbmd4ejI4NThVZUNpaE1ycjhobjRsQmtoZFhqdHQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,9 +365,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Retrospectiva: Lula vira eleição, PL avança no Congresso e Flávio Bolsonaro deixa o Brasil",
-      "fonte": "A TARDE",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWp4anpJTzhIT0wzdVlkMFgxSEZ4Q0t5anAyX2ZTdGdCSHNiRUJ3eWJzWkphY19BODhJLUVvSlpfRnU0eTYzMks5dXVnVXFpWEhfaV9xMW42Z04xajV4aVlrNFdfZHZjSGZ5MHc5OV91TVpxS1hWZGhySzVuaE9nZ0ROaU9TYWZJRUwxY1lWcDZPbUxxTEF0RWFYbjI2d1g5YWkzekEzeDQzbVF2Z3FuRGZyM3Fsa2dJYVlUZ0xFRFlqZHBMVkHSAc4BQVVfeXFMTklVaUR0VmRaTlNtOGRSOHZEYnBtcFJ1VHZQeGs3TTFGT3BCVzR5YXFFdy1RcWRZSm1fUzFrcVJFbkpjS3cyMmk5bEVObVF4YlRtM201Ykp2eW1ydTdiT0JoVGw2QWhRUTZlT3pjb1NMT0JpS29GUlVUcHRKRU1TaV9xQjd5VFV0X1FGYS05akd0SG5qUDlUTmtDUkE5MC15c1RFRTB2b3ZaaFU3RkVMOWlWTHRwaGdPa2lsNllFR3V4SV9MUXRqVDJUN2ZPa0E?oc=5"
+      "titulo": "Corregedor do TSE admite ação de Flávio Bolsonaro contra Lula e Alckmin",
+      "fonte": "sentidohorario.com.br",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUjNESHNtQVZBOFhxbzduNTVwLVRVYzE3UFFibDN3X2dBblFoUzBnaU9LazRHTHg5RDF5VjZKbmRDTHhMemlsTjZQS1NqckltazJRemxVREJwaDlVM1VXMjJQU0R5OVhPZHVpY1d5VTAzNjd0VXhjMVhlVTFLT09VLVZrTkdkLUh2N0JCWWx3cnZJN0NHdnNpbXVDQ0lZdDR5aGlWbw?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,9 +1536,10 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-24T20:29:36-03:00",
+    "atualizadoEm": "2026-12-25T03:10:05-03:00",
     "ok": [
       "BC selic",
+      "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
