@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "25/12 10h55",
-      "ts": 1798206900566
+      "hora": "25/12 16h53",
+      "ts": 1798228391376
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.05
       }
     ],
-    "acoesTs": 1798206900566,
-    "moedasTs": 1798206900566,
+    "acoesTs": 1798228391376,
+    "moedasTs": 1798228391376,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,9 +305,15 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+      "titulo": "Governadora Celina Leão sanciona lei que cria empresa pública para assumir dívidas do BRB",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU3Y0WUVDRlBJNFM4OWNjbDNfamgzb1NBSDFlUUZZVEV4Wlh2ZU44NGRxNXlscTk2czdaejd3ZVVsQWtzaTJQQ0kwbkNRYWl2eVlyZXU0MlJDWGFVS2hJQ2VlQm5DbklPQnJ4bkdGV2s2OEZHNDBPeWtta2xrd1dBZjFZTFo1cUpjTzRwYXBveklkaVQ0RmdZQlFtUjZvSHRHV0JuU1RiMjZJMDdYNUxpTlE3QXNvb0pjNEJPZFExZDBhWkdsTklMNFRJeXlKQUFYb3M1Q1VzMkRMdmYtN205cWQzdDdhSWhnTlNR0gH6AUFVX3lxTE1yV3MxSnV2UHd5cmFxNk5LZTZWRUFrMThMbXhoeEt0c2gtT00yX08xbDlNSHFzMXpaX3M2NC0wRU5JaVZYTDZZQXZ2aGhFeWp4Zk1Hd1poaFpiRDlnRzRkalllRDJMNUluMU1UYWx3aFdrSENrUldBVVN1QS1UT0o5WXJtWUZSai1manpnQ1pTSS0yeFNVLS1seEVtdFJwTHdTTHZ2dzkwNnpnSTFNaURyU3N3LTh2T0lEb0RJQ3B1Q2tScUd1TG1DM0JxZmdyaklXWDRvcjFXU1JvMUoyYXMzN1Vyc2wxMTl2cUJRdGZnQnhmcVQ3TWhzSUE?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Centauro é condenada a indenizar cliente por atraso em presentes de Natal em SP",
       "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTENRamxDZnZ6SWZCZVRpWFlHa1M5LU1DYi1CSEhWbTFjSjZvbVJER3pGQXo5RXpPSmgwa0xERVQ2UDBRNll3WUxidVJGU3hTT29NTWJxTFVmdWpKSjhCTnRaZ2FqVkdHTXV5UUV1VTdTblZwaUtMdUJ0NFpyOWdla3VSOGpHdWxCV3dGSENSQlZaU095TVVRV1MwVlZ5elRkRXZpSGhEb05iSzVKUUp0M0RIaUFIZ29RaXFJenBMcVJ4M0xCNGhqcGpuUEVvUQ?oc=5"
     },
     {
       "cat": "economia",
@@ -316,46 +322,40 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQazZ6Tm1CMjg5MTR1UHc5T2Q4Wi16YU9yYnNraEpjbV9peWRFODZ5eEgxNVBSdllWS2RvN3lCbTZJM2hwNC1YMjU2QlVxY0V1RW1ZejdyT0U5MlRFbEVVMUR4WVFKTVZtT1llM205em0zdU1qV2pxaU9Eb3R2LUtFaDV5T1o5UWp1QWhkemdvYWc4alVZWXlLamZ3YlpQeHZDelNqOVdhbHBsQzBhbFQyb2RiZnlCQWZ3cWRzSV9yYXVPUDczMW5FeVJkZHYtdUxGUnlBMS10NHBDRnMwOGZpaE0tQWMwc2p3ZGZqODMtWE5fQQ?oc=5"
     },
     {
-      "cat": "economia",
-      "titulo": "Celina sanciona lei e criará estatal para gerir depósitos e ativos do BRB",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMzNhWlNaUXg5WXlIYkU5bVJPQTZyVW44VEpjam9SNTFJWk5mb2pQdjZ4UW9McU9NN01YdkxENzJsVjhGeTJLQk1yTFEycUFhSl9tQTdSVjBndnhSQ2M4YmdJdUpSbENxaTZVV2owLVhtVDNhRzFMYXRlUG5OVXVJY2NubUlZTXZuMkp2RFJHelZrdzd5aWd3RnVxeDg3RTVJT2IwUW1nVlk3djktcE92aHhUZEljYTd1UEdEYzU0Snc?oc=5"
+      "cat": "brasil",
+      "titulo": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRjFJNGY1ZW9PRk9EMVNZUHZvbVA3Z1BiSURsa1lVY1h1VUVxX1JhdUctS2lzNnJsZkJUTk9VNjAtRW5OeUVGSEU2ZWw0Ui1rNnJBOWk3N21BUkROazJqclpVZGlUYUx1SWJaN0k2UnBmQWNlV2xOVlhjOEswQWQyc3BoYjRWbUZOaWlrbExUS0pzTEMtM1NsWUk2aDZ1M0tfX3N5Q3BNR3U1Wmsxa3k0ZUlWdGJmZ29WdTJXcEsyRHVPTElHVUNqMFdmNWtvWW5RUmFvejMyUl9iRnJFbTBGQnRMM3F5ejDSAfYBQVVfeXFMTURNZ3BBRXhiMVptU0U4b3FVR09FOTJocHZ1bUJKR3JDbXYwc2YtMURnbXNpQl91TXpoengwT1VMWGZBWDM4OFFpWHVla0lBMTlCT0RrSmFXU3ZwZWU3eS1yZmMweFhoWE9zQVJ3MmJfT0FBMWdFekRlYjNHQVhaTG5LcTlocTZnZVJraGNQdmtkam9UeXM0WnpEdVRjRjFrTFVjalp4azBGNVpOMlZoOTlCWlFSTERqc0FaZG9iWWFsOGhPWF9ZbjhwQ0VrSVcyVnpOMjItQ1BkMGZZbHo4Qm90eWFiOU96X1ZkRFNVNkl1Ukg5NFd3?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUNJcjc4dHg0RVRqSFQ2U1RqdkxRbGhsLXY2bC1LQ3dTaEFJOEl0M3Y4LU9uOGtJMU5ZTjJUdGpMdkpqb0xRaExCWnBXM2kxTXc1Q0hCeVpVeDhSNmVTRElQM1NnMVAzamEtYy1NMERlX3BuY0JYTmJEMWVqdUNQZzZJNXI4WVNwWmNfM2pVSkItUmp6ampxTjd6bEVxVHB4aFE1em44UG9lNkIxX2xRSUlhUXNuSm0zcm1GUjdn?oc=5"
+      "titulo": "Temporal provoca estragos e transtornos no RS; mais de 50 mil pontos estão sem energia elétrica",
+      "fonte": "GZH",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUJXQ3NvamlYN0xmbmhxWHZuT3VldWZsc1E2Y3hnTHZmWVBtV1VlSldtWnZkTllsS0l6aTc3eWxBRXVYbElGaXgzb1ZLYVVMZ1c4d1R1OGRVWXFmV29WWGpNSFJZWHM1SkFjODR3R2hBTkMxWXNnVGI0dmdrUXhUWHVVcDN5aGp1bVdERERVZjFocV9ROUswXzdYQ2RjeWw0Ulk4R1RqbTQ4ZVVVdDNDMGx4UFdweGVGUHdrWGlSOXpUZXJGOFBqNmFzc1BvMW5fc3o2dXB4aUF4NksyU1lQdUhETQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Alinhada ao governo, Laura Carvalho defende ajuste com aumento de arrecadação",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXVPdjBwOTFLOWhvSmF4ZFlXc3ZfNWpuWW1HQU9wQXlpcHVRSF8xUWU2bVBMWHVYcVJLZXFfUjBTbHNNelVfWUlwdkQ0clAzY2RfU0FHZmdEZlhKSUlWaks3WGh2aVQ1R3N5NS13NkF3ODFRcnZhdVJ5V1UtU1hSVU1aZEhFbURtSXREV2RxcV9FWC11aXBIVHhBYXc4VjBpOTRvV1NiZ2tZWlk4ckVRcFdodmdWYThfWHNvbQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Desabamento de casa deixa pai e filho adolescente feridos em São Paulo",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXBnVTdyX1llMlJTREpkZFRDSVpRbm1mODRjNHFVdXRYTFFicFd6TmRXUVk1d2VZdXZ2blVPanFsbjEwbVhOY25VRDYzb0F6VDNzeFFxTDRxMEEwdkZKNUVsZUhWMGdVYWY2ZlQ3Ukh6amdkb3FRQlZ1Q1dFNHhldHZndWlSVTRQZ0dkN0tSZktPOGUtSEd5ZnE5T01iTlV4R2lNNnR6WVFrTm1nRWZLS2hidC0xTG55aV9VcmZ0TlgtakpidTF5Y2otblJtSngxV1dzMGNmNlE?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula acolhe deputados em ministérios e aposta na Câmara para blindar governo da oposição no Congresso",
+      "titulo": "Alerta de calor: Rio registra mais de 4 mil atendimentos em seis dias; saiba quais foram os sintomas mais comuns",
       "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTGZfLXNfcEdJWndkQXBWVG04VW10dVJBOEgzTXBvbmlNc24zTjM0Ump5RW5vZEZvWlBJTGlyQ0FYLTBERDRvc0tQcmVoSzUwQU90TE1BUUFkUlpubkYtVk9STnBlN2FndE50OXVXU2otYWJLdXNFRUl2U0dSMHRzcWRYcHRfVDd0YmRjYWczeFhabDJEYVZXTk84ckRxcU8tSWdKcVg0VFFBSEhYYWc3NmczSk1KVnBLbEQxbkRoNjVCOGNXUkMtMElsYi1KQkJZMG5lUUpEMlY3aUhVWU5lVGR6aTRVaU5wQjZabkdDN3Zhd9IBgAJBVV95cUxNa0tUTEVOTWFwOWg2VlgtWUVZYVI3S2JJUVRySkdIU25tUzZJVmFDU2RtanlMVTY0Q1dOQWQ4T1U5SlB3eXpOeExUY3R1Nm1pX3NmckQyVS02dUdaSHFnNDBaRDM1endJaTZkYmFyZ3ZkMTFBeS1MUmVVekQ2cDlhR0xwemt2OHNFdGpHRDB4emtQOTVSbnBBN1Zoemp6NDZQeWJNY05YMFBmMHpkRU9KLUpoQTRnX0lOQnROSXBvN0pIVVR1aW1VbktnNnpjSzBQSmpIRU1weWtwSy1OT01yR2Ztb1hDbUUyXy1FNHVHOEZwbnRoQ1picEE0VVk3a1RG?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSjdtRkgzekxfYXBmdVFRckxKSTFhTzhRQUI1UXFGMkVBXy1mT2d2NHZ4c2kzM1lQbWNIY2o1M1JxWXFxWFhIdUZORjRTQzdEeVBDdmk0UVUxRm00Wklkb3JQLUw3VVo3dEVDVDNnaU5DU29pTTh5VExqNV9QV1NyQm9CbUhVRXd2cFdsY0xUSTVkM1U0YUZYNHhIc3luU0hHNmlGajFzM2ZfUjN3VF9aa3NmQVBKY3ZxWHBrc2o1NjBhVi1oZnhTR3dlSnk3TGxRT29qU0huaFJ1OTVEOUxyM1R6NlRteVNUODV2czA0ZUxLQmpZLUdz0gGGAkFVX3lxTE42ak1nbmE3TVVWN1JYVlRCRXIyQnFINFFvUWpjeHp0S2lJVjkxWDVmMGFITlZ4a2VlUkgtaEJCZlJPbGZIdGh2N2N0NzlSS0NxbzUxRnJITUVmRnJNQmdWYTF2d1VaLV96QjFOeFVFU2JYbHQ2ZXZkcm1FT0VuQ2g4REVWcHlnbDVxVEtEUGRGZVF5dTJMcUV6bjAtWmppYVoyVzFSd0xrX19ObHdwdmZURDBHSnJLUmNjcEJKaGtRRmNRVmQ0M3VTR24weHotc25rM0oxTDhpNzhsSWd4X1ZJeFh6Q05lYk8tQ3hMWkxGd3VpcDBwY0xJZnFpM29GeWFxTHJDM3c?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "PL salta para 121 deputados, e Lula terá Congresso mais à direita",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0JXRjE4NUxsX0twZi1ncURBd2t1QzJ1RmNma3RaVGJ0Y0VxT3U3eGZ2YnM2Y0dFaTljSy1STF92QnY5QmYtTlRxaWdKb3RvVWVTTTR1ZEJFTHUtdVlMZ2RqaUdZX2hYcEN1RGZFTGJ4NWN5UnlBYXJDYzZWcFNtcXQ1XzNtUlR5QVpabXpRWWJ0VHdVT3FrT3pFRUxvNXVYa3d6LUQ1TTlBS05aa2tzd3VHUE5RYldQ?oc=5"
+      "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3AxUDlJNXE2SGFDbl9pWnJXNkJmc1FKMXFRcFlpdDB4eW9nOVlwU3oxVlc2NVVuOUMwQ0lfNjRFU3p2aXBwNS03dy1tUkxYcjU1MzF5QjBfc0E4X3JnWHo0TWsxcm15MHR3RFhhZjdhZzV0a2MxT09IN3N4WllsckdjMUhxSnFLdjVwdtIBmwFBVV95cUxOQjh2VlRjNjgxR1p0WkFfUGtZMjhjWjZ4OEw3WFY3dlVfeElYQzZTcVU2c0h0UzRXSXU3bXBhU2VEZzRqU0dCNEJ2TFdLaGF5eUlUa1ZQWTVrU21GSkRId3k1RGE0VE5fQTZFWUx2RnpMZkhBbVNyQTBReHBEZl90eFhRZDJ6b1d0emlKVWxqSDhmWU1XUzZ1cktoMA?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Contra retrocessos do Congresso, ambientalistas esperam continuidade de políticas de Lula e Marina no Ministério",
+      "titulo": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkw3bFVIUUJEZ3RxSDQzYnBXNXN3elZEN1IxRldHRHdFR3ZtcTI5bTZ2eEpqZl8ycjYzN2t1LVFvMHFnU3Y1QVIyZHB0dTB4VWMzblZSRGhZZ3NId0luZy1vd202YTdHMU1INlpYMkYxNzNSeTA1SFQ4V0UzT3pTM1d1ZlNsUEs3QVlTbHM2UmczdF9DQkplOHdWRERKQzJNcEVfRFJONUVEbTlWN1dN?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Datafolha: 32% dos brasileiros tem avaliação negativa do Congresso; 46% esperam que próxima legislatura seja melhor",
       "fonte": "Brasil de Fato",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd094Rm1waUJjTDdQUlZQZHpUVWRpeHpCUEl2YmdVU09va2JoYmR1UTVzR3AzZFFuZks0YTVIQ18yLW5CZ1k1RS1jM0pTV2ZCdTBjV3RxaUs1R0dmMFh5bjhoS1B1X3BWX3dVT1Z6UlZNVWRUc29TZGRjdHB1Q1ZRR3V4VkJNNWhaTVNWZ0ZFQTJZMU9Ba1dMRjYtaVdrRjk1T3BmTmhwWl80OGF0WVo2YmptRG1sQ2VuMHQ4MlNia04tWjdLc0lpZVBobG42RTNTN1ptTkJUZEZjUE5zUkVWLWQ1SjFJVnBuWDBj?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNDJ2YXlqRXdxM2FqNThiUTZWRFRFOUhRZzEwV1hlVVpZOGJpYURpbXk3UzFPMTlHV2ZPVU9CWm94Z0dodWE1SXppa3pVUmpubG9GZjF0em5ZZklNWkdxa1NET05XM0dKNE8wS2tJdGZQTm1tMG9uT0oyd3pfaGJoU2RVUHNYMGl6T2FSVUo4bnB1cjNBNDlhS2VvNEtMa2VpM0VlcmFKNzB0RThjWmZ5UGJ0UFRoVy1mOG5RN19FX3A4dUxhcHQ1SWQwOHJuMGoxWEpSR0l3ZEdlUkdWTWZlUl85Z2Noc2R0ZHNF?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio compara vitória de Lula a gols de mão: \"não vou aceitar\"",
-      "fonte": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGpBak9tLWpKR2Vtbk5mWl9EWkxJRDdwS2FCSmpjSWNkUEpwODU1cnpSTmtBQTJwc0h3TVJ0VTR6MmlENlYtXzNCTGJOX0VnWjNSckttM0dXOU9IcWpBRl8wdnk0aDN3dVZ2UGFpLUoyRWhMQXBBaHh0YVpyeW9JTlRfTXZZVElSSllYdTFwNUprVjMxbl9iVVJUa0pja21qSDhZREFmWU9WcHE1amV1MA?oc=5"
+      "titulo": "Retrospectiva: Lula vira eleição, PL avança no Congresso e Flávio Bolsonaro deixa o Brasil",
+      "fonte": "A TARDE",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWp4anpJTzhIT0wzdVlkMFgxSEZ4Q0t5anAyX2ZTdGdCSHNiRUJ3eWJzWkphY19BODhJLUVvSlpfRnU0eTYzMks5dXVnVXFpWEhfaV9xMW42Z04xajV4aVlrNFdfZHZjSGZ5MHc5OV91TVpxS1hWZGhySzVuaE9nZ0ROaU9TYWZJRUwxY1lWcDZPbUxxTEF0RWFYbjI2d1g5YWkzekEzeDQzbVF2Z3FuRGZyM3Fsa2dJYVlUZ0xFRFlqZHBMVkHSAc4BQVVfeXFMTklVaUR0VmRaTlNtOGRSOHZEYnBtcFJ1VHZQeGs3TTFGT3BCVzR5YXFFdy1RcWRZSm1fUzFrcVJFbkpjS3cyMmk5bEVObVF4YlRtM201Ykp2eW1ydTdiT0JoVGw2QWhRUTZlT3pjb1NMT0JpS29GUlVUcHRKRU1TaV9xQjd5VFV0X1FGYS05akd0SG5qUDlUTmtDUkE5MC15c1RFRTB2b3ZaaFU3RkVMOWlWTHRwaGdPa2lsNllFR3V4SV9MUXRqVDJUN2ZPa0E?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro diz que eleitores votaram em Lula com “rifle apontado para suas cabeças” em podcast nos EUA; vídeo",
-      "fonte": "NOVO Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanB3azdFRmJsYy14V0NHZDJPWU83eF9FZ280ZzMzdnpXajFURE5ucEZvUGY4RjljZHI5TXFTaG93Ym0xRGFTQXN5VklsQkhidjRsTmJUYmUxU29GQzhQYkVad1ZhcUk1Q2dsREwxcEJLSkMtZ3NGZEl3eGtyX0ZTTTdmRDhwSWtQZ29EcEJRci16UTRYZjlVdlBhUHZYTFVOUE1VTHNBT0ZLdXVJLUdwRVRJOXdINldOSEplX1VEZzloT1I4dHYyNEhLSFlfLWli?oc=5"
+      "titulo": "TSE aceita ação de Flávio Bolsonaro que pede cassação de Lula e Alckmin",
+      "fonte": "TopElegance",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMldKM3RlMTFUTXRtMGR3VDlUSEJBZEJmUmllSVdTc0hOOGxQc1JQbThVNlRXZU5OYUdnSFpPVFFSRnpBN2g1SHNjaVB1Ulkzb1E2YzRaNHg3c1FWSHBIRHFyS1UyckppX3FVUFdOUHJCT1ZHRmxQWV9pYkUwdWt6MktTejBsaVFEcV9CNWEyVXFmMkJEVGRXOWhLcm5pVDVJSEFXNWNISzZLMEl1Q1dpeQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-25T10:55:03-03:00",
+    "atualizadoEm": "2026-12-25T16:53:13-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
