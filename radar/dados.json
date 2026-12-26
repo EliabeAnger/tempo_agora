@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "26/12 15h09",
-      "ts": 1798308599664
+      "hora": "26/12 18h55",
+      "ts": 1798322114297
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.02
       }
     ],
-    "acoesTs": 1798308599664,
-    "moedasTs": 1798308599664,
+    "acoesTs": 1798322114297,
+    "moedasTs": 1798322114297,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,15 +305,15 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Reforma tributária pode favorecer a indústria e elevar a carga dos serviços",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQm1DMHAxWllJVDNQelVVR2xvYi1KaHY3c2U1QU8zcldfM3JCNXhFUWJZU2lXY0tTUGRBRk9LU25CdVRlUUdUT1RrRGZZakRXLU41QWIwTFpMYlNlMklUdEtkTUpXb1RaMzZTWndHVXJ3bzlfWjh2eS1GS3NxQ1JQbi1pOExCZE8zSUpWY0l2WHRNZ0JLZTVvRGhFRVl3bFJVUkRscHJnV2k0bXRWVmVDOEVGRWJ4eGhpMnhyVWFpa0NxVU5qd1VTeUdMdGRyUGdp?oc=5"
+      "titulo": "Mega da Virada 2026: veja seis luxos que nem o prêmio de R$ 1 bilhão pode comprar",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd1Y3cHY2Um1BekMzOVBwNTlEVW15X1RxWkY2Qzl6Rlc2QWFjUFRMaFJWbERxeFVQWnhyTGNqcUtIbTdCSXRuOEpCSktDcXN4MnNNYnpWWkh2Xy0tZTVJanBqWDk0YlAzTFlZNG1aUHAzMmNVRU5ma0RnU3M1VmpKbkVXOG8wSzBuUG93S3pBMUo4cmpyem14T3NqMGpfLXRoNVBFemZCNl9mZVVzaFJqc3VMRUVfSzdqNUhUOE1VOU9NYmdXRV94dkV6bV9fQ3g0TFVKb9IB4wFBVV95cUxQMTRGXzUtT3JBQWtPeUJTN0x5d3I3ZTloX3ZqMU9uR3dsbVlkZmc5c1p1TVdoSDRQYXkwLXA2bGcwTE5ON0pONEViZ1BqdTRKeHRTYmw4NENlbjIwYnpjYU4yUm9TcVF0Und2QkNfTXFwYWdpMjNEOEFBNTI4Qms5RjJuUWV3d2gwQWFmdlFDalUwZ1NUMzVFZnVQRVFsbk85ZFEzLW9CTGdFMVVtLUdVVFFUdENzMlMtMHJ2MUtIOEFETklzbUJmbXlyX0VhVk95V251ZU44V3dzQUlla0NFOFQtQQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Mariana Barbosa: Após caso Master, novas regras apertam bancos, fundos e previdência",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTElZS3RsV0VLNVIybGRLeTluLVJNTFZGbFc2NlZsZkJkeFNqdU9pZ3Bla2tsU2Znb0pCMGVnTjNWQUMyLXVLWGE5enJHU2RJZVI1NUxXOTgxVmt2a1Nnb2JQZ3JRZmNxNmhJby1vWXAyOTZPeTVlVnYxM1FhWHNYU2s2NU9Palo2dU5aRFdMSmVQOXNuNHd6ZElTaVRGOGZPbGo0bUpmVURkMTR5ZjdaNzM0UlpwX1NhTExRUGt1NDR2YUNUanZVTzVZeTE?oc=5"
+      "titulo": "China alerta para 'caos' global se Trump sancionar lei sobre chips",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGF1NnF1UVIxQ2lwWEo2TVRoTWluNEoxTG9yMWU2TlB5VzBCVTdDYWFnU0hqdUloeDNfbkhocFYyemdldEVkNmF5V1VYaWRLcFVMVi1EanV5QVk3RExQWFpJOUNkb0VzOUxVZktoYXh3T3FCY0ZNdmVvb1pXalUtSFh4UGlYTWVQc1M4UC1GWC1pTHpmdnJiZmN4MEt6T1ZqTUUwamVzWGM5ak5XV09BNjM0cVR3ckM3YlJkd0s1cUJITzBIalEteUptT2pYYjdZaWltRzN3?oc=5"
     },
     {
       "cat": "economia",
@@ -323,27 +323,27 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Lula presta solidariedade a vítimas e promete reforçar fiscalização em lares de idosos após incêndio em SC",
+      "titulo": "São Paulo registra neste sábado 37,2°C, maior temperatura do ano e recorde da estação de Interlagos",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWHp2SmxXUkRzTDJ6NlBXa0RHVm8tVW5mWGcyU1ljMlUtcS1pZ04wSW5VYXVrc0ZBQ05JOVF5X19wczA1N2l1aUZoTFdrdWhoNEtxQkNLQ3NCVFM4dzZYQzlPLVVCY1JsNnppNUxWTVQ4RDlnSC00Q2VISVVFbFhRdjkzZElkRzJLTFNkanhlNUlDTTU5bkZWcjBOeWhRN3ZkeW9QM0RVMEk1RG5vQUdieHowbW9jZ3RQOG9yNDNrMGxfV29HME05WnRVQ0xuWm8wU0RqdUhlY3pyR0ozTVNYSC1NZnI2eHM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ0FxRkdqLU9HQUhVSk5ZYVJRSUR2UTg1dUZaSXZDUEpnWWNFejBwZmxWNHdBQlllZ3FCVUVUSWJzNVVJU3ZrbF9LUDFwa0dndDlqRlgxMDFoVHpkVDFFMndLLS0tMFFiYjlMbnlKOWVTMUtOaWgyV1RGdEhySnJhRXkxZ0NQbnpmTG5zb1M0MzIzQzlFVks0cm9iVEMwZHFYd1h5NDdkZWdIMVRXazJlTFR0bkRJSkdCTDNCbFdNSnY2YmlRa1ZpV1R2V0ZUZ2hzeEFBWXEyNFYwbEdzY0VmZ1ZUdUJ1aUtZU0hn0gH6AUFVX3lxTE1NaE5ZXzJYNEs0NTZ6Zl9oVGFLOEp4MXdkWDc0cU5HSmdNVEpWZUF1cnRKWTdVdVRpRjNKWmhHTkVYY2NUaEh6ZkFNTi1TcFNqMER0VlE5WGt6cDNHTW1WQ2JlN1RpZWZxVEZMRm1Zak9OUjNzbVdIM3NvSncxTlFYV1VnXzgxSGtJdFVEYkdrdWUySXRJYks1dkdNZ1dPVEpvaEJHSHNMQU1ZY2ZVOXhtVlI3SWZRX3h2ZFBzY3RhT2ltSkJ2UzdpQ2NBdy1leFZIaTJScGVPYnRsVVRxd0RycmtvZklMdktJSk5MSUtSaHVzNHlPaW41SVE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Quem era a mulher morta com tiro no rosto dentro de carro em Maceió",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT29palhCUWQ1SUlodzk0a0dld21zYXVoZzBiV3FIMmhOOURUT01SdUlOeGRwZ0dtTFZQNXdmd004Vzc4TXpYYVQ1U3JCZExlYnpyeE5iR1JqUjZ0dm5XREI5UTJaMDRHUW16ZFN6TGd1dXVoM2hvVXJINXZzeng1NTdLOGdHbnV0VHU2bU5NNUFCMWlLWUN3eXFZVlZPRVpZUDZwaXFBb3haS05NUVdudzR3bmNYVTR4c3V0b05CUG5jd9IB0AFBVV95cUxPUU1iUWQtLWZrQlRrNGhwcXV0SzFObVU5b09MT2g0TnNkcHFhNEFhYVJRWDM3clVNdjlwSXZ6QkY2OTB1Zm9JZUxPalQxNGdmVHN5V28yaklpZGdnY0pjYjd4YUFUUHUyS0N5YmRVbU5wMTR4WUQwYTloRllYdW9aM0hZLU9NNEhjTjNGRXZnSXVIUW1fcjBnSWhWQTc1MGJIRUNOeURKTndSOUxhR0tsX01hczFWVEN3UmlDMnZSMFdwT2xUcjFKRDhabzR3c2NR?oc=5"
+      "titulo": "Vídeo mostra incêndio trágico em casa de repouso com 14 mortos em SC",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlMwb1ZNSm0zWEMySUxlRm1XdE5BVmdrd0tCcGZrcm4xdUVmUUVBS29rRmdkMW0xYWQ5WGV1U25tWmhqdUplQUx4SkRNYU90YjNwTjUxYkM1cXBYNnNPTG8zMTV0VTNMLWZmdGhKc0xLZlV0cFlfN20tOGhub3RncS1YQTUtRzJnVHZFUzlkSXBzRk9WU3FLTDJTT0N2LV9lVHhrYjFUVXZ5WU8zR3FFR1kyRm9pemN1dFFZTGhUT2ZKMUE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTJuV25uOXZUZVVYYmhvV3hYSmZTX1ZrV29leU4yTlJINDdFOTR5d3lHbTFETzBMQUpqbXV5OHc4WV9YdkxxWDM5dlMtSDlWcU40ZWc0Mzkzd0RjekZBV2pjSGE0UEpDTWNQRWZjV1ExWmNjaHBWZWoxaHZ6M0M2dTZCTm9HRS1pRjJJMWhXT05CcjFQbTRTMXpFdUwwZTZvam52ZjR6M0dnUko4RG5kVXFFbE1INmtDMVFsTVQyR2MzZ3dQYW5ia9IB1wFBVV95cUxQT1R5VnVRLTJ0R0hueXlGbVRnZHNNSU1XM2hoWDBoc2F5ZVdibklZUEZtc0s2Y3Faa3A1RllYZWM0Vjgzc3M2RktiekFBMDEzMWs4Z3Q2Rk5OLVNTcWYxbTltS2N4dnZmcUhGRkotc2pINXVMc3VMeTRoTmhQTmhwekNYVjcxSXBiVU9zUHhsdzNwTjlXcVNkQm84SkkzWVZQb3pWaVJueGVnZjl1anBBeERCYVJzaklPSGdWN0Z1QW5yVDduYmg3Q1FYQWFEZXVKNnE3M29LZw?oc=5"
+      "titulo": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDROaHBUbVB5WTFyVHBpaDlfeDdLZUl1cGYyRXpXbjM0TGJWR1VmUkRiRHBWdmR1UDlZaEdyY2xTTzBsV3d4Tk5tWGRLcUNMWGQ3QWFRbTl6M2V5U2tQT1E5bmQtelZQOEJ3cG9iTm5Pemdxak9yMDBDYWhydzlaSF9lZ0NZYUV4ajA0dV9jbWotcUthLW5fMg?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
-      "fonte": "Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkJUZWlrMEplLUxha1VxM1locFdic1JWVjh3R3ZabDFfYUt0cXc2VHk1a0tteUZWT2Rqb1NLckNycUpGMFAxQjBPUnYtY2Y0cDlHUldlcmxzdmlVcGVSdzZjRE1kcTU5R1NWZ0g4ZGltbDFVMTg1OVB6MmRaNGh4Ty1wVzVCTktiZkxDQTJFUURNRzAxdlVOcTg3eHJyYWEtUmQ5RDgza1d1MnBDOXZma09nMWgxcnpITno0?oc=5"
+      "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQelVZclBXNk0yVUNwV1FUMlhSblhIaE1iR1RfdzBtOVpPZ3VDZjRUQzJfLVN3d2RsekR3b2N4eW5MZTRnaFZKLUREN0U1TFFlbjdFZEdPeU4yaDRmNWVjQnNpT3k1b2hLazlnQTNsd2pKNjFOVF9ZTG1IejN3UkNFN2xGTkhiSUs1TDkzOHlBT2ZkaW1JODFUaXZXV2hUNHhYTml5ODF3UUh1UGpOVWZjaWxnbTNsTXlDQ0hrRUd3T2V4S2Jp?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQelVZclBXNk0yVUNwV1FUMlhSblhIaE1iR1RfdzBtOVpPZ3VDZjRUQzJfLVN3d2RsekR3b2N4eW5MZTRnaFZKLUREN0U1TFFlbjdFZEdPeU4yaDRmNWVjQnNpT3k1b2hLazlnQTNsd2pKNjFOVF9ZTG1IejN3UkNFN2xGTkhiSUs1TDkzOHlBT2ZkaW1JODFUaXZXV2hUNHhYTml5ODF3UUh1UGpOVWZjaWxnbTNsTXlDQ0hrRUd3T2V4S2Jp?oc=5"
+      "titulo": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkJUZWlrMEplLUxha1VxM1locFdic1JWVjh3R3ZabDFfYUt0cXc2VHk1a0tteUZWT2Rqb1NLckNycUpGMFAxQjBPUnYtY2Y0cDlHUldlcmxzdmlVcGVSdzZjRE1kcTU5R1NWZ0g4ZGltbDFVMTg1OVB6MmRaNGh4Ty1wVzVCTktiZkxDQTJFUURNRzAxdlVOcTg3eHJyYWEtUmQ5RDgza1d1MnBDOXZma09nMWgxcnpITno0?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "#Hashtag: Relembre, em seis memes, como foram as eleições 2026",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQXF0RmtoN2ZUeUxXNjZXVzVaLVJ0T3M0cVMtZTBod2dPZ0tjVExoM1hXNXdWaVZfWU1sazBNN0xtYlhGYlV3UmZKSi1HWWtLVkpHYU1GbjBRT003MXRCMUh0VkhuYkl2VTJGbmpZTDN5TGpBUzY5ODBrUEpKQTAzRmYxa3dPWjJsOFo3YUhmYkJFeGdFWVBEVjRXV2hzeUE1T0RQYVZOUmRNbnJu?oc=5"
+      "titulo": "TSE admite ação de Flávio contra Lula por Gás do Povo",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXJYNExGNUVXRTd3d0NmdXd2UXRHdHEyRFFsUzJvZ2hCVTI2UkNtWF92VFBRUkU1M1ZxMHZpZUo3bkhIQ2xrcGRhY0FESGM5WnlZT2FqU0ZPc1llb254TmpoZkdPUFhJUl9ndEl2aDZKcUl6cm90NllSUWxkYWV4NGdpT25UQ3NlXzRzMmhhUEFGUk5EWkVXdXVQVlVGVFo1a2J6MkFQYlZVM2hHZmE2d1NYTQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-26T15:10:02-03:00",
+    "atualizadoEm": "2026-12-26T18:55:16-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
