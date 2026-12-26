@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "26/12 10h13",
-      "ts": 1798290827415
+      "hora": "26/12 15h09",
+      "ts": 1798308599664
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.02
       }
     ],
-    "acoesTs": 1798290827415,
-    "moedasTs": 1798290827415,
+    "acoesTs": 1798308599664,
+    "moedasTs": 1798308599664,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,69 +305,69 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "\"Não temos tempo a perder\", diz Celina após sancionar lei para salvar o BRB",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkEyT1FlQ1hqd3E2QTRIMTAzZlN0R1FSTWtjU2ktc0toYmViRGwwQmk1bDNlbDZxRFU3RlZLMlo1UUFzOVJsdkVTWTNyalgzRjkzamRkT0ZOTzIyX0dPcms5QktBZ2c3b1FIaHIzRldJMUJDZ2ZSdklaSUQ0bk5XaFlDWTNMNEctQV9ScEJMSC1nNXY0YVprX2JLdk9tX0JRT1VXWHhEQ0ExTXpqWFpidU5wbzRXckxKUmFDdXRsWQ?oc=5"
+      "titulo": "Reforma tributária pode favorecer a indústria e elevar a carga dos serviços",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQm1DMHAxWllJVDNQelVVR2xvYi1KaHY3c2U1QU8zcldfM3JCNXhFUWJZU2lXY0tTUGRBRk9LU25CdVRlUUdUT1RrRGZZakRXLU41QWIwTFpMYlNlMklUdEtkTUpXb1RaMzZTWndHVXJ3bzlfWjh2eS1GS3NxQ1JQbi1pOExCZE8zSUpWY0l2WHRNZ0JLZTVvRGhFRVl3bFJVUkRscHJnV2k0bXRWVmVDOEVGRWJ4eGhpMnhyVWFpa0NxVU5qd1VTeUdMdGRyUGdp?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "China alerta para 'caos' global se Trump sancionar lei sobre chips",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGF1NnF1UVIxQ2lwWEo2TVRoTWluNEoxTG9yMWU2TlB5VzBCVTdDYWFnU0hqdUloeDNfbkhocFYyemdldEVkNmF5V1VYaWRLcFVMVi1EanV5QVk3RExQWFpJOUNkb0VzOUxVZktoYXh3T3FCY0ZNdmVvb1pXalUtSFh4UGlYTWVQc1M4UC1GWC1pTHpmdnJiZmN4MEt6T1ZqTUUwamVzWGM5ak5XV09BNjM0cVR3ckM3YlJkd0s1cUJITzBIalEteUptT2pYYjdZaWltRzN3?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Sorteio da Mega da Virada 2026 mudou de data? Confira o que se sabe sobre a premiação bilionária",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcFFlSGVNSHdfTlhDLUNNWHBKV0NYc1ZsYUpyUUdxQXhvNHNGN0JXZ3gxVTIteGpRZmFCRUZ5ZGc0SlVWc1VjV19ieXRRRV81eUR1ZHNmZXpCZkFCcEtJU1JpV1lzdmw2OFlOY0xKN3BlVTUyeE8zbjZqbDF5VGF6UXBDSmVTVFlBT1pNMnk5U1otZHVpSEZQSHdVb3YzWXBWZXVvYjBQQnFGZVkxWlVBLWNMZWxKck5DMWtmZTBqVnBRVXhvZlBBRk5pblVacTNGOW95dHBNX1dSakxuTG05dnZNWGxBdWlJakHSAfgBQVVfeXFMTy0yUmVWMDJSQ2VreVk3TDNNUU9jVGVWcE9PQjdoU1I1clItUjdpSzRrb18wdjF4QjBwVXpRd2x5bEVEdVNHdXI3Mko4ZTltbFdDeFNUMlRZQ2ZTVTNMMV9ndmNBV1FLODV3OVVyVkZKaDJISFlQY1pQOWNWQ2VYUXBkS2MyZktVZC0ydVhPTkZLR3ZKNThONlFQTDlWalI3aHVrUV8tekJmdGtTZ09iT3RvZVItdU12YlBUUEJhOHg0ZDYwQWlLMnkxb3pFWjJDdWgwalpUWEFCWjMyT0dDcVR1eTRvc0w5YUxKUkpNZUtvT3l5dnBIaE0?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Após seis horas de operação, bombeiros encerram trabalhos em incêndio que matou 14 pessoas em SC",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY2lYcm45SDBfSjhreDZaMnRheVZ5ZUM0N1BENjFLakJIRlVMQlB6QmZvREVtb25BZnByLWN4ZGhrNzFBVVIzTV9nd2FwTWpCaFJXaDFEVVVMNVJxcmpzenpHNVlrQnNBMS1YcFMyMEYwXzBqMWduUXpHM1VXOUN5NU9vYXp1d0xDQ3o1bEZSY21pem9DU3ZhVHVWSHpXN2R6XzQ2MVAtamJwM3V6dHlfUTBzMWdDTGlLNGpnM2ctT1NIOE1YQUh2elRnZEY5bndiem9QTXRjWnA?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Natal teve recorde de calor em 291 cidades do país, incluindo 16 capitais; veja mapa",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZVBudzc0aHk2azJhdlVUNU01MWJHalRBVTlNalBfRE5HazJuN011YUMzUVhndC1XYUhDclRZMGtDcVRmNmlqUjRRaU42cVhIWk82cTFjVTlNc1huSmFPdENpOXZkRE8zVkVzOHFrcWR4NHBPMTVjYS05UDJZZEpoSUlMZWVyR1FfSFFCUGZxVXFMVlJmcm4yVlEyTTYxX3FySXhDQ29rQ0RRVWFiVWp0MFdob2ZKNlFyXzNFTThIblpyYm9PWGx4dlh5cXBEQkZNOVN4QTNIMWF6UlNyaS1ZQ2lfXzFkNEw10gH3AUFVX3lxTE1jWDdGeEg5SWVhT0Y4Z2hRUGRiM05obXFKbzdrTE1Md0VHSnpwalk4Z0FTaFpIbm0ydE45Y0xmZDNiODZGRno4Q1UySXlzUGVjRmEzYlotZWlrbjdhYkdQTkZGbWxUOEJIb0tXQkR6SUsyNXVPbE52UXFVOUJzX3Q4ZFNoR2NSd3RoMW9lWFZCZDE3YlhlX043S1lTRDJHV3ZKZjRVUG5JV1dXcUhCV0NjYk02V3ZVR01ZLXJocXJhOExJSkQwR0pLMjFIZERvRDhxdk9ZM3FDaVQ5dllyWmw4Q0xtVTlTS1ZvbFZBeHBjbnNWNnBKOVk?oc=5"
-    },
-    {
-      "cat": "brasil",
       "titulo": "Mariana Barbosa: Após caso Master, novas regras apertam bancos, fundos e previdência",
       "fonte": "UOL Economia",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTElZS3RsV0VLNVIybGRLeTluLVJNTFZGbFc2NlZsZkJkeFNqdU9pZ3Bla2tsU2Znb0pCMGVnTjNWQUMyLXVLWGE5enJHU2RJZVI1NUxXOTgxVmt2a1Nnb2JQZ3JRZmNxNmhJby1vWXAyOTZPeTVlVnYxM1FhWHNYU2s2NU9Palo2dU5aRFdMSmVQOXNuNHd6ZElTaVRGOGZPbGo0bUpmVURkMTR5ZjdaNzM0UlpwX1NhTExRUGt1NDR2YUNUanZVTzVZeTE?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Congresso mais à direita deve ampliar cobrança fiscal de Lula, mas dificultar reformas",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFNxaTZfd2NfaW1Ja0IwazRNdmtORFJfVzltUGRQdnJSbWhPNi1HdTNZU1R4VGVPVGt5am53bTBoTzFOQ2FucnJhRmsyWjlYaEhsTHJfWUJxendqbkJYNlZLNEJQNjRCYjJ3Mm5YUVlCYWw1MHJIS3p2VWM4anJtRExGRlhqUXFkdWxOVGw3cnVud2xlRFd1dHR1amNGTzE5SkJUbVhnbV9oY3pROXh3S21kYjU2dnNiS053U3hQNNIBxAFBVV95cUxOeTJhRXB6M3ZROENweDlFTzRIRTJVWlJDY0FqSkFqeEVxdDZtS0huSzc5Rmlpd21Sa1lIXzllUW5zam44bVBRS21CajJ2cXplMjVmR0MtQ2EzZ2FpQlUwb0t4TDV4YTV5X0hxeEo1NTJVS3JqbDQ3cFNyY2FfWGxpMmJKSVVXRzRzSzdmY2xVc3ZSZjRCSVFhSUEtSXFMYTF2MzVqTXREaHZYLVZzd1FYUWhpZmVGc1M2NkVDbHVHSU1wc3dJ?oc=5"
+      "cat": "economia",
+      "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV05vUmJ6bWladW1TcVFrUVBENEJUajdWTTloZlpLVW5wM0trQTF1MzBIWTBackNyWnVsNVdtcjQyTDI3cVJoeGJ2SDdBTnI3RnNqc3hCTDZhLUFEQVNqOTR1cnFtRzJJeVBUdUdkazVoa3Q5RURlWjB1cTM4UThxQjJMa3owZGtWMjBIeG1iMDhia0xJMk90MmZTb0lmbzNmOHU1M3FUZ19CNWY0LS1OOWstcw?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
+      "cat": "brasil",
+      "titulo": "Lula presta solidariedade a vítimas e promete reforçar fiscalização em lares de idosos após incêndio em SC",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3AxUDlJNXE2SGFDbl9pWnJXNkJmc1FKMXFRcFlpdDB4eW9nOVlwU3oxVlc2NVVuOUMwQ0lfNjRFU3p2aXBwNS03dy1tUkxYcjU1MzF5QjBfc0E4X3JnWHo0TWsxcm15MHR3RFhhZjdhZzV0a2MxT09IN3N4WllsckdjMUhxSnFLdjVwdtIBmwFBVV95cUxOQjh2VlRjNjgxR1p0WkFfUGtZMjhjWjZ4OEw3WFY3dlVfeElYQzZTcVU2c0h0UzRXSXU3bXBhU2VEZzRqU0dCNEJ2TFdLaGF5eUlUa1ZQWTVrU21GSkRId3k1RGE0VE5fQTZFWUx2RnpMZkhBbVNyQTBReHBEZl90eFhRZDJ6b1d0emlKVWxqSDhmWU1XUzZ1cktoMA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWHp2SmxXUkRzTDJ6NlBXa0RHVm8tVW5mWGcyU1ljMlUtcS1pZ04wSW5VYXVrc0ZBQ05JOVF5X19wczA1N2l1aUZoTFdrdWhoNEtxQkNLQ3NCVFM4dzZYQzlPLVVCY1JsNnppNUxWTVQ4RDlnSC00Q2VISVVFbFhRdjkzZElkRzJLTFNkanhlNUlDTTU5bkZWcjBOeWhRN3ZkeW9QM0RVMEk1RG5vQUdieHowbW9jZ3RQOG9yNDNrMGxfV29HME05WnRVQ0xuWm8wU0RqdUhlY3pyR0ozTVNYSC1NZnI2eHM?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Quem era a mulher morta com tiro no rosto dentro de carro em Maceió",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT29palhCUWQ1SUlodzk0a0dld21zYXVoZzBiV3FIMmhOOURUT01SdUlOeGRwZ0dtTFZQNXdmd004Vzc4TXpYYVQ1U3JCZExlYnpyeE5iR1JqUjZ0dm5XREI5UTJaMDRHUW16ZFN6TGd1dXVoM2hvVXJINXZzeng1NTdLOGdHbnV0VHU2bU5NNUFCMWlLWUN3eXFZVlZPRVpZUDZwaXFBb3haS05NUVdudzR3bmNYVTR4c3V0b05CUG5jd9IB0AFBVV95cUxPUU1iUWQtLWZrQlRrNGhwcXV0SzFObVU5b09MT2g0TnNkcHFhNEFhYVJRWDM3clVNdjlwSXZ6QkY2OTB1Zm9JZUxPalQxNGdmVHN5V28yaklpZGdnY0pjYjd4YUFUUHUyS0N5YmRVbU5wMTR4WUQwYTloRllYdW9aM0hZLU9NNEhjTjNGRXZnSXVIUW1fcjBnSWhWQTc1MGJIRUNOeURKTndSOUxhR0tsX01hczFWVEN3UmlDMnZSMFdwT2xUcjFKRDhabzR3c2NR?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTJuV25uOXZUZVVYYmhvV3hYSmZTX1ZrV29leU4yTlJINDdFOTR5d3lHbTFETzBMQUpqbXV5OHc4WV9YdkxxWDM5dlMtSDlWcU40ZWc0Mzkzd0RjekZBV2pjSGE0UEpDTWNQRWZjV1ExWmNjaHBWZWoxaHZ6M0M2dTZCTm9HRS1pRjJJMWhXT05CcjFQbTRTMXpFdUwwZTZvam52ZjR6M0dnUko4RG5kVXFFbE1INmtDMVFsTVQyR2MzZ3dQYW5ia9IB1wFBVV95cUxQT1R5VnVRLTJ0R0hueXlGbVRnZHNNSU1XM2hoWDBoc2F5ZVdibklZUEZtc0s2Y3Faa3A1RllYZWM0Vjgzc3M2RktiekFBMDEzMWs4Z3Q2Rk5OLVNTcWYxbTltS2N4dnZmcUhGRkotc2pINXVMc3VMeTRoTmhQTmhwekNYVjcxSXBiVU9zUHhsdzNwTjlXcVNkQm84SkkzWVZQb3pWaVJueGVnZjl1anBBeERCYVJzaklPSGdWN0Z1QW5yVDduYmg3Q1FYQWFEZXVKNnE3M29LZw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Eleições no Congresso serão primeiro teste para coalizão idealizada por Lula",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHc0MzhSenVuLUpBYmhuMFl4eENTaDBHaUhfSi1rZUtVMElOby1XZHpZdm04OEtCdEJVME9VTHJVMzNSWmszSktvMHJoRmVDRGdVV2ZuTWlTSHRGQ3JDU25ScDNuMEYtdERtdFFtSGxzU3E4X2VFUFc5YXRMNnRBeEJOa05nM0VOR25HQ2t1d2QyQVBLOHlwOGpkVnBDWkFPTXE3ZTJlRVZIWE50MVNYYmpjNkdMUQ?oc=5"
+      "titulo": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
+      "fonte": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkJUZWlrMEplLUxha1VxM1locFdic1JWVjh3R3ZabDFfYUt0cXc2VHk1a0tteUZWT2Rqb1NLckNycUpGMFAxQjBPUnYtY2Y0cDlHUldlcmxzdmlVcGVSdzZjRE1kcTU5R1NWZ0g4ZGltbDFVMTg1OVB6MmRaNGh4Ty1wVzVCTktiZkxDQTJFUURNRzAxdlVOcTg3eHJyYWEtUmQ5RDgza1d1MnBDOXZma09nMWgxcnpITno0?oc=5"
     },
     {
-      "cat": "eleicoes",
-      "titulo": "TSE admite ação de Flávio contra Lula por Gás do Povo",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXJYNExGNUVXRTd3d0NmdXd2UXRHdHEyRFFsUzJvZ2hCVTI2UkNtWF92VFBRUkU1M1ZxMHZpZUo3bkhIQ2xrcGRhY0FESGM5WnlZT2FqU0ZPc1llb254TmpoZkdPUFhJUl9ndEl2aDZKcUl6cm90NllSUWxkYWV4NGdpT25UQ3NlXzRzMmhhUEFGUk5EWkVXdXVQVlVGVFo1a2J6MkFQYlZVM2hHZmE2d1NYTQ?oc=5"
+      "cat": "politica",
+      "titulo": "Congresso será primeiro teste da coalizão de Lula",
+      "fonte": "Portal Terra da Luz",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDQ4TWRNbmcxZXBXa3E5bXl0aDVaMnZRb3BLbkRySWxMaXlQMzlrajgtc3U5Zm01QVhBQzRNUUpua2V3TWdVbHRCazFROGNlUXVVdHkxVFdHLVF0bUxuR203cHdVRWJXOVEzdjctMmxueHl5aHc4MkVMemw1SnJIR3JlaVd6dXRBN1NnWGYyWkFkQkp3MTVvTTF5a1BpVy1Ma2ZJ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQelVZclBXNk0yVUNwV1FUMlhSblhIaE1iR1RfdzBtOVpPZ3VDZjRUQzJfLVN3d2RsekR3b2N4eW5MZTRnaFZKLUREN0U1TFFlbjdFZEdPeU4yaDRmNWVjQnNpT3k1b2hLazlnQTNsd2pKNjFOVF9ZTG1IejN3UkNFN2xGTkhiSUs1TDkzOHlBT2ZkaW1JODFUaXZXV2hUNHhYTml5ODF3UUh1UGpOVWZjaWxnbTNsTXlDQ0hrRUd3T2V4S2Jp?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Veja como foi o ano de 2026 nos gráficos do ‘Nexo’",
       "fonte": "Nexo Jornal",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFJzYmJadG5tMUJlNW5UMEFTNy1UcGRkZ0FSQWJvY0tMR09NYkY5bTk4amNFdVVJYUlMQkZvNnNkTW52bFdmOVFvY28xUUdRVjdkR3RTZjgxNy1HaHRvNkZxcjcyajhobnlvWXZheVhLSWpab0pVTHlSSk8wYzc2Rldnb2xiZDhHS0IwbVAtaFk?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Flávio Bolsonaro deixa dívida de R$ 5,5 milhões com marqueteiro após derrota, e PL vai pagar com dinheiro público",
+      "fonte": "Revista Fórum",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VHZQTmk5U1JvU0VxN1NoU2thNzB5QWRmbDB2bFNjZnlxUHpzTjQwa1A5T1lLbFBNcFBPQWxvUUduNlUyNk0wUW9fYTVJNDU2ZVVwOUxGTnMyamluMWwtOHlhSmVXSE5udEJyb3RaenduN0ZadUozQVhxeTgtQQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-26T10:13:49-03:00",
+    "atualizadoEm": "2026-12-26T15:10:02-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
