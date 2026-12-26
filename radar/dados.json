@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "25/12 21h05",
-      "ts": 1798243532439
+      "hora": "26/12 02h59",
+      "ts": 1798264757749
     },
     "acoes": [
       {
@@ -243,8 +243,8 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6436,
-        "var": 0.03
+        "valor": 5.6487,
+        "var": 0.12
       },
       {
         "sigla": "EUR",
@@ -253,8 +253,8 @@
         "var": -0.02
       }
     ],
-    "acoesTs": 1798243532439,
-    "moedasTs": 1798243532439,
+    "acoesTs": 1798264757749,
+    "moedasTs": 1798264757749,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,27 +305,27 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Governadora Celina Leão sanciona lei que cria empresa pública para assumir dívidas do BRB",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU3Y0WUVDRlBJNFM4OWNjbDNfamgzb1NBSDFlUUZZVEV4Wlh2ZU44NGRxNXlscTk2czdaejd3ZVVsQWtzaTJQQ0kwbkNRYWl2eVlyZXU0MlJDWGFVS2hJQ2VlQm5DbklPQnJ4bkdGV2s2OEZHNDBPeWtta2xrd1dBZjFZTFo1cUpjTzRwYXBveklkaVQ0RmdZQlFtUjZvSHRHV0JuU1RiMjZJMDdYNUxpTlE3QXNvb0pjNEJPZFExZDBhWkdsTklMNFRJeXlKQUFYb3M1Q1VzMkRMdmYtN205cWQzdDdhSWhnTlNR0gH6AUFVX3lxTE1yV3MxSnV2UHd5cmFxNk5LZTZWRUFrMThMbXhoeEt0c2gtT00yX08xbDlNSHFzMXpaX3M2NC0wRU5JaVZYTDZZQXZ2aGhFeWp4Zk1Hd1poaFpiRDlnRzRkalllRDJMNUluMU1UYWx3aFdrSENrUldBVVN1QS1UT0o5WXJtWUZSai1manpnQ1pTSS0yeFNVLS1seEVtdFJwTHdTTHZ2dzkwNnpnSTFNaURyU3N3LTh2T0lEb0RJQ3B1Q2tScUd1TG1DM0JxZmdyaklXWDRvcjFXU1JvMUoyYXMzN1Vyc2wxMTl2cUJRdGZnQnhmcVQ3TWhzSUE?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Centauro é condenada a indenizar cliente por atraso em presentes de Natal em SP",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTENRamxDZnZ6SWZCZVRpWFlHa1M5LU1DYi1CSEhWbTFjSjZvbVJER3pGQXo5RXpPSmgwa0xERVQ2UDBRNll3WUxidVJGU3hTT29NTWJxTFVmdWpKSjhCTnRaZ2FqVkdHTXV5UUV1VTdTblZwaUtMdUJ0NFpyOWdla3VSOGpHdWxCV3dGSENSQlZaU095TVVRV1MwVlZ5elRkRXZpSGhEb05iSzVKUUp0M0RIaUFIZ29RaXFJenBMcVJ4M0xCNGhqcGpuUEVvUQ?oc=5"
-    },
-    {
-      "cat": "economia",
       "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
       "fonte": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kRTFTYzA3ZmlxY0pmZVpxaHBMQTdIQ1BUUXhiRFVBaGhWNzhkYm92UEhtT1Q3WVQ3THFxMUpVX0RYSkM0TDNDRGpHeVFibUhoZjZQeWVjSEhvdm9NeUMwWjQtb9IBaEFVX3lxTE9JSXZ4VGtNT0pfZlNUcjE1YloyNDJVS0l1eU1yT0dNNnFsMXVZN2R3NXpTN25wYW1ESDRQSUxDbVQ0d3Jjal9lOFJCeGVtUUN6TG94VEtqZlZ6RU5vU1ZGV2xZaGxaZVRG?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C",
+      "cat": "economia",
+      "titulo": "\"Não temos tempo a perder\", diz Celina após sancionar lei para salvar o BRB",
+      "fonte": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkEyT1FlQ1hqd3E2QTRIMTAzZlN0R1FSTWtjU2ktc0toYmViRGwwQmk1bDNlbDZxRFU3RlZLMlo1UUFzOVJsdkVTWTNyalgzRjkzamRkT0ZOTzIyX0dPcms5QktBZ2c3b1FIaHIzRldJMUJDZ2ZSdklaSUQ0bk5XaFlDWTNMNEctQV9ScEJMSC1nNXY0YVprX2JLdk9tX0JRT1VXWHhEQ0ExTXpqWFpidU5wbzRXckxKUmFDdXRsWQ?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "China planeja aumentar gastos em 2027 para “forte apoio” ao crescimento econômico",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRYdDNpZ3pNTHo2RHpLWWRlc1ljTm5Qd0tjR2s0bXF6bVlyLUpHVHZCT3dCNVFOeWZpMFFLU0JsdWNrV0JQNlhPZTNDWDRSM2hVZ3B3Tm95QkIzc3ZTY2tSTmtDZTdOckVxek9haWNwU3UwbkJtSXdaUTJfRDZDMDZnTk11WWlFT0xEQWNvaFRtUkVtVFd5clY3OUpyNzN1M3JvTno1SDdqYUJxODUyNGhlSEhBX3Z0c1E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdEhNMHB6Z2xFZE1KTmRvS0dkX19pSUhLUXFuNE5vQ1lDQjNKbWRfeUlob2pVQXNZRjlRbXlhLWZySlpTa0hBOG5yUlprWURyM3hXc05rbkx1MC1qc2tsdmtnazFUUHh2ZVppcnVHLWVMbUVOSzRhMm05cXllNVo3V0tKdHpraWtzU0x1d1ZrNGptTzd4Z1N6TUlDSGlGRWU0bkRWdlNKYUxnWGEzVk9ZWDhPSWl0YWhpUGMxcVAtUzZRNVNaUGx3bWVSU2Ria0U4TVdmMA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Incêndio em casa de repouso deixa 14 mortos em Porto Belo, Santa Catarina",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEZCLVVmMmFnRUg1SGNxNVFqdHZnVU1COXdJUTVjbVA2WjlrZnE5Z21EOUxKUHVMX0haaExYYTYxaTU0eFROVGdNeDkxLTg4eFdKR2xGQzlGNlRydWFkQ0pUc09qTVpBQWlqOHhZcGZWeC1qNElFTlM0cF9zby1TWXVJdUlIeE1OWlZWckZ5TlVxeW5JcFZYVG9qVkxnS1cxdFREWFdKUzZtbW9aX05oQ1JwLTZlUQ?oc=5"
     },
     {
       "cat": "brasil",
@@ -335,9 +335,15 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Defesa Civil emite alerta severo de onda de calor para o Ceará até domingo (28)",
-      "fonte": "Diário do Nordeste",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnkxZ2ZrSVhtZ0t4b1lWdG1wd2RsVjdoRmk0VVd1MEMyTktpdDZRWVA4Q0dnWGZoMVA0dkUxREdHam5tTUFnMHR6TUxZVWM3czFZZFotT2M3cmJpbDFEcTFfWjFBQjRER0k3Vno5bkVDRmsycVhqRmlqT2dKMmRYWVpSVGpYbV84NlBPT20zbjhncmM2Qll6RTBUcUJhaVNkSEpmTVJ6R1RlVnpzcGNvVGR2MVAtRWxwTkZDdzk3SG05VVhsaEJIcy0wTmR1bDVNWkhN?oc=5"
+      "titulo": "SP com Natal mais quente da história, litoral com sensação térmica de 40 ºC: o que explica o calor?",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ0RmQ0l3TDFjZlA3R1Etek5JczFFbmxWZWtKOFdUTERjLUVfU3o5TFE4M3gtQkJnU181T0E5dWVDMjJtdUlnWVh5d1dZbnIxSUljWEx2OGhZcFJpbkdDdUtHSkotUmhra0RqTDVKaUpabEZzbVlnbjFrMmdDc1ZkajB30gGHAUFVX3lxTFA5blYteVhDU2N3Qkp1WlR6dzlrZlJfRVFiNG5iYmJ5Zk5wb1FGcDBuaTJoaDQtUy1HRGR4c0YzNzRaNG9WY2d0Y2NmV2o1X1VXUjdGWE9xMURYM2VvZXlmd0swbGV5cVU1bkpSM3FhX3g0WjZyVkMza3JXQ2ptVG1kXy1vb2w3WQ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3AxUDlJNXE2SGFDbl9pWnJXNkJmc1FKMXFRcFlpdDB4eW9nOVlwU3oxVlc2NVVuOUMwQ0lfNjRFU3p2aXBwNS03dy1tUkxYcjU1MzF5QjBfc0E4X3JnWHo0TWsxcm15MHR3RFhhZjdhZzV0a2MxT09IN3N4WllsckdjMUhxSnFLdjVwdtIBmwFBVV95cUxOQjh2VlRjNjgxR1p0WkFfUGtZMjhjWjZ4OEw3WFY3dlVfeElYQzZTcVU2c0h0UzRXSXU3bXBhU2VEZzRqU0dCNEJ2TFdLaGF5eUlUa1ZQWTVrU21GSkRId3k1RGE0VE5fQTZFWUx2RnpMZkhBbVNyQTBReHBEZl90eFhRZDJ6b1d0emlKVWxqSDhmWU1XUzZ1cktoMA?oc=5"
     },
     {
       "cat": "politica",
@@ -352,12 +358,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNDJ2YXlqRXdxM2FqNThiUTZWRFRFOUhRZzEwV1hlVVpZOGJpYURpbXk3UzFPMTlHV2ZPVU9CWm94Z0dodWE1SXppa3pVUmpubG9GZjF0em5ZZklNWkdxa1NET05XM0dKNE8wS2tJdGZQTm1tMG9uT0oyd3pfaGJoU2RVUHNYMGl6T2FSVUo4bnB1cjNBNDlhS2VvNEtMa2VpM0VlcmFKNzB0RThjWmZ5UGJ0UFRoVy1mOG5RN19FX3A4dUxhcHQ1SWQwOHJuMGoxWEpSR0l3ZEdlUkdWTWZlUl85Z2Noc2R0ZHNF?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Do Congresso ao calendário: Entenda como o Natal se tornou feriado",
-      "fonte": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEg3SXg2Yjd0eXRJMm1IV0VjYjFSblk4NU9mYnhHM0dnUmtfYUNuTVgtakRpOHF1empLeEo5TmlOVWFmSzF2ODdKT2lWYXhfQmJvYUpwRlVMZ2VzYUpLRHcxa2ZpblBZX3NvalhoQnNWdGhOclk5dFlaQ1U5QXFpLU9fNFRGRDMtZGlfS080QlRlSi1wVEoxVkdlY2tXS3I3WHc2OGdZQ1U4cmtYTUw3ZF9abmk4Zw?oc=5"
-    },
-    {
       "cat": "eleicoes",
       "titulo": "A Hora: Quem mais ajudou Lula a virar o jogo contra Flávio Bolsonaro",
       "fonte": "UOL Notícias",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula conquista quarto mandato com virada histórica e impõe derrota à família Bolsonaro",
-      "fonte": "VG Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjVGMmFfZUE4OXNMVWhNYTkwUWNYUHlvTmc1WnNlNUxpRjV2cjNyV1IyRFNwdGcxMkRvY1hEaFBWUnFZcnU1Q01HTEtPdDlSSUpkSkhBX3owRTk5YVJlT1lsYm1Oa1l0dzJXeUhkLUVGeWlYbUFwR0p6M0FDVnBRc2RyRkNzMi1qcG9FQWhwdHBKNWs1ZEpPYWUzZUVzRUNDdENCRmtOLVVEN3RNSjRqRzA5Ym5tY0FVTXZNOVh5VTVrNC11YmdKLVV6bGxXQURJTFJj?oc=5"
+      "titulo": "“Se a contagem dos votos fosse pública, Flávio seria presidente”",
+      "fonte": "Pleno.News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM1FhUmJleU95dGdqQmgzODlYX2RRQTV5ek05SXdXbjlhVHJ3WS1vTzV3NXNYVndERmFsdlhIeXFKNE1UNEh5eU8wSk5pS2ZrSnhQQzl1bDR1RFBQSTJHc3pnT2FYeFFkUmFtTlIyTFFpMW1LakFBd25LUkpyN01tMmROaV9qRnUxRVJzQTBseFBaa19IZUhZdDVvOVdhODJnVnVBTGtCVmdVRlFNNm5n?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Retrospectiva: Lula vira eleição, PL avança no Congresso e Flávio Bolsonaro deixa o Brasil",
-      "fonte": "A TARDE",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWp4anpJTzhIT0wzdVlkMFgxSEZ4Q0t5anAyX2ZTdGdCSHNiRUJ3eWJzWkphY19BODhJLUVvSlpfRnU0eTYzMks5dXVnVXFpWEhfaV9xMW42Z04xajV4aVlrNFdfZHZjSGZ5MHc5OV91TVpxS1hWZGhySzVuaE9nZ0ROaU9TYWZJRUwxY1lWcDZPbUxxTEF0RWFYbjI2d1g5YWkzekEzeDQzbVF2Z3FuRGZyM3Fsa2dJYVlUZ0xFRFlqZHBMVkHSAc4BQVVfeXFMTklVaUR0VmRaTlNtOGRSOHZEYnBtcFJ1VHZQeGs3TTFGT3BCVzR5YXFFdy1RcWRZSm1fUzFrcVJFbkpjS3cyMmk5bEVObVF4YlRtM201Ykp2eW1ydTdiT0JoVGw2QWhRUTZlT3pjb1NMT0JpS29GUlVUcHRKRU1TaV9xQjd5VFV0X1FGYS05akd0SG5qUDlUTmtDUkE5MC15c1RFRTB2b3ZaaFU3RkVMOWlWTHRwaGdPa2lsNllFR3V4SV9MUXRqVDJUN2ZPa0E?oc=5"
+      "titulo": "Kakay | É Natal e o fim do bolsonarismo é o nosso presente",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDlfUzVuaHBNcktyQWQxNlFpTUt5ejdoZHVzekp0RkxvX3lZS1lyNDNkNGliUEoxdG0wYWRWenJZXy1wVTUzT0l4ZFd1RGZqQ0Uxa2tWWThUMEpCTFp5czJEN3RqektLUF9xaHprUE9tWmxfWUFUN0NwcEUtNWpsd3NXdlJxRnFzOWItYlpBc1U?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,12 +1536,14 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-25T21:05:34-03:00",
+    "atualizadoEm": "2026-12-26T02:59:19-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
+      "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1549,8 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
