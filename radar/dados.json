@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "26/12 02h59",
-      "ts": 1798264757749
+      "hora": "26/12 10h13",
+      "ts": 1798290827415
     },
     "acoes": [
       {
@@ -243,8 +243,8 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6487,
-        "var": 0.12
+        "valor": 5.6436,
+        "var": 0.03
       },
       {
         "sigla": "EUR",
@@ -253,8 +253,8 @@
         "var": -0.02
       }
     ],
-    "acoesTs": 1798264757749,
-    "moedasTs": 1798264757749,
+    "acoesTs": 1798290827415,
+    "moedasTs": 1798290827415,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,45 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
-      "fonte": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kRTFTYzA3ZmlxY0pmZVpxaHBMQTdIQ1BUUXhiRFVBaGhWNzhkYm92UEhtT1Q3WVQ3THFxMUpVX0RYSkM0TDNDRGpHeVFibUhoZjZQeWVjSEhvdm9NeUMwWjQtb9IBaEFVX3lxTE9JSXZ4VGtNT0pfZlNUcjE1YloyNDJVS0l1eU1yT0dNNnFsMXVZN2R3NXpTN25wYW1ESDRQSUxDbVQ0d3Jjal9lOFJCeGVtUUN6TG94VEtqZlZ6RU5vU1ZGV2xZaGxaZVRG?oc=5"
-    },
-    {
-      "cat": "economia",
       "titulo": "\"Não temos tempo a perder\", diz Celina após sancionar lei para salvar o BRB",
       "fonte": "Metrópoles",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkEyT1FlQ1hqd3E2QTRIMTAzZlN0R1FSTWtjU2ktc0toYmViRGwwQmk1bDNlbDZxRFU3RlZLMlo1UUFzOVJsdkVTWTNyalgzRjkzamRkT0ZOTzIyX0dPcms5QktBZ2c3b1FIaHIzRldJMUJDZ2ZSdklaSUQ0bk5XaFlDWTNMNEctQV9ScEJMSC1nNXY0YVprX2JLdk9tX0JRT1VXWHhEQ0ExTXpqWFpidU5wbzRXckxKUmFDdXRsWQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "China planeja aumentar gastos em 2027 para “forte apoio” ao crescimento econômico",
+      "titulo": "China alerta para 'caos' global se Trump sancionar lei sobre chips",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGF1NnF1UVIxQ2lwWEo2TVRoTWluNEoxTG9yMWU2TlB5VzBCVTdDYWFnU0hqdUloeDNfbkhocFYyemdldEVkNmF5V1VYaWRLcFVMVi1EanV5QVk3RExQWFpJOUNkb0VzOUxVZktoYXh3T3FCY0ZNdmVvb1pXalUtSFh4UGlYTWVQc1M4UC1GWC1pTHpmdnJiZmN4MEt6T1ZqTUUwamVzWGM5ak5XV09BNjM0cVR3ckM3YlJkd0s1cUJITzBIalEteUptT2pYYjdZaWltRzN3?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Sorteio da Mega da Virada 2026 mudou de data? Confira o que se sabe sobre a premiação bilionária",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcFFlSGVNSHdfTlhDLUNNWHBKV0NYc1ZsYUpyUUdxQXhvNHNGN0JXZ3gxVTIteGpRZmFCRUZ5ZGc0SlVWc1VjV19ieXRRRV81eUR1ZHNmZXpCZkFCcEtJU1JpV1lzdmw2OFlOY0xKN3BlVTUyeE8zbjZqbDF5VGF6UXBDSmVTVFlBT1pNMnk5U1otZHVpSEZQSHdVb3YzWXBWZXVvYjBQQnFGZVkxWlVBLWNMZWxKck5DMWtmZTBqVnBRVXhvZlBBRk5pblVacTNGOW95dHBNX1dSakxuTG05dnZNWGxBdWlJakHSAfgBQVVfeXFMTy0yUmVWMDJSQ2VreVk3TDNNUU9jVGVWcE9PQjdoU1I1clItUjdpSzRrb18wdjF4QjBwVXpRd2x5bEVEdVNHdXI3Mko4ZTltbFdDeFNUMlRZQ2ZTVTNMMV9ndmNBV1FLODV3OVVyVkZKaDJISFlQY1pQOWNWQ2VYUXBkS2MyZktVZC0ydVhPTkZLR3ZKNThONlFQTDlWalI3aHVrUV8tekJmdGtTZ09iT3RvZVItdU12YlBUUEJhOHg0ZDYwQWlLMnkxb3pFWjJDdWgwalpUWEFCWjMyT0dDcVR1eTRvc0w5YUxKUkpNZUtvT3l5dnBIaE0?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Após seis horas de operação, bombeiros encerram trabalhos em incêndio que matou 14 pessoas em SC",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdEhNMHB6Z2xFZE1KTmRvS0dkX19pSUhLUXFuNE5vQ1lDQjNKbWRfeUlob2pVQXNZRjlRbXlhLWZySlpTa0hBOG5yUlprWURyM3hXc05rbkx1MC1qc2tsdmtnazFUUHh2ZVppcnVHLWVMbUVOSzRhMm05cXllNVo3V0tKdHpraWtzU0x1d1ZrNGptTzd4Z1N6TUlDSGlGRWU0bkRWdlNKYUxnWGEzVk9ZWDhPSWl0YWhpUGMxcVAtUzZRNVNaUGx3bWVSU2Ria0U4TVdmMA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY2lYcm45SDBfSjhreDZaMnRheVZ5ZUM0N1BENjFLakJIRlVMQlB6QmZvREVtb25BZnByLWN4ZGhrNzFBVVIzTV9nd2FwTWpCaFJXaDFEVVVMNVJxcmpzenpHNVlrQnNBMS1YcFMyMEYwXzBqMWduUXpHM1VXOUN5NU9vYXp1d0xDQ3o1bEZSY21pem9DU3ZhVHVWSHpXN2R6XzQ2MVAtamJwM3V6dHlfUTBzMWdDTGlLNGpnM2ctT1NIOE1YQUh2elRnZEY5bndiem9QTXRjWnA?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Incêndio em casa de repouso deixa 14 mortos em Porto Belo, Santa Catarina",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEZCLVVmMmFnRUg1SGNxNVFqdHZnVU1COXdJUTVjbVA2WjlrZnE5Z21EOUxKUHVMX0haaExYYTYxaTU0eFROVGdNeDkxLTg4eFdKR2xGQzlGNlRydWFkQ0pUc09qTVpBQWlqOHhZcGZWeC1qNElFTlM0cF9zby1TWXVJdUlIeE1OWlZWckZ5TlVxeW5JcFZYVG9qVkxnS1cxdFREWFdKUzZtbW9aX05oQ1JwLTZlUQ?oc=5"
+      "titulo": "Natal teve recorde de calor em 291 cidades do país, incluindo 16 capitais; veja mapa",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZVBudzc0aHk2azJhdlVUNU01MWJHalRBVTlNalBfRE5HazJuN011YUMzUVhndC1XYUhDclRZMGtDcVRmNmlqUjRRaU42cVhIWk82cTFjVTlNc1huSmFPdENpOXZkRE8zVkVzOHFrcWR4NHBPMTVjYS05UDJZZEpoSUlMZWVyR1FfSFFCUGZxVXFMVlJmcm4yVlEyTTYxX3FySXhDQ29rQ0RRVWFiVWp0MFdob2ZKNlFyXzNFTThIblpyYm9PWGx4dlh5cXBEQkZNOVN4QTNIMWF6UlNyaS1ZQ2lfXzFkNEw10gH3AUFVX3lxTE1jWDdGeEg5SWVhT0Y4Z2hRUGRiM05obXFKbzdrTE1Md0VHSnpwalk4Z0FTaFpIbm0ydE45Y0xmZDNiODZGRno4Q1UySXlzUGVjRmEzYlotZWlrbjdhYkdQTkZGbWxUOEJIb0tXQkR6SUsyNXVPbE52UXFVOUJzX3Q4ZFNoR2NSd3RoMW9lWFZCZDE3YlhlX043S1lTRDJHV3ZKZjRVUG5JV1dXcUhCV0NjYk02V3ZVR01ZLXJocXJhOExJSkQwR0pLMjFIZERvRDhxdk9ZM3FDaVQ5dllyWmw4Q0xtVTlTS1ZvbFZBeHBjbnNWNnBKOVk?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "'Não teve Natal': moradores relatam prejuízos e improvisos após temporais e falta de luz no RS",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFlfdzk2VDI1TWgyV0VuNEtNNDhNS1JlZjlLeW5maFNmd1FzbHZ4Rkp4ZGYwVW1ITXpUZzdoZC1oVXpPOVJpTEwxckUwVlRGTlVLTS1MTXdfaXlxSUhJY2xQbUVvNExTc3Iwd2FrN2Z3cUJsb2h0WGxqWjRJNkRHREJWa0N3SG44SmdDdnp1YWxuWnJuZjRGd096cU5nUVBTSS1udndhZDNPVV9XUUZ2cDM5d9IBwgFBVV95cUxPckVYYjJCS0hUTEhldWJuZTU0UHJiX1lwYTJDUlE4SU9Nak84UTRrOW8zMW0wMk9FMTMwREs2YU9qZnFuSXUyV01teUs5XzFfZm1oazZycl8zUUNDSzI4RmlVN2duOGxmclZYaHZ5cGNpTGJRN2pRX1hNVVBwQUw1WHplYVlFT0Rla0t5TzIza3lZX2RneURlOWRIYzFwLVNWUkFEMDdfRTRDa2xzM2tSc3ZkdVl6LTdrZzN0ekV1eV9Gdw?oc=5"
+      "titulo": "Mariana Barbosa: Após caso Master, novas regras apertam bancos, fundos e previdência",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTElZS3RsV0VLNVIybGRLeTluLVJNTFZGbFc2NlZsZkJkeFNqdU9pZ3Bla2tsU2Znb0pCMGVnTjNWQUMyLXVLWGE5enJHU2RJZVI1NUxXOTgxVmt2a1Nnb2JQZ3JRZmNxNmhJby1vWXAyOTZPeTVlVnYxM1FhWHNYU2s2NU9Palo2dU5aRFdMSmVQOXNuNHd6ZElTaVRGOGZPbGo0bUpmVURkMTR5ZjdaNzM0UlpwX1NhTExRUGt1NDR2YUNUanZVTzVZeTE?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "SP com Natal mais quente da história, litoral com sensação térmica de 40 ºC: o que explica o calor?",
+      "cat": "politica",
+      "titulo": "Congresso mais à direita deve ampliar cobrança fiscal de Lula, mas dificultar reformas",
       "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ0RmQ0l3TDFjZlA3R1Etek5JczFFbmxWZWtKOFdUTERjLUVfU3o5TFE4M3gtQkJnU181T0E5dWVDMjJtdUlnWVh5d1dZbnIxSUljWEx2OGhZcFJpbkdDdUtHSkotUmhra0RqTDVKaUpabEZzbVlnbjFrMmdDc1ZkajB30gGHAUFVX3lxTFA5blYteVhDU2N3Qkp1WlR6dzlrZlJfRVFiNG5iYmJ5Zk5wb1FGcDBuaTJoaDQtUy1HRGR4c0YzNzRaNG9WY2d0Y2NmV2o1X1VXUjdGWE9xMURYM2VvZXlmd0swbGV5cVU1bkpSM3FhX3g0WjZyVkMza3JXQ2ptVG1kXy1vb2w3WQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFNxaTZfd2NfaW1Ja0IwazRNdmtORFJfVzltUGRQdnJSbWhPNi1HdTNZU1R4VGVPVGt5am53bTBoTzFOQ2FucnJhRmsyWjlYaEhsTHJfWUJxendqbkJYNlZLNEJQNjRCYjJ3Mm5YUVlCYWw1MHJIS3p2VWM4anJtRExGRlhqUXFkdWxOVGw3cnVud2xlRFd1dHR1amNGTzE5SkJUbVhnbV9oY3pROXh3S21kYjU2dnNiS053U3hQNNIBxAFBVV95cUxOeTJhRXB6M3ZROENweDlFTzRIRTJVWlJDY0FqSkFqeEVxdDZtS0huSzc5Rmlpd21Sa1lIXzllUW5zam44bVBRS21CajJ2cXplMjVmR0MtQ2EzZ2FpQlUwb0t4TDV4YTV5X0hxeEo1NTJVS3JqbDQ3cFNyY2FfWGxpMmJKSVVXRzRzSzdmY2xVc3ZSZjRCSVFhSUEtSXFMYTF2MzVqTXREaHZYLVZzd1FYUWhpZmVGc1M2NkVDbHVHSU1wc3dJ?oc=5"
     },
     {
       "cat": "politica",
@@ -347,33 +353,27 @@
     },
     {
       "cat": "politica",
-      "titulo": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
+      "titulo": "Eleições no Congresso serão primeiro teste para coalizão idealizada por Lula",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHc0MzhSenVuLUpBYmhuMFl4eENTaDBHaUhfSi1rZUtVMElOby1XZHpZdm04OEtCdEJVME9VTHJVMzNSWmszSktvMHJoRmVDRGdVV2ZuTWlTSHRGQ3JDU25ScDNuMEYtdERtdFFtSGxzU3E4X2VFUFc5YXRMNnRBeEJOa05nM0VOR25HQ2t1d2QyQVBLOHlwOGpkVnBDWkFPTXE3ZTJlRVZIWE50MVNYYmpjNkdMUQ?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "TSE admite ação de Flávio contra Lula por Gás do Povo",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXJYNExGNUVXRTd3d0NmdXd2UXRHdHEyRFFsUzJvZ2hCVTI2UkNtWF92VFBRUkU1M1ZxMHZpZUo3bkhIQ2xrcGRhY0FESGM5WnlZT2FqU0ZPc1llb254TmpoZkdPUFhJUl9ndEl2aDZKcUl6cm90NllSUWxkYWV4NGdpT25UQ3NlXzRzMmhhUEFGUk5EWkVXdXVQVlVGVFo1a2J6MkFQYlZVM2hHZmE2d1NYTQ?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Veja como foi o ano de 2026 nos gráficos do ‘Nexo’",
+      "fonte": "Nexo Jornal",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFJzYmJadG5tMUJlNW5UMEFTNy1UcGRkZ0FSQWJvY0tMR09NYkY5bTk4amNFdVVJYUlMQkZvNnNkTW52bFdmOVFvY28xUUdRVjdkR3RTZjgxNy1HaHRvNkZxcjcyajhobnlvWXZheVhLSWpab0pVTHlSSk8wYzc2Rldnb2xiZDhHS0IwbVAtaFk?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "#Hashtag: Relembre, em seis memes, como foram as eleições 2026",
       "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkw3bFVIUUJEZ3RxSDQzYnBXNXN3elZEN1IxRldHRHdFR3ZtcTI5bTZ2eEpqZl8ycjYzN2t1LVFvMHFnU3Y1QVIyZHB0dTB4VWMzblZSRGhZZ3NId0luZy1vd202YTdHMU1INlpYMkYxNzNSeTA1SFQ4V0UzT3pTM1d1ZlNsUEs3QVlTbHM2UmczdF9DQkplOHdWRERKQzJNcEVfRFJONUVEbTlWN1dN?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Datafolha: 32% dos brasileiros tem avaliação negativa do Congresso; 46% esperam que próxima legislatura seja melhor",
-      "fonte": "Brasil de Fato",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNDJ2YXlqRXdxM2FqNThiUTZWRFRFOUhRZzEwV1hlVVpZOGJpYURpbXk3UzFPMTlHV2ZPVU9CWm94Z0dodWE1SXppa3pVUmpubG9GZjF0em5ZZklNWkdxa1NET05XM0dKNE8wS2tJdGZQTm1tMG9uT0oyd3pfaGJoU2RVUHNYMGl6T2FSVUo4bnB1cjNBNDlhS2VvNEtMa2VpM0VlcmFKNzB0RThjWmZ5UGJ0UFRoVy1mOG5RN19FX3A4dUxhcHQ1SWQwOHJuMGoxWEpSR0l3ZEdlUkdWTWZlUl85Z2Noc2R0ZHNF?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "A Hora: Quem mais ajudou Lula a virar o jogo contra Flávio Bolsonaro",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYktSdXhXTEphdlFER0ktMWpHMm9IU0I0STRpeVNKamVfN1pDdnFETUdUVUdrRGxzeG1ldVhGVHZ2RkhwRTJENUpqeURlRHZtak5QRjhQY0Nzcnk0YlVEYm00U1ppTnlLd3NFSk4yMU5ZMmtDcWNUdVVVUmd5ZlNFR1RDWG9Uc21fOFhLRzNoT3FhaHliR2ZxN3FIYkpuendXNEMwZUdfcUduOXV4YVhCNjA1U3o0NUNxa3cxT29TbHZOc2lKcnp5bg?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "“Se a contagem dos votos fosse pública, Flávio seria presidente”",
-      "fonte": "Pleno.News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM1FhUmJleU95dGdqQmgzODlYX2RRQTV5ek05SXdXbjlhVHJ3WS1vTzV3NXNYVndERmFsdlhIeXFKNE1UNEh5eU8wSk5pS2ZrSnhQQzl1bDR1RFBQSTJHc3pnT2FYeFFkUmFtTlIyTFFpMW1LakFBd25LUkpyN01tMmROaV9qRnUxRVJzQTBseFBaa19IZUhZdDVvOVdhODJnVnVBTGtCVmdVRlFNNm5n?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Kakay | É Natal e o fim do bolsonarismo é o nosso presente",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDlfUzVuaHBNcktyQWQxNlFpTUt5ejdoZHVzekp0RkxvX3lZS1lyNDNkNGliUEoxdG0wYWRWenJZXy1wVTUzT0l4ZFd1RGZqQ0Uxa2tWWThUMEpCTFp5czJEN3RqektLUF9xaHprUE9tWmxfWUFUN0NwcEUtNWpsd3NXdlJxRnFzOWItYlpBc1U?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQXF0RmtoN2ZUeUxXNjZXVzVaLVJ0T3M0cVMtZTBod2dPZ0tjVExoM1hXNXdWaVZfWU1sazBNN0xtYlhGYlV3UmZKSi1HWWtLVkpHYU1GbjBRT003MXRCMUh0VkhuYkl2VTJGbmpZTDN5TGpBUzY5ODBrUEpKQTAzRmYxa3dPWjJsOFo3YUhmYkJFeGdFWVBEVjRXV2hzeUE1T0RQYVZOUmRNbnJu?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,14 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-26T02:59:19-03:00",
+    "atualizadoEm": "2026-12-26T10:13:49-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
