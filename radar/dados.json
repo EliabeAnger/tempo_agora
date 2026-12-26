@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "25/12 16h53",
-      "ts": 1798228391376
+      "hora": "25/12 21h05",
+      "ts": 1798243532439
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6474,
-        "var": 0.1
+        "valor": 5.6436,
+        "var": 0.03
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0431,
-        "var": -0.05
+        "valor": 6.0448,
+        "var": -0.02
       }
     ],
-    "acoesTs": 1798228391376,
-    "moedasTs": 1798228391376,
+    "acoesTs": 1798243532439,
+    "moedasTs": 1798243532439,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -317,33 +317,27 @@
     },
     {
       "cat": "economia",
-      "titulo": "China ameaça EUA com \"contramedidas resolutas\" após Trump sinalizar apoio ao controle de venda de chips",
+      "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+      "fonte": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kRTFTYzA3ZmlxY0pmZVpxaHBMQTdIQ1BUUXhiRFVBaGhWNzhkYm92UEhtT1Q3WVQ3THFxMUpVX0RYSkM0TDNDRGpHeVFibUhoZjZQeWVjSEhvdm9NeUMwWjQtb9IBaEFVX3lxTE9JSXZ4VGtNT0pfZlNUcjE1YloyNDJVS0l1eU1yT0dNNnFsMXVZN2R3NXpTN25wYW1ESDRQSUxDbVQ0d3Jjal9lOFJCeGVtUUN6TG94VEtqZlZ6RU5vU1ZGV2xZaGxaZVRG?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQazZ6Tm1CMjg5MTR1UHc5T2Q4Wi16YU9yYnNraEpjbV9peWRFODZ5eEgxNVBSdllWS2RvN3lCbTZJM2hwNC1YMjU2QlVxY0V1RW1ZejdyT0U5MlRFbEVVMUR4WVFKTVZtT1llM205em0zdU1qV2pxaU9Eb3R2LUtFaDV5T1o5UWp1QWhkemdvYWc4alVZWXlLamZ3YlpQeHZDelNqOVdhbHBsQzBhbFQyb2RiZnlCQWZ3cWRzSV9yYXVPUDczMW5FeVJkZHYtdUxGUnlBMS10NHBDRnMwOGZpaE0tQWMwc2p3ZGZqODMtWE5fQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRYdDNpZ3pNTHo2RHpLWWRlc1ljTm5Qd0tjR2s0bXF6bVlyLUpHVHZCT3dCNVFOeWZpMFFLU0JsdWNrV0JQNlhPZTNDWDRSM2hVZ3B3Tm95QkIzc3ZTY2tSTmtDZTdOckVxek9haWNwU3UwbkJtSXdaUTJfRDZDMDZnTk11WWlFT0xEQWNvaFRtUkVtVFd5clY3OUpyNzN1M3JvTno1SDdqYUJxODUyNGhlSEhBX3Z0c1E?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país",
+      "titulo": "'Não teve Natal': moradores relatam prejuízos e improvisos após temporais e falta de luz no RS",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRjFJNGY1ZW9PRk9EMVNZUHZvbVA3Z1BiSURsa1lVY1h1VUVxX1JhdUctS2lzNnJsZkJUTk9VNjAtRW5OeUVGSEU2ZWw0Ui1rNnJBOWk3N21BUkROazJqclpVZGlUYUx1SWJaN0k2UnBmQWNlV2xOVlhjOEswQWQyc3BoYjRWbUZOaWlrbExUS0pzTEMtM1NsWUk2aDZ1M0tfX3N5Q3BNR3U1Wmsxa3k0ZUlWdGJmZ29WdTJXcEsyRHVPTElHVUNqMFdmNWtvWW5RUmFvejMyUl9iRnJFbTBGQnRMM3F5ejDSAfYBQVVfeXFMTURNZ3BBRXhiMVptU0U4b3FVR09FOTJocHZ1bUJKR3JDbXYwc2YtMURnbXNpQl91TXpoengwT1VMWGZBWDM4OFFpWHVla0lBMTlCT0RrSmFXU3ZwZWU3eS1yZmMweFhoWE9zQVJ3MmJfT0FBMWdFekRlYjNHQVhaTG5LcTlocTZnZVJraGNQdmtkam9UeXM0WnpEdVRjRjFrTFVjalp4azBGNVpOMlZoOTlCWlFSTERqc0FaZG9iWWFsOGhPWF9ZbjhwQ0VrSVcyVnpOMjItQ1BkMGZZbHo4Qm90eWFiOU96X1ZkRFNVNkl1Ukg5NFd3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFlfdzk2VDI1TWgyV0VuNEtNNDhNS1JlZjlLeW5maFNmd1FzbHZ4Rkp4ZGYwVW1ITXpUZzdoZC1oVXpPOVJpTEwxckUwVlRGTlVLTS1MTXdfaXlxSUhJY2xQbUVvNExTc3Iwd2FrN2Z3cUJsb2h0WGxqWjRJNkRHREJWa0N3SG44SmdDdnp1YWxuWnJuZjRGd096cU5nUVBTSS1udndhZDNPVV9XUUZ2cDM5d9IBwgFBVV95cUxPckVYYjJCS0hUTEhldWJuZTU0UHJiX1lwYTJDUlE4SU9Nak84UTRrOW8zMW0wMk9FMTMwREs2YU9qZnFuSXUyV01teUs5XzFfZm1oazZycl8zUUNDSzI4RmlVN2duOGxmclZYaHZ5cGNpTGJRN2pRX1hNVVBwQUw1WHplYVlFT0Rla0t5TzIza3lZX2RneURlOWRIYzFwLVNWUkFEMDdfRTRDa2xzM2tSc3ZkdVl6LTdrZzN0ekV1eV9Gdw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Temporal provoca estragos e transtornos no RS; mais de 50 mil pontos estão sem energia elétrica",
-      "fonte": "GZH",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUJXQ3NvamlYN0xmbmhxWHZuT3VldWZsc1E2Y3hnTHZmWVBtV1VlSldtWnZkTllsS0l6aTc3eWxBRXVYbElGaXgzb1ZLYVVMZ1c4d1R1OGRVWXFmV29WWGpNSFJZWHM1SkFjODR3R2hBTkMxWXNnVGI0dmdrUXhUWHVVcDN5aGp1bVdERERVZjFocV9ROUswXzdYQ2RjeWw0Ulk4R1RqbTQ4ZVVVdDNDMGx4UFdweGVGUHdrWGlSOXpUZXJGOFBqNmFzc1BvMW5fc3o2dXB4aUF4NksyU1lQdUhETQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Alerta de calor: Rio registra mais de 4 mil atendimentos em seis dias; saiba quais foram os sintomas mais comuns",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSjdtRkgzekxfYXBmdVFRckxKSTFhTzhRQUI1UXFGMkVBXy1mT2d2NHZ4c2kzM1lQbWNIY2o1M1JxWXFxWFhIdUZORjRTQzdEeVBDdmk0UVUxRm00Wklkb3JQLUw3VVo3dEVDVDNnaU5DU29pTTh5VExqNV9QV1NyQm9CbUhVRXd2cFdsY0xUSTVkM1U0YUZYNHhIc3luU0hHNmlGajFzM2ZfUjN3VF9aa3NmQVBKY3ZxWHBrc2o1NjBhVi1oZnhTR3dlSnk3TGxRT29qU0huaFJ1OTVEOUxyM1R6NlRteVNUODV2czA0ZUxLQmpZLUdz0gGGAkFVX3lxTE42ak1nbmE3TVVWN1JYVlRCRXIyQnFINFFvUWpjeHp0S2lJVjkxWDVmMGFITlZ4a2VlUkgtaEJCZlJPbGZIdGh2N2N0NzlSS0NxbzUxRnJITUVmRnJNQmdWYTF2d1VaLV96QjFOeFVFU2JYbHQ2ZXZkcm1FT0VuQ2g4REVWcHlnbDVxVEtEUGRGZVF5dTJMcUV6bjAtWmppYVoyVzFSd0xrX19ObHdwdmZURDBHSnJLUmNjcEJKaGtRRmNRVmQ0M3VTR24weHotc25rM0oxTDhpNzhsSWd4X1ZJeFh6Q05lYk8tQ3hMWkxGd3VpcDBwY0xJZnFpM29GeWFxTHJDM3c?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3AxUDlJNXE2SGFDbl9pWnJXNkJmc1FKMXFRcFlpdDB4eW9nOVlwU3oxVlc2NVVuOUMwQ0lfNjRFU3p2aXBwNS03dy1tUkxYcjU1MzF5QjBfc0E4X3JnWHo0TWsxcm15MHR3RFhhZjdhZzV0a2MxT09IN3N4WllsckdjMUhxSnFLdjVwdtIBmwFBVV95cUxOQjh2VlRjNjgxR1p0WkFfUGtZMjhjWjZ4OEw3WFY3dlVfeElYQzZTcVU2c0h0UzRXSXU3bXBhU2VEZzRqU0dCNEJ2TFdLaGF5eUlUa1ZQWTVrU21GSkRId3k1RGE0VE5fQTZFWUx2RnpMZkhBbVNyQTBReHBEZl90eFhRZDJ6b1d0emlKVWxqSDhmWU1XUzZ1cktoMA?oc=5"
+      "titulo": "Defesa Civil emite alerta severo de onda de calor para o Ceará até domingo (28)",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnkxZ2ZrSVhtZ0t4b1lWdG1wd2RsVjdoRmk0VVd1MEMyTktpdDZRWVA4Q0dnWGZoMVA0dkUxREdHam5tTUFnMHR6TUxZVWM3czFZZFotT2M3cmJpbDFEcTFfWjFBQjRER0k3Vno5bkVDRmsycVhqRmlqT2dKMmRYWVpSVGpYbV84NlBPT20zbjhncmM2Qll6RTBUcUJhaVNkSEpmTVJ6R1RlVnpzcGNvVGR2MVAtRWxwTkZDdzk3SG05VVhsaEJIcy0wTmR1bDVNWkhN?oc=5"
     },
     {
       "cat": "politica",
@@ -358,6 +352,12 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNDJ2YXlqRXdxM2FqNThiUTZWRFRFOUhRZzEwV1hlVVpZOGJpYURpbXk3UzFPMTlHV2ZPVU9CWm94Z0dodWE1SXppa3pVUmpubG9GZjF0em5ZZklNWkdxa1NET05XM0dKNE8wS2tJdGZQTm1tMG9uT0oyd3pfaGJoU2RVUHNYMGl6T2FSVUo4bnB1cjNBNDlhS2VvNEtMa2VpM0VlcmFKNzB0RThjWmZ5UGJ0UFRoVy1mOG5RN19FX3A4dUxhcHQ1SWQwOHJuMGoxWEpSR0l3ZEdlUkdWTWZlUl85Z2Noc2R0ZHNF?oc=5"
     },
     {
+      "cat": "politica",
+      "titulo": "Do Congresso ao calendário: Entenda como o Natal se tornou feriado",
+      "fonte": "Congresso em Foco",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEg3SXg2Yjd0eXRJMm1IV0VjYjFSblk4NU9mYnhHM0dnUmtfYUNuTVgtakRpOHF1empLeEo5TmlOVWFmSzF2ODdKT2lWYXhfQmJvYUpwRlVMZ2VzYUpLRHcxa2ZpblBZX3NvalhoQnNWdGhOclk5dFlaQ1U5QXFpLU9fNFRGRDMtZGlfS080QlRlSi1wVEoxVkdlY2tXS3I3WHc2OGdZQ1U4cmtYTUw3ZF9abmk4Zw?oc=5"
+    },
+    {
       "cat": "eleicoes",
       "titulo": "A Hora: Quem mais ajudou Lula a virar o jogo contra Flávio Bolsonaro",
       "fonte": "UOL Notícias",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Retrospectiva: Lula vira eleição, PL avança no Congresso e Flávio Bolsonaro deixa o Brasil",
-      "fonte": "A TARDE",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWp4anpJTzhIT0wzdVlkMFgxSEZ4Q0t5anAyX2ZTdGdCSHNiRUJ3eWJzWkphY19BODhJLUVvSlpfRnU0eTYzMks5dXVnVXFpWEhfaV9xMW42Z04xajV4aVlrNFdfZHZjSGZ5MHc5OV91TVpxS1hWZGhySzVuaE9nZ0ROaU9TYWZJRUwxY1lWcDZPbUxxTEF0RWFYbjI2d1g5YWkzekEzeDQzbVF2Z3FuRGZyM3Fsa2dJYVlUZ0xFRFlqZHBMVkHSAc4BQVVfeXFMTklVaUR0VmRaTlNtOGRSOHZEYnBtcFJ1VHZQeGs3TTFGT3BCVzR5YXFFdy1RcWRZSm1fUzFrcVJFbkpjS3cyMmk5bEVObVF4YlRtM201Ykp2eW1ydTdiT0JoVGw2QWhRUTZlT3pjb1NMT0JpS29GUlVUcHRKRU1TaV9xQjd5VFV0X1FGYS05akd0SG5qUDlUTmtDUkE5MC15c1RFRTB2b3ZaaFU3RkVMOWlWTHRwaGdPa2lsNllFR3V4SV9MUXRqVDJUN2ZPa0E?oc=5"
+      "titulo": "Lula conquista quarto mandato com virada histórica e impõe derrota à família Bolsonaro",
+      "fonte": "VG Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjVGMmFfZUE4OXNMVWhNYTkwUWNYUHlvTmc1WnNlNUxpRjV2cjNyV1IyRFNwdGcxMkRvY1hEaFBWUnFZcnU1Q01HTEtPdDlSSUpkSkhBX3owRTk5YVJlT1lsYm1Oa1l0dzJXeUhkLUVGeWlYbUFwR0p6M0FDVnBRc2RyRkNzMi1qcG9FQWhwdHBKNWs1ZEpPYWUzZUVzRUNDdENCRmtOLVVEN3RNSjRqRzA5Ym5tY0FVTXZNOVh5VTVrNC11YmdKLVV6bGxXQURJTFJj?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "TSE aceita ação de Flávio Bolsonaro que pede cassação de Lula e Alckmin",
-      "fonte": "TopElegance",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMldKM3RlMTFUTXRtMGR3VDlUSEJBZEJmUmllSVdTc0hOOGxQc1JQbThVNlRXZU5OYUdnSFpPVFFSRnpBN2g1SHNjaVB1Ulkzb1E2YzRaNHg3c1FWSHBIRHFyS1UyckppX3FVUFdOUHJCT1ZHRmxQWV9pYkUwdWt6MktTejBsaVFEcV9CNWEyVXFmMkJEVGRXOWhLcm5pVDVJSEFXNWNISzZLMEl1Q1dpeQ?oc=5"
+      "titulo": "Retrospectiva: Lula vira eleição, PL avança no Congresso e Flávio Bolsonaro deixa o Brasil",
+      "fonte": "A TARDE",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWp4anpJTzhIT0wzdVlkMFgxSEZ4Q0t5anAyX2ZTdGdCSHNiRUJ3eWJzWkphY19BODhJLUVvSlpfRnU0eTYzMks5dXVnVXFpWEhfaV9xMW42Z04xajV4aVlrNFdfZHZjSGZ5MHc5OV91TVpxS1hWZGhySzVuaE9nZ0ROaU9TYWZJRUwxY1lWcDZPbUxxTEF0RWFYbjI2d1g5YWkzekEzeDQzbVF2Z3FuRGZyM3Fsa2dJYVlUZ0xFRFlqZHBMVkHSAc4BQVVfeXFMTklVaUR0VmRaTlNtOGRSOHZEYnBtcFJ1VHZQeGs3TTFGT3BCVzR5YXFFdy1RcWRZSm1fUzFrcVJFbkpjS3cyMmk5bEVObVF4YlRtM201Ykp2eW1ydTdiT0JoVGw2QWhRUTZlT3pjb1NMT0JpS29GUlVUcHRKRU1TaV9xQjd5VFV0X1FGYS05akd0SG5qUDlUTmtDUkE5MC15c1RFRTB2b3ZaaFU3RkVMOWlWTHRwaGdPa2lsNllFR3V4SV9MUXRqVDJUN2ZPa0E?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,14 +1536,12 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-25T16:53:13-03:00",
+    "atualizadoEm": "2026-12-25T21:05:34-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
-      "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,6 +1549,8 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
