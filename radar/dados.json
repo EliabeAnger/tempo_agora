@@ -164,11 +164,11 @@
     "ibov": {
       "pontos": 166987.44,
       "var": 0.63,
-      "anterior": 165944.88,
+      "anterior": 165945.0,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "26/12 22h34",
-      "ts": 1798335273466
+      "hora": "27/12 05h54",
+      "ts": 1798361655858
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.02
       }
     ],
-    "acoesTs": 1798335273466,
-    "moedasTs": 1798335273466,
+    "acoesTs": 1798361655858,
+    "moedasTs": 1798361655858,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -311,33 +311,39 @@
     },
     {
       "cat": "economia",
-      "titulo": "Quanto do prêmio da Mega da Virada fica com o governo?",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVA4bi1EWWoyOVljeHBhM0RkOV9uNXA1bmhxOUE1NnhsazRmRTQ1b19ybXpFS2l0MHJQLUU3Z25KRnFVbm44bVlFMkg3cEI0dGRHNWlQcUdUQm5pd1E3X20tX2lYbndKSHNyODJac2xWeTVQcVl5WFlBbThXaDl4RkYxWTBUV3A1b0FTaEJEVG5CLXhJdF8xLUt3ay1kaDlYX0Q0c1N0VVRHV3Vp?oc=5"
+      "titulo": "Nova estatal do BRB: veja como será o funcionamento da empresa",
+      "fonte": "Correio Braziliense",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWGZmcDNaYlZvZGRfWFlMaWlObXhoMy1QZ3Q2SmZhOEJ2RFdhZjRDb2FTUlBYdHM3UlprQ2txSmEzRUowMGFTZnlCbVJuMEYzNGhwam5UakFYOE55ZFBKUHdCTjVlRWNZZ1NucnhDLVJVR1Y2TFlxZjBTUkNKc0NsN3ZwcE1NSmtYOG0taDVGampCNWVCclN2VHJ2WDl6c2hOQVZOSmYxQkNQZjg5RWdpM0pxTGVMNXdKUmh0WjdGdEw1dWdMYUQxQndwTdIB0AFBVV95cUxPclRhai1WWWFieHllTFEwdG54MGdTY3h6ZDNtdGk3d0pDR2I4bGNuWV8tSmlSdk9aNFA4aXZEZjNLYzBqemNTUXdPd2FIY3prRTFaTkJRRGdFd1NqenVwb1Fvc29mOGlYaDdpR3MycGk4a2ZkZ2hBLTRUX3c4RVFicmpwSERSOE5RYVhtZ1VpN1c1aHpqc0EzRjR6N1NsemxIbHJIOGt3bWRSY0Z3RFdPVUg5b0tSTTJ5R0puaXJnUk5yNFRQdkNKQTE2QllMZUxT?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Troca de presentes: veja o que o consumidor pode exigir após o Natal",
-      "fonte": "Campo Grande News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMFE3UUJzV0dIQTNCdnA1dGZDTUF3V1Bta2VNYVhsNFJoR09NMnV6cFZLT1IzSGtFV3doYXlLVDFIeWhwRkJEa05OR0tjMExweU9mdDd1Y3Bzak9VMHUwaWozc0NTM1ptVkVwOTh1b0tEdXk4TVlRR1IyQVlBT0dBY0FYaThMY0lhWVpTenBkRzduSEN0YW02TlpQWjRwS2xaVFMyZEcwQWZvbS16OGhpdnhqcXZoY241?oc=5"
+      "titulo": "Quem Ganhar a Mega da Virada Vai Entrar na Lista de Bilionários da Forbes?",
+      "fonte": "Forbes Brasil",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS3ZYN1Q4emdWTlNxTXdjV25DWm1zbTZPenJ1emRZR3ZfM2lzY2pJWG1DQm1nQmVtRXlhZGRsMXA4WTR3Q0otYmpmQVRLVDFNS1dOZDNiSkNCTFVleEpWYmlCZHJCUlV6YkR0cC1JVlRJX2FxUFVwclFLZzk2dm9LQUVKcHBmZlNVTUJXa2VjUHRWSjczd25jcWhQOFR6dw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais",
+      "titulo": "Com máxima de até 38,6°C, quatro cidades do Vale e região batem novo recorde de calor no ano",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbC1uVE0wNnhxLWM2d2RuS2lHcUoyNWZHWU5UT05mNkdOYk9RWHM5bU9wLUhwN1dxcjY3RUtsQmxSVk5NaEotRVFwTjBFbHhGZnlhOTEzeFdtX25FSWttQ05FWGM1dGc0VzJqZ1JaYnNwX0JoSWVUUXAzTUduUFhtMjBtZGMxQkhabVVfMzhTX0t1ZnYyQ3F0TXRGSV94d09wcGNlSlZzRWR2SnpTVVBvUTZUX3NjMEtxSzV6X1RMVmh1dW52TXZmZHdtMm1ZUdIB3AFBVV95cUxQVjdsODZkX0x3Y0N5N2syZHlucXgzM3FHblE2SjhzandSb2NxRHZQb3dDRkN6R1NpXzRhLU1VU3YwVlNCMWJVejU2ZlctZ3NJNDEtaEo3Y2RWZTJELXVWUHJYd1c1cjFJV2dzMVFJYnk1eVZ3S2k0bkh2T2lwNDFTSHRNVXdVRHlOcXJsTjFxTmdPYVRHNVgzU1BNdzQ1azhlWGJBNjRuWndITGl6ZkozcDg1V1dvSjF5YXN2R3JjVEU0TjNPVW9YeDh1YmdKWHM4aTlMbEpsV0paWlA5?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcy1ZNWhpaUNYZXhvNG9zdWphOC1mTmlJdDVQZGFSR1dKN0FpNXhOZTVKZ3FqUFpfekhpd21kQXliUGVLdlEzcFdJU3p0cVVWNTFqTTYyMk85NzdybkVOS3prLUh0U0phLW1mSHM5MEN2bHI1Uk9rLUJEN3FSQXk4WnBPUkdqWmgwbXlpVGRCb2dvVVNIMVZSWDJwa3U1Y09aV3M3WUNsSzNma2ZGZHRqSFRiVGllN3dtV3V4eWlrVTJZSzR3dEZLcVFqa0d6bzRDdTB6YTFxMTgxS3NWb1JpWkhqSTAwcUo5Z3F4RHhSVWViU2PSAYICQVVfeXFMTi0wZ1dBaUg4SkJpTms2WEdCeWlFYjdnNm0xYnJOQmN3MzFQVmdsUXNCbWlEYVZBVnNGb2k5Vk9Yb3RMYU9XVlhGVWpDSUtUNTR3OVZZSEFld21PRFFsSFYxQlFkcGN4YzJveldRWFpTZ1U0NDBMZVJERzJyTV9tYjhRQ0hIMGdtaDY3anp6am9PNm1zVmxxcGYtMGpxT2dWOC1Qak5GWldOZml2Q0pDakVITV9xRWtJSTBwM3JVY0dDZHhnZ21sRHlqT19NYkswQ3hteGtSd2ZXaVB3UDlDS1A0MGNTV3doWFc3bk1HLUZjMWRCMDdFVWtXU1hyZnh3MTdB?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Com 37,2°C, cidade de SP bate novo recorde de calor neste sábado",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONklXeHNmTlh1bHZlSjkwcHBwSWNFM0NXN3FuLXROV2c2aE9WaUk1blpiVWZzaVRRVi1tTERMV0p0dldXV0VpYktYLXVSV2tuQllzMjVpYXpZNXhpX2Z0WDFpREgwOVBCbEp4eV9KZm5wbjQxeHBzVXhFeU50eFducU9YaXZESHZqWXliMXo4ak82QzI4TlgzQzlLUVBzZkYxMmJmWtIBqgFBVV95cUxPMmxhTFhjYkw3XzNtNVFUM0pLc0xMUGdPY00tVWpFRzh3YmE0aU9IRDlGVHNsVm5TdFVaYWpyU09uWmEzY2s4Z3BxTTBPTXR1S1VtVS1GRnV4MUx2SExScl9UdVgxOXBPRF9lMklGaVpZSXNoXzRTRWszbFRhWDBzRmQ2YnR3a1NXQ1RVTm15cGhFTVpRUDR1Rk1OVS1hWXR4NG4zVzlvckFOQQ?oc=5"
+      "titulo": "PF prende advogado em MG por incitar violência contra Lula",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1Y1NWpWWXN1VWlLWllELW5WVHdqbmtJRnhMZnZ0OXhhSjlSYUpNWk9pMEx5bkNoSlZTbFVCdDlmWFlKekFOQ1RwcXNhOUpkTXlBa3I4OEduNktvQmt1ek92M1ZXRVZyRV9IU0tacVZWTGpZVlpGeHVOUFRzMmVmV3J6V1VmRmZfbl9uWHpwS3h3bTdISm9rOG5OQzMzc2hrNlI3SkJhcm1RdFgxMHg4WQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
-      "fonte": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKX1Y2bUtOLS1TQ1NFWGdUSVFhVzNrZ3R0N2JoNGJiUUU0MkJwRF95WFBBaEEtZEw0S0Jfc2RkU3lpOFM0RlJDWkg1SmkyMGxZRFRUMWhEdXp2RTdaM0pjODdHNNIBaEFVX3lxTFBhOV9PcjFtUU9lS3lxcHRrQkxqcmx2MW8xQ3Fxbm9zQmlNVUI1V2RpUFZUcHJGMkNNZGNYMENoeFRPX0N3TmlzQ3JIRzNXS0lMeG1Nc1ZlTUJsRGQ5NkQ2Mms2bFBFdFNJ?oc=5"
+      "titulo": "Duas pessoas morrem e várias ficam feridas em acidente entre ônibus e moto em Canindé",
+      "fonte": "O POVO",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMm9iTGUtUEpRdW0xeHpoenlsOHo4LTdKU2cwZ0Y1T3FLSkZRa2lnQWRmZnVlamw5eUZuYXJMSmZfSExuVl8wZDNjeHEwRG04Y3VCWU45RjJ0OEQ2d2Qwa0V6NkV0T0dZbmFoTEN4UzVYeXBDeWgtQU85c1cyaDA1Rkg3MDZYdFM0X2RqVWRtZEV4eWw4TzRUclk5c0hPbktPVDNqWmFNbmtBc0tkRGM3M0Zpb3MwTlFCSi1nRE56ZXVsLUtDWmlTUUd0bWFMNjht?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblNYU0FEWW5vOVp0ZFBsVU5zbXJkU2M2NGhRTHJveG1sZE8zaUp3T0ppTTIzdDVaazdObFowV1ZscmxaUzY0Z1ZQWlRpQnpQX3ROSk82cW5VN25YRzNtOGdYWVVaaFlnVlN4aGNWdUJtVkg4Mm1oYlp6Z1UxVHl0ZmVna3otWks3ZHVlRERQaU13UG9FMS0xLU5kb3VhMjFGdE5TeFI5RzVtMHdscE5vUmRNZjFmOXU5cnZtYzJOSGFIeWc?oc=5"
     },
     {
       "cat": "politica",
@@ -347,33 +353,27 @@
     },
     {
       "cat": "politica",
-      "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQelVZclBXNk0yVUNwV1FUMlhSblhIaE1iR1RfdzBtOVpPZ3VDZjRUQzJfLVN3d2RsekR3b2N4eW5MZTRnaFZKLUREN0U1TFFlbjdFZEdPeU4yaDRmNWVjQnNpT3k1b2hLazlnQTNsd2pKNjFOVF9ZTG1IejN3UkNFN2xGTkhiSUs1TDkzOHlBT2ZkaW1JODFUaXZXV2hUNHhYTml5ODF3UUh1UGpOVWZjaWxnbTNsTXlDQ0hrRUd3T2V4S2Jp?oc=5"
+      "titulo": "PL tenta tirar Motta e Alcolumbre do comando do Congresso em 2027",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9rTW9ZdHNwMUZ6TV8wR0hBM1YzbWFELWJma2NadFpkSHJtTEZVWWs1VFVSMjVIQkdxM1k5V2thdF9KV1dnQlp5YTdVUlQ3M1dtUXVQcmNMay01c3Q2aUNjUENnakFRUzkyR3RlMmkyS25BVlY4cEd6aDEwRUNCX3I2LThhcGZ5RXJpTDN1aFNyaGN4eWFEaGRNTVh5bS1yOTQtbWhHV0hKV2o2Q0owag?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Congresso será primeiro teste da coalizão de Lula",
-      "fonte": "Portal Terra da Luz",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDQ4TWRNbmcxZXBXa3E5bXl0aDVaMnZRb3BLbkRySWxMaXlQMzlrajgtc3U5Zm01QVhBQzRNUUpua2V3TWdVbHRCazFROGNlUXVVdHkxVFdHLVF0bUxuR203cHdVRWJXOVEzdjctMmxueHl5aHc4MkVMemw1SnJIR3JlaVd6dXRBN1NnWGYyWkFkQkp3MTVvTTF5a1BpVy1Ma2ZJ?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Ensaio fotográfico retrata momentos cruciais da virada histórica de Lula nas eleições",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWVObE5VSDlvaWd5bVJwdExKODg5OU1yaHQ0OXJVNTV3OEpsVUV2UWVYcHpucTFzODBrSmVsNVNqUFVReUpKZWNJU3hGdGhFM3NnQUU4TUhTT3c3NEZJeUVMTFlnOEJNWmVxRVJxWWRfcnpXeUNMQ2lYcWVleWRFb1N5WUhid1Y1NzN6bVRDdEYwNFhzNDJxY3gxN05hdXRlenNLcjdyeWpMTkkxamJjanhOZ0gtWkFFc2FsSjBELXRocUNIR0kyREpPY2dxRnVMUF9hVHBveHYzQQ?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "PL assume dívida da campanha de Flávio Bolsonaro com marqueteiro",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFNtRHF0ZUM3ckdSUjhSU2wtdUNIbUZFcGZDaWdIeHpVQXlRRWNLZTl2ZHdNRE9pY21XV2h4QS1OUFQxUGYxSFFkbVJpNFZVenFZdE1uT0FGZlhPblEtUHBkZnRNRmRPY3JQUldEZGZoeGFXZmtWT3h4YUIyajk4ZHdleGc3VnRqNENuTm1Odm4tWGpKS19lcGV2Ym9zZVZ1MUJCellSU3pqMWhtaUtPSTlWTWRJVkFYR1VxWFZB?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Veja como foi o ano de 2026 nos gráficos do ‘Nexo’",
       "fonte": "Nexo Jornal",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFJzYmJadG5tMUJlNW5UMEFTNy1UcGRkZ0FSQWJvY0tMR09NYkY5bTk4amNFdVVJYUlMQkZvNnNkTW52bFdmOVFvY28xUUdRVjdkR3RTZjgxNy1HaHRvNkZxcjcyajhobnlvWXZheVhLSWpab0pVTHlSSk8wYzc2Rldnb2xiZDhHS0IwbVAtaFk?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro deixa dívida de R$ 5,5 milhões com marqueteiro após derrota, e PL vai pagar com dinheiro público",
-      "fonte": "Revista Fórum",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VHZQTmk5U1JvU0VxN1NoU2thNzB5QWRmbDB2bFNjZnlxUHpzTjQwa1A5T1lLbFBNcFBPQWxvUUduNlUyNk0wUW9fYTVJNDU2ZVVwOUxGTnMyamluMWwtOHlhSmVXSE5udEJyb3RaenduN0ZadUozQVhxeTgtQQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "TSE admite ação de Flávio contra Lula por Gás do Povo",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXJYNExGNUVXRTd3d0NmdXd2UXRHdHEyRFFsUzJvZ2hCVTI2UkNtWF92VFBRUkU1M1ZxMHZpZUo3bkhIQ2xrcGRhY0FESGM5WnlZT2FqU0ZPc1llb254TmpoZkdPUFhJUl9ndEl2aDZKcUl6cm90NllSUWxkYWV4NGdpT25UQ3NlXzRzMmhhUEFGUk5EWkVXdXVQVlVGVFo1a2J6MkFQYlZVM2hHZmE2d1NYTQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,23 +1536,22 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-26T22:34:35-03:00",
+    "atualizadoEm": "2026-12-27T05:54:18-03:00",
     "ok": [
+      "BC selic",
+      "BC cdi",
+      "BC ipca12",
+      "BC ipcam",
+      "BC igpm",
+      "BC poup",
+      "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
       "12 notícias"
     ],
     "falhas": [
-      "BC selic: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
-      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 403: Forbidden",
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 403: Forbidden",
-      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
-      "BC igpm: https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
-      "BC desemp: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados/ultimos/1?fo…: HTTP Error 403: Forbidden",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "PTAX: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?format…: HTTP Error 403: Forbidden"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
