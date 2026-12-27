@@ -167,8 +167,8 @@
       "anterior": 165944.88,
       "minimo": 165299.12,
       "maximo": 167098.38,
-      "hora": "26/12 18h55",
-      "ts": 1798322114297
+      "hora": "26/12 22h34",
+      "ts": 1798335273466
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.02
       }
     ],
-    "acoesTs": 1798322114297,
-    "moedasTs": 1798322114297,
+    "acoesTs": 1798335273466,
+    "moedasTs": 1798335273466,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,45 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Mega da Virada 2026: veja seis luxos que nem o prêmio de R$ 1 bilhão pode comprar",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd1Y3cHY2Um1BekMzOVBwNTlEVW15X1RxWkY2Qzl6Rlc2QWFjUFRMaFJWbERxeFVQWnhyTGNqcUtIbTdCSXRuOEpCSktDcXN4MnNNYnpWWkh2Xy0tZTVJanBqWDk0YlAzTFlZNG1aUHAzMmNVRU5ma0RnU3M1VmpKbkVXOG8wSzBuUG93S3pBMUo4cmpyem14T3NqMGpfLXRoNVBFemZCNl9mZVVzaFJqc3VMRUVfSzdqNUhUOE1VOU9NYmdXRV94dkV6bV9fQ3g0TFVKb9IB4wFBVV95cUxQMTRGXzUtT3JBQWtPeUJTN0x5d3I3ZTloX3ZqMU9uR3dsbVlkZmc5c1p1TVdoSDRQYXkwLXA2bGcwTE5ON0pONEViZ1BqdTRKeHRTYmw4NENlbjIwYnpjYU4yUm9TcVF0Und2QkNfTXFwYWdpMjNEOEFBNTI4Qms5RjJuUWV3d2gwQWFmdlFDalUwZ1NUMzVFZnVQRVFsbk85ZFEzLW9CTGdFMVVtLUdVVFFUdENzMlMtMHJ2MUtIOEFETklzbUJmbXlyX0VhVk95V251ZU44V3dzQUlla0NFOFQtQQ?oc=5"
+      "titulo": "China alerta para ‘caos global’ e ameaça reagir caso Trump sancione lei sobre chips",
+      "fonte": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wQ3NsUi1lVy14MXlBZmZndC1VUEhxc2pGOEMwN2ZwZHJPUlllaGJsclBFVDBmcjY4ZEJha1A4dGlBbU5VSjdwbExqMElweHMySnhmT2dwUEM3RF9DbjJ3V2g3SDh6MHk1?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "China alerta para 'caos' global se Trump sancionar lei sobre chips",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGF1NnF1UVIxQ2lwWEo2TVRoTWluNEoxTG9yMWU2TlB5VzBCVTdDYWFnU0hqdUloeDNfbkhocFYyemdldEVkNmF5V1VYaWRLcFVMVi1EanV5QVk3RExQWFpJOUNkb0VzOUxVZktoYXh3T3FCY0ZNdmVvb1pXalUtSFh4UGlYTWVQc1M4UC1GWC1pTHpmdnJiZmN4MEt6T1ZqTUUwamVzWGM5ak5XV09BNjM0cVR3ckM3YlJkd0s1cUJITzBIalEteUptT2pYYjdZaWltRzN3?oc=5"
+      "titulo": "Quanto do prêmio da Mega da Virada fica com o governo?",
+      "fonte": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVA4bi1EWWoyOVljeHBhM0RkOV9uNXA1bmhxOUE1NnhsazRmRTQ1b19ybXpFS2l0MHJQLUU3Z25KRnFVbm44bVlFMkg3cEI0dGRHNWlQcUdUQm5pd1E3X20tX2lYbndKSHNyODJac2xWeTVQcVl5WFlBbThXaDl4RkYxWTBUV3A1b0FTaEJEVG5CLXhJdF8xLUt3ay1kaDlYX0Q0c1N0VVRHV3Vp?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "GDF cria estatal para administrar reestruturação do BRB",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV05vUmJ6bWladW1TcVFrUVBENEJUajdWTTloZlpLVW5wM0trQTF1MzBIWTBackNyWnVsNVdtcjQyTDI3cVJoeGJ2SDdBTnI3RnNqc3hCTDZhLUFEQVNqOTR1cnFtRzJJeVBUdUdkazVoa3Q5RURlWjB1cTM4UThxQjJMa3owZGtWMjBIeG1iMDhia0xJMk90MmZTb0lmbzNmOHU1M3FUZ19CNWY0LS1OOWstcw?oc=5"
+      "titulo": "Troca de presentes: veja o que o consumidor pode exigir após o Natal",
+      "fonte": "Campo Grande News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMFE3UUJzV0dIQTNCdnA1dGZDTUF3V1Bta2VNYVhsNFJoR09NMnV6cFZLT1IzSGtFV3doYXlLVDFIeWhwRkJEa05OR0tjMExweU9mdDd1Y3Bzak9VMHUwaWozc0NTM1ptVkVwOTh1b0tEdXk4TVlRR1IyQVlBT0dBY0FYaThMY0lhWVpTenBkRzduSEN0YW02TlpQWjRwS2xaVFMyZEcwQWZvbS16OGhpdnhqcXZoY241?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "São Paulo registra neste sábado 37,2°C, maior temperatura do ano e recorde da estação de Interlagos",
+      "titulo": "Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ0FxRkdqLU9HQUhVSk5ZYVJRSUR2UTg1dUZaSXZDUEpnWWNFejBwZmxWNHdBQlllZ3FCVUVUSWJzNVVJU3ZrbF9LUDFwa0dndDlqRlgxMDFoVHpkVDFFMndLLS0tMFFiYjlMbnlKOWVTMUtOaWgyV1RGdEhySnJhRXkxZ0NQbnpmTG5zb1M0MzIzQzlFVks0cm9iVEMwZHFYd1h5NDdkZWdIMVRXazJlTFR0bkRJSkdCTDNCbFdNSnY2YmlRa1ZpV1R2V0ZUZ2hzeEFBWXEyNFYwbEdzY0VmZ1ZUdUJ1aUtZU0hn0gH6AUFVX3lxTE1NaE5ZXzJYNEs0NTZ6Zl9oVGFLOEp4MXdkWDc0cU5HSmdNVEpWZUF1cnRKWTdVdVRpRjNKWmhHTkVYY2NUaEh6ZkFNTi1TcFNqMER0VlE5WGt6cDNHTW1WQ2JlN1RpZWZxVEZMRm1Zak9OUjNzbVdIM3NvSncxTlFYV1VnXzgxSGtJdFVEYkdrdWUySXRJYks1dkdNZ1dPVEpvaEJHSHNMQU1ZY2ZVOXhtVlI3SWZRX3h2ZFBzY3RhT2ltSkJ2UzdpQ2NBdy1leFZIaTJScGVPYnRsVVRxd0RycmtvZklMdktJSk5MSUtSaHVzNHlPaW41SVE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbC1uVE0wNnhxLWM2d2RuS2lHcUoyNWZHWU5UT05mNkdOYk9RWHM5bU9wLUhwN1dxcjY3RUtsQmxSVk5NaEotRVFwTjBFbHhGZnlhOTEzeFdtX25FSWttQ05FWGM1dGc0VzJqZ1JaYnNwX0JoSWVUUXAzTUduUFhtMjBtZGMxQkhabVVfMzhTX0t1ZnYyQ3F0TXRGSV94d09wcGNlSlZzRWR2SnpTVVBvUTZUX3NjMEtxSzV6X1RMVmh1dW52TXZmZHdtMm1ZUdIB3AFBVV95cUxQVjdsODZkX0x3Y0N5N2syZHlucXgzM3FHblE2SjhzandSb2NxRHZQb3dDRkN6R1NpXzRhLU1VU3YwVlNCMWJVejU2ZlctZ3NJNDEtaEo3Y2RWZTJELXVWUHJYd1c1cjFJV2dzMVFJYnk1eVZ3S2k0bkh2T2lwNDFTSHRNVXdVRHlOcXJsTjFxTmdPYVRHNVgzU1BNdzQ1azhlWGJBNjRuWndITGl6ZkozcDg1V1dvSjF5YXN2R3JjVEU0TjNPVW9YeDh1YmdKWHM4aTlMbEpsV0paWlA5?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Vídeo mostra incêndio trágico em casa de repouso com 14 mortos em SC",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlMwb1ZNSm0zWEMySUxlRm1XdE5BVmdrd0tCcGZrcm4xdUVmUUVBS29rRmdkMW0xYWQ5WGV1U25tWmhqdUplQUx4SkRNYU90YjNwTjUxYkM1cXBYNnNPTG8zMTV0VTNMLWZmdGhKc0xLZlV0cFlfN20tOGhub3RncS1YQTUtRzJnVHZFUzlkSXBzRk9WU3FLTDJTT0N2LV9lVHhrYjFUVXZ5WU8zR3FFR1kyRm9pemN1dFFZTGhUT2ZKMUE?oc=5"
+      "titulo": "Com 37,2°C, cidade de SP bate novo recorde de calor neste sábado",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONklXeHNmTlh1bHZlSjkwcHBwSWNFM0NXN3FuLXROV2c2aE9WaUk1blpiVWZzaVRRVi1tTERMV0p0dldXV0VpYktYLXVSV2tuQllzMjVpYXpZNXhpX2Z0WDFpREgwOVBCbEp4eV9KZm5wbjQxeHBzVXhFeU50eFducU9YaXZESHZqWXliMXo4ak82QzI4TlgzQzlLUVBzZkYxMmJmWtIBqgFBVV95cUxPMmxhTFhjYkw3XzNtNVFUM0pLc0xMUGdPY00tVWpFRzh3YmE0aU9IRDlGVHNsVm5TdFVaYWpyU09uWmEzY2s4Z3BxTTBPTXR1S1VtVS1GRnV4MUx2SExScl9UdVgxOXBPRF9lMklGaVpZSXNoXzRTRWszbFRhWDBzRmQ2YnR3a1NXQ1RVTm15cGhFTVpRUDR1Rk1OVS1hWXR4NG4zVzlvckFOQQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDROaHBUbVB5WTFyVHBpaDlfeDdLZUl1cGYyRXpXbjM0TGJWR1VmUkRiRHBWdmR1UDlZaEdyY2xTTzBsV3d4Tk5tWGRLcUNMWGQ3QWFRbTl6M2V5U2tQT1E5bmQtelZQOEJ3cG9iTm5Pemdxak9yMDBDYWhydzlaSF9lZ0NZYUV4ajA0dV9jbWotcUthLW5fMg?oc=5"
+      "titulo": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
+      "fonte": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKX1Y2bUtOLS1TQ1NFWGdUSVFhVzNrZ3R0N2JoNGJiUUU0MkJwRF95WFBBaEEtZEw0S0Jfc2RkU3lpOFM0RlJDWkg1SmkyMGxZRFRUMWhEdXp2RTdaM0pjODdHNNIBaEFVX3lxTFBhOV9PcjFtUU9lS3lxcHRrQkxqcmx2MW8xQ3Fxbm9zQmlNVUI1V2RpUFZUcHJGMkNNZGNYMENoeFRPX0N3TmlzQ3JIRzNXS0lMeG1Nc1ZlTUJsRGQ5NkQ2Mms2bFBFdFNJ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Reforma política para fortalecer a democracia e os partidos: entenda propostas do PT",
+      "fonte": "Partido dos Trabalhadores",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak9ldFlvRnRzZUd2NnFwVjZsUU9zQk9OYVNfLTl2MzBTc1psVDBHbzJBanZMdmdCR3BycWdNaHFFU0NPTGJicHFMZVJSMUc1ZUZMRzJYZDBmbjBWUS1zb0hEZVFHVDlUck96dzBZYTUzbHVqOUVvQThvNU4yalAwb2FJQ2V4OGduYVV2MWx2bmtoYVh6MXgtWlJyOFhqRzlheU5sZtIBrAFBVV95cUxPS19FRUxUb0ViczlEX0kwNkFmS2p6NXNqWndFLXRiQW1rUGRHcGctWUNXZWhxeVNnZ1FHdDgtbzRIOHJ2RlFzUW9JMmhGQ2xYZlpqRkNEWmFxY3gxZWJBT3pSekNhQlhSTUFTcUFPX0hLeEJYZTY1c0F4UFhXRS1ka0l1ajBTVlpYazA4M1JESU5KSU5LSjlqSnZqWDhNTXRPZDlHVnN1QnNmZUN5?oc=5"
     },
     {
       "cat": "politica",
@@ -350,12 +356,6 @@
       "titulo": "Congresso será primeiro teste da coalizão de Lula",
       "fonte": "Portal Terra da Luz",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDQ4TWRNbmcxZXBXa3E5bXl0aDVaMnZRb3BLbkRySWxMaXlQMzlrajgtc3U5Zm01QVhBQzRNUUpua2V3TWdVbHRCazFROGNlUXVVdHkxVFdHLVF0bUxuR203cHdVRWJXOVEzdjctMmxueHl5aHc4MkVMemw1SnJIR3JlaVd6dXRBN1NnWGYyWkFkQkp3MTVvTTF5a1BpVy1Ma2ZJ?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
-      "fonte": "Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkJUZWlrMEplLUxha1VxM1locFdic1JWVjh3R3ZabDFfYUt0cXc2VHk1a0tteUZWT2Rqb1NLckNycUpGMFAxQjBPUnYtY2Y0cDlHUldlcmxzdmlVcGVSdzZjRE1kcTU5R1NWZ0g4ZGltbDFVMTg1OVB6MmRaNGh4Ty1wVzVCTktiZkxDQTJFUURNRzAxdlVOcTg3eHJyYWEtUmQ5RDgza1d1MnBDOXZma09nMWgxcnpITno0?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,22 +1536,23 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-26T18:55:16-03:00",
+    "atualizadoEm": "2026-12-26T22:34:35-03:00",
     "ok": [
-      "BC selic",
-      "BC cdi",
-      "BC ipca12",
-      "BC ipcam",
-      "BC igpm",
-      "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
       "12 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
+      "BC selic: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
+      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 403: Forbidden",
+      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 403: Forbidden",
+      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
+      "BC igpm: https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
+      "BC desemp: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados/ultimos/1?fo…: HTTP Error 403: Forbidden",
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
+      "PTAX: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?format…: HTTP Error 403: Forbidden"
     ]
   }
 }
