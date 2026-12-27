@@ -165,10 +165,10 @@
       "pontos": 166987.44,
       "var": 0.63,
       "anterior": 165945.0,
-      "minimo": 165299.12,
-      "maximo": 167098.38,
-      "hora": "27/12 05h54",
-      "ts": 1798361655858
+      "minimo": 166987.44,
+      "maximo": 166987.44,
+      "hora": "27/12 13h16",
+      "ts": 1798388168235
     },
     "acoes": [
       {
@@ -243,8 +243,8 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6436,
-        "var": 0.03
+        "valor": 5.6487,
+        "var": 0.12
       },
       {
         "sigla": "EUR",
@@ -253,8 +253,8 @@
         "var": -0.02
       }
     ],
-    "acoesTs": 1798361655858,
-    "moedasTs": 1798361655858,
+    "acoesTs": 1798388168235,
+    "moedasTs": 1798388168235,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -304,58 +304,40 @@
   },
   "noticias": [
     {
-      "cat": "economia",
-      "titulo": "China alerta para ‘caos global’ e ameaça reagir caso Trump sancione lei sobre chips",
-      "fonte": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wQ3NsUi1lVy14MXlBZmZndC1VUEhxc2pGOEMwN2ZwZHJPUlllaGJsclBFVDBmcjY4ZEJha1A4dGlBbU5VSjdwbExqMElweHMySnhmT2dwUEM3RF9DbjJ3V2g3SDh6MHk1?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Nova estatal do BRB: veja como será o funcionamento da empresa",
-      "fonte": "Correio Braziliense",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWGZmcDNaYlZvZGRfWFlMaWlObXhoMy1QZ3Q2SmZhOEJ2RFdhZjRDb2FTUlBYdHM3UlprQ2txSmEzRUowMGFTZnlCbVJuMEYzNGhwam5UakFYOE55ZFBKUHdCTjVlRWNZZ1NucnhDLVJVR1Y2TFlxZjBTUkNKc0NsN3ZwcE1NSmtYOG0taDVGampCNWVCclN2VHJ2WDl6c2hOQVZOSmYxQkNQZjg5RWdpM0pxTGVMNXdKUmh0WjdGdEw1dWdMYUQxQndwTdIB0AFBVV95cUxPclRhai1WWWFieHllTFEwdG54MGdTY3h6ZDNtdGk3d0pDR2I4bGNuWV8tSmlSdk9aNFA4aXZEZjNLYzBqemNTUXdPd2FIY3prRTFaTkJRRGdFd1NqenVwb1Fvc29mOGlYaDdpR3MycGk4a2ZkZ2hBLTRUX3c4RVFicmpwSERSOE5RYVhtZ1VpN1c1aHpqc0EzRjR6N1NsemxIbHJIOGt3bWRSY0Z3RFdPVUg5b0tSTTJ5R0puaXJnUk5yNFRQdkNKQTE2QllMZUxT?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Quem Ganhar a Mega da Virada Vai Entrar na Lista de Bilionários da Forbes?",
-      "fonte": "Forbes Brasil",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS3ZYN1Q4emdWTlNxTXdjV25DWm1zbTZPenJ1emRZR3ZfM2lzY2pJWG1DQm1nQmVtRXlhZGRsMXA4WTR3Q0otYmpmQVRLVDFNS1dOZDNiSkNCTFVleEpWYmlCZHJCUlV6YkR0cC1JVlRJX2FxUFVwclFLZzk2dm9LQUVKcHBmZlNVTUJXa2VjUHRWSjczd25jcWhQOFR6dw?oc=5"
-    },
-    {
       "cat": "brasil",
-      "titulo": "Com máxima de até 38,6°C, quatro cidades do Vale e região batem novo recorde de calor no ano",
+      "titulo": "Inmet estende aviso de onda de calor até dia 29 e Brasil tem 98 milhões de pessoas sob alerta de grande perigo",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcy1ZNWhpaUNYZXhvNG9zdWphOC1mTmlJdDVQZGFSR1dKN0FpNXhOZTVKZ3FqUFpfekhpd21kQXliUGVLdlEzcFdJU3p0cVVWNTFqTTYyMk85NzdybkVOS3prLUh0U0phLW1mSHM5MEN2bHI1Uk9rLUJEN3FSQXk4WnBPUkdqWmgwbXlpVGRCb2dvVVNIMVZSWDJwa3U1Y09aV3M3WUNsSzNma2ZGZHRqSFRiVGllN3dtV3V4eWlrVTJZSzR3dEZLcVFqa0d6bzRDdTB6YTFxMTgxS3NWb1JpWkhqSTAwcUo5Z3F4RHhSVWViU2PSAYICQVVfeXFMTi0wZ1dBaUg4SkJpTms2WEdCeWlFYjdnNm0xYnJOQmN3MzFQVmdsUXNCbWlEYVZBVnNGb2k5Vk9Yb3RMYU9XVlhGVWpDSUtUNTR3OVZZSEFld21PRFFsSFYxQlFkcGN4YzJveldRWFpTZ1U0NDBMZVJERzJyTV9tYjhRQ0hIMGdtaDY3anp6am9PNm1zVmxxcGYtMGpxT2dWOC1Qak5GWldOZml2Q0pDakVITV9xRWtJSTBwM3JVY0dDZHhnZ21sRHlqT19NYkswQ3hteGtSd2ZXaVB3UDlDS1A0MGNTV3doWFc3bk1HLUZjMWRCMDdFVWtXU1hyZnh3MTdB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQkhRbnIzWUlVZ2pvQS1FdVdBeTNLV0VFOE9rbVgxbUNTdTF3SkllRHFtR054ekpDU2J2Nm11Zl9aenpZOHZiVXBvWXZwalpxNmdvUTk4el9lWHZlRmxWZ0R2WWhmNVZuXzBtVnpPRW1teXh4enpLelBsSjZZZE0wZjRxbER3bzJrYzZYUE5rUzVlQlhOMTRMUU9FU3VhWUJ4NDNIYzNvRzhaRnRITlpVLUtiSDI5X0dsN2k5dzVMMFoycmdWZ1JNaG9YZWhpdUprc2lpMkdad2NGWkVKNFhRaVdfdW9yc1dlR1HSAfgBQVVfeXFMTmo0bDZCXzlfNzBYb2tfa2w0WnFCd1BDQllJZ3QwVzYxdGVaZnlGS2dKLU1kX0VLaFQxb3pHenBWVUxyUzRMb05ld2hjcTZfS1JxSjRsQThkU3BYZkxpOVJBZFo5dHF6QWE1ejV6QXhJcmFsSDJtUEtqNWlyemYxVnktTVJ2VnR3a1lfOXVWM1YydnRJYjU0YmJhMlVweHFaYUp5QTBueDIxSG5jekFxVzdZbUNXUGdwQ0ZGMVZySjQyaUZfb2FULUktQjdrUkw5eE5lX3l0TU50LVhPcmFxUmticXRVc1RkSmtoU01YNkdZeWR4N3dDRjI?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "PF prende advogado em MG por incitar violência contra Lula",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1Y1NWpWWXN1VWlLWllELW5WVHdqbmtJRnhMZnZ0OXhhSjlSYUpNWk9pMEx5bkNoSlZTbFVCdDlmWFlKekFOQ1RwcXNhOUpkTXlBa3I4OEduNktvQmt1ek92M1ZXRVZyRV9IU0tacVZWTGpZVlpGeHVOUFRzMmVmV3J6V1VmRmZfbl9uWHpwS3h3bTdISm9rOG5OQzMzc2hrNlI3SkJhcm1RdFgxMHg4WQ?oc=5"
+      "titulo": "Queda de balão provoca incêndio no Terminal São Mateus, na Zona Leste de SP",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd2ZhNDBsZENMQVc5VWh0dFo0MGpoVkRIRDhjWE5PcHZObnFoTDV4QWtRRmQ4TnBaUWZUSXBEdnVxdTJycHhrWmxlWnBsS0NyTnVFRE9ncXFuOGNPaEN5ajdCeDVRUEs4Y2JYOE50QndBanB3dlFsbjNxb3lJdTh1U25rQkF4YkR0Z2pSeVF1UHlJZzVscDVMajl5LThOSjBmVmM0Q01vSk52YkEwOEUzdVlxRnBBVS1IdS13OEpCbmx2cGx3QTVsaFVVN1B4d9IB3AFBVV95cUxOYUNRdTFiY29jMTlMYlF6RWNJYXRHd1YwdS1jel9DTjBlSWNodGp5c2diVDdHTjh5LXdYdWQ3d0FGaGZoRTNJNm0wc2ZtUlpNblpKQWxLN0NldTZYVGxXSHpCUXAxZnQwRWd6dVZHcHFQYktMTWFfSmRKNzVBcTZFblJhN3FHa0pWc202dnMyZ2NxeExMYzU4eEpmenBsYWc2WmJMNHRHNFA0WE45MnFsWExUbVBLa2VRQUhEcm5iSTdTa1FyV1BlejIwWmlBMUIyWXpCeDc1aG9PZUl4?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Duas pessoas morrem e várias ficam feridas em acidente entre ônibus e moto em Canindé",
-      "fonte": "O POVO",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMm9iTGUtUEpRdW0xeHpoenlsOHo4LTdKU2cwZ0Y1T3FLSkZRa2lnQWRmZnVlamw5eUZuYXJMSmZfSExuVl8wZDNjeHEwRG04Y3VCWU45RjJ0OEQ2d2Qwa0V6NkV0T0dZbmFoTEN4UzVYeXBDeWgtQU85c1cyaDA1Rkg3MDZYdFM0X2RqVWRtZEV4eWw4TzRUclk5c0hPbktPVDNqWmFNbmtBc0tkRGM3M0Zpb3MwTlFCSi1nRE56ZXVsLUtDWmlTUUd0bWFMNjht?oc=5"
+      "titulo": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
+      "fonte": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKX1Y2bUtOLS1TQ1NFWGdUSVFhVzNrZ3R0N2JoNGJiUUU0MkJwRF95WFBBaEEtZEw0S0Jfc2RkU3lpOFM0RlJDWkg1SmkyMGxZRFRUMWhEdXp2RTdaM0pjODdHNNIBaEFVX3lxTFBhOV9PcjFtUU9lS3lxcHRrQkxqcmx2MW8xQ3Fxbm9zQmlNVUI1V2RpUFZUcHJGMkNNZGNYMENoeFRPX0N3TmlzQ3JIRzNXS0lMeG1Nc1ZlTUJsRGQ5NkQ2Mms2bFBFdFNJ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTG84Z0NJenBGQnE3S3BHb0dNTDVZOERxenJqaGplZHd0Z2ZRb0p3S29hRnNodFJDSEtnbWJZQ1Yzc2xZYjFkc3ZZYWpKLWVNb3dDQ2JBNC1TY3JXVzJrOWIteEtTdXgzcE8wSUw3VUlzVTBLbmZ1U1VlVzV6RUNqaVhMdC1KSzliSjJSa0NNSVBiTFdjckNqRjdiM0dfX01fSUVUbi0xblNZUHVVZWtMLWJ0NEltRWt2a3VtUDJjdGo0MllGbDJURHFSVnlVcVMxb1hOeE1yNFJNWGtqcFk0aQ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEExS0NWQlJEcjNHdHJlbEROQkdHUGktM1NFSGVGZ05Ld3NCS1JncW5zXzlGeW9KR1FaTWhQb2w0ZGYzeEVuSXJUdTVETXFEZjQyMlJMN3NZRlEwLWswLUhPb1gyY1YwSTJ1ejlIRmppd3hLbjVDRm1vV0Q1OHpJcjZPVUwxSWRoNEhxZG53N3hlc2laREdIT19Hbjk5QmxBU2Vta3NNTmFsVFNwNkdPRkFMNFVrSGprcGItbFhBWkRkYllLOWdCZVo5NVhCLWl4NjBUaENEbU50XzYwRXN5NkI4RjdTS0NpRTduamVoOG42Z2piTS1rbGt30gGIAkFVX3lxTE05SWlvY2Zfc2FJUk43UTRpTWpVb3BkaVVFNGhaV0N3VWluM0hYbXppY3lzWWFzWGlNbEJXbzdfT05EUXJELTZ0ak5OTEw5SGJtSVZGVUhvaGU3OVdsQmJNVGljZkhzV25Wa1NKekFaWG9PbHpFT1prWUFNWHlEMnJhcGNnYUVLV2RjUlVOMFhCWUZQdzBVWlBuTUdGd0stQUZxRVkwTmI5MnFLN3Q0Q2ZVMlBybzRNU0RLNm00VmhXeWVST2V6YUVjOUFvQUZlMGREY2x6YjVObGpMeUNRV21UTTBvOURwckpkR1dfNlRkVUJPcGpJWmhCclVVWm9yRVJJcVlwU2Y1Ug?oc=5"
     },
     {
       "cat": "politica",
       "titulo": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
       "fonte": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblNYU0FEWW5vOVp0ZFBsVU5zbXJkU2M2NGhRTHJveG1sZE8zaUp3T0ppTTIzdDVaazdObFowV1ZscmxaUzY0Z1ZQWlRpQnpQX3ROSk82cW5VN25YRzNtOGdYWVVaaFlnVlN4aGNWdUJtVkg4Mm1oYlp6Z1UxVHl0ZmVna3otWks3ZHVlRERQaU13UG9FMS0xLU5kb3VhMjFGdE5TeFI5RzVtMHdscE5vUmRNZjFmOXU5cnZtYzJOSGFIeWc?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Reforma política para fortalecer a democracia e os partidos: entenda propostas do PT",
-      "fonte": "Partido dos Trabalhadores",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak9ldFlvRnRzZUd2NnFwVjZsUU9zQk9OYVNfLTl2MzBTc1psVDBHbzJBanZMdmdCR3BycWdNaHFFU0NPTGJicHFMZVJSMUc1ZUZMRzJYZDBmbjBWUS1zb0hEZVFHVDlUck96dzBZYTUzbHVqOUVvQThvNU4yalAwb2FJQ2V4OGduYVV2MWx2bmtoYVh6MXgtWlJyOFhqRzlheU5sZtIBrAFBVV95cUxPS19FRUxUb0ViczlEX0kwNkFmS2p6NXNqWndFLXRiQW1rUGRHcGctWUNXZWhxeVNnZ1FHdDgtbzRIOHJ2RlFzUW9JMmhGQ2xYZlpqRkNEWmFxY3gxZWJBT3pSekNhQlhSTUFTcUFPX0hLeEJYZTY1c0F4UFhXRS1ka0l1ajBTVlpYazA4M1JESU5KSU5LSjlqSnZqWDhNTXRPZDlHVnN1QnNmZUN5?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "PL tenta tirar Motta e Alcolumbre do comando do Congresso em 2027",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9rTW9ZdHNwMUZ6TV8wR0hBM1YzbWFELWJma2NadFpkSHJtTEZVWWs1VFVSMjVIQkdxM1k5V2thdF9KV1dnQlp5YTdVUlQ3M1dtUXVQcmNMay01c3Q2aUNjUENnakFRUzkyR3RlMmkyS25BVlY4cEd6aDEwRUNCX3I2LThhcGZ5RXJpTDN1aFNyaGN4eWFEaGRNTVh5bS1yOTQtbWhHV0hKV2o2Q0owag?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +347,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "PL assume dívida da campanha de Flávio Bolsonaro com marqueteiro",
-      "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFNtRHF0ZUM3ckdSUjhSU2wtdUNIbUZFcGZDaWdIeHpVQXlRRWNLZTl2ZHdNRE9pY21XV2h4QS1OUFQxUGYxSFFkbVJpNFZVenFZdE1uT0FGZlhPblEtUHBkZnRNRmRPY3JQUldEZGZoeGFXZmtWT3h4YUIyajk4ZHdleGc3VnRqNENuTm1Odm4tWGpKS19lcGV2Ym9zZVZ1MUJCellSU3pqMWhtaUtPSTlWTWRJVkFYR1VxWFZB?oc=5"
+      "titulo": "Roberto Mangabeira Unger explica apoio a Flávio Bolsonaro para a eleição de 2026",
+      "fonte": "Portal VV8",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXRzSmItaG9CVC1LQ1YyXzNOdVZqVk5JZ3RXUGpvLTFMem1FU1RYRnlPS1Q2bl8wUVNSMVVRUUV6WUxPSFdDSWxvcHV0TnBvSlhRZTFkcm1iRDVSWjYwbGZwMGxpVTVTVXVXS20zRjJKa3Z1MFVrb3UxZnVBa3BfTzdLSnZ5WTNpeWhvcUZwLWxpakZBRUh2aDJTcWFlSFVEUVFpTjJpU3ViazJ2bm8yQlNlMGFQS0xVWGxV?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Veja como foi o ano de 2026 nos gráficos do ‘Nexo’",
-      "fonte": "Nexo Jornal",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFJzYmJadG5tMUJlNW5UMEFTNy1UcGRkZ0FSQWJvY0tMR09NYkY5bTk4amNFdVVJYUlMQkZvNnNkTW52bFdmOVFvY28xUUdRVjdkR3RTZjgxNy1HaHRvNkZxcjcyajhobnlvWXZheVhLSWpab0pVTHlSSk8wYzc2Rldnb2xiZDhHS0IwbVAtaFk?oc=5"
+      "titulo": "PL assume dívida da campanha de Flávio Bolsonaro com marqueteiro",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFNtRHF0ZUM3ckdSUjhSU2wtdUNIbUZFcGZDaWdIeHpVQXlRRWNLZTl2ZHdNRE9pY21XV2h4QS1OUFQxUGYxSFFkbVJpNFZVenFZdE1uT0FGZlhPblEtUHBkZnRNRmRPY3JQUldEZGZoeGFXZmtWT3h4YUIyajk4ZHdleGc3VnRqNENuTm1Odm4tWGpKS19lcGV2Ym9zZVZ1MUJCellSU3pqMWhtaUtPSTlWTWRJVkFYR1VxWFZB?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,22 +1518,23 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-27T05:54:18-03:00",
+    "atualizadoEm": "2026-12-27T13:16:11-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "12 notícias"
+      "9 notícias"
     ],
     "falhas": [
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
+      "notícias economia: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
