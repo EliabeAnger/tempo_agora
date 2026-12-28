@@ -167,8 +167,8 @@
       "anterior": 165945.0,
       "minimo": 166987.44,
       "maximo": 166987.44,
-      "hora": "27/12 17h46",
-      "ts": 1798404392601
+      "hora": "27/12 22h13",
+      "ts": 1798420400107
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6436,
-        "var": 0.03
+        "valor": 5.6487,
+        "var": 0.09
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0448,
-        "var": -0.02
+        "valor": 6.0425,
+        "var": -0.04
       }
     ],
-    "acoesTs": 1798404392601,
-    "moedasTs": 1798404392601,
+    "acoesTs": 1798420400107,
+    "moedasTs": 1798420400107,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,9 +305,9 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Quatro em cada dez carros vendidos no Brasil são chineses",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdlRUWnNiQ2NqcmJJUDRUMENDSVRGc3ZZMV9zX05OMTNpbUhiSnJobzdFXzNGclNPMHZzMVdxZ29Bem1YdWRJVUdLX3MwaFBGcHllSW1SZGhNX1o4WTVtd2tmaFB2WHNUUWI4RzZhbnBHSklDcmpyRlVaeVVFSVkydjBEVzhzSUo3YVdYRXNjWjNyb3VYU1BTTDNpSXVteW5nemh6Z0l0TDQ3Ny1oOFlEUVlVTzB3a1ZpYzNmaVZRTmRrY1dzajhhOGRlZzFSQndncUdZM0RieWlMTXE4MnNzUdIB7wFBVV95cUxQT1RVRDJrTGlBWXpMazlrTHZ1SUczVE9TNDEtcWZsbW5EbHlxSGFjUFYxRkIwc21aQ3ZvcHYwSW83RmloQW1nbnlxTUhEeXN4NjlZYXBVOFp2NktjZV9LSl9kNEpyRDczZDFSU3BCNGFFVm5xdUJ1Uy15UTBvTllJR2x5QXZYR09VQnVlWU1FbG1JNXpKSmtCYTVQalN5NkNuelZnemJiQk0zbkJvNjFWWVFIQnc0LUVQYXlVMUlCYmlKMkxQVXJCSFZaTFRDOWRGX25wclpGWmFOVUxtYnN4amN1QnMxTS1mTE9jNnppQQ?oc=5"
+      "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWkNoZVR0ZjR6VlpfLUdBRHg0R0pYVDBmMXl2clFaalVqb29fS1d3b3ZFTXJSMWtLUDVGVTVYemlrdWR5eTV6NE9LdzFvSEtuQ29hMWpWMFhVWDRKVlA1ekgtU0dNTmhFSmM5SVdBTHNwMlJhMTBuTFBQa1o2ZlZzSmVDSkNmalRkNEw0cklZQXJ2Y1JHcUFLaFA0aGxWbVNVLU1LaXYyeHJXVElBQnJKcUNwQzhnUUZtN3fSAcgBQVVfeXFMTnhVeE9xTWtzSXc5VzBabHpON0lLN1ppQnVYSm9saWI0UkFhRUFra1U5bnY3UUd2blJaSmRDWERzMkxFaTVTYWM0aDlfS1N2TUppakRpLXFleTlFQmFENjhrY0FmeGJwMjUwSVBDb0RXZjNDaDZpTHlXZ2h5dEhsUWpJUTM4YUE3MnpLYlJNQ2RjYjc0UmdWd3BYcDYxeFpyNTloUHVMUTlWdGp2S1h6X1F1OWVlcmVhSE5oYkNrdGV6UW9nY3hoTTI?oc=5"
     },
     {
       "cat": "economia",
@@ -317,9 +317,9 @@
     },
     {
       "cat": "economia",
-      "titulo": "Governo flexibiliza prazos de metas ambientais para setor automotivo",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWtaUGdtX3hFbTIzalRiYlhPbVcwWGhrZ2xVNVpwb2M5NlotdHFUNW96SlNfSC1XbWJ3ZmhzTnR6cUoyVlpDT3dGeUdRWEo2VU43MHNTRWIydi0tVFQ5dFlPQWxnQ3pFendla3Y5d0F2YngxR01DUUVnYlR6Y2twWURJLUM5b0VfYk9ZNXFtNE1fWV83SEVkcGdOOGdncl9TVjVlcE5aQW9YVG5iU3JidGxKSEVHdV9iWE92dHVEbmVsSkxFNktqUVRsTU5zdnNrNUE?oc=5"
+      "titulo": "Efeito Caso Master: BRB encolhe R$ 20 bilhões e adia balanço de 2025 para janeiro de 2027",
+      "fonte": "ND Mais",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1VvajhDOHZMdkg2ZmF4emlXQVpxVnF1RDhvaVBwdmpGMTJfU3Z4Ym8zU0pKeXlOMm5IX1RiMldCNEYxU0Zsb1h1aDlTa01ZNmI2QXdIeXJzc09nZGhVZHcyaWNnb2Mwcm1ITDc0dkw3MDlGcEpobjFXV01lZFB3OEEwY1lkay1HSmc?oc=5"
     },
     {
       "cat": "brasil",
@@ -329,15 +329,15 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Incêndio em casa de repouso deixa uma idosa morta e quatro feridos na Zona Leste de SP",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnhyeVU1b1NZSkZiRXhmMlBYWFZMODdfWTFSd0tLZ20zS2VWUGloZGFULVIyd0wzQjBuZDBMRUNrc2tPYVRRLWRKR2FGV2puQnZQR0k1V19HVXdUVEtCcUhNbnRnRDJfTnZVcmh5S3prNXE4aElRVmxiTm5YdUlTa2NJNjRPaVp3XzhhczF2eTh5M0xVTlAxSEIzdmNJVmdRNC1yRkJ6enR2T3FQZnRRbGozZFpNaW90YWdnSXlpWlNRTzJXLXVUSGg1WnowTmJBWVpsSElyMW5JVVY30gHrAUFVX3lxTE5rYXIwSU9LTlpZTFdjNy1SaVAwVU82cVdnME9aUEQ2M2tOeDlILWc4SGYzRGJXV3k5aDE3WGVkUmNnX1BFNW5ESkhpV2w1amo0c1hsbzQ1TVppMGM4bVdWaG9IMnJIM0EwYXZFbzYyS0pQaFl2ZHBzenBLRjdWMHF4SXo5NDd5Z240OU15MGZSSGpRVDZNVzJMX0ZDOEU5aV9UU2tiemhLTkItZzl3bkgxaEpoaTVpTjNnend0RU1aWVF4WXk0V19ZeXpRQTNkQWdwcEJvb0hKQUVweEY3QXJxcVpVeWhta3FjejA?oc=5"
+      "titulo": "Bombeiros morrem em combate a incêndio em loja na zona Norte do Rio de Janeiro",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFF2N002c2lkb3FyTUdFQjJUS0MzQmNjMmxqM0hKQk95bTFuWFVkTGFIeE9qemt5OUd3RjBvbE12eWJTLVlsZkZFS0ZoUThnNVd2bkotNUJBUGI1Q0IwUC04Vk5FNHBOTmZmLXhlbDZ2UGhfWGFKQVQwaDhwUnRleS10QmxDNGNjZ1RQb2taeTdtVFN0ZnY4U2JFa0owaTIzTlRjOFZzTElkanNHam8wQW5BcloyNHVtbTVmQ3FmemI0OXJO?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Chuva forte coloca regiões de SP em estado de atenção para alagamentos neste domingo; há risco de granizo e ventos fortes",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQam1na2phaDhPRGlNOTVtX3dxZldPVFpTUzR4TGg0WDVIVkxGbEdoZTlhOTY4c1hQczhiSGxMel9sV2VFMUhmVW9ybTF0M3FmRXMyVnJLdzFoODVHYzNTR1c1SDRBMHZCN2NDRUdnMTE3RUZjOGY2U2dUaExXelNDOXdVeGd0RFlZT09Ic3g4azNxYVI1a01pdGpMaURpU004b3RFZUhnYjVBTTYwRk5BZjdhaXlJTlhSMVpROWVPX0d3QnBFQTZJUkZPdTBjekROTnBGQjhxUDJrWW9sU0d6bVlqcjAtV1ZLNTFwUU80bWo1MEV2d1lBMG4wMGEzTDhYSDNWWUN0eUM0bGPSAZoCQVVfeXFMTnNUTDFZbzRLUk1zT25FQ1ktWFVhandOZFdCUk5FeUloN21UQ1c5NE5XYUp6MmZjT2JxZkM3OFk1QXdRVW5SWTJmNi1YbWoxWWp2V1hsVXJuY2lfZDZlTUs0SjYzRFEzWFZBaHIzbjkxREpMSU5XVi1DU1dvZjl4blhWRzliTEQwb05YTVhqemxXaUN2dHRfYnRqN1RGNm1nWUVxMjFaZUw2U0g1SDlTb0cxeFJlUGVmaHNfbmlzRTF2TGI0WE5EbUtaVERiYmg1WGVVU2lubTRqRGJrSjVHalpTeFV6N1ctSUVDRTN6LUVOVlJ1N2VmUjVFczlIOUd0bEdwcHRYeGh1SWVGeUxoWV8wbnRWTGc1cEdB?oc=5"
+      "titulo": "Inmet emite alerta vermelho de onda de calor para 11 estados; veja as cidades",
+      "fonte": "Jovem Pan",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGZtd2FVNWpwTkpWbVBQTWp6TEl2NUt1S2FsUUxRaV96TjZURG5ZeWc4WHZ0R0pyLVF2WWlMN2FXa0lnbnNOUXJQbWJuY1Vobl92UENYYU9jTndhNjZEZ01BWnRVOGFRRzBmZ0pmREt4VFpoZXlpdE9janU1bGJfdEZuZ2Q?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "Fachin nega \"acordão\" com Congresso e prevê decisão sobre investigar ministros até março",
+      "titulo": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWd0S01sNndKMC1ILWYwcmZBTUJydVg0dnA3YWt4OXRBanpIWmFyWndMYVM5Wmo5Z2t2VXZnTTYxYTNsX2xUbi1wSHJ1aUVIS3c4bHRiaDZ2S0NFczhkSE1qWDVhV3NkY2FOcEpkbEhHTzdHbDEtUVhjbEpqYVFtQjF5bmpDWV9XNFNibmFoNUMyenZnTTc5XzBBdktPTGl6RGQ3SGEzcUVURGRBWUJFR0JSV09faTlmZnd3TERYcGxkbUE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblNYU0FEWW5vOVp0ZFBsVU5zbXJkU2M2NGhRTHJveG1sZE8zaUp3T0ppTTIzdDVaazdObFowV1ZscmxaUzY0Z1ZQWlRpQnpQX3ROSk82cW5VN25YRzNtOGdYWVVaaFlnVlN4aGNWdUJtVkg4Mm1oYlp6Z1UxVHl0ZmVna3otWks3ZHVlRERQaU13UG9FMS0xLU5kb3VhMjFGdE5TeFI5RzVtMHdscE5vUmRNZjFmOXU5cnZtYzJOSGFIeWc?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -1536,8 +1536,9 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-27T17:46:34-03:00",
+    "atualizadoEm": "2026-12-27T22:13:22-03:00",
     "ok": [
+      "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
@@ -1550,7 +1551,6 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC selic: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
