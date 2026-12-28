@@ -167,8 +167,8 @@
       "anterior": 165945.0,
       "minimo": 166987.44,
       "maximo": 166987.44,
-      "hora": "27/12 22h13",
-      "ts": 1798420400107
+      "hora": "28/12 05h15",
+      "ts": 1798445750172
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6487,
-        "var": 0.09
+        "valor": 5.6483,
+        "var": 0.08
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0425,
-        "var": -0.04
+        "valor": 6.0313,
+        "var": -0.22
       }
     ],
-    "acoesTs": 1798420400107,
-    "moedasTs": 1798420400107,
+    "acoesTs": 1798445750172,
+    "moedasTs": 1798445750171,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
+      "titulo": "Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWkNoZVR0ZjR6VlpfLUdBRHg0R0pYVDBmMXl2clFaalVqb29fS1d3b3ZFTXJSMWtLUDVGVTVYemlrdWR5eTV6NE9LdzFvSEtuQ29hMWpWMFhVWDRKVlA1ekgtU0dNTmhFSmM5SVdBTHNwMlJhMTBuTFBQa1o2ZlZzSmVDSkNmalRkNEw0cklZQXJ2Y1JHcUFLaFA0aGxWbVNVLU1LaXYyeHJXVElBQnJKcUNwQzhnUUZtN3fSAcgBQVVfeXFMTnhVeE9xTWtzSXc5VzBabHpON0lLN1ppQnVYSm9saWI0UkFhRUFra1U5bnY3UUd2blJaSmRDWERzMkxFaTVTYWM0aDlfS1N2TUppakRpLXFleTlFQmFENjhrY0FmeGJwMjUwSVBDb0RXZjNDaDZpTHlXZ2h5dEhsUWpJUTM4YUE3MnpLYlJNQ2RjYjc0UmdWd3BYcDYxeFpyNTloUHVMUTlWdGp2S1h6X1F1OWVlcmVhSE5oYkNrdGV6UW9nY3hoTTI?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTNQcDdzcVlrWGhWSG5qYUlGUnBDSFZIUXpQTmdnSjdlUmRWRG5iNmE2SXB6NGtfMUVlbHNHUk5mYzZ0V2xUTkRia0FFQjV5WlBpMTFkQzhYUFotcVFacmR3eGUzSGhzUkV0bHlud0FIU0pCOS1GQkp4MGJnMHJzLXlPUXpGcklxblI5b3JJSXBKSzBIX2thaXAweDRHclpoMEx6NF91MnN6bHpxa0tpTjJuXzhmLUNSMUc3aXVZa9IBzgFBVV95cUxOTXJfUHp4UEt2bVhubHVMM2xUWGQ0UFRnaUp2NkdLV21BQ1dLRElaVU5reHVzaDhrNEZpMGIwTUpHY1VJcmZMZ2ZYeGQzcmJUazAySkEzR0Z6QnpMOERpMWlURWRPQXFySjFhR2IxVEN1T3ZUaWFFNW9vZVNVUlFRN3lYcW5nM1BlczM5MXp3S2ZPVjg4andSb0Z5Tk04bDZzMDRzUmFjeDBneGJIUzB5c0lIQi1NRGdFV21ydGxaNGNqWWI1TDNmQksxVzBOQQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Quina 7196 hoje (27/12): veja resultado, dezenas e ganhadores",
-      "fonte": "Ache Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0M2dURKLUh5b3RXdlo3OVJOSjdhVmZRcUdzemlZd2IxWU1DRGVkOTlCRFE0YnNmTmlqVUFHYmlLdkMtQ0xoZG5KWUhSV29OV2RWWGNzeFlsV1BTQUZScHFnamNJbkRHTThORkZ3a05TNGRZLTkxZGVWNEo1Z3FTbXhvcWRWUmZxdmg1SlBUN29kbVYxdFNHVUcwOUdGejByTWJCSjRVakw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Efeito Caso Master: BRB encolhe R$ 20 bilhões e adia balanço de 2025 para janeiro de 2027",
-      "fonte": "ND Mais",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1VvajhDOHZMdkg2ZmF4emlXQVpxVnF1RDhvaVBwdmpGMTJfU3Z4Ym8zU0pKeXlOMm5IX1RiMldCNEYxU0Zsb1h1aDlTa01ZNmI2QXdIeXJzc09nZGhVZHcyaWNnb2Mwcm1ITDc0dkw3MDlGcEpobjFXV01lZFB3OEEwY1lkay1HSmc?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVW4zNHBuOVpfREtwNXZ4N3cydjhwWEcyN1BwMnJseVlvazNWVDZUV1dRdHNxdVE2dDZGRnhQRURodTNOU0c1ZnUxTV8za0gyWEtHV25IaGptSHlBT3E4Y0l3NjFGOGpZcGFIOS1TUGxvNW9QbExKRFJYc3VSb0N0OC0zUjJ6WEtEdkh5dElQMGtObnhLcHRieFd1MDZIYnZuNGVIeEhkeVBkYXp0NWN4VUdrN0dDbF9hVG9yRWlTR3U5R0M4aXBuTDNwWnVQZHFwTnNpd1JFbVHSAecBQVVfeXFMTjkyS2ludEE3YXlOdE1ORjByZ3JLN0hBRHhwWXM1azYweGY1ZGQ5VHBPRXFLZ3Z2NG9ISGpQc28zdEIxODVtaEdrWEZ1Z1lIOGhuMWF6ZEVDMmFtY0I1VDNPZEZwMkdnNWxyR05tVzlqV0ZCSE1aU1NmZHFPZzhkSTRScEVkZ19WdS1tUkM2dW4xMU8weG0wejhLRUh1ZjFjZm1yaG0yVzc2UHA4UUFQbl9PbEREcjJ3VFdDRDFKQjVMOTJVcF9iWlpOazR6Wm9VWHY3eGtZUDJtdkg5Qkd4TGx1cGx2XzBn?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Bombeiros morrem em combate a incêndio em loja na zona Norte do Rio de Janeiro",
+      "titulo": "Trump diz que não vai sancionar o projeto de lei sobre chips, mas permitirá que ele entre em vigor",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFF2N002c2lkb3FyTUdFQjJUS0MzQmNjMmxqM0hKQk95bTFuWFVkTGFIeE9qemt5OUd3RjBvbE12eWJTLVlsZkZFS0ZoUThnNVd2bkotNUJBUGI1Q0IwUC04Vk5FNHBOTmZmLXhlbDZ2UGhfWGFKQVQwaDhwUnRleS10QmxDNGNjZ1RQb2taeTdtVFN0ZnY4U2JFa0owaTIzTlRjOFZzTElkanNHam8wQW5BcloyNHVtbTVmQ3FmemI0OXJO?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNFplY2ZBWFgxQV9BSEVOSWVMQ3hIcFhGQTBFOHRLYUh2SjB0amp3bkZmaTlxc3hkejNJY2VrckJOdGFGR29Pc1J1M1RPZUpUcDdXZi1hTzhXRmlBYTNiMEtBbk5Kekdqc3I2dldfd1pfRm1fbjVJdmRqNnQzczhTME41RUVKcGFXTFNiMDRBOW10bWZENnFjbXY1cW5wMTVzaEQzTlZSMGNtbVhOdE9qYjJTN01UdExlMmJoR3k3UEpqX1R0X3VLbEVONUYwNUFxRHZjd3M3VmE?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Inmet emite alerta vermelho de onda de calor para 11 estados; veja as cidades",
-      "fonte": "Jovem Pan",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGZtd2FVNWpwTkpWbVBQTWp6TEl2NUt1S2FsUUxRaV96TjZURG5ZeWc4WHZ0R0pyLVF2WWlMN2FXa0lnbnNOUXJQbWJuY1Vobl92UENYYU9jTndhNjZEZ01BWnRVOGFRRzBmZ0pmREt4VFpoZXlpdE9janU1bGJfdEZuZ2Q?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTG84Z0NJenBGQnE3S3BHb0dNTDVZOERxenJqaGplZHd0Z2ZRb0p3S29hRnNodFJDSEtnbWJZQ1Yzc2xZYjFkc3ZZYWpKLWVNb3dDQ2JBNC1TY3JXVzJrOWIteEtTdXgzcE8wSUw3VUlzVTBLbmZ1U1VlVzV6RUNqaVhMdC1KSzliSjJSa0NNSVBiTFdjckNqRjdiM0dfX01fSUVUbi0xblNZUHVVZWtMLWJ0NEltRWt2a3VtUDJjdGo0MllGbDJURHFSVnlVcVMxb1hOeE1yNFJNWGtqcFk0aQ?oc=5"
+      "cat": "economia",
+      "titulo": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlRwZ3IyNDVqVzFqWDAxYmhzSGp0ZFlIYkZOclkxbEVfU0MwXzk1NjZ0WkdjWThQakZCdFhEcnpEa2FpUEdWRXVfQjY1Vnh2M1J3N0JzaEhxbVJiaDNEWlI2aC1HRlh4cDF0NURaTC1pYnRXcnFvaWg4dld6VVhPbFh0dkhJNHozSGo3YjM0ODlwd29hdktFeUlOaWNiQnppcTctd1JraHN5X3NMRWNxYk81dGZBYjNzTHViMjdR0gHDAUFVX3lxTE1kZ21TVllIOWZDc09kTzAxTlctMTZxa0RrRjRDWF9lTmxtMHN6NlFFYnRzSWo0SG9iX3JLNHYwMml6TGprcUJTbWYySWVKRDFoZUJvWHl4aTVkWTNiNEROSnQ3MzNlT2tfdENmSFc2QnFlRkRYNGdGZGNlcmx3Z1lhV2hpWFZiQUZhenFiOEx6UnVQRkJOZEFtS1l3MTlhbzZsUG5hcUFERHNZWFhLNU5uVUtoLWlqWWgxdENUdVNSY1ZIWQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT",
+      "titulo": "Lula engole ‘sapos’ e mostra pragmatismo na montagem do governo em busca de relação mais tranquila no Congresso",
       "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEExS0NWQlJEcjNHdHJlbEROQkdHUGktM1NFSGVGZ05Ld3NCS1JncW5zXzlGeW9KR1FaTWhQb2w0ZGYzeEVuSXJUdTVETXFEZjQyMlJMN3NZRlEwLWswLUhPb1gyY1YwSTJ1ejlIRmppd3hLbjVDRm1vV0Q1OHpJcjZPVUwxSWRoNEhxZG53N3hlc2laREdIT19Hbjk5QmxBU2Vta3NNTmFsVFNwNkdPRkFMNFVrSGprcGItbFhBWkRkYllLOWdCZVo5NVhCLWl4NjBUaENEbU50XzYwRXN5NkI4RjdTS0NpRTduamVoOG42Z2piTS1rbGt30gGIAkFVX3lxTE05SWlvY2Zfc2FJUk43UTRpTWpVb3BkaVVFNGhaV0N3VWluM0hYbXppY3lzWWFzWGlNbEJXbzdfT05EUXJELTZ0ak5OTEw5SGJtSVZGVUhvaGU3OVdsQmJNVGljZkhzV25Wa1NKekFaWG9PbHpFT1prWUFNWHlEMnJhcGNnYUVLV2RjUlVOMFhCWUZQdzBVWlBuTUdGd0stQUZxRVkwTmI5MnFLN3Q0Q2ZVMlBybzRNU0RLNm00VmhXeWVST2V6YUVjOUFvQUZlMGREY2x6YjVObGpMeUNRV21UTTBvOURwckpkR1dfNlRkVUJPcGpJWmhCclVVWm9yRVJJcVlwU2Y1Ug?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaXlFbGJkb2JDdVEyVWtXRm1QaHFsS0pfSE1rdUtqT201VzZQMzgtVzRkQW5HRkN0aTNxbXd4bmNHZFExaXBQa2wyQzM4SGltVDdoNzJ0ZVNadFZadjl2LXE4eGhMX1FqRmk5X0xWcVkwYjE0dE1jWUxQMTM3emI1amZWTHVEUEFGVEZZX2UtcTB2d2FwUUppZDNDLTFjYURvcWs3MXJTSFdCMFVkWDd2TmNYYnY4UFZqenZOT1RtOGN0NXV4Yl9WV2NyR1ktdDc4MWpZUnpZdXdsd0xSdnpKelU2dkwyNk9qcC1ucm5HZWxUVFBpR0VzTWRzbljSAYsCQVVfeXFMTk1MblBXOVBrM0lUUUExTkVZdlZYUzhNbTYtUUg1a0UtTDhvT2JrelV1dGVaRE9yaWtROWpKQlJxY21CN2ZlM1BYZF9GS2dWSFFObEVXWkdOem9kM1BuMGFuRHRmNjI2cHlRQjBVWlR6YzdKZi03N3pReEltMUJISU44QkpqUHJScS13UW1lN1I3eHctUk16c3loeTEtb3RaOVZNb1VmUl8xeDlVY0cteXp4dUQxMThfbm40Zko3d243N0w0MzVPZnNLbm1WVGNVTldIRXJrcWRPS0V4TWc4Wm1JaURxMGREUU1aWUdtVS1VaWhhT0pHWVJqdFFMRGxQWDg4czRsZTRwdXBZ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
+      "titulo": "Lula chega à última semana do ano com metade dos ministros ainda não anunciados",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblNYU0FEWW5vOVp0ZFBsVU5zbXJkU2M2NGhRTHJveG1sZE8zaUp3T0ppTTIzdDVaazdObFowV1ZscmxaUzY0Z1ZQWlRpQnpQX3ROSk82cW5VN25YRzNtOGdYWVVaaFlnVlN4aGNWdUJtVkg4Mm1oYlp6Z1UxVHl0ZmVna3otWks3ZHVlRERQaU13UG9FMS0xLU5kb3VhMjFGdE5TeFI5RzVtMHdscE5vUmRNZjFmOXU5cnZtYzJOSGFIeWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1JaaU84ZnRyOVlpNEVsRGxCQnBoMHhNY0xDUjhmQlFrNHdBNEtCamdfTUpCT1R6ZFFoODlNU04zODBNYk9UV0w2Wl9RUkxiNm9fdG9NUDRTM3d6LXRnZ3REWEloR1VGSVhpd25xSW1wTTAwT3dWdTlrOHlfeW9qNHl6OHNrZElNTHh6LVh6MTJsZzJJcE12Mk52UUxaOTZ4NThtZktHQ0tzQWhyeW5FSU1mTFhuMjVmSEE?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Mandato de Lula é marcado por avanços sociais, tensões com o Congresso e desafios na política externa",
+      "fonte": "Portal VV8",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUWNBTjFiTVN6Q3FaZjVLdDl6TG04RlZCOFdiczkyZmJQVE00cHVFcG9EZ2lzdC1fQ1pmYzNHX29ldFA3cWdVRENmcDZNSXFjcXVKTzZTeGFCUWN6TGZkZlFHSk9NZW0xdjFBTjFjWUtndVE4Z0RPMWR1VDd4STNwaGxnQ0ZCQk1PbDhRQXhrR05fbFhyV0RNcE5nSDRDNXlfVHdlQ3pKTkt4UDA0S3JucnpycmRxc3ktOEhCV3pGU3IwS01ZMjFfOUlRQmFQenZSLXpNWHNR?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +353,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Oposição a Lula mira eleições da Câmara e Senado para comando do Congresso em 2027",
-      "fonte": "O Otimista",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV29nZUtFUzBYWEsydE9CaTdJOTlfUDZfQldJd0h0STFOaTRjYW8xeklnUURRN3JhQ1k3ZnBITkRGMUp5bVBzQW9MeTR5WnZWT1U0UFZDSFRfQ0ZIS3R1V19ST3hMU1ZDRTNKMmU0SEdoUzJWUk83QWFQRWpGR3JVRENsT3dkdjJYZzB0WVJfcGtSbkNWUmRacURadnNBd1dsUThqVDM4QVdkRFI5Q2VUR18tVDBfTnFacm9XN09ubE9MdDBYVVYtRkdPbmo4OTZiSlRwSXBPWQ?oc=5"
+      "titulo": "Roberto Mangabeira Unger explica apoio a Flávio Bolsonaro para a eleição de 2026",
+      "fonte": "Portal VV8",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXRzSmItaG9CVC1LQ1YyXzNOdVZqVk5JZ3RXUGpvLTFMem1FU1RYRnlPS1Q2bl8wUVNSMVVRUUV6WUxPSFdDSWxvcHV0TnBvSlhRZTFkcm1iRDVSWjYwbGZwMGxpVTVTVXVXS20zRjJKa3Z1MFVrb3UxZnVBa3BfTzdLSnZ5WTNpeWhvcUZwLWxpakZBRUh2aDJTcWFlSFVEUVFpTjJpU3ViazJ2bm8yQlNlMGFQS0xVWGxV?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1518,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-27T22:13:22-03:00",
+    "atualizadoEm": "2026-12-28T05:15:52-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
@@ -1548,10 +1530,11 @@
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "12 notícias"
+      "9 notícias"
     ],
     "falhas": [
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
+      "notícias brasil: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
