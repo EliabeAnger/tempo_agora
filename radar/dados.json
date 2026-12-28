@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 166987.44,
-      "var": 0.63,
-      "anterior": 165945.0,
-      "minimo": 166987.44,
-      "maximo": 166987.44,
-      "hora": "28/12 05h15",
-      "ts": 1798445750172
+      "pontos": 166479.22,
+      "var": -0.3,
+      "anterior": 166987.44,
+      "minimo": 165165.73,
+      "maximo": 166983.94,
+      "hora": "28/12 16h13",
+      "ts": 1798485238312
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.04,
-        "var": 0.59
+        "preco": 41.51,
+        "var": 1.15
       },
       {
         "ticker": "VALE3",
-        "preco": 55.1,
-        "var": 0.29
+        "preco": 55.0,
+        "var": -0.18
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.23,
-        "var": 0.95
+        "preco": 39.19,
+        "var": -0.1
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.22,
-        "var": 1.14
+        "preco": 14.25,
+        "var": 0.21
       },
       {
         "ticker": "BBAS3",
         "preco": 14.44,
-        "var": -0.41
+        "var": 0.0
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.09,
-        "var": 0.34
+        "preco": 47.16,
+        "var": 0.15
       },
       {
         "ticker": "SUZB3",
-        "preco": 48.37,
-        "var": 1.47
+        "preco": 48.32,
+        "var": -0.1
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.35,
-        "var": 0.26
+        "preco": 15.2,
+        "var": -0.98
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6483,
-        "var": 0.08
+        "valor": 5.678,
+        "var": 0.61
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0313,
-        "var": -0.22
+        "valor": 6.0589,
+        "var": 0.23
       }
     ],
-    "acoesTs": 1798445750172,
-    "moedasTs": 1798445750171,
+    "acoesTs": 1798485238312,
+    "moedasTs": 1798485238312,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,21 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTNQcDdzcVlrWGhWSG5qYUlGUnBDSFZIUXpQTmdnSjdlUmRWRG5iNmE2SXB6NGtfMUVlbHNHUk5mYzZ0V2xUTkRia0FFQjV5WlBpMTFkQzhYUFotcVFacmR3eGUzSGhzUkV0bHlud0FIU0pCOS1GQkp4MGJnMHJzLXlPUXpGcklxblI5b3JJSXBKSzBIX2thaXAweDRHclpoMEx6NF91MnN6bHpxa0tpTjJuXzhmLUNSMUc3aXVZa9IBzgFBVV95cUxOTXJfUHp4UEt2bVhubHVMM2xUWGQ0UFRnaUp2NkdLV21BQ1dLRElaVU5reHVzaDhrNEZpMGIwTUpHY1VJcmZMZ2ZYeGQzcmJUazAySkEzR0Z6QnpMOERpMWlURWRPQXFySjFhR2IxVEN1T3ZUaWFFNW9vZVNVUlFRN3lYcW5nM1BlczM5MXp3S2ZPVjg4andSb0Z5Tk04bDZzMDRzUmFjeDBneGJIUzB5c0lIQi1NRGdFV21ydGxaNGNqWWI1TDNmQksxVzBOQQ?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Trump diz que não vai sancionar o projeto de lei sobre chips, mas permitirá que ele entre em vigor",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNFplY2ZBWFgxQV9BSEVOSWVMQ3hIcFhGQTBFOHRLYUh2SjB0amp3bkZmaTlxc3hkejNJY2VrckJOdGFGR29Pc1J1M1RPZUpUcDdXZi1hTzhXRmlBYTNiMEtBbk5Kekdqc3I2dldfd1pfRm1fbjVJdmRqNnQzczhTME41RUVKcGFXTFNiMDRBOW10bWZENnFjbXY1cW5wMTVzaEQzTlZSMGNtbVhOdE9qYjJTN01UdExlMmJoR3k3UEpqX1R0X3VLbEVONUYwNUFxRHZjd3M3VmE?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+      "titulo": "Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlRwZ3IyNDVqVzFqWDAxYmhzSGp0ZFlIYkZOclkxbEVfU0MwXzk1NjZ0WkdjWThQakZCdFhEcnpEa2FpUEdWRXVfQjY1Vnh2M1J3N0JzaEhxbVJiaDNEWlI2aC1HRlh4cDF0NURaTC1pYnRXcnFvaWg4dld6VVhPbFh0dkhJNHozSGo3YjM0ODlwd29hdktFeUlOaWNiQnppcTctd1JraHN5X3NMRWNxYk81dGZBYjNzTHViMjdR0gHDAUFVX3lxTE1kZ21TVllIOWZDc09kTzAxTlctMTZxa0RrRjRDWF9lTmxtMHN6NlFFYnRzSWo0SG9iX3JLNHYwMml6TGprcUJTbWYySWVKRDFoZUJvWHl4aTVkWTNiNEROSnQ3MzNlT2tfdENmSFc2QnFlRkRYNGdGZGNlcmx3Z1lhV2hpWFZiQUZhenFiOEx6UnVQRkJOZEFtS1l3MTlhbzZsUG5hcUFERHNZWFhLNU5uVUtoLWlqWWgxdENUdVNSY1ZIWQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVIybWRoWTQtejB4TW10bE52NjRJamY5ckd6LVRuTDdhOUh1LUh0RlJleFhnVDlWQkh3cUtsNzREODQ1aU5jWGs0R2hYNVpTTl9TcTVmVFNTYjhNWHF3NGI0SWlINVV3TU1pQm1GMFNjRGpza2tvQzI1QXAxeGlURnJoU2dxVFJ0eEZnQktwTVlwYVNkdHFKNWhFWkpQcUFmUGhtQ1JWMUd2UzlOTUotelhn0gG3AUFVX3lxTE50VVhyMkExTDZ5S1FlaF8zdm9UbDRZVWIxbG95Rl95NnlwcUZYOFFPM0xFbW1MQTlyX2xLNGdCcHYydGJKVjdicHJDYjRKOUprdjNXNHJPYlROTFd4S1hwajBlQXRFcXd4cHJUWG5tUDVxQW9NUkpta2R6eHEyYXowSE9vdWdwVjJVQm5OaTFjUDdZRmpFald4aDFWMkRmbVkyY1ptMzdDR1RNTjMtX3VmU2E4cmt3UQ?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Dividendos em 2027: 6 sinais de risco à renda passiva e 5 ações que podem pagar até 10% em proventos",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOalotcmVtendhY0UzdVpWOERsZVA1bU55cG1PR3JBTG8yRFhtblB4bElZLXRTZlpvS092eTFSOGpsb1VKS24tYlBuUkt1MlM5U3ZmT0VGTmZteWNKWEEtTzdtNVp1eTRwdUNoREpmNFVmR1lQdHVpV2djbmdfUWhiN1hQSHFIOUhZbHJSOVFtZXZ1Tk1tcDlGMDQ5ZmJ3LTBFQ1JhN3ozNm40Nllxa2U5RkxPUzdCNTNmcXU4VXV1d09ka1pnVk5vT2lPM2VoRURUeDlLNHM5NW1wMFBBbEQtUTAzcm4wbzg?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Proventos recuam 40% sob impacto de tributação e juros",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkJEa0ItTGQ1OWMycTY4UlZ4T1V2YWtkYzZNV3ZWMTEycVVReTdtMVd6TkpFcnhjVENsWDZtYVdDVkwzZkJ5amxoRjBHZGhMSmttRUF4QlVRUUJyVjlGaFlncmxuSm1DdlZmOUsza0ZWQ2dZUWItTEpkUHNUeUNzRE5VbHJNUDAySmxickV4N1hscEh2RTFoOXRtSFFyekxwa3Q5N0pYeEFSUjBMMF9nX9IBvwFBVV95cUxQODREMjBtYjhNR2ZnZmZnTHIwUTRRR2hEQTJjd3h0NkNGc2JTMmFzU3VQa3lOUDVSZnFRSllOZENNUmtWa01Bb0w4QjNMRGs1T2N5eXVYNE9EamJBekQzWFAwVVFXSkh0LVZmRk4zbTlvb2VlSHNiUjlhX05pZVFnLU1oZVE2RmhKb3REV09aSWhuY0trcnhMOHBCTmdpVnZWR2lWck9SSEJVY09IZHVQUTEtSFZrREE5SkhTeGNDMA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Até 40ºC: Inmet emite novo alerta vermelho de \"grande perigo\" para onda de calor no Brasil",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0lrbmtQblhBUTlxZWJvaW9aaHJ0bmNNaGs5SDh4eWltOXpNVjBObW9LcF9SbVoyTHJmRHNja0pyUGhHZU5SNmt1OURtT19aajN1eUFEQkVLYlpXdExxQTZxYnRTNERwU1BkZEx1eEUzS2dnZVllaU1KVEY0anhUM3pSNnA1VWU1V1dmMHNfRGR3Z3hPby1ZUnRiTEY4UjJfc3FFekY2c1BvaXFJOGxsTHBxbm55RnZBQ0hvRmNzeGxzT2I5RXh5MVRsVlkydw?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Voo inaugural da Azul no Campo de Marte é desviado para Jundiaí por causa do mau tempo",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFV6RjRkYy1tY09QTVlnMVFTbE5JR2lzOHBqeExkQ3pCeGdsMXFpR1F2UEdySm5hUkpWa1hEcUlCYnpQUWkxZHpHalFsWkluSE1ySndyRUk5Z3BRUm1VX2JIc0V1MUN5YldEZlRmZkVvdFpwUGVMOWEySm1xRTZKa1Z4MU11V3RsdTNUUHU5NzA2UWphUVU0eklYZmdYOFc0NkRkUDFhU0dNeU9kODYtLUp3LVRIY256akYzb2FZYVVJWV9HTy10eWRPUThIRVZ2NjBjbUh6b2lLNW51bUHSAewBQVVfeXFMUDRjVW40SFpvSEcyTXRfSzNSTHVWZEFBVVEwYmdUY2ttTlJMc2pLVWNTQmRENHlFdTVJZ3Y4SGp2NnI1UjlDNzRKMEZiYmVJd3hqdW1wdG14ZjFYSDlwZmM1OWk5cjhzZ0dya2gzdHFucVpxd0VNM0ZCelNpZk5WWEFjODVMSUwwYU54OEQ5N0FQYmR5aVV2eWlVeGRzNXp3TXVXSkRGZVlXWHhwTk00QTkxNDhQeEtka3VCSHRUUGtHaFY5NndKblp1RG5LbzgxbnUyZXlrMW53YkpMek56T1VxNDZZcXpjZG5ja20?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOejhQcVZOdVQ4RlBCd1FCR3dTbWVvb1JSUnZjYUhXZ3FvZHl6Nl9OSjZiLU1XMkI4NXFqdW9reXVaeDNWVFJrdVFUV2EwZllJZGFCRG51RjBPSTdhMm03bTAwRHU4SWFadTRFREQwYTBfUkpHTVZsYVM5WUxfenZUY3lsRU16VkYzSWZJY3FzaWViTXpudFVucmthdTdXejJNSEt4V01xaEdWc1ZNZWZTU2kwSFU?oc=5"
     },
     {
       "cat": "politica",
@@ -329,33 +347,33 @@
     },
     {
       "cat": "politica",
-      "titulo": "Lula chega à última semana do ano com metade dos ministros ainda não anunciados",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1JaaU84ZnRyOVlpNEVsRGxCQnBoMHhNY0xDUjhmQlFrNHdBNEtCamdfTUpCT1R6ZFFoODlNU04zODBNYk9UV0w2Wl9RUkxiNm9fdG9NUDRTM3d6LXRnZ3REWEloR1VGSVhpd25xSW1wTTAwT3dWdTlrOHlfeW9qNHl6OHNrZElNTHh6LVh6MTJsZzJJcE12Mk52UUxaOTZ4NThtZktHQ0tzQWhyeW5FSU1mTFhuMjVmSEE?oc=5"
+      "titulo": "Esplanada recebe palco para posse de Lula, e Praça dos Três Poderes ainda tem sinais de obra",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVpxVFl3MXpWZHNjSXpYdTQ0VkNtZUNLaHlpeVRiN3ViVExGaFExWE95YzZDVWlhcElHZ2ZfVzZ6RnVUd0dLYXhkeDZLNE5DUG52OGoxRDhXcFNCSHEtVnplVElfTy1JaktUQVYyYzNZV0k5SFJ2Sk5HR19ISFZUOGVHRTZkVnRyNWpvM2pwT0h0XzlCdVptUElGcUsyNVhFNkhONHU3Zy04bFh1V3NBSWR3d1lzWS1JbWt4Qjhud0VLZ1FMa21N0gHMAUFVX3lxTE40Zy13MXVzelhtODhybDBocHJGN3JTZjhLV19QZEhCM3pDV0FLcjFkdm5iVi1DSTc2RUpTVDhpVG5lLUhNTDd3Y1NKQnZsMjM0U0hwU0RUWUVGZDZXZC1mNEc0Sm1qRkx1TV9lOHZsYmdZRTRwZkp5T0NpUDZVeVdFc2ZLN3UtVzJYS1BkTVgwU1lyRnhnQ0dSLVZvWm5SR05KaFhtLXZ4dEprb3k1dVdHR08tWWJ4YU1RWmtNVEt4eW40U2RIWHNiR0hJOA?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Mandato de Lula é marcado por avanços sociais, tensões com o Congresso e desafios na política externa",
-      "fonte": "Portal VV8",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUWNBTjFiTVN6Q3FaZjVLdDl6TG04RlZCOFdiczkyZmJQVE00cHVFcG9EZ2lzdC1fQ1pmYzNHX29ldFA3cWdVRENmcDZNSXFjcXVKTzZTeGFCUWN6TGZkZlFHSk9NZW0xdjFBTjFjWUtndVE4Z0RPMWR1VDd4STNwaGxnQ0ZCQk1PbDhRQXhrR05fbFhyV0RNcE5nSDRDNXlfVHdlQ3pKTkt4UDA0S3JucnpycmRxc3ktOEhCV3pGU3IwS01ZMjFfOUlRQmFQenZSLXpNWHNR?oc=5"
+      "titulo": "Proibição das bets tem prazo: Congresso decide até março",
+      "fonte": "Rede Onda Digital",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM3JYQ2xnMThfNVZxQTNVS0RrTmJRTk82TXJmWlZoamdmOTcyVFg0elZ1UHQ5ZXZVMEd3OU9mTEJDaTJmNWI5Slh3NWhsbDQzRlVrMzR1c3JVN3pRWUxXOGhpSE9QMndmT1Qyd3ZYd1ozdE5GeEJRcFZ3T29ZcDFFa3Z6N0ZEeWZ4S1JTNjZ3aEJsOS1kQlVGWUtZUW1UcGFRSUU3bmFaYw?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Retrospectiva: Lula é reeleito presidente e supera Flávio Bolsonaro | Diário do Grande ABC - Notícias e informações",
+      "fonte": "Diário do Grande ABC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmxBMUg1Sjg4WV8tTzBVa3dYYkxheFd4Ukt0VHhhU2JnSHZITTBPX2NRbzVZaGxicHNIX0NFMVlSOGJkck9SRnkxZEM1RFFNQ0QxSkI5YnUyNW4zSXBvLXc0TWFsckJ4cHhvOTlLU2U0dEJpeEYtd01KaWJ1eTZrSjREZjB6LUxFSWhlX3NpTGlhd3EtUWg4Vjd1VjFSQ0xLY2g5UzNWRTFaNGM?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "CORRESPONDENTE POLÍTICO | Personagens ligados à disputa pela Presidência marcaram o ano político",
+      "fonte": "Rede Estação Democracia",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGMzN3h1MzdkeE44WVEwRTBEeG40M3pJOXk2Q2xHR1N1bzV1aTh2TEJMTjBoUEpmMHlGV01LdjJUQndPdHFrNDgwZnpERjVDNDhWQ094TkN1UUpVR2F4eEpjenpDT2dETEt6Wlk0Q3BHTnBrcW9hYlcxSUdOeWl5ZW1hNUVaYzNfaWc?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Flávio Bolsonaro iniciará 2027 tentando manter seu capital político — em cenário adverso",
       "fonte": "VEJA",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDUzRkcydzhfLVBBY0QzcFc3ckRDT2h6UWhnWGQtZkRfdXNhQkJoYzNjVXVXV0xaQVppMW9Ua2FWaDBVb2lCeEpBTVRoRnpMMU9aRkJZLWRsOFk3Z0xTUmpXN0s3ZElwUEIwRkdzbUxhXy0xZ2EtQ1c0dW5zUzRPMnpJUmhuSTd5WjRZWkFGSEhKVktKVjMtMm5OZ0JvQzZwU2xxZjVVblFKam5UeXgyWDFLWXMwbVNKM3lTS05oZw?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Ensaio fotográfico retrata momentos cruciais da virada histórica de Lula nas eleições",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWVObE5VSDlvaWd5bVJwdExKODg5OU1yaHQ0OXJVNTV3OEpsVUV2UWVYcHpucTFzODBrSmVsNVNqUFVReUpKZWNJU3hGdGhFM3NnQUU4TUhTT3c3NEZJeUVMTFlnOEJNWmVxRVJxWWRfcnpXeUNMQ2lYcWVleWRFb1N5WUhid1Y1NzN6bVRDdEYwNFhzNDJxY3gxN05hdXRlenNLcjdyeWpMTkkxamJjanhOZ0gtWkFFc2FsSjBELXRocUNIR0kyREpPY2dxRnVMUF9hVHBveHYzQQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Roberto Mangabeira Unger explica apoio a Flávio Bolsonaro para a eleição de 2026",
-      "fonte": "Portal VV8",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXRzSmItaG9CVC1LQ1YyXzNOdVZqVk5JZ3RXUGpvLTFMem1FU1RYRnlPS1Q2bl8wUVNSMVVRUUV6WUxPSFdDSWxvcHV0TnBvSlhRZTFkcm1iRDVSWjYwbGZwMGxpVTVTVXVXS20zRjJKa3Z1MFVrb3UxZnVBa3BfTzdLSnZ5WTNpeWhvcUZwLWxpakZBRUh2aDJTcWFlSFVEUVFpTjJpU3ViazJ2bm8yQlNlMGFQS0xVWGxV?oc=5"
     }
   ],
   "indicadores": {
@@ -368,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "23/12/2026",
+        "data": "24/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -387,8 +405,8 @@
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6694,
-        "data": "23/12/2026",
+        "valor": 0.6399,
+        "data": "24/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
@@ -1518,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-28T05:15:52-03:00",
+    "atualizadoEm": "2026-12-28T16:14:00-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
@@ -1530,11 +1548,10 @@
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "9 notícias"
+      "12 notícias"
     ],
     "falhas": [
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "notícias brasil: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl…: HTTP Error 429: Too Many Requests"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
