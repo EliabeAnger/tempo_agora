@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 166479.22,
-      "var": -0.3,
+      "pontos": 166996.88,
+      "var": 0.01,
       "anterior": 166987.44,
-      "minimo": 165165.73,
-      "maximo": 166983.94,
-      "hora": "28/12 16h13",
-      "ts": 1798485238312
+      "minimo": 166996.88,
+      "maximo": 166996.88,
+      "hora": "28/12 23h30",
+      "ts": 1798511402868
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.51,
-        "var": 1.15
+        "preco": 41.63,
+        "var": 1.44
       },
       {
         "ticker": "VALE3",
-        "preco": 55.0,
-        "var": -0.18
+        "preco": 55.22,
+        "var": 0.22
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.19,
-        "var": -0.1
+        "preco": 39.34,
+        "var": 0.28
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.25,
-        "var": 0.21
+        "preco": 14.34,
+        "var": 0.84
       },
       {
         "ticker": "BBAS3",
-        "preco": 14.44,
-        "var": 0.0
+        "preco": 14.55,
+        "var": 0.76
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.16,
-        "var": 0.15
+        "preco": 47.14,
+        "var": 0.11
       },
       {
         "ticker": "SUZB3",
-        "preco": 48.32,
-        "var": -0.1
+        "preco": 48.44,
+        "var": 0.14
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.2,
-        "var": -0.98
+        "preco": 15.3,
+        "var": -0.33
       }
     ],
     "juros": [
@@ -244,17 +244,17 @@
         "sigla": "USD",
         "nome": "Dólar Americano",
         "valor": 5.678,
-        "var": 0.61
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0589,
-        "var": 0.23
+        "valor": 6.0592,
+        "var": -0.0
       }
     ],
-    "acoesTs": 1798485238312,
-    "moedasTs": 1798485238312,
+    "acoesTs": 1798511402868,
+    "moedasTs": 1798511402868,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,21 +305,27 @@
   "noticias": [
     {
       "cat": "economia",
+      "titulo": "Dívida bruta do Brasil subirá em todo Lula 4 e atingirá 92,1% do PIB em 2031, mesmo com medidas, prevê Tesouro",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa1NweWROZlJVUjQ2RXVRQTZGVzF4LVhsaTBVRlJsZTFXVG9SdFFISnlQeUpMeVhxRjNpZ05FcUwzajYyVkZZaVN5bm5TbGtsNmJmaTMyWF84OXcxZXZJVmZXMjRCUUNqREtrZmR6Vm1LSF9xbWhoVUtsX0RoZ0VDNXpROHpzZnVDTUZTVk80LXRqaHFrTUNVQmUyREVGbVk4ZHlUc2x3d2labi1HSmJ2S2JFYkg0Z3hPWVRIak1DYWtpYzEzSWJObTJYQV84T1B6b25FR0FJai1iRUIzQm1idmQ0QU1CWWZySEZTNVBCSQ?oc=5"
+    },
+    {
+      "cat": "economia",
       "titulo": "Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%",
       "fonte": "InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVIybWRoWTQtejB4TW10bE52NjRJamY5ckd6LVRuTDdhOUh1LUh0RlJleFhnVDlWQkh3cUtsNzREODQ1aU5jWGs0R2hYNVpTTl9TcTVmVFNTYjhNWHF3NGI0SWlINVV3TU1pQm1GMFNjRGpza2tvQzI1QXAxeGlURnJoU2dxVFJ0eEZnQktwTVlwYVNkdHFKNWhFWkpQcUFmUGhtQ1JWMUd2UzlOTUotelhn0gG3AUFVX3lxTE50VVhyMkExTDZ5S1FlaF8zdm9UbDRZVWIxbG95Rl95NnlwcUZYOFFPM0xFbW1MQTlyX2xLNGdCcHYydGJKVjdicHJDYjRKOUprdjNXNHJPYlROTFd4S1hwajBlQXRFcXd4cHJUWG5tUDVxQW9NUkpta2R6eHEyYXowSE9vdWdwVjJVQm5OaTFjUDdZRmpFald4aDFWMkRmbVkyY1ptMzdDR1RNTjMtX3VmU2E4cmt3UQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Dividendos em 2027: 6 sinais de risco à renda passiva e 5 ações que podem pagar até 10% em proventos",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOalotcmVtendhY0UzdVpWOERsZVA1bU55cG1PR3JBTG8yRFhtblB4bElZLXRTZlpvS092eTFSOGpsb1VKS24tYlBuUkt1MlM5U3ZmT0VGTmZteWNKWEEtTzdtNVp1eTRwdUNoREpmNFVmR1lQdHVpV2djbmdfUWhiN1hQSHFIOUhZbHJSOVFtZXZ1Tk1tcDlGMDQ5ZmJ3LTBFQ1JhN3ozNm40Nllxa2U5RkxPUzdCNTNmcXU4VXV1d09ka1pnVk5vT2lPM2VoRURUeDlLNHM5NW1wMFBBbEQtUTAzcm4wbzg?oc=5"
+      "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWVUTGU4SlNyNTJuUURCSFVUMDVvem9XbU9Vd1pZS1IzUjBKZk5LTEd1VThRSm5xaXREUDZQTzctXzFIYXRUa3FycE5MRmR0aFJYRzlkSHBfUmpxNUhhMHFBeVYtV3d2UHdnTUlTUll2NUVVekRoNmw2d1lWdms1Sk11ZFFwSUQ5eWdkdlN0RkpQcm40WnNaNWV3aDZOYUpOYmplWmpZUnJ6cEVrRjAxY3VveUh3eURCXzlULVR4QXBNalE?oc=5"
     },
     {
-      "cat": "economia",
-      "titulo": "Proventos recuam 40% sob impacto de tributação e juros",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkJEa0ItTGQ1OWMycTY4UlZ4T1V2YWtkYzZNV3ZWMTEycVVReTdtMVd6TkpFcnhjVENsWDZtYVdDVkwzZkJ5amxoRjBHZGhMSmttRUF4QlVRUUJyVjlGaFlncmxuSm1DdlZmOUsza0ZWQ2dZUWItTEpkUHNUeUNzRE5VbHJNUDAySmxickV4N1hscEh2RTFoOXRtSFFyekxwa3Q5N0pYeEFSUjBMMF9nX9IBvwFBVV95cUxQODREMjBtYjhNR2ZnZmZnTHIwUTRRR2hEQTJjd3h0NkNGc2JTMmFzU3VQa3lOUDVSZnFRSllOZENNUmtWa01Bb0w4QjNMRGs1T2N5eXVYNE9EamJBekQzWFAwVVFXSkh0LVZmRk4zbTlvb2VlSHNiUjlhX05pZVFnLU1oZVE2RmhKb3REV09aSWhuY0trcnhMOHBCTmdpVnZWR2lWck9SSEJVY09IZHVQUTEtSFZrREE5SkhTeGNDMA?oc=5"
+      "cat": "brasil",
+      "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1ZPbDJubEI2a3c3S1lqQlZCdHoxTy1xVVV0Z0lZdy00LW9JdE42cmIyTFAxSWhnRnVBUUZzTDVGbHVmcklwWGNGcl84bC15NUdMdEVnZU5IT2oyWTdaWUdtZW5fMksxZnBLX0FBVmFuVzlMREZRMF91Y2o0MlU3cmJjQmxfanl2R3AyM0ZQdm05dk03d0FfLUstLXVyNTBsbENiaHRYUUlYLWdXZTBsWG1MSdIBwgFBVV95cUxNdGtGVXEzMkIzbzdpb2I5dlJrdTZsNGxPcUUzR0V3cG11SlUxdUY4MncxaVRQQ1ZUU01WXzh3R1BKRnUwUEJLdDkxeV9TOExvaE5KVDF6MVhTRHFsR1lXc1liWnhKd3BCTTc1a21yaERvdDFyQVJKSlE0RlBPVFBvTWQtYWlWeEtCUTlfNXdMNEs0ZFQ2X1k5STF5SWVpSktadWQ1Z25rbEZDVGdvMXhPVHNWTmFBbnNHREt3b3BoMUQ1dw?oc=5"
     },
     {
       "cat": "brasil",
@@ -329,15 +335,21 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Voo inaugural da Azul no Campo de Marte é desviado para Jundiaí por causa do mau tempo",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFV6RjRkYy1tY09QTVlnMVFTbE5JR2lzOHBqeExkQ3pCeGdsMXFpR1F2UEdySm5hUkpWa1hEcUlCYnpQUWkxZHpHalFsWkluSE1ySndyRUk5Z3BRUm1VX2JIc0V1MUN5YldEZlRmZkVvdFpwUGVMOWEySm1xRTZKa1Z4MU11V3RsdTNUUHU5NzA2UWphUVU0eklYZmdYOFc0NkRkUDFhU0dNeU9kODYtLUp3LVRIY256akYzb2FZYVVJWV9HTy10eWRPUThIRVZ2NjBjbUh6b2lLNW51bUHSAewBQVVfeXFMUDRjVW40SFpvSEcyTXRfSzNSTHVWZEFBVVEwYmdUY2ttTlJMc2pLVWNTQmRENHlFdTVJZ3Y4SGp2NnI1UjlDNzRKMEZiYmVJd3hqdW1wdG14ZjFYSDlwZmM1OWk5cjhzZ0dya2gzdHFucVpxd0VNM0ZCelNpZk5WWEFjODVMSUwwYU54OEQ5N0FQYmR5aVV2eWlVeGRzNXp3TXVXSkRGZVlXWHhwTk00QTkxNDhQeEtka3VCSHRUUGtHaFY5NndKblp1RG5LbzgxbnUyZXlrMW53YkpMek56T1VxNDZZcXpjZG5ja20?oc=5"
+      "titulo": "Mãe e filhos de 4 e 8 anos sofrem acidente após carro bater em ônibus em GO",
+      "fonte": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDVOOUxkVFdfUEV6ZThiX1hGZlozUmd3M2Nhc0VkTjdzak93NkU1TDhXWVRDY1hZa05GZFlTaElRUmxNelB3bWlaeDc5NVhGQ21naWJETVB5V3lYY3VfUW1LV3NmUkdTLXo5YXlPSUlQQ3hKV04tWEZMYi1oakFlcW5rUUJiWE1iWkFuZWZsRXVPN0p4clZEVlVrY01DcjJyYkRPRldGd3hkRjdjNzBYQ1BKVTdhNmNvc2JQS2pKSTAtU0YtTlE?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOejhQcVZOdVQ4RlBCd1FCR3dTbWVvb1JSUnZjYUhXZ3FvZHl6Nl9OSjZiLU1XMkI4NXFqdW9reXVaeDNWVFJrdVFUV2EwZllJZGFCRG51RjBPSTdhMm03bTAwRHU4SWFadTRFREQwYTBfUkpHTVZsYVM5WUxfenZUY3lsRU16VkYzSWZJY3FzaWViTXpudFVucmthdTdXejJNSEt4V01xaEdWc1ZNZWZTU2kwSFU?oc=5"
+      "cat": "politica",
+      "titulo": "Especialistas analisam o cenário e os caminhos para o STF em 2027",
+      "fonte": "TV Brasil |",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdWNoVU1iWERwZmFpVlZ0cFJTVmtsdFh3cEloWGZXUFNBUTZuS1owS1ZtaEstUWZaa0g3cEhCLXZtbTk2N25rYUlVZHdLUm9hcVlUSGk5Qm5qSzZSX25ISXFHZWU4RW9SYXpOTnl5SkJiZjNla280cXRqTXVoM0FPQUFWeGo0XzMxRVBuYTBjOHpXWHZtaHZWcGxDVG1lR2pnZ3BFc0FhSE1mam1idlVISU1McVpEZ0JB?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Senador busca reação de Congressos da América Latina contra ataque a Cuba",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVnFCaVhmakp5R2w1cWdtX2laYklVYnktOUd1ZFhMWVQxS2VEdWtUZUYxR1hIM3V5cUZ0VVFpUGJ0ZnM1OF9uSlo1WlZwd0ZPUUM2c2R1clFMNThua1Y3bnBIN0ZaWTNzcjRYM0hkODNDbV9OWEZOcWstOXVIbE8xWVdYVVhVNUstNDh0MVhIdWlQN21lWnU5NlhRM1dfQ0hsVTZrbVNCX0RwNEJudy0xOENlWGMweDI1TGU5dU9NQXBKX3c?oc=5"
     },
     {
       "cat": "politica",
@@ -346,34 +358,22 @@
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaXlFbGJkb2JDdVEyVWtXRm1QaHFsS0pfSE1rdUtqT201VzZQMzgtVzRkQW5HRkN0aTNxbXd4bmNHZFExaXBQa2wyQzM4SGltVDdoNzJ0ZVNadFZadjl2LXE4eGhMX1FqRmk5X0xWcVkwYjE0dE1jWUxQMTM3emI1amZWTHVEUEFGVEZZX2UtcTB2d2FwUUppZDNDLTFjYURvcWs3MXJTSFdCMFVkWDd2TmNYYnY4UFZqenZOT1RtOGN0NXV4Yl9WV2NyR1ktdDc4MWpZUnpZdXdsd0xSdnpKelU2dkwyNk9qcC1ucm5HZWxUVFBpR0VzTWRzbljSAYsCQVVfeXFMTk1MblBXOVBrM0lUUUExTkVZdlZYUzhNbTYtUUg1a0UtTDhvT2JrelV1dGVaRE9yaWtROWpKQlJxY21CN2ZlM1BYZF9GS2dWSFFObEVXWkdOem9kM1BuMGFuRHRmNjI2cHlRQjBVWlR6YzdKZi03N3pReEltMUJISU44QkpqUHJScS13UW1lN1I3eHctUk16c3loeTEtb3RaOVZNb1VmUl8xeDlVY0cteXp4dUQxMThfbm40Zko3d243N0w0MzVPZnNLbm1WVGNVTldIRXJrcWRPS0V4TWc4Wm1JaURxMGREUU1aWUdtVS1VaWhhT0pHWVJqdFFMRGxQWDg4czRsZTRwdXBZ?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Esplanada recebe palco para posse de Lula, e Praça dos Três Poderes ainda tem sinais de obra",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVpxVFl3MXpWZHNjSXpYdTQ0VkNtZUNLaHlpeVRiN3ViVExGaFExWE95YzZDVWlhcElHZ2ZfVzZ6RnVUd0dLYXhkeDZLNE5DUG52OGoxRDhXcFNCSHEtVnplVElfTy1JaktUQVYyYzNZV0k5SFJ2Sk5HR19ISFZUOGVHRTZkVnRyNWpvM2pwT0h0XzlCdVptUElGcUsyNVhFNkhONHU3Zy04bFh1V3NBSWR3d1lzWS1JbWt4Qjhud0VLZ1FMa21N0gHMAUFVX3lxTE40Zy13MXVzelhtODhybDBocHJGN3JTZjhLV19QZEhCM3pDV0FLcjFkdm5iVi1DSTc2RUpTVDhpVG5lLUhNTDd3Y1NKQnZsMjM0U0hwU0RUWUVGZDZXZC1mNEc0Sm1qRkx1TV9lOHZsYmdZRTRwZkp5T0NpUDZVeVdFc2ZLN3UtVzJYS1BkTVgwU1lyRnhnQ0dSLVZvWm5SR05KaFhtLXZ4dEprb3k1dVdHR08tWWJ4YU1RWmtNVEt4eW40U2RIWHNiR0hJOA?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Há mais de um mês, um grupo de 25 deputados democratas dos Estados Unidos espera que o governo Trump responda se ajudou o senador Flávio Bolsonaro (PL-RJ) a deixar o Brasil e entrar no país após derrota para Lula (PT). Para Sydney Kamlager-Do",
+      "fonte": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmTzhvd29oZlg0TUtkZlJiRnJfWnpEWDJPX1JCTW5iMDFYVVFteXFWTFlsS2o3ZVpHUFdFM2VHT0RucF95bk5GejFQNmQ2bUN5V2c?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Proibição das bets tem prazo: Congresso decide até março",
-      "fonte": "Rede Onda Digital",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM3JYQ2xnMThfNVZxQTNVS0RrTmJRTk82TXJmWlZoamdmOTcyVFg0elZ1UHQ5ZXZVMEd3OU9mTEJDaTJmNWI5Slh3NWhsbDQzRlVrMzR1c3JVN3pRWUxXOGhpSE9QMndmT1Qyd3ZYd1ozdE5GeEJRcFZ3T29ZcDFFa3Z6N0ZEeWZ4S1JTNjZ3aEJsOS1kQlVGWUtZUW1UcGFRSUU3bmFaYw?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Eleições 2026: quantos votos são necessários para ganhar a eleição presidencial?",
+      "fonte": "www.rdliberdade.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXN3cGxJQXpxSlZ2NEl4S0QyblNhNjN6RmlxbUZqdlM5MmRhV2NYOFVqZ0tndkFORjJGZHV2U2t3T2tseWFKaGJmYWd6Rkk2cndTMURXNGVJZVFqZkVON1llY085aXFCMFpleHVzSEMwcXp0Si1ZNVpVV2o1YkV5dGdmWWJoRjJaRmZCaGZ2MEJ2U1RQRTU0eE5FRG5rVUl2UF8yZXV6U0ltN1BMUFMw?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Retrospectiva: Lula é reeleito presidente e supera Flávio Bolsonaro | Diário do Grande ABC - Notícias e informações",
       "fonte": "Diário do Grande ABC",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmxBMUg1Sjg4WV8tTzBVa3dYYkxheFd4Ukt0VHhhU2JnSHZITTBPX2NRbzVZaGxicHNIX0NFMVlSOGJkck9SRnkxZEM1RFFNQ0QxSkI5YnUyNW4zSXBvLXc0TWFsckJ4cHhvOTlLU2U0dEJpeEYtd01KaWJ1eTZrSjREZjB6LUxFSWhlX3NpTGlhd3EtUWg4Vjd1VjFSQ0xLY2g5UzNWRTFaNGM?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "CORRESPONDENTE POLÍTICO | Personagens ligados à disputa pela Presidência marcaram o ano político",
-      "fonte": "Rede Estação Democracia",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGMzN3h1MzdkeE44WVEwRTBEeG40M3pJOXk2Q2xHR1N1bzV1aTh2TEJMTjBoUEpmMHlGV01LdjJUQndPdHFrNDgwZnpERjVDNDhWQ094TkN1UUpVR2F4eEpjenpDT2dETEt6Wlk0Q3BHTnBrcW9hYlcxSUdOeWl5ZW1hNUVaYzNfaWc?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Flávio Bolsonaro iniciará 2027 tentando manter seu capital político — em cenário adverso",
-      "fonte": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDUzRkcydzhfLVBBY0QzcFc3ckRDT2h6UWhnWGQtZkRfdXNhQkJoYzNjVXVXV0xaQVppMW9Ua2FWaDBVb2lCeEpBTVRoRnpMMU9aRkJZLWRsOFk3Z0xTUmpXN0s3ZElwUEIwRkdzbUxhXy0xZ2EtQ1c0dW5zUzRPMnpJUmhuSTd5WjRZWkFGSEhKVktKVjMtMm5OZ0JvQzZwU2xxZjVVblFKam5UeXgyWDFLWXMwbVNKM3lTS05oZw?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-28T16:14:00-03:00",
+    "atualizadoEm": "2026-12-28T23:30:05-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
