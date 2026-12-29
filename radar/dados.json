@@ -167,8 +167,8 @@
       "anterior": 166987.44,
       "minimo": 166996.88,
       "maximo": 166996.88,
-      "hora": "28/12 23h30",
-      "ts": 1798511402868
+      "hora": "29/12 08h07",
+      "ts": 1798542455076
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.678,
-        "var": 0.0
+        "valor": 5.672,
+        "var": -0.11
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0592,
-        "var": -0.0
+        "valor": 6.0635,
+        "var": 0.07
       }
     ],
-    "acoesTs": 1798511402868,
-    "moedasTs": 1798511402868,
+    "acoesTs": 1798542455076,
+    "moedasTs": 1798542455076,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,45 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Dívida bruta do Brasil subirá em todo Lula 4 e atingirá 92,1% do PIB em 2031, mesmo com medidas, prevê Tesouro",
+      "titulo": "Inadimplência volta a crescer e deve se manter elevada em 2027, dizem analistas",
       "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa1NweWROZlJVUjQ2RXVRQTZGVzF4LVhsaTBVRlJsZTFXVG9SdFFISnlQeUpMeVhxRjNpZ05FcUwzajYyVkZZaVN5bm5TbGtsNmJmaTMyWF84OXcxZXZJVmZXMjRCUUNqREtrZmR6Vm1LSF9xbWhoVUtsX0RoZ0VDNXpROHpzZnVDTUZTVk80LXRqaHFrTUNVQmUyREVGbVk4ZHlUc2x3d2labi1HSmJ2S2JFYkg0Z3hPWVRIak1DYWtpYzEzSWJObTJYQV84T1B6b25FR0FJai1iRUIzQm1idmQ0QU1CWWZySEZTNVBCSQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWlfbGd1YkpmLWxmdFpYbmRHU2FraU42RHZrV0JmS3BWQ2Y4YkJRTTVCR1ZiQzdlaGZXVzE5OXFMUE1vOG5JMDR2VkZwaFIxdHBsWXlDdWFpekFRVjNRUzJFcHQ5ZWpIUjRfZEx4SkZRN1lDSEhyckdDQlR6NE90ZFZwTHRCenU5OHJnYmJLSHhZV28wLTgwSW4zdGxwNC1wb1VFRkpfakFiTlA5ZUZhY3ZTRTc1VHNzZElzODNwREZxQVF6X0o0SnBn?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVIybWRoWTQtejB4TW10bE52NjRJamY5ckd6LVRuTDdhOUh1LUh0RlJleFhnVDlWQkh3cUtsNzREODQ1aU5jWGs0R2hYNVpTTl9TcTVmVFNTYjhNWHF3NGI0SWlINVV3TU1pQm1GMFNjRGpza2tvQzI1QXAxeGlURnJoU2dxVFJ0eEZnQktwTVlwYVNkdHFKNWhFWkpQcUFmUGhtQ1JWMUd2UzlOTUotelhn0gG3AUFVX3lxTE50VVhyMkExTDZ5S1FlaF8zdm9UbDRZVWIxbG95Rl95NnlwcUZYOFFPM0xFbW1MQTlyX2xLNGdCcHYydGJKVjdicHJDYjRKOUprdjNXNHJPYlROTFd4S1hwajBlQXRFcXd4cHJUWG5tUDVxQW9NUkpta2R6eHEyYXowSE9vdWdwVjJVQm5OaTFjUDdZRmpFald4aDFWMkRmbVkyY1ptMzdDR1RNTjMtX3VmU2E4cmt3UQ?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWVUTGU4SlNyNTJuUURCSFVUMDVvem9XbU9Vd1pZS1IzUjBKZk5LTEd1VThRSm5xaXREUDZQTzctXzFIYXRUa3FycE5MRmR0aFJYRzlkSHBfUmpxNUhhMHFBeVYtV3d2UHdnTUlTUll2NUVVekRoNmw2d1lWdms1Sk11ZFFwSUQ5eWdkdlN0RkpQcm40WnNaNWV3aDZOYUpOYmplWmpZUnJ6cEVrRjAxY3VveUh3eURCXzlULVR4QXBNalE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5"
     },
     {
-      "cat": "brasil",
-      "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
+      "cat": "economia",
+      "titulo": "Mega da Virada 2026: entenda como funciona o bolão e saiba como jogar",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1ZPbDJubEI2a3c3S1lqQlZCdHoxTy1xVVV0Z0lZdy00LW9JdE42cmIyTFAxSWhnRnVBUUZzTDVGbHVmcklwWGNGcl84bC15NUdMdEVnZU5IT2oyWTdaWUdtZW5fMksxZnBLX0FBVmFuVzlMREZRMF91Y2o0MlU3cmJjQmxfanl2R3AyM0ZQdm05dk03d0FfLUstLXVyNTBsbENiaHRYUUlYLWdXZTBsWG1MSdIBwgFBVV95cUxNdGtGVXEzMkIzbzdpb2I5dlJrdTZsNGxPcUUzR0V3cG11SlUxdUY4MncxaVRQQ1ZUU01WXzh3R1BKRnUwUEJLdDkxeV9TOExvaE5KVDF6MVhTRHFsR1lXc1liWnhKd3BCTTc1a21yaERvdDFyQVJKSlE0RlBPVFBvTWQtYWlWeEtCUTlfNXdMNEs0ZFQ2X1k5STF5SWVpSktadWQ1Z25rbEZDVGdvMXhPVHNWTmFBbnNHREt3b3BoMUQ1dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMWpZMTVSRUNWbXBmWURBbHBQZlZoYnNTb0R4LVFQTE5IcjJNZTNuOW9GZngwRmtsZm5KaTE0SThETWtXTjc4TXducXZWcXBJcTN2Z3dPUzVVVXZHSGVTMk1ESWw1VVNIUzhXejQxSzY2eXJtc3pqazBMN2FDMVFOcV9zYnVxN2tIazRmYzREWXl1M0F2eXU1TGt5NlNCSXMzdjJtenFZRGpxT3pVYmJ2TlA0bVhzTHF5U0VuNUpBeG3SAc8BQVVfeXFMTU8xM0dCV2FEN1pWUW1jNTN0QWktekR4MkttdXZ1VVhaRTc0eHczOXQwZE1WQ3BvemJfNkYxUGtQN0toVGZDMEJHa05vbU5UTjdrdElFRE95b3hXTEhCcERKYlBLb1lpOEJyXy1CdzcydlRJMWc4WEtLcm1nbHliN2RWdEw5X19PQkZkUFNGX1VBNE4xdUFmUFRhaFZrdmloOWZTeExKd21Ob0hxd2t3Y2VweHJpTGxxUWNHWjZYUEJHeHBnaDZ0QUw1azBFQ3Jr?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Até 40ºC: Inmet emite novo alerta vermelho de \"grande perigo\" para onda de calor no Brasil",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0lrbmtQblhBUTlxZWJvaW9aaHJ0bmNNaGs5SDh4eWltOXpNVjBObW9LcF9SbVoyTHJmRHNja0pyUGhHZU5SNmt1OURtT19aajN1eUFEQkVLYlpXdExxQTZxYnRTNERwU1BkZEx1eEUzS2dnZVllaU1KVEY0anhUM3pSNnA1VWU1V1dmMHNfRGR3Z3hPby1ZUnRiTEY4UjJfc3FFekY2c1BvaXFJOGxsTHBxbm55RnZBQ0hvRmNzeGxzT2I5RXh5MVRsVlkydw?oc=5"
+      "titulo": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVZweGVQNnNvbndpdFpPVEtUR0FWSVE1MnpaUkxLVThOWktPMENodG1Jc0U3RXhQTzBZeEVua3RYT0pTVFJRNFNHOVlQeDFlTnhmMEZFbEJIcmtDeTNOakN1VTFVS1RJdU5sLW16VTQwX0FWZzhtZDNMTTVMZlJBZTRLcF9OMk0xLTZvekowa1UzOFo2enY1SC1rX2prTjdHMzNJUVJOVVZHUGoxMmVJYm9FRzEyb2ZrM2I4RnNWYjRPVGFE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Mãe e filhos de 4 e 8 anos sofrem acidente após carro bater em ônibus em GO",
-      "fonte": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDVOOUxkVFdfUEV6ZThiX1hGZlozUmd3M2Nhc0VkTjdzak93NkU1TDhXWVRDY1hZa05GZFlTaElRUmxNelB3bWlaeDc5NVhGQ21naWJETVB5V3lYY3VfUW1LV3NmUkdTLXo5YXlPSUlQQ3hKV04tWEZMYi1oakFlcW5rUUJiWE1iWkFuZWZsRXVPN0p4clZEVlVrY01DcjJyYkRPRldGd3hkRjdjNzBYQ1BKVTdhNmNvc2JQS2pKSTAtU0YtTlE?oc=5"
+      "titulo": "Meteorologista Luiz Nachtigall: quarta-feira de grande perigo por temporais",
+      "fonte": "MetSul Meteorologia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSkVicDJYVnoyVXFXNlVwOTVtRzA4TjNQcXlxRmZLTlBWcGVPRHZuNkRHM1RjOEN6ejNJYVBkQVdfY3EtdnA5TEdsZHhmbUNlZ1RSak4yOHFhZElYbWtPU3hVNktYWlJ3aWxSWlRLb2ZJc3Bt?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "'Vai e vem da Esplanada': Veja os 20 ministros anunciados por Lula e quais são as últimas dúvidas do presidente",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbWNwZGQ3QlQ2TU05YWVES2t5NGZBSlZxZGplb0ZjTWRabDRidTJ5SFNXM25iQndWMVJZS3VteWdfbzg0dkdhNlFZM3E1ZTRhTWxUclBoZTR2ZUlZU2RYY3ZDQmJrbXhYMktudHV4NE9PZXBFWjI4TXNYckN1czhVemhlamNONF9nbU9MeWlITHVqajNSVkZDb0JjZVhDbWl5b0hwYkszQ20yNGhYd3lrTWh3aEhWMUc2enpCV3cySGJ3N0hWUWpST2I4U25laDVnbVNKS09xT3FqM1luNTJua2laSmVVUzRBNVRXT1N30gH8AUFVX3lxTFA1MWxDekZPQmhlallSc0VNNE81dkpwQ2VaUGZmaHJHMktPSG1SRzZkaWljeUFOT0hhczNSVDFSbzdDWXpGVTRZbl9ScVJUTWQ3b3lld0pJemRxcThXVGltMXA1Z3ctZmtLTWFDRkdJaWJNbGtDX2Z1NUM1XzEyRDhWY2pOSzlPc3ZwbDJZT1F0dVNHQWdfSTZrT24tNFhuWFRydEMwX0JRTmdmY1pXcjEyVUhPVXdkRXhiSldKQlZtOWJPdzBGRjhGdHA2RXE2U1RNZFJtM3VZd05RMFpaUWQ3MUZuVlZyM2xCYUtSOWZGSm5uVk80YURhODRITw?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "A guerra dos gabinetes no Congresso e o peso do prestígio político",
+      "fonte": "Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUROc0VZYnZENXpsMWxtY1cxamRsa0pCR3N6WDdZX2RVamQ0ODUycE9wTjBjRDJMdGdIYUdESnVYR3RGYlhBQzhNV0VRTXFaSnhhaEFycjBCSTdsOEwyc2xvb1VJVzhzT2JacFlpNWMyQXVLdmh4ZHFXNXBzYjFQdnhoLWsxbE9zemlCVk9ONVJ5VzhBOVhzZVRYQ0w2YXd5V2xXRzg2Vk9GVFZJdUU0RmJ6ZmtBV05LQi1TSEFWQUlVZw?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +353,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "Senador busca reação de Congressos da América Latina contra ataque a Cuba",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVnFCaVhmakp5R2w1cWdtX2laYklVYnktOUd1ZFhMWVQxS2VEdWtUZUYxR1hIM3V5cUZ0VVFpUGJ0ZnM1OF9uSlo1WlZwd0ZPUUM2c2R1clFMNThua1Y3bnBIN0ZaWTNzcjRYM0hkODNDbV9OWEZOcWstOXVIbE8xWVdYVVhVNUstNDh0MVhIdWlQN21lWnU5NlhRM1dfQ0hsVTZrbVNCX0RwNEJudy0xOENlWGMweDI1TGU5dU9NQXBKX3c?oc=5"
+      "titulo": "\"O Brasil precisa trocar o projeto de poder pelo de crescimento\", diz fundador do RenovaBR",
+      "fonte": "NeoFeed",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU19Ud0Q3YTczeTFGSlRRaTNFS2RFRDNldHV3T0l1M2FrZVQ1b3RWR0FMLW1hMzUzVThPM3lqeVJnM0NKSW8tWXVzRGRJOVd5TXkwX0NQZm5NUV91eHFmeVF6N2VvU0UtaDNkeExWT0ctSDAyV0pSay10VVhOdkJhX3YwZUVOWm04S1UxSnk5YngxVVFMbFBvYldIMFRrdTFqd2NHS1M5c1ZnSllIU3pHSmswakZYWlZZYmxrMA?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Lula engole ‘sapos’ e mostra pragmatismo na montagem do governo em busca de relação mais tranquila no Congresso",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaXlFbGJkb2JDdVEyVWtXRm1QaHFsS0pfSE1rdUtqT201VzZQMzgtVzRkQW5HRkN0aTNxbXd4bmNHZFExaXBQa2wyQzM4SGltVDdoNzJ0ZVNadFZadjl2LXE4eGhMX1FqRmk5X0xWcVkwYjE0dE1jWUxQMTM3emI1amZWTHVEUEFGVEZZX2UtcTB2d2FwUUppZDNDLTFjYURvcWs3MXJTSFdCMFVkWDd2TmNYYnY4UFZqenZOT1RtOGN0NXV4Yl9WV2NyR1ktdDc4MWpZUnpZdXdsd0xSdnpKelU2dkwyNk9qcC1ucm5HZWxUVFBpR0VzTWRzbljSAYsCQVVfeXFMTk1MblBXOVBrM0lUUUExTkVZdlZYUzhNbTYtUUg1a0UtTDhvT2JrelV1dGVaRE9yaWtROWpKQlJxY21CN2ZlM1BYZF9GS2dWSFFObEVXWkdOem9kM1BuMGFuRHRmNjI2cHlRQjBVWlR6YzdKZi03N3pReEltMUJISU44QkpqUHJScS13UW1lN1I3eHctUk16c3loeTEtb3RaOVZNb1VmUl8xeDlVY0cteXp4dUQxMThfbm40Zko3d243N0w0MzVPZnNLbm1WVGNVTldIRXJrcWRPS0V4TWc4Wm1JaURxMGREUU1aWUdtVS1VaWhhT0pHWVJqdFFMRGxQWDg4czRsZTRwdXBZ?oc=5"
+      "cat": "eleicoes",
+      "titulo": "A vitória de Lula em eleição histórica e a saída de Flávio do Brasil",
+      "fonte": "R7",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEhLRXlNWHBUY3A5VXZHMGQyenhUVms4U2FacXpaX3Uyb0ZORlA3THVXcGtNY1VQb2lRN0NGbFFDOWRCei16djdJZVhaOTZFT21zaExqaWw0RDZHeVVXX3dfTzg3Qm9OOW9UWmtsQlVYWHA5S0MtdDdMaE5YSzlOOGFUa3pvTzdkNW8xUWJ1SzVLY3dPN0lZeDgxYThUSEdORE4wYVhkakxmVEFsZUlqdXUzOWNZN1FORm9jUTVFVURfeEE?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Eleições 2026: quantos votos são necessários para ganhar a eleição presidencial?",
-      "fonte": "www.rdliberdade.com.br",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXN3cGxJQXpxSlZ2NEl4S0QyblNhNjN6RmlxbUZqdlM5MmRhV2NYOFVqZ0tndkFORjJGZHV2U2t3T2tseWFKaGJmYWd6Rkk2cndTMURXNGVJZVFqZkVON1llY085aXFCMFpleHVzSEMwcXp0Si1ZNVpVV2o1YkV5dGdmWWJoRjJaRmZCaGZ2MEJ2U1RQRTU0eE5FRG5rVUl2UF8yZXV6U0ltN1BMUFMw?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Retrospectiva: Lula é reeleito presidente e supera Flávio Bolsonaro | Diário do Grande ABC - Notícias e informações",
-      "fonte": "Diário do Grande ABC",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmxBMUg1Sjg4WV8tTzBVa3dYYkxheFd4Ukt0VHhhU2JnSHZITTBPX2NRbzVZaGxicHNIX0NFMVlSOGJkck9SRnkxZEM1RFFNQ0QxSkI5YnUyNW4zSXBvLXc0TWFsckJ4cHhvOTlLU2U0dEJpeEYtd01KaWJ1eTZrSjREZjB6LUxFSWhlX3NpTGlhd3EtUWg4Vjd1VjFSQ0xLY2g5UzNWRTFaNGM?oc=5"
+      "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl9LbHFZZWxqNUFHU1BLNWtydU14LXZISXhJSWdxdXY5VXNibU9yLXBwZjBSRmFsd0RsLWJ1V215YUFVOWdqZ2RMdjl2T1VWVE9LVGxDckczcUs0SFhTYmxESFVOLTQ4ZWRWMGZBaU1iemFLdS1jTTFvZnFnSlA4OGNrbUluaGl2VDY1eVFTb1pNZ05GN0xFYURjQzI4ZC1KNkUzOTQtb0otczRCbWc?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-28T23:30:05-03:00",
+    "atualizadoEm": "2026-12-29T08:07:37-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
