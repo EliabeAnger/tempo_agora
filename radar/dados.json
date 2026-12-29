@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 166996.88,
-      "var": 0.01,
-      "anterior": 166987.44,
-      "minimo": 166996.88,
-      "maximo": 166996.88,
-      "hora": "29/12 08h07",
-      "ts": 1798542455076
+      "pontos": 168461.92,
+      "var": 0.88,
+      "anterior": 166996.88,
+      "minimo": 166998.56,
+      "maximo": 168513.66,
+      "hora": "29/12 15h53",
+      "ts": 1798570385592
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.63,
-        "var": 1.44
+        "preco": 42.2,
+        "var": 1.37
       },
       {
         "ticker": "VALE3",
-        "preco": 55.22,
-        "var": 0.22
+        "preco": 54.83,
+        "var": -0.71
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.34,
-        "var": 0.28
+        "preco": 39.39,
+        "var": 0.13
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.34,
-        "var": 0.84
+        "preco": 14.01,
+        "var": -0.2
       },
       {
         "ticker": "BBAS3",
-        "preco": 14.55,
-        "var": 0.76
+        "preco": 14.86,
+        "var": 2.13
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.14,
-        "var": 0.11
+        "preco": 47.41,
+        "var": 0.57
       },
       {
         "ticker": "SUZB3",
-        "preco": 48.44,
-        "var": 0.14
+        "preco": 48.35,
+        "var": -0.19
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.3,
-        "var": -0.33
+        "preco": 15.48,
+        "var": 1.18
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.672,
-        "var": -0.11
+        "valor": 5.6791,
+        "var": 0.02
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0635,
-        "var": 0.07
+        "valor": 6.0319,
+        "var": -0.45
       }
     ],
-    "acoesTs": 1798542455076,
-    "moedasTs": 1798542455076,
+    "acoesTs": 1798570385592,
+    "moedasTs": 1798570385592,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,51 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Inadimplência volta a crescer e deve se manter elevada em 2027, dizem analistas",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWlfbGd1YkpmLWxmdFpYbmRHU2FraU42RHZrV0JmS3BWQ2Y4YkJRTTVCR1ZiQzdlaGZXVzE5OXFMUE1vOG5JMDR2VkZwaFIxdHBsWXlDdWFpekFRVjNRUzJFcHQ5ZWpIUjRfZEx4SkZRN1lDSEhyckdDQlR6NE90ZFZwTHRCenU5OHJnYmJLSHhZV28wLTgwSW4zdGxwNC1wb1VFRkpfakFiTlA5ZUZhY3ZTRTc1VHNzZElzODNwREZxQVF6X0o0SnBn?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+      "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
       "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXRQbjJCd2NGMDBWZ0JhODhVYWhEZDZvVXA0SXMzMTBhQ3ZrWnZyVGRrQmFsTFFDUkxxY1FaeHdIS254dldrSUxOdGNRNFg3RlkyeHR4NXBZUEZ3aklqdXdDZkt3dlZRS3pHZDdBQzM1Und4VE9FSVE5S2ZNUWxYMWxFa2VpQXd5dDJkQjl0YVlCZVhUQW5RelhPMlBLSmloUlNr?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Mega da Virada 2026: entenda como funciona o bolão e saiba como jogar",
+      "titulo": "Lula define mudança na presidência do Banco do Brasil e Rossano Maranhão deve assumir comando",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkh0Ym1WVmNFdGRrNEpLakR6LVNRZkNiUmxHVUVLLTMtVkgtcUpwNlJTN1JJZVhfVzFMU1Y1ZnVmZHVKNFFCaU10dll1dWZXYmY2TVI4Y2Z2ei1PLWMzek4wYjV2RGQ4MlhiRnN0TlB6VW5KMUtMblpJVFoxZ00yWWh0V181WWpLNmFJVHZmRF9RWEs2LVo2OUlKZFRiUFZMQXJ5X2pvOHBOdw?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Ações do Magazine Luiza despencam mais de 11% após empresa negar negociações com gigante chinesa",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMWpZMTVSRUNWbXBmWURBbHBQZlZoYnNTb0R4LVFQTE5IcjJNZTNuOW9GZngwRmtsZm5KaTE0SThETWtXTjc4TXducXZWcXBJcTN2Z3dPUzVVVXZHSGVTMk1ESWw1VVNIUzhXejQxSzY2eXJtc3pqazBMN2FDMVFOcV9zYnVxN2tIazRmYzREWXl1M0F2eXU1TGt5NlNCSXMzdjJtenFZRGpxT3pVYmJ2TlA0bVhzTHF5U0VuNUpBeG3SAc8BQVVfeXFMTU8xM0dCV2FEN1pWUW1jNTN0QWktekR4MkttdXZ1VVhaRTc0eHczOXQwZE1WQ3BvemJfNkYxUGtQN0toVGZDMEJHa05vbU5UTjdrdElFRE95b3hXTEhCcERKYlBLb1lpOEJyXy1CdzcydlRJMWc4WEtLcm1nbHliN2RWdEw5X19PQkZkUFNGX1VBNE4xdUFmUFRhaFZrdmloOWZTeExKd21Ob0hxd2t3Y2VweHJpTGxxUWNHWjZYUEJHeHBnaDZ0QUw1azBFQ3Jr?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa1RjRDlwc0NJTWxtTzJTREFnSUMzeERUQzJ1ZWcxSkJ2Qi16MFF4YWh0WDZ5SzFMUmhVakE3N3ZETExTd1ZPdHJBamROOE1ocFM1UkRFUkc1Wjd2a3IxTnY0Z01kUUF5U2NhcmJ5ZEhnSVc2WlM1QThYbV9zV2hHSy1Gd2UtTDN3OXN3ZVI1dGc1cE13RnFUazRScTF1UVlPR2tWaFh3TFBQUHNDS1NPclA4MWlwajhSUXFDWVQ3bzYyRkR6a2NsTmdVTzRBdE53Z1l4bE1uU05UVVY1T1hlQzhtOHRCVnZ1TnhJLThn0gH8AUFVX3lxTFAzdDVmNlFnWlBoZWVtc2VDUmJLZU5DYkxIeDNkX0NJX2F6aWZ2YWRacmE4Q1JtbDBKVWxiQXB4MFgzV3N2dXA1aGppVDdLWkRDN3h2dVVNRUlxcnNMRlEzSmltS0RZUWp2UlBrempvRHBha3Y5b1ZYQW9xbnlXRi03aTVRQlpqUmthWGlYSmFPQzRYc1lUMHNyaTRIaUtnOUJGLXZtV2N5Q0hfRnZRUXNnak9EU29wbnN6SkpqTFBMTUIteUlhUkpBLVVvREZKRnlMZVA1LURCemVMRTdnSmE0bEs1MV9vMEFvVUxvZFdlbFBQbXFCVWgtN1RvYQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVZweGVQNnNvbndpdFpPVEtUR0FWSVE1MnpaUkxLVThOWktPMENodG1Jc0U3RXhQTzBZeEVua3RYT0pTVFJRNFNHOVlQeDFlTnhmMEZFbEJIcmtDeTNOakN1VTFVS1RJdU5sLW16VTQwX0FWZzhtZDNMTTVMZlJBZTRLcF9OMk0xLTZvekowa1UzOFo2enY1SC1rX2prTjdHMzNJUVJOVVZHUGoxMmVJYm9FRzEyb2ZrM2I4RnNWYjRPVGFE?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Meteorologista Luiz Nachtigall: quarta-feira de grande perigo por temporais",
-      "fonte": "MetSul Meteorologia",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSkVicDJYVnoyVXFXNlVwOTVtRzA4TjNQcXlxRmZLTlBWcGVPRHZuNkRHM1RjOEN6ejNJYVBkQVdfY3EtdnA5TEdsZHhmbUNlZ1RSak4yOHFhZElYbWtPU3hVNktYWlJ3aWxSWlRLb2ZJc3Bt?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "'Vai e vem da Esplanada': Veja os 20 ministros anunciados por Lula e quais são as últimas dúvidas do presidente",
+      "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores e uso de cota parlamentar para pagar serviços de IA",
       "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbWNwZGQ3QlQ2TU05YWVES2t5NGZBSlZxZGplb0ZjTWRabDRidTJ5SFNXM25iQndWMVJZS3VteWdfbzg0dkdhNlFZM3E1ZTRhTWxUclBoZTR2ZUlZU2RYY3ZDQmJrbXhYMktudHV4NE9PZXBFWjI4TXNYckN1czhVemhlamNONF9nbU9MeWlITHVqajNSVkZDb0JjZVhDbWl5b0hwYkszQ20yNGhYd3lrTWh3aEhWMUc2enpCV3cySGJ3N0hWUWpST2I4U25laDVnbVNKS09xT3FqM1luNTJua2laSmVVUzRBNVRXT1N30gH8AUFVX3lxTFA1MWxDekZPQmhlallSc0VNNE81dkpwQ2VaUGZmaHJHMktPSG1SRzZkaWljeUFOT0hhczNSVDFSbzdDWXpGVTRZbl9ScVJUTWQ3b3lld0pJemRxcThXVGltMXA1Z3ctZmtLTWFDRkdJaWJNbGtDX2Z1NUM1XzEyRDhWY2pOSzlPc3ZwbDJZT1F0dVNHQWdfSTZrT24tNFhuWFRydEMwX0JRTmdmY1pXcjEyVUhPVXdkRXhiSldKQlZtOWJPdzBGRjhGdHA2RXE2U1RNZFJtM3VZd05RMFpaUWQ3MUZuVlZyM2xCYUtSOWZGSm5uVk80YURhODRITw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQS1hIOW9VRmMwbkNOcTNRRElTTndYYlNXcGRjcEUyOEhRT1NqWk9MZ0dCellUSXptemo3M3V3V3lLRmFvUDFicHVTTVB3MURzTFg2UkdCZmpEQzVTOTJSX01XdDM3ZF9BMUdYdmtMcHhtWXJMTzBhNGszd05LSndNS1FzZmRSN3R6Tk1CTnFHeFRnUzZFRUR3VUdOc0VNN0xnZWxRellRZkhWVXRfTlhxUnJSNEd5TUp3dGs5VGZ2QTZLS2JVeWx1TE9XQ3BvaV9Qb1R3NklNWFk0Z2syWVh4eUZMTWE4dHJSX1FaMG9xc0JQNFVnTlJGdE5wcEdOenNKd2dJanNYb2g0Ml80Ry1hMjhB0gGgAkFVX3lxTFBxNmxLU25OWVJDVzN2aUNWZUNPMUZkRDNkS0R5N0ZubEI0dlptTzFma0JqX2J6YW5EYXlEN0tPMlpDZlY4QnZsdHZhbjFxM2t3ZzB3bndmVVhBNVFXaFlncHJJcTBwaUV6aFdQMlFXZnA5ak1OLUFEb05YV2ZsYWlIcHJjMno4N0thQUhwQ2dOVlczM0VCTndaSEpXS1JzdHQtR2NJcEhFWVgtMHQ5QmstNnNveVl1X0lMdmItTHFuQWNKd0FvMDNENUl6cGFCZFZYd1ZuMVNxVmJxSlF3VGVXMVFGNXBXLVEySkFXdnlqbF9rbnY3T0xPak5HQTVEUkJFcXVvNGVoTnpxSlNGWlNnc0lLQy13UHFFTkh5RHZCZQ?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "A guerra dos gabinetes no Congresso e o peso do prestígio político",
-      "fonte": "Gazeta do Povo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUROc0VZYnZENXpsMWxtY1cxamRsa0pCR3N6WDdZX2RVamQ0ODUycE9wTjBjRDJMdGdIYUdESnVYR3RGYlhBQzhNV0VRTXFaSnhhaEFycjBCSTdsOEwyc2xvb1VJVzhzT2JacFlpNWMyQXVLdmh4ZHFXNXBzYjFQdnhoLWsxbE9zemlCVk9ONVJ5VzhBOVhzZVRYQ0w2YXd5V2xXRzg2Vk9GVFZJdUU0RmJ6ZmtBV05LQi1TSEFWQUlVZw?oc=5"
+      "cat": "brasil",
+      "titulo": "Camilo anuncia nº 2 da Casa Civil e aliado de Lula como chefe de gabinete",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTndkTEdkVnpzWkJ2cHZOQkVEa0J0VWhrQ3MyYU9qd2JUVVdtTnN0N3pMYWlvczdDMWNGeTBzTHZpcHlnVk5ZTXltVWVDNHJvSDZCbXB4OWtCSGJRVnRWQjU5TWV6SnJiTFRSSjIwb2pXOVB6OVNtZnNmWUVHZ2staGw5ejJFU005eWNXLXJ2SE5UUlB2RTAtdmZDS095TVVOYzNDWC1UMHR3Q1I4eEVSbnRka3AzRTdIYzBVS295a2h3TERnWTM4THdFYkphaUxYbWtIYmphWmc5UQ?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Especialistas analisam o cenário e os caminhos para o STF em 2027",
-      "fonte": "TV Brasil |",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdWNoVU1iWERwZmFpVlZ0cFJTVmtsdFh3cEloWGZXUFNBUTZuS1owS1ZtaEstUWZaa0g3cEhCLXZtbTk2N25rYUlVZHdLUm9hcVlUSGk5Qm5qSzZSX25ISXFHZWU4RW9SYXpOTnl5SkJiZjNla280cXRqTXVoM0FPQUFWeGo0XzMxRVBuYTBjOHpXWHZtaHZWcGxDVG1lR2pnZ3BFc0FhSE1mam1idlVISU1McVpEZ0JB?oc=5"
+      "cat": "brasil",
+      "titulo": "Deputado do PL sobre ataque de Trump a Cuba: ‘Lula é o próximo’",
+      "fonte": "Estado de Minas",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRE00OUhiZ2JkNWxKeXRXQVhQbXhkLTBYaWU4cFlDRDVXaGpyWHRycEFzdWFPZEd6OTJrY0l4MVExbGx2RmhhVng3NG9odFIyVmJnaC1FZlZWYlN0M01RZVNfVWowNWRrQ3M4R1BadGQ1R01NaEpNZVBwVXBweW8xdnZhVGZFQmR5WURGMEg0aGRrbzNhc3pJNVEwb0s5c2Iwa2lBcnhUVDNfRzg5UFlialNR0gG3AUFVX3lxTE9pR1AwVFgtZE5pampvWkgyN3J1MWdZYUtabkdBWUVadnNQdmFzbVRmX2YybGpYb3ZheUUyc3RiYVlZdFFsTUdGRjhFUFJpMGNNTWM4aUtxTXJBZnVyVk53SmtxcXlkZS1nU0lRWHk4VHZQQjRfR2tZY1pLLWpTWjhjZk00dU5Ba1ZROW5nS1FmRzdaS0dpZ2s4OGtfU3NLOXFyaU1OS0tiNkZveHR1b0FHU0ZNalNRZw?oc=5"
     },
     {
       "cat": "politica",
@@ -358,22 +346,28 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU19Ud0Q3YTczeTFGSlRRaTNFS2RFRDNldHV3T0l1M2FrZVQ1b3RWR0FMLW1hMzUzVThPM3lqeVJnM0NKSW8tWXVzRGRJOVd5TXkwX0NQZm5NUV91eHFmeVF6N2VvU0UtaDNkeExWT0ctSDAyV0pSay10VVhOdkJhX3YwZUVOWm04S1UxSnk5YngxVVFMbFBvYldIMFRrdTFqd2NHS1M5c1ZnSllIU3pHSmswakZYWlZZYmxrMA?oc=5"
     },
     {
+      "cat": "politica",
+      "titulo": "A guerra dos gabinetes no Congresso e o peso do prestígio político",
+      "fonte": "Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUROc0VZYnZENXpsMWxtY1cxamRsa0pCR3N6WDdZX2RVamQ0ODUycE9wTjBjRDJMdGdIYUdESnVYR3RGYlhBQzhNV0VRTXFaSnhhaEFycjBCSTdsOEwyc2xvb1VJVzhzT2JacFlpNWMyQXVLdmh4ZHFXNXBzYjFQdnhoLWsxbE9zemlCVk9ONVJ5VzhBOVhzZVRYQ0w2YXd5V2xXRzg2Vk9GVFZJdUU0RmJ6ZmtBV05LQi1TSEFWQUlVZw?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "12 gráficos para entender como foi o ano de 2026",
+      "fonte": "Nexo Jornal",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12dE1pQjZReGtaeGlvN284S0N5eGZBTnJCU2taUmZ6YzVwLUUtR3ZZYk5DUkRmbWVkdG5yT3BpNnJXUkR3UWVLeUNTanJaNDZYMTBmU2pFQTRCXzc1VG90VjJoaksxenRkbzVjZXYxOGhvaU42Uy1idVJURnU?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Farpas, profecias, miopia, bate-boca e provocações: veja as frases do poder em 2026",
+      "fonte": "JOTA Info",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORUtfSzdJQW1ob3o0bHJYQ2FUY21zNmlXSV9pbHFVcU1CVExxMU1Ed2l1RFNLb0UyYnBxUFduX21mR25MVXFYRlo1MkhRWHViMmlhZW9INlZmNUN6eV9DeGtYb3R6QWVtY3J4Yk5fdlR4cW1CNGV5TGVabXNrbTh6WFFIZDFaanM0OXBiTDIzcDA0OGhsQXgxRFozakFCT2R4YVJPNnJZaGN4UHJSaTB3cnJKU1h4NmM0eWV3NlJnUG1Qbm5DWkpJRUxtNnRmQWg5Tl9MZWVrbjQ3QzVT?oc=5"
+    },
+    {
       "cat": "eleicoes",
       "titulo": "A vitória de Lula em eleição histórica e a saída de Flávio do Brasil",
       "fonte": "R7",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEhLRXlNWHBUY3A5VXZHMGQyenhUVms4U2FacXpaX3Uyb0ZORlA3THVXcGtNY1VQb2lRN0NGbFFDOWRCei16djdJZVhaOTZFT21zaExqaWw0RDZHeVVXX3dfTzg3Qm9OOW9UWmtsQlVYWHA5S0MtdDdMaE5YSzlOOGFUa3pvTzdkNW8xUWJ1SzVLY3dPN0lZeDgxYThUSEdORE4wYVhkakxmVEFsZUlqdXUzOWNZN1FORm9jUTVFVURfeEE?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Há mais de um mês, um grupo de 25 deputados democratas dos Estados Unidos espera que o governo Trump responda se ajudou o senador Flávio Bolsonaro (PL-RJ) a deixar o Brasil e entrar no país após derrota para Lula (PT). Para Sydney Kamlager-Do",
-      "fonte": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmTzhvd29oZlg0TUtkZlJiRnJfWnpEWDJPX1JCTW5iMDFYVVFteXFWTFlsS2o3ZVpHUFdFM2VHT0RucF95bk5GejFQNmQ2bUN5V2c?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl9LbHFZZWxqNUFHU1BLNWtydU14LXZISXhJSWdxdXY5VXNibU9yLXBwZjBSRmFsd0RsLWJ1V215YUFVOWdqZ2RMdjl2T1VWVE9LVGxDckczcUs0SFhTYmxESFVOLTQ4ZWRWMGZBaU1iemFLdS1jTTFvZnFnSlA4OGNrbUluaGl2VDY1eVFTb1pNZ05GN0xFYURjQzI4ZC1KNkUzOTQtb0otczRCbWc?oc=5"
     }
   ],
   "indicadores": {
@@ -400,18 +394,18 @@
         "fonte": "Banco Central"
       },
       "igpm": {
-        "valor": 1.24,
-        "data": "01/11/2026",
+        "valor": 0.43,
+        "data": "01/12/2026",
         "fonte": "Banco Central"
       },
       "poup": {
-        "valor": 0.6399,
-        "data": "24/12/2026",
+        "valor": 0.6714,
+        "data": "28/12/2026",
         "fonte": "Banco Central"
       },
       "desemp": {
-        "valor": 5.1,
-        "data": "01/10/2026",
+        "valor": 5.0,
+        "data": "01/11/2026",
         "fonte": "Banco Central"
       }
     },
@@ -1536,10 +1530,9 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-29T08:07:37-03:00",
+    "atualizadoEm": "2026-12-29T15:53:07-03:00",
     "ok": [
       "BC selic",
-      "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
@@ -1548,9 +1541,10 @@
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "12 notícias"
+      "11 notícias"
     ],
     "falhas": [
+      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
