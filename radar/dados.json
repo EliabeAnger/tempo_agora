@@ -165,10 +165,10 @@
       "pontos": 168224.94,
       "var": 0.74,
       "anterior": 166996.88,
-      "minimo": 166998.56,
-      "maximo": 168840.11,
-      "hora": "29/12 21h43",
-      "ts": 1798591425082
+      "minimo": 168224.94,
+      "maximo": 168224.94,
+      "hora": "30/12 04h57",
+      "ts": 1798617462650
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6739,
-        "var": 0.0
+        "valor": 5.6613,
+        "var": -0.22
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.029,
-        "var": 0.01
+        "valor": 6.0148,
+        "var": -0.22
       }
     ],
-    "acoesTs": 1798591425082,
-    "moedasTs": 1798591425082,
+    "acoesTs": 1798617462650,
+    "moedasTs": 1798617462650,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,39 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Lula indica Rossano Maranhão para presidir o BB (BBAS3) no lugar de Tarciana Medeiros",
+      "titulo": "Lula escolhe Rossano Maranhão como presidente do BB e comunica decisão a Tarciana Medeiros",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUjV6ei16RFU2ZlpkcUp1RVFnZC1fWTlJampTWjF0ZDVnYXJCUFJhVDg0Qk91OXJlSTJkLWdfNFM4cE4xUklBdjNkQ0RiMkE5UUVLcFZMZWk3N3FidVRRYTFLUlctcFhVU25fN2s5dXRTU0c3ZV9LcVBvUXM2MjNQZkp0T3VVNkZfRGR0Q3lZdWhVcUVVLU5HMmhmTnIzZVd5dmxHY2tRNFJsRnZEc0ZZVEFkX2xSRHlzZEtaSF94LXQ0cE1pVlHSAcsBQVVfeXFMTmtaRWtzTVh2TG01cmh0aEo0dXAtaGN0M0p0T196NEUzb3RyLTg0ajI5T3B6djhSRnl4YkxBMFlyMzJIT2VDUmdJUHhSN2JVb0o4Vm1MQ3QtTTNVWHhVZ0pYVUtUNk8wY2ZXQWpvT29PNzBtQ2pucFluUHZpSlU3Nk1YV2J4NDczVzU3bmZkb1NSemFoN1BMSFk1YngtYVZkbU4tSXB3N2VLalA3cDNmTFJVLW1lUFFKOEhhOGp5X1l6MkVoWkt2UzNqTnc?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObU1LVXFNQm5OeEV2RF9scGFwN05SN09TcHlvRVlObGVaNFE0dElDWUZVX2hIcmlzajRPT0NGN1RoRjR1NHFhSGlDbDY0OWtyVWxiUGpxYTItNTRYdEVQZmZwQmJGM3pwbjRyQUFtMXRjRlJQeTJzckxmTTFweVRCV1pybHFWSVpIZks1YTNrcDhIOHFid3M1ZXpfTEtkdF9EOXUxS1ZvV1JsWVlkREHSAbwBQVVfeXFMT01GcDZaajlubTBZcVI3WHM5Z2VUZ3k0Y0VaRWZ1MHdjak8yZkNMRWowYTZqczhqMVFPZ1RQQm9DMU0wV19lYkZSUEtjUG9IenAyNEhldk0yNnpXZk84aEl0UHdnM0xFR29LbTVYclNIT3JBNC1ndGREaXl6SHlTbTJyQnF6SWVXbl9SQjA1Z2J6T3p3WEZ3SE9tRGNyOG9aVEpLei1MZWxqX216V0EzQVlGbXItRFpxaFA5cFU?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Lotofácil hoje, concurso 3866: confira o resultado sorteado nesta 3ª feira (29)",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXZrdmNCaWMyM3N3Y1lZOXhDQ28tN1daOGpJTkJONnY4c1Brc2IwQTltalZNVExSRlk5QmVqY3RfZkVhZ3UybFdESHQzbkQ5b0phaEZxQ1dybldKSGJmaWZ0d2gxQVJQR2d2SmNvejdnX1BrXzNDY0gzYV9QOWluVl9KZ25EdXVOaUxScXNCRUpWNGEzLUE2TldxMmUyeU8xYmt1VHRtY25KSWvSAbABQVVfeXFMUGQ1WGdPTnZRSnRBelZtQ0pwMGt3VVI5Y012ZlNmVWt6V0JpZmpRblZuUVNQQmpETXViWHFuODl4T1JjUExEVXJncGJfZmk4SFRJeS12UFVaRldyZVFjQTg3NEJ2aGp4ZzAzSnVrRXpFTTlESjd0bUNnOUJEb3lzejljREFITVBLLTRvNmRENU42RWZxVDZxYWxqUFo4c0p3UkdWSUdyTV90Wng4ZTMzTFE?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXRQbjJCd2NGMDBWZ0JhODhVYWhEZDZvVXA0SXMzMTBhQ3ZrWnZyVGRrQmFsTFFDUkxxY1FaeHdIS254dldrSUxOdGNRNFg3RlkyeHR4NXBZUEZ3aklqdXdDZkt3dlZRS3pHZDdBQzM1Und4VE9FSVE5S2ZNUWxYMWxFa2VpQXd5dDJkQjl0YVlCZVhUQW5RelhPMlBLSmloUlNr?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e troca no BB no radar",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LaWx3aHVrbklfRXk3YURhX3BwdjhrWTdsRE9OQmlvWFRGS0tlWThiZFJXbFdKV2ViOFNSb25pMHltWXVoZURfQUdydFF2TEotRmdxemNYV1prWlM0cWFRQ2xKVWFnejdBTmVvM3BWODlSR3gyWVR6Y9IBhwFBVV95cUxQSFJHZHl2eVAwRkFrdFlqUzAzR0tCVjR2TEhLLW0zcy15Vng5ZERGWUJtMmpLdnRjYy1ReU9CX3NBcWl1VmZRWDNLVDhCSXVjRDZZaU1UTmlzY3BNLW50TmtNMmM4bTlabzB1Q1o3dXpCb2J1enkxNmNfREV6c3RRTU1wRE11WFU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONms0TGthU2tweEJxbDJLQUpRQ3BMajRCYkt5aVYwbG9xWi1DamZGdVZYNndZb0QyTC1QcGVIOFZyVjVuZHBPOGs4ZGUxYVJfWnVhTE9RcjUxVExhRHhRLS1oNE1zSXhQdHJ3cmVVV0lmY0Z3aFI4TkJ4a1plVDAycDROd0JUVERNMVlfb0hDNWd1UDJiSWNEYnpHbEJCeHN2LWFmaU5BOW9TWk9NQzFwcDRKONIBuAFBVV95cUxQUkxjSFc4Y1lrSzN3Tkg0Y2tGekJ1NE4weGVOek5fdEJJZ0o3d2VHNGp4WmxjY3JXN3hIRk10bFY4NEpmTGlNLXRPX0NmWVQzMEViWGRZd0J2RFh0XzE5R1lzeXh6S1JHbERRRm45V0ZBS3l6ZE5aVGVRY29NbUdfZ2Y5U1ROU29QMUYwMmR0RndhMFFLd0NIUWU3OG9VRXgwQ0x2UmNLOWtiX1ZXM3k1R1lTYlFrNXlu?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON2xBSTZhOHJuUWpSN2M1ekdWWDgzbUI3Y2pHZWh6R01CRzh0UTE0ZUpyVmZBczlPYV9xRm82UmZuNzJReXd6Rlh2TFI2U2VGRzF6Wm9lTTFybmtWVFZhaGU3WWNyQmt4VVI0TFRub1VzVmVlbXduZU1CQ1NxdmJ2TjFyU0hhSVVIOG00b0wydFVnNjdWWk1XU3Z0cHlaQ1Rwbk9INmJGUUNoVjlnNmx2Yk8tQnNKZTNfcDRBaXpxdV9mRE1tMXZZ0gHWAUFVX3lxTFAtam15RUpCempkM2pPcExPUXNITXkwVDE0cjNHRkU0MzFtVThDdDVZWmVsdERNa1BKZ01VM241SGcyS296UjhWUjBvN05UeUtTRGdRNjROM0kwVFRSZG1pRUQ5ZFR4LTJkUkZFX1J4TEdtZmZYTWZ6bjBFTWdPTjRjdFdNLXRaM3AtSUJnS0JvR0g5LUhlSk9NYzBQR0xBakdkNlg5Z1pRcFpoQzdtMWVoLW1ReDRSc19hbVNjVERteDRYZU1oS3IxaFJSbDMzUFZrNXBGMUE?oc=5"
+      "titulo": "Governo Trump emite alerta de segurança para Réveillon no Rio de Janeiro",
+      "fonte": "Revista Fórum",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tYlhFcHFDWFpoNmtocU9uME96bktFUWQ4WWVaaE1HMWRFSWJUbUlmbEMtS1cxQnRTX3NYYk1QNkF0T09CcXloMllnX2pyVVFxc1kyelQ1R1dLSFVOMGpIVlhBNTJWRVFDRnFqN2pWc284VWxRSFRvb2NCcw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Vorcaro é internado em hospital em Brasília após sentir dores abdominais",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmo3RTJZcVQ4S1FzOWhHczQxam5xMVRiaW11UnJ3MGRhUDBlU2lGTVI0STN6aXlmWHl2aTlWSGVHZ0ZYbkhEZUUxYW9IdnlvX0pPQ3dsRW03c0JUOWppWUZmRGRTRVdzd0pZVHNUMVZYUXNIMzM4U1JBS3BuWUQzdmIzQjNzUC1UYmx4N2dLRzRfUHRlWXltV05LbExMN1JyZENWRWwwcHdHb2w4VGNIQQ?oc=5"
+      "titulo": "Diretor da Light diz, em reunião com comunidades, que companhia não fez investimentos para preparar o sistema para onda de calor",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWU5TmtmN19PakhWZ1d6MktYTmtobW1NVXJwbFZ0ZjlSMEhVX0FKR3YyelZsRVJsUFgzXzI0c21wbDlvQ21vLVpPUWxGZ2ZvWlcwM2ZLMmdBaG5VOFJaM19jeW45RW55YjBvb1BVZHN2U1B5V0VURjB3RkUxQm5BSkszMkpSQTVvUEkzcTAyWVJHZlhEcDRDcmFXMjk2b1BjdkNYOVpvQUJvU0pmcnR6aU5xdnUxOHd3UUhXM2dWc2hwRVhSMXk3MXE1VWVRWk5SdUHSAeABQVVfeXFMUEh1bldUbEpGb0lOeVFzanliNnFVMnNDdkliQ2RWNmNrM1MyckhEYUszQkxWWW5iZWpaRHBFWXNoTkQ2anpFUmdPaWdpSndVSzNSLXJMdjRnV2VKT09CaTBJWFJWWFl1ZUhCejJ6c1EwbUl3QlEweWp3OGxxVFlDSkxLTlFOenFnTEJPTVdGNHNSS0twU1U3RmFaMjN0T2pYWFY1c0pzLWpGUGJqeGFwUmVQWWI0Qm42TExPbFRGWnVYc2xzQ3lBM19xS29VV1B1eE5HcGJMQmF2UEN6WVlTZHE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Light admite que não preparou rede para calor extremo no Rio; pedido para economizar energia gera vaias",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOV2JBbVE2VExwUnRVNGRFWlJIYTFTNUFxaTJ1YWJjNGE3M1VlQkh2d1FvaW1od3JTempJU2V3YVJUcjBQUTk0NUQ4X08zaXg3S0Z4Z0FBTVp2MGdQZTRPV1V0cTN4bEstRHFGY21Ra0FxU1cxN0NLbko0YnRpZkNMdHgxSTdaUk8tUXByVW1pSVBFVEFBdm9CNi1jS3c3dURFM0lmV0JUM2dab2dTMVlxTEpzbmZfMXBIZFBQYzlqV0NWQUhyYXJMY0ZTWWtIZzc3NTk0QU9mRG1CVmk1UEc1WGxNM2FGd0tINlMyM1BndXIwMVdGdFBGdkVB0gGIAkFVX3lxTE9qZGdpM1piRXR0aFp6Tm40Zm9OS3V0ZkFQRmluQy1LSV9ySXc3d1l4MDE2WUN2VXNJaG5jcFVNTDctSlVnOEV2ZllBNlhWZnZTUHluV01zREduTkI2NW9PdWh5TmhxUUIyWHFQQnljZnNsejNaODVORHFLd3dyZkh6cUFaQlhHSjNaclVVRU9qOURiWW1iVi0xNVd5VnU2dGlZcnhzZVo2UElnNEtFNnlhNWtLQ0ZoQ1FzeEV0b2xXd2R3bUtvb2xLNVBCekF1M0FJWFRwQTRSckwycElsSk9sSTlmZkQ4U3Z0Vks0WGtRQnk4QXYyREhvWFp4TlJldU1ycDU5X3g3cg?oc=5"
+      "titulo": "Grave e perigoso cenário de tempestades de chuva e vendavais nesta quarta",
+      "fonte": "MetSul Meteorologia",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sVVMzQUFiVXF1c1drdTMySVRoSXJXemhKZ3lZZ1BSWFZKTlV3XzhTN01KVlA3aC00QUdWcThSRU41cTU0TTllVHpJaUxHeGZyS1FRTGwyM1IzVmZ3NENpT0dCd1VpYlRTeU4yUngyaG9xZ2c?oc=5"
     },
     {
       "cat": "politica",
@@ -347,15 +347,15 @@
     },
     {
       "cat": "politica",
-      "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl9LbHFZZWxqNUFHU1BLNWtydU14LXZISXhJSWdxdXY5VXNibU9yLXBwZjBSRmFsd0RsLWJ1V215YUFVOWdqZ2RMdjl2T1VWVE9LVGxDckczcUs0SFhTYmxESFVOLTQ4ZWRWMGZBaU1iemFLdS1jTTFvZnFnSlA4OGNrbUluaGl2VDY1eVFTb1pNZ05GN0xFYURjQzI4ZC1KNkUzOTQtb0otczRCbWc?oc=5"
-    },
-    {
-      "cat": "politica",
       "titulo": "Auxílio-mudança de R$ 46 mil, moradia e passagens aéreas: o que deputados e senadores poderão bancar com dinheiro público",
       "fonte": "O GLOBO",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdGhheTgxaF9CTUw1RGRORXpncFNfaWllTU9aT045eGpLakc1bGRsYndBcmJyRkNwc192LXk2cnE3b1EtVXpQTXA2UWVmSVhrQmlmbU9yeXRVc3VueXprczBvZ3NmY1NVTDVxR3cxQnZDNzlWNDBxUUtwSTQtVWlnY0k5MGdKd1NZX1BVVmhpb252UDhvNTFRcjQ3ODJvZlE2amM5elI0OTY1b2R1QXI1T0FaNnhNaUVqdmtJR25nQUtYZzhnVWZjb19DYzBQQm9RdXhlTlpIbWxFSm04c0dTcXJkWVZuZ1pSR0hyNGRzeXJjTDNfNjZSdk55djVaelBzWUZkWjV1ZjfSAZcCQVVfeXFMUHZyZDVmSUlvQlpFbEpVSHpSbTFOU3NoYWJLR3dVYnBpMXBieWNyMUpTWVcxMXhQVFZBSHFac3VFdVNZbHZFMzAxQ0NiVGJucmZfNnpGeG4zOUllMUx4cjJHN1VKZEMwUndrV2FwMS1tUmxYSjcweEw1M3BaN21VeW54RlFiS29tUTJXZmZxbGFaTVdILXFQal8yNDdVRG5wWVJ1bTdleUtCUzM4a3N4S0s1RFJIQ3h4YjBPVmQ2Mzl0MGg1bDlFaTkybGZuQWhYYU90T0oxOUhGRThOdEQ2S3dtbnlCckJNSjhEWEhrVjFnT2otVzBLR1oxWHYyemlGb09Ob3Y1Y0ZVZjNFY3Q1NDFkZ3hKaEZJ?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVFlsRlBFY0c4eEZjclpCU2hsdmk5YklZRkNBVS1YSnlLOU9EajQ5OHFqNzh1aGplVWd2TkhoTlJhdlFGYm9qeGt5dkptUDBRZHVKNm5lWU1DZWZlYW92MF8ySHphS2lPU3FsSXZNZzhwdmpYU3daeWFaOE9XLS16aWVSOU93aHlkSWhQelZVUVRDS3BHZGdXdjBUZHVrZzNJMlhIdXlTMGROVFpsVVB1X3ROd3hJckFzNnY5UktzLUhERWZ2UWFELXlSd2FYcXF5SHAw?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -368,6 +368,12 @@
       "titulo": "Farpas, profecias, miopia, bate-boca e provocações: veja as frases do poder em 2026",
       "fonte": "JOTA Info",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORUtfSzdJQW1ob3o0bHJYQ2FUY21zNmlXSV9pbHFVcU1CVExxMU1Ed2l1RFNLb0UyYnBxUFduX21mR25MVXFYRlo1MkhRWHViMmlhZW9INlZmNUN6eV9DeGtYb3R6QWVtY3J4Yk5fdlR4cW1CNGV5TGVabXNrbTh6WFFIZDFaanM0OXBiTDIzcDA0OGhsQXgxRFozakFCT2R4YVJPNnJZaGN4UHJSaTB3cnJKU1h4NmM0eWV3NlJnUG1Qbm5DWkpJRUxtNnRmQWg5Tl9MZWVrbjQ3QzVT?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl9LbHFZZWxqNUFHU1BLNWtydU14LXZISXhJSWdxdXY5VXNibU9yLXBwZjBSRmFsd0RsLWJ1V215YUFVOWdqZ2RMdjl2T1VWVE9LVGxDckczcUs0SFhTYmxESFVOLTQ4ZWRWMGZBaU1iemFLdS1jTTFvZnFnSlA4OGNrbUluaGl2VDY1eVFTb1pNZ05GN0xFYURjQzI4ZC1KNkUzOTQtb0otczRCbWc?oc=5"
     }
   ],
   "indicadores": {
@@ -1530,21 +1536,21 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-29T21:43:47-03:00",
+    "atualizadoEm": "2026-12-30T04:57:44-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "11 notícias"
+      "12 notícias"
     ],
     "falhas": [
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
