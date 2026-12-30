@@ -162,54 +162,54 @@
   },
   "mercado": {
     "ibov": {
-      "pontos": 168437.44,
-      "var": 0.13,
+      "pontos": 168104.05,
+      "var": -0.07,
       "anterior": 168224.94,
-      "minimo": 168011.7,
+      "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "30/12 13h11",
-      "ts": 1798647118974
+      "hora": "30/12 19h10",
+      "ts": 1798668607783
     },
     "acoes": [
       {
         "ticker": "PETR4",
-        "preco": 41.72,
-        "var": -0.93
+        "preco": 41.8,
+        "var": -0.74
       },
       {
         "ticker": "VALE3",
-        "preco": 54.6,
-        "var": -0.44
+        "preco": 54.06,
+        "var": -1.42
       },
       {
         "ticker": "ITUB4",
-        "preco": 39.34,
-        "var": 0.05
+        "preco": 39.47,
+        "var": 0.38
       },
       {
         "ticker": "BBDC4",
-        "preco": 14.1,
-        "var": 0.57
+        "preco": 14.01,
+        "var": -0.07
       },
       {
         "ticker": "BBAS3",
-        "preco": 14.88,
-        "var": -0.27
+        "preco": 14.82,
+        "var": -0.67
       },
       {
         "ticker": "WEGE3",
-        "preco": 47.45,
-        "var": 0.34
+        "preco": 47.27,
+        "var": -0.04
       },
       {
         "ticker": "SUZB3",
-        "preco": 49.2,
-        "var": 1.46
+        "preco": 48.69,
+        "var": 0.41
       },
       {
         "ticker": "B3SA3",
-        "preco": 15.48,
-        "var": 0.78
+        "preco": 15.45,
+        "var": 0.59
       }
     ],
     "juros": [
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.6864,
-        "var": 0.22
+        "valor": 5.7054,
+        "var": 0.56
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.033,
-        "var": 0.08
+        "valor": 6.0486,
+        "var": 0.34
       }
     ],
-    "acoesTs": 1798647118974,
-    "moedasTs": 1798647118974,
+    "acoesTs": 1798668607783,
+    "moedasTs": 1798668607783,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde a pandemia",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk9LVkhaOTFIUE5BQXJYcW4zVXk0eEVaMGNkX2NqLWF3V3lUX3EtYVlaWVZPUFRkbWpZQTRNLWVyN0NITFRvc2RPaEFPU0VHcDNhWTk0R3p5OEJTbUlLNnBPcGpFYmJiY01XRVZ2aDJ5UWRFNkxEYm9FYXV3N2ZkYV9odWNLQ1ZFcHltR0lBUFFqckJ2SVlFOEZwMlhkd3VHQ2RlWjdBUkRSc3BubXlOMnVPbEdyZHpSbmM0?oc=5"
+      "titulo": "Estatais federais têm rombo recorde de R$ 11,8 bi no ano até novembro, aponta BC",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaGwxOWlmaS1YaXJqRHhXNDBZcjVtYWo3N0NoZFBvRVl2QWFMZ3YtYURjT0hyblNObTVoclVHckJBZ2wtcHhsVGRQQTdJcU1CMVJ2cjZ1MVYyWTE2MExPZUdkQnlJUzJvbDJsU0RudkcxSmdKaEpERUsxcHFROE9sSkdzejBUZnBrNE9nSGhaLVRkeW5HTm5fbTltTkdTRXFNTDdoRUtPaHdSZWZrWk5RWXF5UHYyeHBYSDJTT3RZNy0wNFpKVElGWg?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXRQbjJCd2NGMDBWZ0JhODhVYWhEZDZvVXA0SXMzMTBhQ3ZrWnZyVGRrQmFsTFFDUkxxY1FaeHdIS254dldrSUxOdGNRNFg3RlkyeHR4NXBZUEZ3aklqdXdDZkt3dlZRS3pHZDdBQzM1Und4VE9FSVE5S2ZNUWxYMWxFa2VpQXd5dDJkQjl0YVlCZVhUQW5RelhPMlBLSmloUlNr?oc=5"
+      "titulo": "Tempo real: Ibovespa fecha último pregão de 2026 em queda de 0,07%; dólar sobe a R$ 5,7300",
+      "fonte": "Money Times",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hd1dSdi1PdTJucWRuVVpLanJrYzBHN0hsalA5aUQyTVM0empOOXN4eVBmbi0yYXoxQ0gwaktlTjExeHFBQTJxc0MwVGdCaHhLVC1yenNQN2RmUkZrTGZxUHc0NWNzSU1KS0NpTFNPOS1fQQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Como montar uma carteira arrojada em 2027: até 35% em ações e um pé no exterior",
+      "titulo": "Dólar hoje recupera alta em dia de disputa pela Ptax",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3hNX1otZTlfOUt4bzJnTUNjUmpRVzdua1NZMUh3QXlMT19hMUpyTm95Q25jd040RU5OdDVSbUlFT1llLTVkOFk5QlNQamNqUEdlT3dOQTBqV0ZiYUs0eHFyZFJsbnplbUg4Nkc1bVdLdUItVGUyV1lfYUFVMkMwRmtkT1lkTEYzdzk2aDVoUkZ0a1ZuWDdta1F5X3hta0FQSlhSTGY5VUFwVTlXRHhGdTBsQVJxQ1BlOVFQTDVB0gHDAUFVX3lxTE1aYWZYMWJFYlhzMktEM1hTRVduM0o3Y2ZTdVlkR0dVT3hxTV8tNjViTVJISi1ydnVnODIxSFBOV0lyODlpTlUzUU12cGdZMXRhYUI3UUtjVTBlVjhka2lidDNUc0tzYk52bmVsVURiNVJ4R3A3YmxsamJ6ekdBd2VtMVFKdnNxeWZSbEpQNjZndEk5U2YtZ2d3ZWxUX01jVGNDbnRJTkRVRDg1dFZqcDNxRDBPMDRfSkMwNEdsTjFTMWhsNA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0FieU8wN2s5ZkZBcVRheUFNZ2hvUWhBdzRxZnd0NllMN0p3QTlKNnNpNlZSa2NTcXc4Q2VxekI2N19ueUl1ZkJHUkFzV1NxZUtrUG1RNFF2ejg1WTE2UzdzeVI0THdBYzVFWll1QndqSlZTNVFHTldaRWZma1pjbnMzVVc3Rmprdnl2WHRQZEthU3pQRGtfNWFzNTBSdWl1TVHSAacBQVVfeXFMUGVubGdmTy1vNV9IaE1udFo3cUdZWlNZY0RwdHpyZXBXV05rRUdFbTNlV3VXeWd6aUV0OHhzMW1odWJHNnNCUEZwNy1LOG9xdVhWUEdCcmR4UnBuczZjVzNfREsxckxsVDhNZ2ppbmJGcnRRX0l1UnMyY3phc2pOUVdXUFdVVFEyOUhYU3FHaTQyS2hqanotMlVCYnN4TUt5cDI4Q2c2akU?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Tragédia em Búzios: Goleiro do Santos não sabia nadar, diz empresário",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1p6bFdEY0xmSk5RLVJFRF9YZWJpVEhKd1pzNng4Z2d6aDRJY3ZVTDljT21Gd0VoejJfbXIycmhVYlFWWFJYZS1XcVpfaHRCWmNNR0oxQzMzVkMwbjAxLVFSWFE3WGZBRGZsYUY0WjVJUHhOVFFRcUVELTQwVUd1UGYtRjdwb3dfREtSbEViYjZGOEpZR2RCU0RvZXZna212TGFCYldJYWtMdTI5d2hndFl5dG5OM0prQmt4b0VIbFB6MU5CNFNvX0F3?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
+      "titulo": "Quem é Maria Clara Coutinho, viúva do goleiro do Santos Diógenes da Silva",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOazdzWHhSamRTMEN3VHZOMjhxdEktUFZfWjcxa0VRdWtvWTdCMjJxTEU2T01XVVZHME5aV201NmZnSFV4Zk9PNmZhWk9KNEpEUGFqN05zM1VFUU9HRFV6ZE1uQlczT2VZR0VyeDlTaHp5NlVpZFZjQXRaVno0aG1xMWc4WW82UWQzUzFqWlZveU5ab1BKV0sxZmVLbG5tYVFxT2RJTDNBbDdpa2YzbDNKWVN2SHZGTjlWQ2hZRVJtb05teml0MFk2N1A1Mm9rb0ltZ1HSAeABQVVfeXFMTlJrTlBvUDgtSXprcXV0eEdCQlN5Rk50a2F0THViZVFxendRQW81UHJYSDB2NlN5X0pEV05NdWhKVXdGdXBlblVqQjRFNUpwQW8wM0dWRkFEZDRObmdSYTVHUG1mMThBeVRuQTdIdUxkLWpHODlaUjRVa0VHRjFaUVpXdVVrWDlXenlibVRxYVlRdVp0YmlBZnhhdHU4NTVCVkVkUmJqaVRVbTNVNDBSRHpwV25HZk1qeFN5ZkI1XzQtZVNIRGlUQngwQWtwQlNlR0NKWHUzU0xCRmlwdk1pMFE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY0NGMmtWd2UyeklhRVpjME9sQ3RUZnBaemEySUNjZGoxX3VYX2ZzQVVKLU9DV1BlTHZ0UlhZMTM2cWtLYWs4cllUZ0IxZjY2Q3pmdDRhMXJyN3M0VEc1WEFsMXhrSVpHOUYzbWhoNnNXTnhqZEY5d1ZXMHM4Vk5tSW81amxBQ29rNTRCTWt6OHlzNFQwWFpoYUNTclZVaUJPUEtYd1lhOXZEbEVVSVFSbnpDS184Z0VZLXBscDMxV1FjNHNNX2tqcXFydHhZaEXSAd4BQVVfeXFMTllMV3dJcU55bjJoblBMLVljNkxOTTJMX0o1cDQzWWgwRU5RQnZOUkVVS0Y2MXllN3luRTlkRVhrbTNqSmU4RUgyQWlvYjlrQzNJUktrcEFjTzRlV0RrbGJYSnExMVBwdUZyWGVHVG5mclduMUlQb29pYjFBdFdqallPVWFETkVQNFBfX3VLQTBNMnkzT0U4VVNyWVZJLW1DZkNvVkxhc0xYYXZxUlhqTDhvczNhN1cyU0hta3F0ZlNfS0NOVi00RkJ3dTZnN1ZGenpGYWlMZ0RBcHotRUJR?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSW5fVmpIUHhWZnM5SHVFeUtWcWpwdC1ZSmpGRjBBbTlJOTNKS25LNjJoSU9BUWIxMWNKUW4xeG1RSjNBTnQtWlVmeFRzZWttem96Zy1fWjd2Nm5ES0trX0E5dklQQTBLb09NRHUtMmI5TVJqYnBndWpDOGhtcXpzM0x1czdBYjJjeHRLWHhaYzZqVTNEV3psVktUbEtkNzgxaVpKaC1qMDJTc0x3RVJHaWRzQkhZZTJHLXNTZEdVVQ?oc=5"
+      "titulo": "Moraes rejeita dosimetria e mantém pena de 27 anos de Bolsonaro",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONmVraW80ZXM0ZlVxN2tPYnhrX3gyWkxRQWpMRW9pX2t6cFJzWXktUzhleWtLWS1xM2tJSEljbFF4aWtFOUxpbEdJazh6VWhjejQwaGxwa0tlQ2hfVTNxTEJLSDV0Z1dWMm9BV0FCaHItcDNZR2pJX2c2ZmJ6UE4zNHFlNkw0am9PQ21Bclowc3hScTlQaEo5b3RxN0J5NktnSGVYMVRzRXE4UQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Réveillon 2027: veja a programação de shows e festas gratuitas pelo Brasil",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcGFRZXdzU2ZrME9FVUJkeGJTYi1mbnhoS2tMOTM1ZVNYZTk2UWFacXNCdElfalVyNC1OWWQtMkstSUtvcHhjTnlFR2k5YS1pOEx2eGVXcE5FaVRJcHFjcEZYVXpsamgyeXI1QnM4UkpoVF9Eck1lckJWeWVXck5hNW1NSGxCdTBxZ2JCYW5TWnJ1T1RUYVhNUEt0UjBfNDVsR0gwN2M5M2hDWEpISzd1MzhWdWRoOTBvTjQxN3k4ZVFXQWlqdlljVDdhS18wT2VTQ1HSAeABQVVfeXFMUGNQbDY1UDV5MGxLbnRPZFZUX2psMXpiYXFORkhBaTBPenNNeFE2MVJ1N0U2Slo0RldyakxaZUoydXdoVWZIN1k2NjVFTFdoRG12VTVqSndObkc1VDNHNG10b1FtQWk1RHpRRTM2Sm44TEZ3Vjl6WUhpdHhSVzZRVnJEWVlnYVZsN21wUm92N25Wc0x2d3p1b05saTQ0dkg4ZVpPRVQxWkJHSXRsek9nN1pITklpcEM3MVljdjBhOVkxR1pHUzNIcUpOU0k1UnN5bW9obGpYX3lTOWxsS2FUQ1o?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
-      "fonte": "Senado",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTi1RNHpqdWFvd0RrVEx2WjdBVm82U214ak1fRjg4WGdBd29jaW9SUFlxVlVtTk42aHd1TWl3b1ZIUXNCeTE2cXVTa3VfWXdkM2lQekV4Sllqd0xHS0tEMFFHY3FGNGEyS3BrSGRhY3BZTU9ta3pla2FEbll5WDkzQWJ6MnowaDJFTXFqUGpWeFg4emUyWmdLeHlXOTZQVzVQUXVCMWNZYUltcnExUFFqZ0x2bS0tRXFVU1ZLejNrcTBndkVz?oc=5"
+      "titulo": "Sem redução de pena, anistia a Bolsonaro volta à pauta do PL",
+      "fonte": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRDZ4UHhQNGRIWGYtOFN6YlNrUGZ2Sm1vSENScTZPOTlIVVNUREVnMmh2ckFmdk5BVTlMOWtPd0RtQzVGdnBuMC1zRWtZaHlIYTRiajlmYnhGSDRrbTJWRHdMcGd3RzFINV85dFZPa29RWVhtaHEwR19ENnBjcUJSNjkweEluRTllNGpFbG9NUVA5S1d3bHNkN1lFOFJVUm01WURnaDh3MDdBVzBIR3hpNQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Governadores no Brasil assumem em 6 de janeiro, e Congresso inicia legislatura em fevereiro",
-      "fonte": "Band",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUFualAzbDd5bmY4S2RQcHY5ek00dEg3YnpWVi1fQlRFcVVfNE5hWjltNjd0eTJ4aTFFc3hkY0FLMDRkMHpUbVgtWWh2LU5STnNmQlBZZ0NRRWJBQzBEMER6ZmVEVVp5RllGNXNHX1VhZmpENmR2bHVuZFE5NGt2VHdmNkFETGVLM1JkRlJjWGpDa2trUjZnNUozbTFzUXNwTDdocWZkWWxZS1F4cTlMQWNYaF9YdW1wenRyUGVEd1k?oc=5"
+      "titulo": "Aliados de Bolsonaro criticam manutenção da pena do ex-presidente e se queixam de esvaziamento da dosimetria aprovada no Congresso",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZlpwMGwtLWNxWWdpQk1wbDMyUXhWVGZKNEtQZ2hoX0hEWFBrcWI4eUFQeWFpb3pEa2JmamFZUFg2S2xCVGltUVhTWlVUT0VvT19lanhzbHEwZkFkYUQ2WkdjcXBLejB5LUpVU1FKXzBvd09jWmZkTWpnUzdzbWhGR0Z5SjZIYVoxc3l1NUJ4UEJJeGJ3ekFIWUdicFBJdjFhMXprZ25SY1k2VTkxWGkxMVNjdXVnZl9ZSDFHbTdWTndvTmZ3VFdCSmkzd2kwY0ZNeGlSOTNEMHN2X0hIZXprX19pcVQ2b1NwOGJtNXUwWEZ0VHhCVmdOYV9ZbXVsbUJzMmhFdHZ4bGFJN1Zzd01QcFVwWms4Q0Rt0gGnAkFVX3lxTFBwaXZsUTUwT1FfMHNPRzZCeUJmLWJNMnlNekoyVGJXWk56bWJFOGpmU3Z3ejlDdEZJRm1rMFJ2VGxwQUplRUdET1YzZ0d0NjZnZUlMY1E3YnloSWhhaTZ4VTZhYWwtS0FGZmdOMGFiSEFSWlNZRkFPWHhLZ19zUGdLaUJUQ1VJZ3p5YTBiNk02YVhfVHlFcndGLVV2OXBtMTk3S3N5NzFQOTYyeS1XdW90eHBMYWl6ZzNPRWgtZWhZbmVFT0RVMDdiNEVnRTZfOVlSX1JnNGd5Vk8yVWFzRV9XUUI4YTRKR0ZtTVgzYV85ZmFBeC1TLTkzZ2ctckd1djZrZ1JXQnp4dVptZ3JjMldSV2Z6THNoQkgtU2J2MzVDQ0pjem5Ndzg?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Fim de ano: entre conquistas, preocupações e novos desafios",
-      "fonte": "Anajustra",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0xVMXpSZ0VoVkxSTjhiNkRLM3BxTzhLR1pYUWREbEo4SDA5Sk03WlVtV1dZdHNFNDF5UFlBOFNWb1k2QWllLUdISU1WWDQ5bFVaN2FsaXdfS25pQWNoT2pzODJhTk1YeGpndktwOVl3QVpGcjNBdkIxb01aSnpKS1RfX3laVGhXTk5iRzFheW9iMDEtc3Q4TUg1b3NfTkFVcHQ4WHJVNE54cmczRGFwSVBrYmJzcDZTM3c?oc=5"
+      "titulo": "Agro terá bancada numerosa no Congresso, mas pouco dinheiro para mudar a política agrícola em 2027",
+      "fonte": "AgFeed",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVhlZ25NQV92MGw1U0pYakFBUlRYX0hIOFFHUVJBYWRfNWEweGpaajFRWDlxTWZvNlNfNTNkVzZ2bXNyYkNEaHY4Q0hSTnl6TjNtdnlHUFMxdUthT2ltSzZmdXFZa0lyaWE4ZTgxRGwwRF9hdmJnaW9WbTYtUkY2QUtpTXNOQ0F3VkdDa09rTkU1SzRxNFNlTzJRdk5ReENjekViQzZkeHppdUNWYkx1WDdoN2hKdTUwV2VxUTB3eU5hZ3BFOU9WUw?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Quem pode comandar Câmara e Senado em 2027 e o que está em jogo para Lula",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWxZSl83elNnOEJHVGZnelVfN1ZpdVBUYXhKLTIyMGNJQ3hGVTZVWG9oeVpWVERyUmNfZHQ3MzRKWDJ0UlBNbU1ZUV8yTHJrbUY4VVlQREtDY0ZxLTEyYzFPMkd6aWFlNGVEM0JMLS1PRjBROEJtMUo3V1doNHFOVWh4SGxjNFBNSEFNbmM0WDUzTmo3bjFpOV9KYXM4N3d2ZmVQTDdwNzFtUUF6LTF2WdIBtgFBVV95cUxPWlJXZmVBVE9xd3lMWVNrRHY0eDhyRjRtVkxjRzR6NmYxaGVPS09DZU5maXB0Y1NmVWJxNmZfZ2VrRlVVb0lQdWdyMjFjcHpsUmJUakJFSU1CNGM2X3NFWkYtRkx5R2JYcndpQk14MVRva3NFT1B3RXBYSlU3S2ZTNTFqZTVDc0VPZ1l3S0VHbjVIanFwRmRzZnNHNWVKeGdlRmlQYV9WQ0N5dVp1cHJ2SDh5SW1jUQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
       "titulo": "Farpas, profecias, miopia, bate-boca e provocações: veja as frases do poder em 2026",
       "fonte": "JOTA Info",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORUtfSzdJQW1ob3o0bHJYQ2FUY21zNmlXSV9pbHFVcU1CVExxMU1Ed2l1RFNLb0UyYnBxUFduX21mR25MVXFYRlo1MkhRWHViMmlhZW9INlZmNUN6eV9DeGtYb3R6QWVtY3J4Yk5fdlR4cW1CNGV5TGVabXNrbTh6WFFIZDFaanM0OXBiTDIzcDA0OGhsQXgxRFozakFCT2R4YVJPNnJZaGN4UHJSaTB3cnJKU1h4NmM0eWV3NlJnUG1Qbm5DWkpJRUxtNnRmQWg5Tl9MZWVrbjQ3QzVT?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Quem pode comandar Câmara e Senado em 2027 e o que está em jogo para Lula",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWxZSl83elNnOEJHVGZnelVfN1ZpdVBUYXhKLTIyMGNJQ3hGVTZVWG9oeVpWVERyUmNfZHQ3MzRKWDJ0UlBNbU1ZUV8yTHJrbUY4VVlQREtDY0ZxLTEyYzFPMkd6aWFlNGVEM0JMLS1PRjBROEJtMUo3V1doNHFOVWh4SGxjNFBNSEFNbmM0WDUzTmo3bjFpOV9KYXM4N3d2ZmVQTDdwNzFtUUF6LTF2WdIBtgFBVV95cUxPWlJXZmVBVE9xd3lMWVNrRHY0eDhyRjRtVkxjRzR6NmYxaGVPS09DZU5maXB0Y1NmVWJxNmZfZ2VrRlVVb0lQdWdyMjFjcHpsUmJUakJFSU1CNGM2X3NFWkYtRkx5R2JYcndpQk14MVRva3NFT1B3RXBYSlU3S2ZTNTFqZTVDc0VPZ1l3S0VHbjVIanFwRmRzZnNHNWVKeGdlRmlQYV9WQ0N5dVp1cHJ2SDh5SW1jUQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,14 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-30T13:12:03-03:00",
+    "atualizadoEm": "2026-12-30T19:10:10-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,8 +1550,8 @@
       "12 notícias"
     ],
     "falhas": [
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "PTAX: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?format…: HTTP Error 304: Not Modified"
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
