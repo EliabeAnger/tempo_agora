@@ -167,8 +167,8 @@
       "anterior": 168224.94,
       "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "30/12 23h47",
-      "ts": 1798685223507
+      "hora": "31/12 08h04",
+      "ts": 1798715067550
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7164,
-        "var": 0.19
+        "valor": 5.7054,
+        "var": 0.0
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0563,
-        "var": 0.12
+        "valor": 6.0464,
+        "var": -0.05
       }
     ],
-    "acoesTs": 1798685223507,
-    "moedasTs": 1798685223507,
+    "acoesTs": 1798715067550,
+    "moedasTs": 1798715067550,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,21 +305,21 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Após cair abaixo de R$ 5 em maio, dólar fecha 2026 com alta, a R$ 5,73",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFBYWTZOTlhKdnRZX3Y1WDBZMVd6cGo3RXFDb3ZsZmQ4dmROcEE4cEV2WTFRVDdadlhJRHJzQ05SSXozclFJNUtYYUpMemVDaTBwVXQtcFlTS1RVOHRYQ2xZeW9kMVhCN2pFMXpLMWpzdFlMd0x2RGN0NnJyY2FCNnNKeERMM251QnR1MXgxUF96SlpWeEhHelloQVBnVTNudFdkWHpWYWl3V0E?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Só 10 ações sobem em dezembro e 7 caem mais de 14%: os destaques do mês no Ibovespa",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjdwSnJOejB0UDlLMFJXbTA4d2NNRzBzQ09ES3VMbEdLekF2LW5OZnMxS1hJTWRQWFpyN3VxZmxrQlNNXzljR1VpaUdsS1NJQW5YeVJhZGIwTHk0eERSaTVyOFN2dHJRWUdXSzNBY3dDa19mTV9FRS1aX0ZJRmlxTzBmWTlYUVZGUy1Na0N0WkFVWW1BTjNqeG5YeV9sbnZYUmx0LXhqTmh3NVBXQm1zSTNHSDV3Vk9TLWdJT9IBwgFBVV95cUxOd3ZpVVRwc1gwakJCZE9fZ3hVbmZsenQ0QmYyOVdjV19SS2xsYTNQeG82ejhGR2p4clFyWHU1ZHJWakItU3pfVXVyMjV1N1RnZXRZNENiU2tMZU5ELWZHYVBhX2R1Mm43UkJua1JFNzZEMFdsekduek9GMVBnUmJoSzhIVTJyMnIxdUhJSmEyTjRiU3dqTUZ3NHpubjM3V2NBd3UxWjBxc3Z1UVZVVkZ0ZzI2TFVMR2x5Wk1yQTdUUnZaZw?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Déficit das estatais federais chega a R$ 11,8 bilhões e bate recorde entre janeiro e novembro de 2026",
+      "titulo": "Mega da Virada 2026: prazo para apostas termina hoje; veja o horário",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZC1NNHU0MGxNWGdGNmI0VVZoSlBKQ25zcTdhZ25xdF8wNFdHVW94NzVfX1FfeEdwb3d6LUItR3NCZVh1MlFSTklsRWxKYXE3YlhERDh6RFpBaVZxZGRVRmFuWll5amNmdm5CTF85cG0ydDduWWdDSTRIWG5KZ2kwUnExc0VIbGp2TTVxR2g3VXZmMy1yRUZZSlBJRWRMY0dsVW8yeEVvYmZrbnRlZnpUeTRB0gHAAUFVX3lxTE9mWHVfakxvSjFYb1ItMHJ0LXFibksyTDMzcGZDOWtyUm8tSW05WEZ0UXdEUFNFb1lsc0IwNW51Z2dDdkFfcjV0SlVnVy1Ka20zcTE3T25ldFlNcXhnVkNYRDJFOEZ0NjZEcTVzVGZsLWlvc3hrcVU1UEpPV1c5ZUhzaWtuQjVpWEljSm9qOXJsdE9wTWZUdEVZN0QyXzNJQTZHaGd4NnAyY2hqV2ktMmRnYTRrZ0pUeTFEWmwtUkpQMA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjg2bGJacThCYVFfNnBBWnd2VXRoRXNVRXktUk1QR2k5ZVZteENLd214ZmplT1dXLUUyaGRWWDB4QXFlLXBySC1RTU5xWUxDX1BjQ0dQMFpSNDg4aXF1OVdZS1N5eVZjRlVDUTVZdnB2Y0V0QUJTb2VkZ0VxNHR1ejlxd1liZV9SaUdCUG1DZktjTDd0OG1FeE5vdGhsZGVBNWFPUGpoeXFiVUtPYVFBTV9PZkh2MS02WVBoTEJR0gHMAUFVX3lxTE5tdVNIZExJSF9xQWhYdzFJRzNXMHV5RURTRmtZZlRQTVZLbjVTcXJqcTFBOVplMXUtZXo4TEZuZXpEVmJab2hFV3RmNkpnWUZqNjQxbU1mUlFUM3cxdXNydU9menlidHhYanhoSG1YVU43X1k5ZmFOVDFKS0gxRlZ5dDZkemtGdTY0SkpXUmlPWkpEWFZEUS05TE54Zl9YTHd6N1JEXzhDRm1aaGZhbXJQalhscTFDN1dpanIxekdNamx1VzA5cEtoSENwTw?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Com juro alto, renda fixa tem melhor desempenho em 2026; bitcoin e ouro têm maiores baixas",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbFJOWVRocjk5dUtNWVlBbVJCYzFqTnJ4Q2Ewd0poS2pQcS1YUHo1YXVwZEhZWVdSdVplaG11YWY5dWlwSEZpTlhheGd4VmtLcWIyVURYQ2VZZGxjYWVnWHdzVHNjWjh3b2RTRWZDclZmZG1La09UbTg5cDlxTVdZU0tKSzVITEVuNTZDVDJhUm5iOGdoTVVaYlBaZ3lOY2VFQWZWbjBXMXdyMHFYelN0dlYwR1U5ejVyZEpyMlFkbGRaVHpjNFBXWTlHT3dTbklpQlMxVVQ0bw?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Pix em 2027: O que a Receita Federal pode fiscalizar e quando há cobrança de imposto",
+      "fonte": "Migalhas",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXBrMWEwbEJ4U0prY1pCNEZfanJUc0o3alpxNnEyOTJMaV9nN1djNU95bXhTcE90ZEdTVHFSVXJSeXpyb2hidmFJNk5PVERiU1VkT3BPZk5NMlN6NDZZQmlESHRmUS10V3QxckdaQlJieU90NmM0Y0o0cDBBekk1ajFBU2tGNHNfM3lKZGtvbXR0MUdfN2lVMzVNY2V3NGJYbmdVaHpvbFVWNk0?oc=5"
     },
     {
       "cat": "brasil",
@@ -329,15 +329,15 @@
     },
     {
       "cat": "brasil",
-      "titulo": "Moraes rejeita dosimetria e mantém pena de 27 anos de Bolsonaro",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONmVraW80ZXM0ZlVxN2tPYnhrX3gyWkxRQWpMRW9pX2t6cFJzWXktUzhleWtLWS1xM2tJSEljbFF4aWtFOUxpbEdJazh6VWhjejQwaGxwa0tlQ2hfVTNxTEJLSDV0Z1dWMm9BV0FCaHItcDNZR2pJX2c2ZmJ6UE4zNHFlNkw0am9PQ21Bclowc3hScTlQaEo5b3RxN0J5NktnSGVYMVRzRXE4UQ?oc=5"
+      "titulo": "De Ana Castela a Léo Santana: os cachês milionários que as prefeituras vão pagar aos cantores no réveillon",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPekNrbWkzZC16cFc3b0x3RXE3MDBjZFJaUGFWOGxUOWJwNUE3RFVVY1BSOG1yeGJWYmE0Umx1Z25ZdEJfSVVzcEhpTzQyeUlWX0N2VGZsaS11aWo2N2Y0cWdib2pSaGQ3TVBjdWFuMkNJMDBQbVRjb2xYaWluM1ZNNlh5YXhOd01hTkc3YTRwUHRCbHZpQ1NxNTZvYms5TUFrNk9HTklrU1VIYktNRWl6V1I0cWNWbzBwQ29FNWFOcVV2N01ZbzBKVENXaWNsMUxTLVNHZ3ViLWtvaC1sZ0dRUktpdUNBTUVkV1N4SE91YWpsRHdNUE9nRDFER0hKRUxNVXfSAZACQVVfeXFMTWZaejltemNkVC1DeS0weW42eERya2VrZXBLVVhSRVJBRkVjRDNFQWFFV3ZITllPc0U5TV9aeFlFM0lPTThRaW5QQjVpeEZwVTBoUWswc0dhN2xRRDlMMEFMdnJMQnNXV1F2SXNtaHVVUHhXWlY0ZmJCa3BNTmtxWEw5X3haNV8wOVdLdlpXWkFrQ2EyMzgzSjhzd2thTG5pOGk5b18zM19vNjEyOUJZT3FjWUdERVVXMzQ0VkxReFIycmduTHV2bmU5TVdpMHg0dGNKSXJvdHBJN0JQMDdTVGMyOGVlbzUxWTlBb1dSVXZmRzBDTFVlVUU1LWpaT1ZCRTRselU1UGo2c0J6d3FqZDc?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula diz que ficou \"muito nervoso\" com ataque dos EUA a Cuba e critica atuação do Conselho de Segurança da ONU: \"Cadê a paz?\"",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbWZiSFRsU09TZ29NWThDVzNWVXY1TWd2MVVSZXpiZnlHT0NscjF2bng2dTJWSGlfX1pIaXpLejAzOHdXb1FZOTNveFJENlZTYTVIUUpKMmpkbmpUQzM5WnRKdGlodV9wTnFTRDU1X3VyQTVXeU1IMkh0WDRjelNUZXd6YXQwdmlvWmZEVGE4UExBZkFBbEhMdTJWNnI3MU82TmlaUnlVRF9OZUFuSmdfeTZLYVBfSTE3VU90T25DNWRhUUxsQThPVzBkXzZCWVdkS0k3S1hkam5fSTBhd0RhZ0FqbV9SeExSS2MyaXNXQQ?oc=5"
+      "titulo": "“Paraíso” e “referência”: como a esquerda vendeu Cuba aos brasileiros",
+      "fonte": "Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFNlWmdxWEtjQVZOenhOR1NjaWtzQ3VXcHp1ZTU4bVJhTWxEbF9LQ1kza0s5cERCTTVtaDd2djd1YmZNUWV3d1ZQdkpRSmNJdEtiZmxmZnp6bm9hZ1d5Umo1SlFUT3ZaVnNfVzV3MmJyeVdIV095aGtDLUl3Y1NWQVZ6MzJrOUFMX0pSVUVLQzJ4ZmpWZy1aMjk3b1JkZWhsaTdibWNwZEd2MUdGMS14aU96dEE?oc=5"
     },
     {
       "cat": "politica",
@@ -371,9 +371,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "12 gráficos para entender como foi o ano de 2026",
-      "fonte": "Nexo Jornal",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12dE1pQjZReGtaeGlvN284S0N5eGZBTnJCU2taUmZ6YzVwLUUtR3ZZYk5DUkRmbWVkdG5yT3BpNnJXUkR3UWVLeUNTanJaNDZYMTBmU2pFQTRCXzc1VG90VjJoaksxenRkbzVjZXYxOGhvaU42Uy1idVJURnU?oc=5"
+      "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXNGTnoxLTZMaER4emlwLV91T05aVFRJUkV5WkxhWEpwNmFQNHowbkJNTFVkLTQ1Ml85WmhFSDNlSEF1SzA2X3dNTTJIOUxJcFkzS0RDSmVYQ3RuNS1ZSnNRUzR1UzhzZFhqYXhlcG1nb0JHdEtEMUhnUVRnUnA3dzd6UHh6ZUpudkVrOHpiT0R2MEI0ZGdkM0UxcEh4X05jUXhrNUtpY2xUazEwLVd1RmNmaWNqM01hdjQ5SlBn?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,23 +1536,22 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-30T23:47:05-03:00",
+    "atualizadoEm": "2026-12-31T08:04:29-03:00",
     "ok": [
+      "BC selic",
+      "BC cdi",
+      "BC ipca12",
+      "BC ipcam",
+      "BC igpm",
+      "BC poup",
+      "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
       "12 notícias"
     ],
     "falhas": [
-      "BC selic: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
-      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 403: Forbidden",
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 403: Forbidden",
-      "BC ipcam: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
-      "BC igpm: https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 403: Forbidden",
-      "BC desemp: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados/ultimos/1?fo…: HTTP Error 403: Forbidden",
-      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests",
-      "PTAX: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?format…: HTTP Error 403: Forbidden"
+      "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
 }
