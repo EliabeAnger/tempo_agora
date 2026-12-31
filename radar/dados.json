@@ -167,8 +167,8 @@
       "anterior": 168224.94,
       "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "31/12 08h04",
-      "ts": 1798715067550
+      "hora": "31/12 15h50",
+      "ts": 1798743002779
     },
     "acoes": [
       {
@@ -243,18 +243,18 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7054,
-        "var": 0.0
+        "valor": 5.7164,
+        "var": 0.19
       },
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0464,
-        "var": -0.05
+        "valor": 6.0382,
+        "var": -0.18
       }
     ],
-    "acoesTs": 1798715067550,
-    "moedasTs": 1798715067550,
+    "acoesTs": 1798743002779,
+    "moedasTs": 1798743002779,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,75 +305,75 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Mega da Virada 2026: prazo para apostas termina hoje; veja o horário",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjg2bGJacThCYVFfNnBBWnd2VXRoRXNVRXktUk1QR2k5ZVZteENLd214ZmplT1dXLUUyaGRWWDB4QXFlLXBySC1RTU5xWUxDX1BjQ0dQMFpSNDg4aXF1OVdZS1N5eVZjRlVDUTVZdnB2Y0V0QUJTb2VkZ0VxNHR1ejlxd1liZV9SaUdCUG1DZktjTDd0OG1FeE5vdGhsZGVBNWFPUGpoeXFiVUtPYVFBTV9PZkh2MS02WVBoTEJR0gHMAUFVX3lxTE5tdVNIZExJSF9xQWhYdzFJRzNXMHV5RURTRmtZZlRQTVZLbjVTcXJqcTFBOVplMXUtZXo4TEZuZXpEVmJab2hFV3RmNkpnWUZqNjQxbU1mUlFUM3cxdXNydU9menlidHhYanhoSG1YVU43X1k5ZmFOVDFKS0gxRlZ5dDZkemtGdTY0SkpXUmlPWkpEWFZEUS05TE54Zl9YTHd6N1JEXzhDRm1aaGZhbXJQalhscTFDN1dpanIxekdNamx1VzA5cEtoSENwTw?oc=5"
+      "titulo": "Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVlnODItTG0xVW9BRGlTMWp5M2pBdm9oRWxDbERPZGJ0eHFvOWtpbWZpdnA0MjdJMFVYektaa2NMTG5uQWp4MzVFcTJHcDZyU1VfMUtaUGhZVDJDZEJ4M3hxNlJEVWlTRjJhNDRlTTJUcy1yY3dwWEdrVUh3NURHMG5SbDB0RDZqUjVVSDBDYVBpNUlrWkQ3X0UwRGdSLU1Tc01YUkYxcG5SbTQyZTlDVUVEUm02OFHSAbwBQVVfeXFMT0J5Z05wMHZMRUNDT3YxQ3ZkR2daNTlEWVVaN2pKQXM5djNJNFM5djVLM1dUd2czTzFzSVI5SWRoem1VcjdUV0VIMG9hX3RhZXpSaW5DUkxxRUhGNHBDNFNnZldodEtkZEVhdV9mZDZNRUxsZDVJRTBySVRuTWJpRTBoR0NzTXhMczNieEVXeEVqeUF0RHM1YkRSTlh6Yzk2TllfcHlnbUI2Z29HWGhBWlRQYlF6dUFqSFB6MTE?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Com juro alto, renda fixa tem melhor desempenho em 2026; bitcoin e ouro têm maiores baixas",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbFJOWVRocjk5dUtNWVlBbVJCYzFqTnJ4Q2Ewd0poS2pQcS1YUHo1YXVwZEhZWVdSdVplaG11YWY5dWlwSEZpTlhheGd4VmtLcWIyVURYQ2VZZGxjYWVnWHdzVHNjWjh3b2RTRWZDclZmZG1La09UbTg5cDlxTVdZU0tKSzVITEVuNTZDVDJhUm5iOGdoTVVaYlBaZ3lOY2VFQWZWbjBXMXdyMHFYelN0dlYwR1U5ejVyZEpyMlFkbGRaVHpjNFBXWTlHT3dTbklpQlMxVVQ0bw?oc=5"
+      "titulo": "App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3N4V2dUMTJWWGd3M0FBTS1yVm4wSnhzY2gtbG9ENmZsdkNzVnR6SlMxb00yTzgwdldzamV1SHRXY2NxLWh4MUxhZU04d0JsU01iaVVUN0tfWmtVWTBnU243OHV6RmZxbEh1bnlYVlZJRTBGU1JwSW1Jb2x0Q21nc0d2d2laRmlpSlVIRGdfdnBXT2NONkcycW12ZE9lOWE4Y2NVUGJseS1hQUhk0gG7AUFVX3lxTE9JMWV6NVZWNFBIbFlLMUxXd2FpS3Zmcnh5SW5hUFFpUGZzaEF3Q01QYXdFOEpiLTFVQUFlM09nM1hlb1JNV25sWjJHODJOeFUtdGhURUdaaWZla1M0c3FaTnBoUFpHanRPTDdlckhLQlhNb2xEV0NyclNaTmk0ZDFaLWJ1dzBEaDNXRE8zd3VzRVNXWlM3Mnp5cVEwSkxaNWJSQW1XNkJqeHZfbjZ4SWp3Yzk4bGFWVURmQ3M?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Pix em 2027: O que a Receita Federal pode fiscalizar e quando há cobrança de imposto",
-      "fonte": "Migalhas",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXBrMWEwbEJ4U0prY1pCNEZfanJUc0o3alpxNnEyOTJMaV9nN1djNU95bXhTcE90ZEdTVHFSVXJSeXpyb2hidmFJNk5PVERiU1VkT3BPZk5NMlN6NDZZQmlESHRmUS10V3QxckdaQlJieU90NmM0Y0o0cDBBekk1ajFBU2tGNHNfM3lKZGtvbXR0MUdfN2lVMzVNY2V3NGJYbmdVaHpvbFVWNk0?oc=5"
+      "titulo": "Dívida bruta brasileira atinge 83,6% do PIB em novembro, segundo BC",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEI0NmxVVlJCeTNwVUUxejhUSEp2Z21mX1cxdW1YRzFHaW00ODdXcHVEem82RzJlR1JqY0dQQk9xRUNhYmpsZDUwREZrMllWcnl4SEJiUXFmVENYR1dOOGwwR3ZFNFhRS0NueWlvWWdyZW1DelVOTkRJc0h6TFFmSTVzNkpxRkdkejlyMW5XSk5pX3NJNFNuSnZBZW9GQXY0bnlSelBoNF9pYkh3YzBhanpfaEV1dS1ydzE5dTc5QnQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista",
+      "titulo": "Quem era a mulher que morreu após queda de cobertura de galpão durante tempestade no RS; outros 3 ficam feridos",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM2VEY2NBYmRlWUwtYl85V295bzM5VnpTQkVwblpXN1Nlb3pYdWFaNUVaYnUwOU9uWFBiQ0F5WUtHSEZMdGdXMG5DNVlwdVFCYk5nX1VuUFZMb2UzWEIyaGJoNFpDbk5sRkZpbTViMGVmTEZWWkVfVmYxOWswYVRtd2R1ei1nUmFFWjhKUTh3cVZsTGtqUldubm43ZnFjWS1tcldCbVd4bll2S3dpM0N5Tl9XS1JFLVBIUEZhWmZNR1ZkU0QwTzJmeEZKYm02U21YSHp6Q0tlRHhKdkg4UW5oZVpZVC1VV2Vr0gH3AUFVX3lxTE1BMVRYTFRjMEV6aXMtQjNPLWd3TGI5T002SEYzenNmY3l6RTIwRVJ2azlYZi1NMlZWV2N2QUF2RWtRVGIwdVFzRzJQaVBPZ21CWE91eV82ZVVLbm5xbWVSY1I5NG1sY0hPSUJaSk9pWmZTODB4SGpYd1ZkRjViOERxOFpXTkpvdktmR0pvTHg0WnJweFMwY1lkd29kNUF6OUZNS281dmVjcW5PV1VHMUFvOTFrMVZIMjZ4akx1bnMyXzZPUFJwNExkeEJjSGFZR1hueDJVSUxMb2N0Um8zanFCX3Z0SDhVeFVxOWZEZm4zWmh3RC1qNjA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUnNXbk9rMTBnOEdTMDhmZGo0WEduS3d1d3phcl90d2JpNXdQeWp5aVJjbnBmMFZuSkc5d1haS3NCemE0Y00xMnNHNlNOVWRZQzZmMjZxVTJMWXZhUEFwb25nbV9HMklGS1YzVEpLUUdLYW9ySHhhb043bGVMZjl0cWJ2WlpBYkw4R2Rjak9oNG9CWGxEU0hjYzl5QnlGVm91SGN5MjNTaFRoa1BVLXfSAbwBQVVfeXFMTnJYd1pLdTViLWcwWVFlSTZQck1vUGNxdHlJT09TWDRCby1KX1VCSzlPSVhNWExDeXNrMXBLbFF4UThoVG1HaFlSQkhKVUpRZHQ1REoyRGE1b2ROYW1Id2VYRXlnMUJvRlRlZHp2eDNHSmdMVzVYek9XQk9WaTZjQm9MMU52UUhrNUVLTzJnYmNEWXcxNzVPRFJldndOWnAzME5DenFjYXY0UENpazlDMlNzcjNVbUNacDhlRlQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "De Ana Castela a Léo Santana: os cachês milionários que as prefeituras vão pagar aos cantores no réveillon",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPekNrbWkzZC16cFc3b0x3RXE3MDBjZFJaUGFWOGxUOWJwNUE3RFVVY1BSOG1yeGJWYmE0Umx1Z25ZdEJfSVVzcEhpTzQyeUlWX0N2VGZsaS11aWo2N2Y0cWdib2pSaGQ3TVBjdWFuMkNJMDBQbVRjb2xYaWluM1ZNNlh5YXhOd01hTkc3YTRwUHRCbHZpQ1NxNTZvYms5TUFrNk9HTklrU1VIYktNRWl6V1I0cWNWbzBwQ29FNWFOcVV2N01ZbzBKVENXaWNsMUxTLVNHZ3ViLWtvaC1sZ0dRUktpdUNBTUVkV1N4SE91YWpsRHdNUE9nRDFER0hKRUxNVXfSAZACQVVfeXFMTWZaejltemNkVC1DeS0weW42eERya2VrZXBLVVhSRVJBRkVjRDNFQWFFV3ZITllPc0U5TV9aeFlFM0lPTThRaW5QQjVpeEZwVTBoUWswc0dhN2xRRDlMMEFMdnJMQnNXV1F2SXNtaHVVUHhXWlY0ZmJCa3BNTmtxWEw5X3haNV8wOVdLdlpXWkFrQ2EyMzgzSjhzd2thTG5pOGk5b18zM19vNjEyOUJZT3FjWUdERVVXMzQ0VkxReFIycmduTHV2bmU5TVdpMHg0dGNKSXJvdHBJN0JQMDdTVGMyOGVlbzUxWTlBb1dSVXZmRzBDTFVlVUU1LWpaT1ZCRTRselU1UGo2c0J6d3FqZDc?oc=5"
+      "titulo": "Réveillon de Copacabana terá Djavan, Simone Mendes, Xande de Pilares e Pedro Sampaio; veja a programação",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYUVqNXctLXRzSWltRVF4enQ3bFRPN2hlQ0lKVkdDX3hEYWNrMDNFYzQ1RVM5UWRyejVQTl9ISVlPV2ZudGFYdzliOE1DQkotbVBETTFjbTYtaGRLazVrZVJuY2dScmh2anZGMEdQVFU1MmV3X21TUE1WR3FqbWJFZVZvM184Zlp4NF9qb0Mxb2FabTVNOHRBRDBCelRaWXRWMHJZMUs3b0trWVhGUlZ1TVFR0gHAAUFVX3lxTE9WdTBIMGx2Mk9FbWxJOXM4VnN3Zkc2WXVzQ1djVVByMmZuS2hmcU9pUGg0NExnY3FWY0l4UGtKa0RNMzJ5a2dYVGJveEZlTktDLTFDWE56aWNOaDdsMHpvaUFZUGNUR3JNLXUzTFR0a3M3VWNOVmM5YW9qYmhSbHBKX1FFclFLdm9JRnMxbHVWLURVYUZoOGE1THhHZmtvX1M2QWF4Qkw5QzJTMkhLVFhvVGFxbW9kNTFvdTI5RFZUSQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "“Paraíso” e “referência”: como a esquerda vendeu Cuba aos brasileiros",
-      "fonte": "Gazeta do Povo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFNlWmdxWEtjQVZOenhOR1NjaWtzQ3VXcHp1ZTU4bVJhTWxEbF9LQ1kza0s5cERCTTVtaDd2djd1YmZNUWV3d1ZQdkpRSmNJdEtiZmxmZnp6bm9hZ1d5Umo1SlFUT3ZaVnNfVzV3MmJyeVdIV095aGtDLUl3Y1NWQVZ6MzJrOUFMX0pSVUVLQzJ4ZmpWZy1aMjk3b1JkZWhsaTdibWNwZEd2MUdGMS14aU96dEE?oc=5"
+      "titulo": "Réveillon da Paulista terá R$ 4,7 milhões em cachês pagos aos artistas pela Prefeitura de SP; veja valores",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZ092RXRxUUZxR25uVlVNb08xTmdGcDAxZnFQSndMWGhzMk5WTW5zb1Zsd2s3YzZHdUYyVDdYSkFMUzFJU1h6QjZRVWxVWkV3WTRJYlp6MVczODZDd2tlUkJNdWFiZFJqc25pb3RfeFN5bnRKMnEzcktNQnFyNHVPaTFPQTFIZTk2WW45Q05LSnBUd0dxNmxvMlhlRjNvQW4tQTYyUkQ2c09VbFgtYS1qMzduRV9pWkNzNDVKQUFRNWVRYWQ4UWpTcUtNazg2VE40NUt3QUc1R3J2Z1paaHdLaVpRNzd2X1ZhY0R3Mm9lWmFGcEQ20gGDAkFVX3lxTE5KSnZUNHBRaG5MNnk0ZS1qS1h4VEtkTWFHekZHY1YyMkxaRXBfSjlGTWd4djg4c21Tb3pndXBqemdEcm9NcFpuckx4RGotSHl3SUdSaU9JZHAtNHQzNnhhQmlUNzFBSnBMbmdzc3NXeWF4bnZ0SHFYNndSUTlxellOZVprc2dkSkNYREdfMm1objVKMl9pT3pjY1I4VnB5STZmWmZ3aTNCNXVFVnZRTVlrSnVYN3NFNExNbW5Da0ZzZXhHWXp1alIteFhyTmtGZDFLVGZDWm5xOFBwWm9kZk5xM3dMLWxBMXdUWGIyWFAxQ19PRFJNWmtiS21lQzZzT2lBRG8?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula anuncia equipe de 41 ministros para o quarto mandato",
+      "titulo": "Relembre dez bate-bocas polêmicos da política brasileira em 2026",
+      "fonte": "Congresso em Foco",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaThseU9iekkwVl8zYU5kUWNpT0w0VXFqUmVvTzQ2OHpITFhVUHF0NHEtYy1rN0F0NzlXRnpxN0htSjJHZDJXR2Z1Um5uNHdBTEJRQ0YtM0VQMXdzRV81NUdjd3BaOU1UMUlaWlBYcWZEZ1ljRUdvTGVXc1JHVUVZT3JoVEd4SmlpTFQwWklRUTBTaXVKM3RkYTltNFRIa1BSVkt0U0FHUGhNbTZJS0EzdU9zS0M?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUJ6NmMzZG1sS3Z3cTg1dlRtV0M4OW1hYUR6enlpU3hSM2FIOFhoa2ZUTmZYQVdHd01fQzVuSnFOMmx6VkhhQmJyUmtUdzRGUTNiaDY4ekRXbnJldWNmQkIzaGl4S2pxNE1hTDU5dFQxYkdmTWRTN0lMcDhGMG9RX1Jmc2ZhTVA0MmJoRHFwVHRpdGNVWVRSczVIYkZ4RUVNU1R5c1dfQVlaVnRBS0o4bWxYM0lNODNrQ19vTWlUNm1xZ0t1QnJ2cHBZblpzUzk2aldsV1NXbTZ6WEowNWc?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula anuncia equipe de 41 ministros para o quarto mandato | Radioagência Nacional",
       "fonte": "Agência Brasil",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlFoMHJTTHRURDByMGc1amllbWVkVERleVQ1R05mVUlRQlRYSTFiMzBEVFU4ZndfbF9sbmV0NjlOd2lEdzZCaE5WbnFEbkxIV3VGSkp2YnY1d29KamExaVNCOVhyeVExWl80UERId1JBdEFjYTkzRjVyby00Wm43YjVlMDZxZjdEdzN3TUhjaDZFeEFTYU9VMzN6NEZGTWsxRDNINnBhMUJmeXhPUERVOWpsWmlNRlZyRkVPME9QSG1RYTNhNnBCcFJtQ0NVaG5H?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Aliados de Bolsonaro criticam manutenção da pena do ex-presidente e se queixam de esvaziamento da dosimetria aprovada no Congresso",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZlpwMGwtLWNxWWdpQk1wbDMyUXhWVGZKNEtQZ2hoX0hEWFBrcWI4eUFQeWFpb3pEa2JmamFZUFg2S2xCVGltUVhTWlVUT0VvT19lanhzbHEwZkFkYUQ2WkdjcXBLejB5LUpVU1FKXzBvd09jWmZkTWpnUzdzbWhGR0Z5SjZIYVoxc3l1NUJ4UEJJeGJ3ekFIWUdicFBJdjFhMXprZ25SY1k2VTkxWGkxMVNjdXVnZl9ZSDFHbTdWTndvTmZ3VFdCSmkzd2kwY0ZNeGlSOTNEMHN2X0hIZXprX19pcVQ2b1NwOGJtNXUwWEZ0VHhCVmdOYV9ZbXVsbUJzMmhFdHZ4bGFJN1Zzd01QcFVwWms4Q0Rt0gGnAkFVX3lxTFBwaXZsUTUwT1FfMHNPRzZCeUJmLWJNMnlNekoyVGJXWk56bWJFOGpmU3Z3ejlDdEZJRm1rMFJ2VGxwQUplRUdET1YzZ0d0NjZnZUlMY1E3YnloSWhhaTZ4VTZhYWwtS0FGZmdOMGFiSEFSWlNZRkFPWHhLZ19zUGdLaUJUQ1VJZ3p5YTBiNk02YVhfVHlFcndGLVV2OXBtMTk3S3N5NzFQOTYyeS1XdW90eHBMYWl6ZzNPRWgtZWhZbmVFT0RVMDdiNEVnRTZfOVlSX1JnNGd5Vk8yVWFzRV9XUUI4YTRKR0ZtTVgzYV85ZmFBeC1TLTkzZ2ctckd1djZrZ1JXQnp4dVptZ3JjMldSV2Z6THNoQkgtU2J2MzVDQ0pjem5Ndzg?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Sem redução de pena, anistia a Bolsonaro volta à pauta do PL",
-      "fonte": "SBT News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRDZ4UHhQNGRIWGYtOFN6YlNrUGZ2Sm1vSENScTZPOTlIVVNUREVnMmh2ckFmdk5BVTlMOWtPd0RtQzVGdnBuMC1zRWtZaHlIYTRiajlmYnhGSDRrbTJWRHdMcGd3RzFINV85dFZPa29RWVhtaHEwR19ENnBjcUJSNjkweEluRTllNGpFbG9NUVA5S1d3bHNkN1lFOFJVUm01WURnaDh3MDdBVzBIR3hpNQ?oc=5"
-    },
-    {
       "cat": "eleicoes",
-      "titulo": "Futuro ministro da Integração, Pedro Lucas apoiou Flávio Bolsonaro na eleição",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2s1ZVhRNFU4bUJlWkFHQjBuYWQwUFU5amNNUElGZ3VBWUdjS2RVSE9xSHZJZVZWVjZ3YjV2QkdrS0tidS01R1VtaFBhNmQtUFZaRV9nNFZScEdaY09oTTRKM0o0RFVoVjVqbXZOOWRnVGxrZC1Edk5kNDNIQ2tuZE1zaWJ6UUF0OXhzNE4yZDcwNTNiOUU2YTY0QUdYYTJybVVTeElicXkycVFxWG90Q3FRdlpJcHYxMzh2ZDNOelptcGI2TVp2ddIB1wFBVV95cUxOd2ZKaGxCcXd3NjQxaUVGYW9Ib3oxcUJGUVphclc5bzY5M0hCNnRWM3d0SEhBdWJrSGRFNmR6ZzMycXV3YVR4MTdONzB1aDFIaXZjaG5ldGNpd0pRVENGY296SGZqLW5ESlBsZmFRQk9YNThEUUFpazd3VGJCaHVidWJPX1d5aVVvMG1rcjNhemxlRGJlRGszMGlKSDcwLTltMjNvUWFITU5hN3JZQlhjMG1XMVRfS094QzcyRFVIUjd2c3hHbTJBaGF5T1hFSW95U3ZCMDR2WQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula confirma ministro que apoiou Flávio Bolsonaro na eleição",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdU9renAtWjUwRVFKVEhCc3FFNDFGLTN2UWxOenVyVzAwRXl5Q243N1ptV3Bjd2VWZHpqYnBST0xSVjVsVEt2RUlVbmJSbk1BOUd6Ui1rWXQ2RlBnSlhMS0RlWmJiUVhNY3BQVUR0MXRpeE9TYjlmUVdqZmU5b0dPRkVvcWJnNkd5Y1UwX0txejFVUUpVcU5WMjMtR3RkWGVOX2hpVC1MclJNaTRUT0Q0THRLWk9kNjdUdFk3X1N6cUlneTJsVGhUUWIyTQ?oc=5"
+      "titulo": "Da virada de Lula à força de MS, eleição redesenhou tabuleiro político nacional",
+      "fonte": "Campo Grande News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnc3STJISTh6VURfOWtzZENmRTRpWnBBTS1vR0RGREZuLUVNUW9jSGFzbmQ1aE5QVEJkTngzSDVmZklCMEJVSmZjOE16aDVocC1rclplRDE1SGFWOFdLN1pvcG9QZXQwVDBvT21HY2lYUzVhd252RWRaZnZNdkJONG5ndGtPUE9IcVJHcVB4aVUyMFV1VjEycnRReVF2V1RqaEtsbUpMV1R2VUZRcFl4OXJHbS1ocEZ3UWFZbUgzWQ?oc=5"
     },
     {
       "cat": "eleicoes",
       "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
       "fonte": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXNGTnoxLTZMaER4emlwLV91T05aVFRJUkV5WkxhWEpwNmFQNHowbkJNTFVkLTQ1Ml85WmhFSDNlSEF1SzA2X3dNTTJIOUxJcFkzS0RDSmVYQ3RuNS1ZSnNRUzR1UzhzZFhqYXhlcG1nb0JHdEtEMUhnUVRnUnA3dzd6UHh6ZUpudkVrOHpiT0R2MEI0ZGdkM0UxcEh4X05jUXhrNUtpY2xUazEwLVd1RmNmaWNqM01hdjQ5SlBn?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Corrida presidencial: relembre a vitória histórica de Lula sobre Flávio Bolsonaro",
+      "fonte": "A Crítica de Campo Grande",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXl1UjY1eXBVZUxpQm0wSjZZLURpbUJqenN5VHl6eXRwN1J6c3RMNmZUV1RXRExVYW9GTVBpLTNpeXlUTjBFakFZSlhYd3V1RXNCaWxDYUd4NVhEMTdGODJHQkNPdzhZdjlSNHR3M1FROGF4ajR3T3UzYjRRRjZYbmFMbngwV3pEaUFaRy11Yy1zeHlCUHhEWnVfVVNQaW9BaWJhQXU0TVIyQ1h6Ykl0Uw?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,14 +1536,12 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-31T08:04:29-03:00",
+    "atualizadoEm": "2026-12-31T15:50:05-03:00",
     "ok": [
       "BC selic",
-      "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,6 +1549,8 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
