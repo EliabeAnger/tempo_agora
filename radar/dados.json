@@ -167,8 +167,8 @@
       "anterior": 168224.94,
       "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "31/12 15h50",
-      "ts": 1798743002779
+      "hora": "31/12 21h43",
+      "ts": 1798764196991
     },
     "acoes": [
       {
@@ -249,12 +249,12 @@
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0382,
-        "var": -0.18
+        "valor": 6.0158,
+        "var": 0.0
       }
     ],
-    "acoesTs": 1798743002779,
-    "moedasTs": 1798743002779,
+    "acoesTs": 1798764196991,
+    "moedasTs": 1798764196991,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,9 +305,9 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026",
+      "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVlnODItTG0xVW9BRGlTMWp5M2pBdm9oRWxDbERPZGJ0eHFvOWtpbWZpdnA0MjdJMFVYektaa2NMTG5uQWp4MzVFcTJHcDZyU1VfMUtaUGhZVDJDZEJ4M3hxNlJEVWlTRjJhNDRlTTJUcy1yY3dwWEdrVUh3NURHMG5SbDB0RDZqUjVVSDBDYVBpNUlrWkQ3X0UwRGdSLU1Tc01YUkYxcG5SbTQyZTlDVUVEUm02OFHSAbwBQVVfeXFMT0J5Z05wMHZMRUNDT3YxQ3ZkR2daNTlEWVVaN2pKQXM5djNJNFM5djVLM1dUd2czTzFzSVI5SWRoem1VcjdUV0VIMG9hX3RhZXpSaW5DUkxxRUhGNHBDNFNnZldodEtkZEVhdV9mZDZNRUxsZDVJRTBySVRuTWJpRTBoR0NzTXhMczNieEVXeEVqeUF0RHM1YkRSTlh6Yzk2TllfcHlnbUI2Z29HWGhBWlRQYlF6dUFqSFB6MTE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUYxOThhakR3MGdoNGZGcDMtUkIzVndZOGoyVHREaFFESlZaZC1iRVB6THNTdVRKRFNIWFZmakRFZFRpMnc5TUZDUVl4ejREOHVyZk91ZFZkTnU2ajhmOW5sZFNjcVMyUnpjQWlWUzg3MS1CWURwY2lXcjRUR3lHV19yazRkaVJkeDlKRlFEcERJcGVicG44QzF6QkE1dnJQVENEa241dEJBYk4zY3BuZHpNR3VTYXpKRm9wZtIBwgFBVV95cUxNNEdJdEpObjY2bG1DOXczVjcxQVZ5aVh6enhqSEdsRzdMaXphcG9iZktHN1FYWXhyVVBnX0dFSDJkbDY0V05JMmJqUWU5MHV2d1VHQW1tNG1PajgwOFU1ajlIMnBfNDdPZzNJUnVjMmtONmNzb0lNQThOWHlpU2JFaXVnek9RRWFUX2VLUHpJVnA2Y1Jwa0VyRURpV0VmZ1F5czNxRVloRkFhTVBtWUYyWWZqVVg1clVQMGp6WF91bVAxdw?oc=5"
     },
     {
       "cat": "economia",
@@ -317,27 +317,27 @@
     },
     {
       "cat": "economia",
-      "titulo": "Dívida bruta brasileira atinge 83,6% do PIB em novembro, segundo BC",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEI0NmxVVlJCeTNwVUUxejhUSEp2Z21mX1cxdW1YRzFHaW00ODdXcHVEem82RzJlR1JqY0dQQk9xRUNhYmpsZDUwREZrMllWcnl4SEJiUXFmVENYR1dOOGwwR3ZFNFhRS0NueWlvWWdyZW1DelVOTkRJc0h6TFFmSTVzNkpxRkdkejlyMW5XSk5pX3NJNFNuSnZBZW9GQXY0bnlSelBoNF9pYkh3YzBhanpfaEV1dS1ydzE5dTc5QnQ?oc=5"
+      "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEZtTmpVVW9nSk9YaERMaWFrSFFfT1l0MGVFVnEzM3Y1cFAtR3VlZEUwY2pUd0hKZ2hkWFVyY0NKUUxKZkU1bFFTZUUyOUlHWFVvS01WcVo3a3o1Nlg1X2dfeE1rWGZBQjl1UWZXT1p4TW1CLUlJUjZhbWgxZ1J6eEx5aTNrZ0VPTG9aNVIzQ1YydmJjY3R0dlJqcGtRdGtGak1XZnlnSlR2UElaU2dSWC1tVU1jeVpNTUg1bnktZVZtWHg5RVE?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Quem era a mulher que morreu após queda de cobertura de galpão durante tempestade no RS; outros 3 ficam feridos",
+      "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUnNXbk9rMTBnOEdTMDhmZGo0WEduS3d1d3phcl90d2JpNXdQeWp5aVJjbnBmMFZuSkc5d1haS3NCemE0Y00xMnNHNlNOVWRZQzZmMjZxVTJMWXZhUEFwb25nbV9HMklGS1YzVEpLUUdLYW9ySHhhb043bGVMZjl0cWJ2WlpBYkw4R2Rjak9oNG9CWGxEU0hjYzl5QnlGVm91SGN5MjNTaFRoa1BVLXfSAbwBQVVfeXFMTnJYd1pLdTViLWcwWVFlSTZQck1vUGNxdHlJT09TWDRCby1KX1VCSzlPSVhNWExDeXNrMXBLbFF4UThoVG1HaFlSQkhKVUpRZHQ1REoyRGE1b2ROYW1Id2VYRXlnMUJvRlRlZHp2eDNHSmdMVzVYek9XQk9WaTZjQm9MMU52UUhrNUVLTzJnYmNEWXcxNzVPRFJldndOWnAzME5DenFjYXY0UENpazlDMlNzcjNVbUNacDhlRlQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTEFpQTZuOF8xMTMzLXQwSG9CalVMdEpnZ0JWRWVyLWFiYXRoM2JVUXRRSkItNkI5Z3pyS0o1Yl9BRmRHbFd3Q2FHSkdnX2tpcERxZEtKemx1a0RzWTROQ3lHU1VFczZfck1UTlNPZGVtQ1VrbGgtSTlGTjV3ZHRYdDlDTV8tcndEZ0NDemdjb2ZWWG1NeFExaXFTS2tPWVFweUJEWDA3TTZnSlNUSHcwalFMajI1MUVVYzByTDZFYnhPTFQ1REtFNFhXVdIB2gFBVV95cUxPZl92N0VNb1dtbnFaLTBuUVQyekJrNlRtWGs3NEkwZldWRVBNdXh6Z3I0WTZKM0ZueHA1NDJzV1NEWnptcHRHYndXVFBMMzZMNHhkX1NzZzllNjNMOVpLbC1LNEloUmRmcWFSZmFJQ1AweThSTnRkRHdCSWxucXBXb1JTTVhkUFlNdGw4NG5hclJDZHNIeVZjcExoTG9tUy1PUWo1eUJCTkVmVUN2MTRwUWlTSEo0WjFfbC1jdlRndHBIanRTQ3VCaThiVUhpYXhzem5VUFZGWjVNUQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Réveillon de Copacabana terá Djavan, Simone Mendes, Xande de Pilares e Pedro Sampaio; veja a programação",
+      "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYUVqNXctLXRzSWltRVF4enQ3bFRPN2hlQ0lKVkdDX3hEYWNrMDNFYzQ1RVM5UWRyejVQTl9ISVlPV2ZudGFYdzliOE1DQkotbVBETTFjbTYtaGRLazVrZVJuY2dScmh2anZGMEdQVFU1MmV3X21TUE1WR3FqbWJFZVZvM184Zlp4NF9qb0Mxb2FabTVNOHRBRDBCelRaWXRWMHJZMUs3b0trWVhGUlZ1TVFR0gHAAUFVX3lxTE9WdTBIMGx2Mk9FbWxJOXM4VnN3Zkc2WXVzQ1djVVByMmZuS2hmcU9pUGg0NExnY3FWY0l4UGtKa0RNMzJ5a2dYVGJveEZlTktDLTFDWE56aWNOaDdsMHpvaUFZUGNUR3JNLXUzTFR0a3M3VWNOVmM5YW9qYmhSbHBKX1FFclFLdm9JRnMxbHVWLURVYUZoOGE1THhHZmtvX1M2QWF4Qkw5QzJTMkhLVFhvVGFxbW9kNTFvdTI5RFZUSQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXl4SHIzdjdYZmhPb19keHc0a3BqOW1NS2Y3cl9HaGFtVVFwQ3BmV3VwSEJYX2ZaTG1zWlhoSWVDVlZRNGxMekN6ckdRU0pfVzhDU0hla28tVW52MnE3NzZsbTBKY0V4M09lMTZyVFEyZ3pveXZBWnhOaTNaSFBrVTdXcHI4VUI1d25PRFdfdFpMWTl0R3lUbjg0RkJ3V3d6UHVlMHpqeURIaDJESzZoQ2lsTHFoLVZTb2puY1lHTVhRWWxWY2VfRUdvYThKZVh1TmpXbU4xckFNbktBVXpTR29R0gHwAUFVX3lxTE9MVEkxcmRpUGpZSUJhUFZKVEVhREN2WndKY1VmNXhUYWZDcnJYZGdfLUFSM19ER1pDZlRIWUlIZjdhd1I1bTFYck8yVEVLMUdaaFoza3RxSzZ1RlZwblkxdGdLbFdhQlVuRWdCUXRkOUh1MWRvX3NKa29ycjdjNUJqbEpMU2NoVFNBaDVuSEhMeldTYTRQZFdwaHpxYV8zRVNhUjdyRWM3RGphdEpkUFdDemxuNm5NUk5HZGpHNXl3V1lEMFEwWWE3VDU2TXJTMVFRODB3TXluQXE4b2xnSUQzY3FsTzZKd1MzMmN1VFJieA?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Réveillon da Paulista terá R$ 4,7 milhões em cachês pagos aos artistas pela Prefeitura de SP; veja valores",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZ092RXRxUUZxR25uVlVNb08xTmdGcDAxZnFQSndMWGhzMk5WTW5zb1Zsd2s3YzZHdUYyVDdYSkFMUzFJU1h6QjZRVWxVWkV3WTRJYlp6MVczODZDd2tlUkJNdWFiZFJqc25pb3RfeFN5bnRKMnEzcktNQnFyNHVPaTFPQTFIZTk2WW45Q05LSnBUd0dxNmxvMlhlRjNvQW4tQTYyUkQ2c09VbFgtYS1qMzduRV9pWkNzNDVKQUFRNWVRYWQ4UWpTcUtNazg2VE40NUt3QUc1R3J2Z1paaHdLaVpRNzd2X1ZhY0R3Mm9lWmFGcEQ20gGDAkFVX3lxTE5KSnZUNHBRaG5MNnk0ZS1qS1h4VEtkTWFHekZHY1YyMkxaRXBfSjlGTWd4djg4c21Tb3pndXBqemdEcm9NcFpuckx4RGotSHl3SUdSaU9JZHAtNHQzNnhhQmlUNzFBSnBMbmdzc3NXeWF4bnZ0SHFYNndSUTlxellOZVprc2dkSkNYREdfMm1objVKMl9pT3pjY1I4VnB5STZmWmZ3aTNCNXVFVnZRTVlrSnVYN3NFNExNbW5Da0ZzZXhHWXp1alIteFhyTmtGZDFLVGZDWm5xOFBwWm9kZk5xM3dMLWxBMXdUWGIyWFAxQ19PRFJNWmtiS21lQzZzT2lBRG8?oc=5"
+      "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
+      "fonte": "O POVO",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWhnR3prODRqam9Zdjh3QUxram1sc1lqV0NTVk5vSENvcjNXRUl1aU81Wm1CZW1RNFR4S3JOMElwYnVTS185YXdPcFgwQVNnUGpsOTh5dnhuSmNlSXo2VDdvbi1MLXlFT0xDUGpaWHVxNElRODdic0VNRXBWRmxWb083YTZUcU53czRZLUxGeWRjNkdLb01sZXZCaGlLVkhEUEhjcnhVWFpEcFVKOVd5NjZPTndPQy1ZOFY2WQ?oc=5"
     },
     {
       "cat": "politica",
@@ -353,9 +353,9 @@
     },
     {
       "cat": "politica",
-      "titulo": "Lula anuncia equipe de 41 ministros para o quarto mandato | Radioagência Nacional",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlFoMHJTTHRURDByMGc1amllbWVkVERleVQ1R05mVUlRQlRYSTFiMzBEVFU4ZndfbF9sbmV0NjlOd2lEdzZCaE5WbnFEbkxIV3VGSkp2YnY1d29KamExaVNCOVhyeVExWl80UERId1JBdEFjYTkzRjVyby00Wm43YjVlMDZxZjdEdzN3TUhjaDZFeEFTYU9VMzN6NEZGTWsxRDNINnBhMUJmeXhPUERVOWpsWmlNRlZyRkVPME9QSG1RYTNhNnBCcFJtQ0NVaG5H?oc=5"
+      "titulo": "Política em 2026: dez momentos que marcaram o ano",
+      "fonte": "Canal MyNews",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVZ4WmRnTU8teGxjdjktbDZWczM2SWRYRzVEd2U3VUo5UkdPQ0w4cTYwYklMc09SWktmMXVZYUhQUEsyNi14UGZGRS1GdWJSQkI3WXhLWVdEOElhR1U3a0NPNHpwRWZ0SU1HTUoxTHpNNmd0aG9fOXo2Zmt5Uk5VTUJXT0JaNFFUaEhVM3Vqb3FXQmh4S2pV?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXNGTnoxLTZMaER4emlwLV91T05aVFRJUkV5WkxhWEpwNmFQNHowbkJNTFVkLTQ1Ml85WmhFSDNlSEF1SzA2X3dNTTJIOUxJcFkzS0RDSmVYQ3RuNS1ZSnNRUzR1UzhzZFhqYXhlcG1nb0JHdEtEMUhnUVRnUnA3dzd6UHh6ZUpudkVrOHpiT0R2MEI0ZGdkM0UxcEh4X05jUXhrNUtpY2xUazEwLVd1RmNmaWNqM01hdjQ5SlBn?oc=5"
+      "titulo": "Lula confirma Pedro Lucas Fernandes como ministro da Integração e do Desenvolvimento Regional",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdGtzS09welpoblpibUF1MldUVHdDaWZjM3VnTTZPaXNrTk5xSDNNRFVka1p6MTZxRlR5RHU0ZHdjZ0ljcFRJOEFINmRralB6MjI1aDFmNXo4WjRXU0syd04tenhQUktTUVdoR25DLWN5TkZ3MWhxNVdwRVdVa2tXVXlRY2REVUlDWGJidmdnUnZ0aTRQamk0OGxydEI5RFZ2aVJyNlNNbkhqcnhlY3lzX1F6ZVV1U1NUTDRnRU90WGpwNm1nMHkxaENCVlJwci1qN0Qzb2k2aDlmY1NuendHRDRUeXFFaFJHbmJDMXlMVjFFTVh1ckJzWTlkVmE0MEVE0gGPAkFVX3lxTE5jVDFSTHF5VHFSY01vMXM1TXF3X0NXZkNnVXRMZU5XYktSb1FwNlRZVUN2WkNSMDF2TU9yZm9Ta2NHcEJFd2Ezc3lkWnV4ZDd0Rmpyd29yWGxYQjY1VXJqRTE5Vm5sNFI1RFBUWUUtZUxzbkEwV01nZlpfWllRNjNIY0ppTGwyc1RPYlJCTGlaODZmWXJSNkRFOFpKZGZ0R1FyOWRzOTNkRUt5ZEJzRUhmRThscWI5N0p2Rl9DQ2dVWjU4M0hJNUpEZlNNTVBFNll1MjZCdVlWVnNnbUlBREl1OC1DRjYxV3Zucm1tN0I1ZHVJZ2RENFRyUHJfdnF5OGJLNDFOaVZZVkFLNVJ2Qm8?oc=5"
     },
     {
       "cat": "eleicoes",
-      "titulo": "Corrida presidencial: relembre a vitória histórica de Lula sobre Flávio Bolsonaro",
-      "fonte": "A Crítica de Campo Grande",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXl1UjY1eXBVZUxpQm0wSjZZLURpbUJqenN5VHl6eXRwN1J6c3RMNmZUV1RXRExVYW9GTVBpLTNpeXlUTjBFakFZSlhYd3V1RXNCaWxDYUd4NVhEMTdGODJHQkNPdzhZdjlSNHR3M1FROGF4ajR3T3UzYjRRRjZYbmFMbngwV3pEaUFaRy11Yy1zeHlCUHhEWnVfVVNQaW9BaWJhQXU0TVIyQ1h6Ykl0Uw?oc=5"
+      "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXNGTnoxLTZMaER4emlwLV91T05aVFRJUkV5WkxhWEpwNmFQNHowbkJNTFVkLTQ1Ml85WmhFSDNlSEF1SzA2X3dNTTJIOUxJcFkzS0RDSmVYQ3RuNS1ZSnNRUzR1UzhzZFhqYXhlcG1nb0JHdEtEMUhnUVRnUnA3dzd6UHh6ZUpudkVrOHpiT0R2MEI0ZGdkM0UxcEh4X05jUXhrNUtpY2xUazEwLVd1RmNmaWNqM01hdjQ5SlBn?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,12 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-31T15:50:05-03:00",
+    "atualizadoEm": "2026-12-31T21:43:19-03:00",
     "ok": [
       "BC selic",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1551,6 @@
     ],
     "falhas": [
       "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
