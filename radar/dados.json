@@ -167,8 +167,8 @@
       "anterior": 168224.94,
       "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "31/12 21h43",
-      "ts": 1798764196991
+      "hora": "01/01 05h26",
+      "ts": 1798792011626
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": 0.0
       }
     ],
-    "acoesTs": 1798764196991,
-    "moedasTs": 1798764196991,
+    "acoesTs": 1798792011626,
+    "moedasTs": 1798792011626,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,39 +305,45 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUYxOThhakR3MGdoNGZGcDMtUkIzVndZOGoyVHREaFFESlZaZC1iRVB6THNTdVRKRFNIWFZmakRFZFRpMnc5TUZDUVl4ejREOHVyZk91ZFZkTnU2ajhmOW5sZFNjcVMyUnpjQWlWUzg3MS1CWURwY2lXcjRUR3lHV19yazRkaVJkeDlKRlFEcERJcGVicG44QzF6QkE1dnJQVENEa241dEJBYk4zY3BuZHpNR3VTYXpKRm9wZtIBwgFBVV95cUxNNEdJdEpObjY2bG1DOXczVjcxQVZ5aVh6enhqSEdsRzdMaXphcG9iZktHN1FYWXhyVVBnX0dFSDJkbDY0V05JMmJqUWU5MHV2d1VHQW1tNG1PajgwOFU1ajlIMnBfNDdPZzNJUnVjMmtONmNzb0lNQThOWHlpU2JFaXVnek9RRWFUX2VLUHpJVnA2Y1Jwa0VyRURpV0VmZ1F5czNxRVloRkFhTVBtWUYyWWZqVVg1clVQMGp6WF91bVAxdw?oc=5"
+      "titulo": "Sorteio da Mega da Virada ao vivo: veja novo horário e onde assistir",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU0pWRjJjT3ZPQ2JTa1RoZWI4NzRxbVJOR0JtT01NbkpJZG10aThYemVIUGJteFlsdGd4VDdVN0ZyVnNZUzkzUHR5MVRVdVdFRXVwczRTLVBYTy1ieEE3eHpsbm81eU5fWkU4WHlsYmF5ODZaMnJPeDFMN2h3SUdycmtjTmpMNEsydmx4MGZXcmx3Y1lQYXVpVVN6blFZNnIyLTR3d09XeGstYTlNQUVGa0dNN2JybE94Z2E2TWpUdTNGN1lSMGFVTXBXVUViSFdpSmxrTw?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
+      "titulo": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3N4V2dUMTJWWGd3M0FBTS1yVm4wSnhzY2gtbG9ENmZsdkNzVnR6SlMxb00yTzgwdldzamV1SHRXY2NxLWh4MUxhZU04d0JsU01iaVVUN0tfWmtVWTBnU243OHV6RmZxbEh1bnlYVlZJRTBGU1JwSW1Jb2x0Q21nc0d2d2laRmlpSlVIRGdfdnBXT2NONkcycW12ZE9lOWE4Y2NVUGJseS1hQUhk0gG7AUFVX3lxTE9JMWV6NVZWNFBIbFlLMUxXd2FpS3Zmcnh5SW5hUFFpUGZzaEF3Q01QYXdFOEpiLTFVQUFlM09nM1hlb1JNV25sWjJHODJOeFUtdGhURUdaaWZla1M0c3FaTnBoUFpHanRPTDdlckhLQlhNb2xEV0NyclNaTmk0ZDFaLWJ1dzBEaDNXRE8zd3VzRVNXWlM3Mnp5cVEwSkxaNWJSQW1XNkJqeHZfbjZ4SWp3Yzk4bGFWVURmQ3M?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORHVTMGlkQlZvT0ViTS0tN3J5XzV1Mmc2cno3TkZ3Q1JKMHBtenh2eVE3TThZZlBnQmdUeld1Z0pKbXpxLWk3bmNqMmVhWndVVnVzYktRRU8zcm5yalNRNXhwTWM0SERTMkVwc2diWnhNdDBQUVgxOHhpWFVGQWYzYzVDMVBWdDdqME16c1cyZ0dKdWhnWk03Q1ItMlZhaTlpb2c3T0F5NFlfTzBZc3hHQW02dTN2Ums3Y0J3UzVsSW85LXhrbkV0VVFnWElFV19XV2lPb0ZB0gHkAUFVX3lxTE1iZE1vV1ozWndVZ3lGV0JGaHpGUTUwSVhSZ2ZEeFhfTUtYRW11Y090SHJZaGpYRWVTSDNsdHBwa3M5M3VHd0I4dkppaENtRUxoRk5RbjRCZ3RKa2VJYkI4QmZGakFubmtxdUJjazlYa1ZqQ3dzaUNwdDRhVDFsZk5lOXpITDFEUU1WVFYtcHFZWnZBWXJfRzJDXzVFT2lBTGh5M0lJa0UxQjcwbTJha0hhQWpKSVhpUm5fU0psS0NkQjQwdFBSNDR0MElvdnM3cDMwUVNZeWl6STdfbnV3T3N1YUxTUg?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEZtTmpVVW9nSk9YaERMaWFrSFFfT1l0MGVFVnEzM3Y1cFAtR3VlZEUwY2pUd0hKZ2hkWFVyY0NKUUxKZkU1bFFTZUUyOUlHWFVvS01WcVo3a3o1Nlg1X2dfeE1rWGZBQjl1UWZXT1p4TW1CLUlJUjZhbWgxZ1J6eEx5aTNrZ0VPTG9aNVIzQ1YydmJjY3R0dlJqcGtRdGtGak1XZnlnSlR2UElaU2dSWC1tVU1jeVpNTUg1bnktZVZtWHg5RVE?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
+      "titulo": "Simples Nacional muda em 2027: veja as novas regras para empresas",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTEFpQTZuOF8xMTMzLXQwSG9CalVMdEpnZ0JWRWVyLWFiYXRoM2JVUXRRSkItNkI5Z3pyS0o1Yl9BRmRHbFd3Q2FHSkdnX2tpcERxZEtKemx1a0RzWTROQ3lHU1VFczZfck1UTlNPZGVtQ1VrbGgtSTlGTjV3ZHRYdDlDTV8tcndEZ0NDemdjb2ZWWG1NeFExaXFTS2tPWVFweUJEWDA3TTZnSlNUSHcwalFMajI1MUVVYzByTDZFYnhPTFQ1REtFNFhXVdIB2gFBVV95cUxPZl92N0VNb1dtbnFaLTBuUVQyekJrNlRtWGs3NEkwZldWRVBNdXh6Z3I0WTZKM0ZueHA1NDJzV1NEWnptcHRHYndXVFBMMzZMNHhkX1NzZzllNjNMOVpLbC1LNEloUmRmcWFSZmFJQ1AweThSTnRkRHdCSWxucXBXb1JTTVhkUFlNdGw4NG5hclJDZHNIeVZjcExoTG9tUy1PUWo1eUJCTkVmVUN2MTRwUWlTSEo0WjFfbC1jdlRndHBIanRTQ3VCaThiVUhpYXhzem5VUFZGWjVNUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2xhM2xSZ2JVWlRDaWJ6ODV5cVpiNS1JanFYUVNPeXk5WERVM0prb1NXU0pEbHZtVDgzdElUOXBwalB1d2w1MEg3cFEtek9yeFZ5cTJzZTBuUGZmalR2MDVoUXUtTk10OWVWZ2Z5U0NWQWZ2OENBY1RKd3pIUVJkNENnYncxX2IzNnY2UlhyNDE2N29MSVHSAaQBQVVfeXFMTlBaMjVnRjY3Rm02ZTNZQ2dvVjBla0d0YnBzM3hyNm1VWkRwMklnX092amxCZkpXdFBtazZXNEZ2aHJmdzhsdnNjd25RTmNSeU5jTVFlTVN6SEFTNlFsVXVQbnZRVEVJajJ0LWhwUHF5VHIxdFFybDNGclJ2VkdDWUJUQUdaMThfYW85cjZtWVRvbUp0cXFSaERZRWppM1NUc2s3aXo?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos",
+      "titulo": "Mega da Virada 2026: onde assistir ao sorteio ao vivo?",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXl4SHIzdjdYZmhPb19keHc0a3BqOW1NS2Y3cl9HaGFtVVFwQ3BmV3VwSEJYX2ZaTG1zWlhoSWVDVlZRNGxMekN6ckdRU0pfVzhDU0hla28tVW52MnE3NzZsbTBKY0V4M09lMTZyVFEyZ3pveXZBWnhOaTNaSFBrVTdXcHI4VUI1d25PRFdfdFpMWTl0R3lUbjg0RkJ3V3d6UHVlMHpqeURIaDJESzZoQ2lsTHFoLVZTb2puY1lHTVhRWWxWY2VfRUdvYThKZVh1TmpXbU4xckFNbktBVXpTR29R0gHwAUFVX3lxTE9MVEkxcmRpUGpZSUJhUFZKVEVhREN2WndKY1VmNXhUYWZDcnJYZGdfLUFSM19ER1pDZlRIWUlIZjdhd1I1bTFYck8yVEVLMUdaaFoza3RxSzZ1RlZwblkxdGdLbFdhQlVuRWdCUXRkOUh1MWRvX3NKa29ycjdjNUJqbEpMU2NoVFNBaDVuSEhMeldTYTRQZFdwaHpxYV8zRVNhUjdyRWM3RGphdEpkUFdDemxuNm5NUk5HZGpHNXl3V1lEMFEwWWE3VDU2TXJTMVFRODB3TXluQXE4b2xnSUQzY3FsTzZKd1MzMmN1VFJieA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVktwQldrSXBBLVNDS0dva1l6S3lhNHEyOE1WdUstUXAxdjl6TWZFSXAwS1RWdFFJaDhUSUJDaDVCcngxVlNZcE9Yay0zWDFpY2o0UmFBem9CNG9seEk4Zkl0Mmx2cXZISVFYazh5ZGNab0ZsRlB5TGtZemJ0QWV1M2R2WFBQTnNJamdKNzlzMG9yWGVKY0prcXhlV3BiakpSWFhJYlVQQ1laMHPSAboBQVVfeXFMUHZRMWw1Q0djcWZuOVlXUXlKdzBTU3BmMXZyTXh3eTVuWnpfejYwNTd3TTBHM1cyMHR2eC1jSE1fUTNRNWk1dktnY3JKV1RYV3lkQlN0bmhaVjdEaDNxdFJNQzMyTUhNRGtXVGFDVXlsSi1IeVhBR0Z2dFptTG5JMmxobjFZcC1ielRVZHgzdkp5STNyZVUtYXF2aGVVaFRVQUhXUV9UTy1XNnlhOHd2QUxhRDlUMGFyVVpn?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
-      "fonte": "O POVO",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWhnR3prODRqam9Zdjh3QUxram1sc1lqV0NTVk5vSENvcjNXRUl1aU81Wm1CZW1RNFR4S3JOMElwYnVTS185YXdPcFgwQVNnUGpsOTh5dnhuSmNlSXo2VDdvbi1MLXlFT0xDUGpaWHVxNElRODdic0VNRXBWRmxWb083YTZUcU53czRZLUxGeWRjNkdLb01sZXZCaGlLVkhEUEhjcnhVWFpEcFVKOVd5NjZPTndPQy1ZOFY2WQ?oc=5"
+      "titulo": "Posse de Lula diz o que o governo quer ser: fomos de Raoni a Roger Waters",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6TURKX284NFM1SW41OU13U1poUFRoYnBXWVpEbWsxTW9RUk1vMV95V3ZHWGhHWWQ5bTgwYXh3S3Q3SGlkb2JuSU1kVERnX2dVU2FDcGFJVVk2aFFQZldkZmxlMW5fWWNCTEVPTU1zVi1iSzJnU1o5cmhkSVVCd9IBgwFBVV95cUxOYTlFUVE5M2JKelhpUDgybjJQWDFGMmJLV2RpNXdvN1dWZE91d005NWl1dXhrM3BQcG11UTBWM3B0RGQ0UVVzU21PWjNHbERZOURhRHRTLVVNQjNkSUhkbVdqS1hoQWhELUhZbExua2tlN3hyeTJ4MnR3Y21MZVd0SFhnQQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Governo do Pará desmente Lula sobre férias de bombeiros em meio a incêndios",
+      "fonte": "O Antagonista",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTZwWXFRUGlIcGVYM2pWMEY3RlcySXZ1LVlISzRTUXp2emVQOUozbEl6bzZ3S2ROVTJ1Q3Nnazd5dkFpMm93MGhsdC1TdVNMMS0tY0lld2NCM3kwTjBBT25DMC14R193Y0VTTDdvcU40LWQtMWZhd0VkOVdiZ0JuMzJzdEZXS1ZjbUNMNGJoMmRfMkVOZ2xrRGEtSmI3OXA3VUZBWTRqdkRLUGE2Z0Zxaw?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Receio de 'boiada' e melhor relação com Congresso: entenda as reações à decisão de Lula de deixar Marina fora do governo",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2J4Zk51QXBYck9COS1XUmNyWFAxNU1jbXVTSnlhTGNraHBVSXFYS3huN1BqQk9XTFE4UjFJcXJzd24xVnpDeUpYbDU3NmphOTVqcXpaQ3ljM3JnSENUcHI0OWRJUmJGc2tqeTFCS1d1bVhvV3UwYWlTNlJEOFM4RjFYNGZUQ2NyNzQ5Nk0wdjBFczBUbGNOVmprTk1OeW02OEdRSHJYNUpYZlBJSm5kRUxjT2lpSEptLUxmakRYUUZ1NTVDeUpENkRzZlRTUFdKOVFDbGFkZExOVC1QQmNzV3Nudi1RMkFURGczdGI2aFZ0Ml9YWDRRVjB6cGs0NWcwSXR0aHlBSdIBlgJBVV95cUxQemNIcUVSdzBnd2VBazI0WlgyOUdfVkFiVU00SXB3M0EtV3ZMeXRBdllmYmdVLXZhXy1nY1NOakZrVjF5WkVYM3pJN1c4ZWVBV21na0pPNHpRMjl5eEViUE5pLXFSV0gwRWt2S2ZLXy16WTdCRFhJOFg1dzcwQVhxMHk2RHdBY0kyc1F1QVc4UDJMUWNKS1hRQUc2WHlwMnFpSW5GUkxXUTM5X3V6QnFVSWRCRDdHc0dNNFpkVzBZazI2MHd1TzJkdmNzSkRKa0Z5eXV1SWNzT2U0ekxWRnZMcElfdTNxZGRKVUhfSlBfS05xUVVxSEJrRDNOSGs5OHdieGVocGd6SzlES0lqREtRWTdvRmtmdw?oc=5"
     },
     {
       "cat": "politica",
@@ -352,10 +358,10 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUJ6NmMzZG1sS3Z3cTg1dlRtV0M4OW1hYUR6enlpU3hSM2FIOFhoa2ZUTmZYQVdHd01fQzVuSnFOMmx6VkhhQmJyUmtUdzRGUTNiaDY4ekRXbnJldWNmQkIzaGl4S2pxNE1hTDU5dFQxYkdmTWRTN0lMcDhGMG9RX1Jmc2ZhTVA0MmJoRHFwVHRpdGNVWVRSczVIYkZ4RUVNU1R5c1dfQVlaVnRBS0o4bWxYM0lNODNrQ19vTWlUNm1xZ0t1QnJ2cHBZblpzUzk2aldsV1NXbTZ6WEowNWc?oc=5"
     },
     {
-      "cat": "politica",
-      "titulo": "Política em 2026: dez momentos que marcaram o ano",
-      "fonte": "Canal MyNews",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVZ4WmRnTU8teGxjdjktbDZWczM2SWRYRzVEd2U3VUo5UkdPQ0w4cTYwYklMc09SWktmMXVZYUhQUEsyNi14UGZGRS1GdWJSQkI3WXhLWVdEOElhR1U3a0NPNHpwRWZ0SU1HTUoxTHpNNmd0aG9fOXo2Zmt5Uk5VTUJXT0JaNFFUaEhVM3Vqb3FXQmh4S2pV?oc=5"
+      "cat": "eleicoes",
+      "titulo": "Lula confirma ministro que apoiou Flávio Bolsonaro na eleição",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdU9renAtWjUwRVFKVEhCc3FFNDFGLTN2UWxOenVyVzAwRXl5Q243N1ptV3Bjd2VWZHpqYnBST0xSVjVsVEt2RUlVbmJSbk1BOUd6Ui1rWXQ2RlBnSlhMS0RlWmJiUVhNY3BQVUR0MXRpeE9TYjlmUVdqZmU5b0dPRkVvcWJnNkd5Y1UwX0txejFVUUpVcU5WMjMtR3RkWGVOX2hpVC1MclJNaTRUT0Q0THRLWk9kNjdUdFk3X1N6cUlneTJsVGhUUWIyTQ?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -368,12 +374,6 @@
       "titulo": "Lula confirma Pedro Lucas Fernandes como ministro da Integração e do Desenvolvimento Regional",
       "fonte": "G1",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdGtzS09welpoblpibUF1MldUVHdDaWZjM3VnTTZPaXNrTk5xSDNNRFVka1p6MTZxRlR5RHU0ZHdjZ0ljcFRJOEFINmRralB6MjI1aDFmNXo4WjRXU0syd04tenhQUktTUVdoR25DLWN5TkZ3MWhxNVdwRVdVa2tXVXlRY2REVUlDWGJidmdnUnZ0aTRQamk0OGxydEI5RFZ2aVJyNlNNbkhqcnhlY3lzX1F6ZVV1U1NUTDRnRU90WGpwNm1nMHkxaENCVlJwci1qN0Qzb2k2aDlmY1NuendHRDRUeXFFaFJHbmJDMXlMVjFFTVh1ckJzWTlkVmE0MEVE0gGPAkFVX3lxTE5jVDFSTHF5VHFSY01vMXM1TXF3X0NXZkNnVXRMZU5XYktSb1FwNlRZVUN2WkNSMDF2TU9yZm9Ta2NHcEJFd2Ezc3lkWnV4ZDd0Rmpyd29yWGxYQjY1VXJqRTE5Vm5sNFI1RFBUWUUtZUxzbkEwV01nZlpfWllRNjNIY0ppTGwyc1RPYlJCTGlaODZmWXJSNkRFOFpKZGZ0R1FyOWRzOTNkRUt5ZEJzRUhmRThscWI5N0p2Rl9DQ2dVWjU4M0hJNUpEZlNNTVBFNll1MjZCdVlWVnNnbUlBREl1OC1DRjYxV3Zucm1tN0I1ZHVJZ2RENFRyUHJfdnF5OGJLNDFOaVZZVkFLNVJ2Qm8?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXNGTnoxLTZMaER4emlwLV91T05aVFRJUkV5WkxhWEpwNmFQNHowbkJNTFVkLTQ1Ml85WmhFSDNlSEF1SzA2X3dNTTJIOUxJcFkzS0RDSmVYQ3RuNS1ZSnNRUzR1UzhzZFhqYXhlcG1nb0JHdEtEMUhnUVRnUnA3dzd6UHh6ZUpudkVrOHpiT0R2MEI0ZGdkM0UxcEh4X05jUXhrNUtpY2xUazEwLVd1RmNmaWNqM01hdjQ5SlBn?oc=5"
     }
   ],
   "indicadores": {
@@ -386,7 +386,7 @@
       },
       "cdi": {
         "valor": 13.65,
-        "data": "29/12/2026",
+        "data": "30/12/2026",
         "fonte": "Banco Central"
       },
       "ipca12": {
@@ -1536,13 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2026-12-31T21:43:19-03:00",
+    "atualizadoEm": "2027-01-01T05:26:53-03:00",
     "ok": [
       "BC selic",
+      "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1550,7 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
-      "BC cdi: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?for…: HTTP Error 304: Not Modified",
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
