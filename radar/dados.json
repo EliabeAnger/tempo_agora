@@ -167,8 +167,8 @@
       "anterior": 168224.94,
       "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "01/01 14h29",
-      "ts": 1798824582903
+      "hora": "01/01 20h44",
+      "ts": 1798847078665
     },
     "acoes": [
       {
@@ -249,12 +249,12 @@
       {
         "sigla": "EUR",
         "nome": "Euro",
-        "valor": 6.0158,
-        "var": 0.0
+        "valor": 6.0153,
+        "var": -0.01
       }
     ],
-    "acoesTs": 1798824582903,
-    "moedasTs": 1798824582903,
+    "acoesTs": 1798847078665,
+    "moedasTs": 1798847078665,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,51 +305,57 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVZEQXlNTFN3T3Q0OEF5S3E3dTVlSzREQTU4WnlFZ1hhSl9xVHJ6dVlXcDU3SW1hUENMU1pxZlAybFVvRUNMMjc3Z1ItTExqaGEwbW5PM3ptdTJWVndFXzBZT0xBME03M0ZUOFNIYkhNQ2l6dElXMTgyNmN6RjFuSTd5RkI3YmJCdG1ENy10MkpGR3F4Z3FwTEJB0gGoAUFVX3lxTE5IaTRjMldTY1h5cEhSbDlTRHFKMGpxel96Slg2cFhrMklkdTJFSjJlNDBmeWJ4NzFEYXpqVzdlZ0M4NjdRRHBHekdiUTdZRVJhYmdURXgzOXF1c25EeUZFN1lFTTdSSUlsZHlXWVdtdXpselZxWVFTNjEwOGVOMENwX3ZVdVNvb1VNeVdwUFNrUUpCV3FQcWd2RXVEanJXVjJ2Z0VKdHNvNQ?oc=5"
+      "titulo": "Empresário que venceu a Mega da Virada participou de 5.630 jogos e diz que tinha estratégia",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaW0zRmI4RHhkNnhrMWJ6WFl2c0NyR0RWSzVwRkFKWTc5NExiZ0pUMXhkN0UwNFVwZl8xbXdLQ1RYNUVQUVgwMDU0UUNsSWlIN25fOVNJOGg4LTFoMXM2bHktckcyS2ZfSGhrUWk4ODNNeVo2bkhyNms4OVVwc3VnbnVCbjdSQ05sNllnck9GM3JRcW91cS0yc09DWkVBdlI4ZzNWQTloVUZBS2gySjlMdjJxS1pDdHJPSXlsOExORW9YbUN4TTNkVlNOOVBmUVlyUEtiZVlMVThjZjdQWTlSUXpVc9IB8gFBVV95cUxNeDd3VHZsUzEtOHg0RW1oNXNYbVVMZ0h6blZRZzJWVEFQSjN6ZFZBUmlqYXlUQnVad1BvaFNLOE1mZkhHMzhxQzB1Y1ZId2syR01nQnZCYjBuSTVhOThHVVBLci1zeVlHckM2MzZuOWNVQ19DRGx0TkVsOGxrQ0ZYN3Rqa2dtUmRYQWJqYm9oMnBqWEdZMnNXMlE5UTBMdjNDRDJKUWxJRE9RWHR6dXg4YndlTWl5U3pBQ2o0aDU5cWVMNk9tVmJ4RDBhWExRNzRvakFZWk1MWEUxLVBDYU9OWktkTkJDRUZJTnlDQVRxTHEzQQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRzhTSVJEODNDaThkZEdPMThvVXcxMkNYdVpqMFBTQ2NRQ3Nzb2FHLU5UZ205WU12UVB1NDkyNUo2SmRLTmJjMENya3o3TUxNWExrNHhYZ1UzSjcwMDdELXIweFhJYXhFendhOHl5Z09zaW1MWTRrekFMVFlkZFk5dlRqVDZlYl9MbVBzUmJXR1hFUkhOUXpEeVplU3Blc1JkZTVYa0l1b2RfRlFSWl9xbGFLRHdGelRITjROcldrZXN4TGhjTm9HRnc2MmtFTzVL?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Opinião - Bráulio Borges: Seis meses para arrumar a casa",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOck0tNHJOTVZKRVBhckxhWm55d2NtLVgxMnYtWDYydm5QNVZqa0ljdHhHRTByaHYwNVJEaXdTLU9yeGtSOFRQUTNZSUp0Qi03aUNHZUZHZnJULTExUndIbmthMGs2NW5EMklEbTFHdHlSbzNXby1sdVVBcEplNWFWcmF0dmwtMnV1elk2dTFQNXY4SE56a09TM3RiYXNPQQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Desabamento durante festa de Réveillon mata médica e deixa feridos em Salvador",
+      "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQjhucmVvODNNNVpBTnRGTUNWc3laNmNVbkJjNjVSUW5RVWVHbWRVZmt6WEdGdnl3NWJETkVDOE9Bdm84akNFa2phOHd1Qm8xNHFGTzN1bXk5Y2hla01oUzhlLUZFNzA3bTRreDhwOEFrWjFzWE9OSjVqWHJZSG5zdEdTdGMzc21VRlNVZlM5SGZjd0JCeGRGdmtHR003c1JhUWdTQVQtUGtXWjdlZW9rMWFoVUdOd1o3eThRNnhzNkdEcFFWVXhqLQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV0pBVTBtTHlXQWtsMGJuYzd3d3huUDRfVnNnTjFsWWo5eUFxWnpaZFBSeE5PaDVyVnRRTEt0NEIxZUt6NFJOZzdMZVZ6eU9uOHREaHhhN1JHQVVnTC1iQzFCZG1SeGRYcEk1ZFBHaFJndkdoWW53SHhFUGVSa21TLXdCeGVoZnJiYzNubG5lRkMwRXpCMFRlRGFUd0FxbUYyckZLeHZpMEEzN0dFM2NfSlBhSnpBdHJ3TkFNeU5sUU5PMzg?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "China diz que retaliará EUA após proibição de carros chineses",
+      "fonte": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUhSWnFySmxibzRheDFXZWF4UFdXZEZwcTBwUnNRV0tUWUtMcVFVU3gwaEFzN25XY2FZYnBDZEFOcEpIdnFGWVRiNWtLb2VUY2pZOXpMbDRHNTdIT0c0OWIyUC1VT0VKVURGQzg2TGI3NTlidndBM3N0MkJTU3ZRWVFBcnRnOVI5Wi1Qd1l5aWh0N1FzWW5UT2ZWelpSRW95ZlZoNg?oc=5"
     },
     {
       "cat": "brasil",
+      "titulo": "Apostas do Amazonas são premiadas na Mega da Virada; veja cidades e valores",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVDdRNWtncFlxRW9fU0p6dDVUQV9pWUdKcl96bWFCSFAzazVXX1liT0I1UzhlYzFSSjBZLUFieElqMUpRdThNRnNETXJCQVRoT0lxNXNEMS1VQVRQOUNwSmJYWW1fYWZDSmRNSm9rNG5JVHQza0NBTkFsYkIxMXhpLUZRQ2dJVktaNWFReTBWT1N4NDBDZHJoZHJHMGpYN2RkU1RuVm9zYldSQno4eWZFVGszNVVYelRoSVAyemVCU2IyZDd0WGQxblAwMy3SAdsBQVVfeXFMT3Y2RHRJRWRJY2FFbEJqUlNNUklISnk4UXBBVXBLMVpPZW1iV1V3TVVyMVRqSTQyOXBIUE5MYVdVZEt1TGpRQTNPMkc5WVNPQVhvYW5JVDQzSVI1SjhfM3QzNmpFWExuNEJPcVlqUzZueFdtZ3hYOGtQNlVQSWo1MTY1a2dOTHAyMGVubFVHSzlRbzlzZW9ScnJ3aW1lREVTY1hTSWRvWmNSWkNpRGNhQXFPT3Y0cVA3ckV0RkNrVmpEQjJPdGtxeHJ0RzJnZDVvOXhzUUw1Q0hna2o0?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Sobe para 13 o número de feridos em desabamento que matou médica durante festa de Réveillon na Bahia",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSHVMTWMyLWJmbGlRcHNScWhvUlE1d0s4UXRzVnd5RlJORlg0UTFSLThFX1dGUVI1dlAwa2NlbFRDdDVHYnBnTko2Q0JrcHF0RG0yS0lQbE5iU0pvT3FGMzUwa3pjTS0zNGwwQjc4NUV1VkJvQ0xKaWVzV0ZrY1hrUG9WSGN1M28xVkpvemVibVJsd2lVUHpISEhodWpUWHZvcmVZTFNMamNoSEFWVjFlcXNkZkYtNG9CMjB1VkYtc0Jmd2oxdWQwWjlRbXJ5TGQzbUVfbld0a1NYU0tMekHSAewBQVVfeXFMTU1FeDBvTWVSOG9valJiTEpSaWVpc3BsUVR2ME1nZGtyWDlUZXk1dUExekR2Uk93cE5KUktydWJkWkF5OURYRC05SGIweld4Y3dlSWtZdnE1SXNSVVN1QkJudnZMY3ZnQWpYdFRHSkNOYlpacncxcXlMcXphUkhfdkwwSWVfbU5uOFRPRnpzbnd5YjdzQW0xRTQ4Ukc0Q2c1Z2txU2g2dFBMQVA0RjJub0JVZUVnZE9uX2tHSTc2QjZKWERYZ0NTX0ZvSV9PLVRMblRzZFktUlAxcGtHeUFrQ2swQWRvNWk4SWF1THA?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdnJZd3plUm5acHh3eG0wajA2dXVMOW1xUHRibU82M3JOYk5TVjJMdEoydl9uYXRFTUU5MkxjTGhqbFo5a0FKQy1XX1VDdXBJZEVhN0R5NXFaTDhNQjlSWU1EMTNCN21oOHRKS3otVmdCWHgtaFdVZVZlVUJodWRxYnRlRG1Za3h4NEI3ckpBSnBpamZ3MTQwVWNIZTJ2THdTWE1kWUE2SVhBSEUyVFM5eGJuZXRHSXlUa1FJRjhXN1Z2aGRjRVZJYlRVY2dkSUttZTRyZFAyeWw2UdIB6AFBVV95cUxNd2R0R2xISzlfaUtPQ2JrSGRIRmE5TXNHQTJfUEFUX1RnT1NRODhfU3RULWhIbzdpMFMyOE1jbU5ldHhRNVN3dVI3UHlCNWNmcTV3bzZRbzllSzhrMnNkZ0lHVDV4enJQX2JnOGxhaGFtaDBHcTFSTUt0X09yZk5aTURDTW1hZjdFNktJb1VRN0pRTy0tb0NJU1hjb3ZDRklKX3l0ZEdtZ05SazcweGk5XzVOemxiOERVYkJwZ3pjZnZocDd1M3JMVWYzdmJGRFZLeWxBOE5fbFRDelhET1ZiNkNjcFlIS05r?oc=5"
+    },
+    {
+      "cat": "politica",
       "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
       "fonte": "G1",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Entenda quais serão os desafios de Lula no quarto mandato",
+      "titulo": "Análise: Vetos à LDO reacendem disputa pelo Orçamento de 2027",
       "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1hPRl80UHd4a2pldjNOMXMtNTA0MFhXQTVsbWJyZlF3a3Ribi1CU2s1VWZieERiRklnNEhiOW5mTXpwOXdCYlJkTktvN2xpazNJdGZSNDFMVy0tZmx2MGVkRy1DRFhOTEhPYnVmTmJZYTJjcGU2RVFad3A4UVJ3SEJicmtYQllzbmhJYWZPX093NlpIeXAzOVRQZDg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajlzODNIeThkbkVSVU5HaEc4RU9DemJCMUotaHRzSDlqNEV5cG5nVlpLaEtOTlN5b004SWVvdGdjSXBzNUxFRzVObXBqLTJvOUwtdlVuOXZKY1RYSS1BUmM0MEpYUXd4aFZ5QklER0Jsd1AtekhmYTVSaUdFUDhGdnpjNEo2dGphMVNHUWRhWmllOGswNjBqYS00Ui1takFQVHJuWGU5R0tyTlFvb2ZHM0RmTTk2WkhyakI0SQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Posse de Lula 2027: horários, programação e quem são os ministros negros do novo mandato",
-      "fonte": "Alma Preta Jornalismo",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUklKYmpLcVRJaVpwZjdEYmdUMU1PaFRTQ0dlb295OVRvdzB6N1U0V2duUDNvMEZjSDFPOUlreld6QWNKVHJnWFZHVVJWbnRUZU9kSnVuNHVnTTNMektLQ3RVbFlDN25RZVZTTW5UMXZTWEtrcTlMZHpNamN2NzdHWDlXY05DZExiOWJXandpTjdJQQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula é reeleito e conquista quarto mandato na presidência",
-      "fonte": "Migalhas",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2NuSkluV2ZJbFFMSXQ1SzlrSzRMRXB1bzI2MFpCN0pFNXpCVkdVbXBGNDYxSFp3Rlh5bzFjYUthNFlXckJ5Q3FUVmRDU2lHY1NyQWtyQ0ZtNkpvYW5oNW14WlNIWVVOZXJ6djUwTTdGaFdObjJWZ0ozNTRYcVprWFE1cE5hMFlNXy04MFNUdko1WDZtWk5la0U0X3FSQktCRkE?oc=5"
+      "titulo": "Lula sanciona LDO e veta poupar Judiciário e Congresso de ajuste extra",
+      "fonte": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDRDWUtleERtcDhIS1ZzVXhXX1lwUHFhRlBUS0JOWGhONFl0MXJfcjVCMkZfdlM2Z19OSkJQa05JM1lRN1JjWWZkcTVrUTdjVnIwNTZjY3BCdHROVS1TbzQ1OFE0bF82VjhWMy03bExPY2FwVUIzNUtoNnIxanA1SWk5NmJiSHdRdENfa0Q1RHpBT0ZNWGt6UHdrN0xwVUdFMWF2THVMQVZZSXZlNnMtQlFJRWh3QkdlUzNfZzBkZTZjUWo0UmZBMjNST1dYWk81SVhWeExYMA?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -359,9 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Futuro ministro da Integração, Pedro Lucas apoiou Flávio Bolsonaro na eleição",
-      "fonte": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2s1ZVhRNFU4bUJlWkFHQjBuYWQwUFU5amNNUElGZ3VBWUdjS2RVSE9xSHZJZVZWVjZ3YjV2QkdrS0tidS01R1VtaFBhNmQtUFZaRV9nNFZScEdaY09oTTRKM0o0RFVoVjVqbXZOOWRnVGxrZC1Edk5kNDNIQ2tuZE1zaWJ6UUF0OXhzNE4yZDcwNTNiOUU2YTY0QUdYYTJybVVTeElicXkycVFxWG90Q3FRdlpJcHYxMzh2ZDNOelptcGI2TVp2ddIB1wFBVV95cUxOd2ZKaGxCcXd3NjQxaUVGYW9Ib3oxcUJGUVphclc5bzY5M0hCNnRWM3d0SEhBdWJrSGRFNmR6ZzMycXV3YVR4MTdONzB1aDFIaXZjaG5ldGNpd0pRVENGY296SGZqLW5ESlBsZmFRQk9YNThEUUFpazd3VGJCaHVidWJPX1d5aVVvMG1rcjNhemxlRGJlRGszMGlKSDcwLTltMjNvUWFITU5hN3JZQlhjMG1XMVRfS094QzcyRFVIUjd2c3hHbTJBaGF5T1hFSW95U3ZCMDR2WQ?oc=5"
+      "titulo": "Relembre o momento provável em que Lula virou a eleição pra cima de Flávio Bolsonaro",
+      "fonte": "Revista Fórum",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVJQOWxMT1dGcDQwb0xOZFFSOUF0Nk14TFlSSHJRN192cmIxa2plR0JWT1JrYlpqdmpfZC1nTVBORzZXckwwMGdIMndBSGp3RWRZWGVfbkpGNWhPZUVCdlNDUkk0QzNfejlqNGI1emlSS0FaMVBYM2l3N1JmdEpUWnNTU1kxRmpaX2xScC1qTXVaQ09ZUVhELUZyNVVCQnRpc3NNdTAxQmhiZVB6ZU83bEhHRkxNVzdGeVB0QzAxZw?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula é reeleito e conquista quarto mandato na presidência",
+      "fonte": "Migalhas",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2NuSkluV2ZJbFFMSXQ1SzlrSzRMRXB1bzI2MFpCN0pFNXpCVkdVbXBGNDYxSFp3Rlh5bzFjYUthNFlXckJ5Q3FUVmRDU2lHY1NyQWtyQ0ZtNkpvYW5oNW14WlNIWVVOZXJ6djUwTTdGaFdObjJWZ0ozNTRYcVprWFE1cE5hMFlNXy04MFNUdko1WDZtWk5la0U0X3FSQktCRkE?oc=5"
     }
   ],
   "indicadores": {
@@ -1524,10 +1536,11 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2027-01-01T14:29:45-03:00",
+    "atualizadoEm": "2027-01-01T20:44:40-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
+      "BC ipca12",
       "BC ipcam",
       "BC igpm",
       "BC poup",
@@ -1535,10 +1548,9 @@
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "10 notícias"
+      "12 notícias"
     ],
     "falhas": [
-      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
