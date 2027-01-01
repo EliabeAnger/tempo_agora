@@ -167,8 +167,8 @@
       "anterior": 168224.94,
       "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "01/01 05h26",
-      "ts": 1798792011626
+      "hora": "01/01 14h29",
+      "ts": 1798824582903
     },
     "acoes": [
       {
@@ -243,8 +243,8 @@
       {
         "sigla": "USD",
         "nome": "Dólar Americano",
-        "valor": 5.7164,
-        "var": 0.19
+        "valor": 5.7054,
+        "var": 0.0
       },
       {
         "sigla": "EUR",
@@ -253,8 +253,8 @@
         "var": 0.0
       }
     ],
-    "acoesTs": 1798792011626,
-    "moedasTs": 1798792011626,
+    "acoesTs": 1798824582903,
+    "moedasTs": 1798824582903,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,57 +305,51 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Sorteio da Mega da Virada ao vivo: veja novo horário e onde assistir",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU0pWRjJjT3ZPQ2JTa1RoZWI4NzRxbVJOR0JtT01NbkpJZG10aThYemVIUGJteFlsdGd4VDdVN0ZyVnNZUzkzUHR5MVRVdVdFRXVwczRTLVBYTy1ieEE3eHpsbm81eU5fWkU4WHlsYmF5ODZaMnJPeDFMN2h3SUdycmtjTmpMNEsydmx4MGZXcmx3Y1lQYXVpVVN6blFZNnIyLTR3d09XeGstYTlNQUVGa0dNN2JybE94Z2E2TWpUdTNGN1lSMGFVTXBXVUViSFdpSmxrTw?oc=5"
+      "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVZEQXlNTFN3T3Q0OEF5S3E3dTVlSzREQTU4WnlFZ1hhSl9xVHJ6dVlXcDU3SW1hUENMU1pxZlAybFVvRUNMMjc3Z1ItTExqaGEwbW5PM3ptdTJWVndFXzBZT0xBME03M0ZUOFNIYkhNQ2l6dElXMTgyNmN6RjFuSTd5RkI3YmJCdG1ENy10MkpGR3F4Z3FwTEJB0gGoAUFVX3lxTE5IaTRjMldTY1h5cEhSbDlTRHFKMGpxel96Slg2cFhrMklkdTJFSjJlNDBmeWJ4NzFEYXpqVzdlZ0M4NjdRRHBHekdiUTdZRVJhYmdURXgzOXF1c25EeUZFN1lFTTdSSUlsZHlXWVdtdXpselZxWVFTNjEwOGVOMENwX3ZVdVNvb1VNeVdwUFNrUUpCV3FQcWd2RXVEanJXVjJ2Z0VKdHNvNQ?oc=5"
     },
     {
       "cat": "economia",
-      "titulo": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORHVTMGlkQlZvT0ViTS0tN3J5XzV1Mmc2cno3TkZ3Q1JKMHBtenh2eVE3TThZZlBnQmdUeld1Z0pKbXpxLWk3bmNqMmVhWndVVnVzYktRRU8zcm5yalNRNXhwTWM0SERTMkVwc2diWnhNdDBQUVgxOHhpWFVGQWYzYzVDMVBWdDdqME16c1cyZ0dKdWhnWk03Q1ItMlZhaTlpb2c3T0F5NFlfTzBZc3hHQW02dTN2Ums3Y0J3UzVsSW85LXhrbkV0VVFnWElFV19XV2lPb0ZB0gHkAUFVX3lxTE1iZE1vV1ozWndVZ3lGV0JGaHpGUTUwSVhSZ2ZEeFhfTUtYRW11Y090SHJZaGpYRWVTSDNsdHBwa3M5M3VHd0I4dkppaENtRUxoRk5RbjRCZ3RKa2VJYkI4QmZGakFubmtxdUJjazlYa1ZqQ3dzaUNwdDRhVDFsZk5lOXpITDFEUU1WVFYtcHFZWnZBWXJfRzJDXzVFT2lBTGh5M0lJa0UxQjcwbTJha0hhQWpKSVhpUm5fU0psS0NkQjQwdFBSNDR0MElvdnM3cDMwUVNZeWl6STdfbnV3T3N1YUxTUg?oc=5"
-    },
-    {
-      "cat": "economia",
-      "titulo": "Simples Nacional muda em 2027: veja as novas regras para empresas",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2xhM2xSZ2JVWlRDaWJ6ODV5cVpiNS1JanFYUVNPeXk5WERVM0prb1NXU0pEbHZtVDgzdElUOXBwalB1d2w1MEg3cFEtek9yeFZ5cTJzZTBuUGZmalR2MDVoUXUtTk10OWVWZ2Z5U0NWQWZ2OENBY1RKd3pIUVJkNENnYncxX2IzNnY2UlhyNDE2N29MSVHSAaQBQVVfeXFMTlBaMjVnRjY3Rm02ZTNZQ2dvVjBla0d0YnBzM3hyNm1VWkRwMklnX092amxCZkpXdFBtazZXNEZ2aHJmdzhsdnNjd25RTmNSeU5jTVFlTVN6SEFTNlFsVXVQbnZRVEVJajJ0LWhwUHF5VHIxdFFybDNGclJ2VkdDWUJUQUdaMThfYW85cjZtWVRvbUp0cXFSaERZRWppM1NUc2s3aXo?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Mega da Virada 2026: onde assistir ao sorteio ao vivo?",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVktwQldrSXBBLVNDS0dva1l6S3lhNHEyOE1WdUstUXAxdjl6TWZFSXAwS1RWdFFJaDhUSUJDaDVCcngxVlNZcE9Yay0zWDFpY2o0UmFBem9CNG9seEk4Zkl0Mmx2cXZISVFYazh5ZGNab0ZsRlB5TGtZemJ0QWV1M2R2WFBQTnNJamdKNzlzMG9yWGVKY0prcXhlV3BiakpSWFhJYlVQQ1laMHPSAboBQVVfeXFMUHZRMWw1Q0djcWZuOVlXUXlKdzBTU3BmMXZyTXh3eTVuWnpfejYwNTd3TTBHM1cyMHR2eC1jSE1fUTNRNWk1dktnY3JKV1RYV3lkQlN0bmhaVjdEaDNxdFJNQzMyTUhNRGtXVGFDVXlsSi1IeVhBR0Z2dFptTG5JMmxobjFZcC1ielRVZHgzdkp5STNyZVUtYXF2aGVVaFRVQUhXUV9UTy1XNnlhOHd2QUxhRDlUMGFyVVpn?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Posse de Lula diz o que o governo quer ser: fomos de Raoni a Roger Waters",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6TURKX284NFM1SW41OU13U1poUFRoYnBXWVpEbWsxTW9RUk1vMV95V3ZHWGhHWWQ5bTgwYXh3S3Q3SGlkb2JuSU1kVERnX2dVU2FDcGFJVVk2aFFQZldkZmxlMW5fWWNCTEVPTU1zVi1iSzJnU1o5cmhkSVVCd9IBgwFBVV95cUxOYTlFUVE5M2JKelhpUDgybjJQWDFGMmJLV2RpNXdvN1dWZE91d005NWl1dXhrM3BQcG11UTBWM3B0RGQ0UVVzU21PWjNHbERZOURhRHRTLVVNQjNkSUhkbVdqS1hoQWhELUhZbExua2tlN3hyeTJ4MnR3Y21MZVd0SFhnQQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Governo do Pará desmente Lula sobre férias de bombeiros em meio a incêndios",
-      "fonte": "O Antagonista",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTZwWXFRUGlIcGVYM2pWMEY3RlcySXZ1LVlISzRTUXp2emVQOUozbEl6bzZ3S2ROVTJ1Q3Nnazd5dkFpMm93MGhsdC1TdVNMMS0tY0lld2NCM3kwTjBBT25DMC14R193Y0VTTDdvcU40LWQtMWZhd0VkOVdiZ0JuMzJzdEZXS1ZjbUNMNGJoMmRfMkVOZ2xrRGEtSmI3OXA3VUZBWTRqdkRLUGE2Z0Zxaw?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Receio de 'boiada' e melhor relação com Congresso: entenda as reações à decisão de Lula de deixar Marina fora do governo",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2J4Zk51QXBYck9COS1XUmNyWFAxNU1jbXVTSnlhTGNraHBVSXFYS3huN1BqQk9XTFE4UjFJcXJzd24xVnpDeUpYbDU3NmphOTVqcXpaQ3ljM3JnSENUcHI0OWRJUmJGc2tqeTFCS1d1bVhvV3UwYWlTNlJEOFM4RjFYNGZUQ2NyNzQ5Nk0wdjBFczBUbGNOVmprTk1OeW02OEdRSHJYNUpYZlBJSm5kRUxjT2lpSEptLUxmakRYUUZ1NTVDeUpENkRzZlRTUFdKOVFDbGFkZExOVC1QQmNzV3Nudi1RMkFURGczdGI2aFZ0Ml9YWDRRVjB6cGs0NWcwSXR0aHlBSdIBlgJBVV95cUxQemNIcUVSdzBnd2VBazI0WlgyOUdfVkFiVU00SXB3M0EtV3ZMeXRBdllmYmdVLXZhXy1nY1NOakZrVjF5WkVYM3pJN1c4ZWVBV21na0pPNHpRMjl5eEViUE5pLXFSV0gwRWt2S2ZLXy16WTdCRFhJOFg1dzcwQVhxMHk2RHdBY0kyc1F1QVc4UDJMUWNKS1hRQUc2WHlwMnFpSW5GUkxXUTM5X3V6QnFVSWRCRDdHc0dNNFpkVzBZazI2MHd1TzJkdmNzSkRKa0Z5eXV1SWNzT2U0ekxWRnZMcElfdTNxZGRKVUhfSlBfS05xUVVxSEJrRDNOSGs5OHdieGVocGd6SzlES0lqREtRWTdvRmtmdw?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Relembre dez bate-bocas polêmicos da política brasileira em 2026",
-      "fonte": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaThseU9iekkwVl8zYU5kUWNpT0w0VXFqUmVvTzQ2OHpITFhVUHF0NHEtYy1rN0F0NzlXRnpxN0htSjJHZDJXR2Z1Um5uNHdBTEJRQ0YtM0VQMXdzRV81NUdjd3BaOU1UMUlaWlBYcWZEZ1ljRUdvTGVXc1JHVUVZT3JoVEd4SmlpTFQwWklRUTBTaXVKM3RkYTltNFRIa1BSVkt0U0FHUGhNbTZJS0EzdU9zS0M?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
+      "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
       "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUJ6NmMzZG1sS3Z3cTg1dlRtV0M4OW1hYUR6enlpU3hSM2FIOFhoa2ZUTmZYQVdHd01fQzVuSnFOMmx6VkhhQmJyUmtUdzRGUTNiaDY4ekRXbnJldWNmQkIzaGl4S2pxNE1hTDU5dFQxYkdmTWRTN0lMcDhGMG9RX1Jmc2ZhTVA0MmJoRHFwVHRpdGNVWVRSczVIYkZ4RUVNU1R5c1dfQVlaVnRBS0o4bWxYM0lNODNrQ19vTWlUNm1xZ0t1QnJ2cHBZblpzUzk2aldsV1NXbTZ6WEowNWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRzhTSVJEODNDaThkZEdPMThvVXcxMkNYdVpqMFBTQ2NRQ3Nzb2FHLU5UZ205WU12UVB1NDkyNUo2SmRLTmJjMENya3o3TUxNWExrNHhYZ1UzSjcwMDdELXIweFhJYXhFendhOHl5Z09zaW1MWTRrekFMVFlkZFk5dlRqVDZlYl9MbVBzUmJXR1hFUkhOUXpEeVplU3Blc1JkZTVYa0l1b2RfRlFSWl9xbGFLRHdGelRITjROcldrZXN4TGhjTm9HRnc2MmtFTzVL?oc=5"
+    },
+    {
+      "cat": "economia",
+      "titulo": "Opinião - Bráulio Borges: Seis meses para arrumar a casa",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOck0tNHJOTVZKRVBhckxhWm55d2NtLVgxMnYtWDYydm5QNVZqa0ljdHhHRTByaHYwNVJEaXdTLU9yeGtSOFRQUTNZSUp0Qi03aUNHZUZHZnJULTExUndIbmthMGs2NW5EMklEbTFHdHlSbzNXby1sdVVBcEplNWFWcmF0dmwtMnV1elk2dTFQNXY4SE56a09TM3RiYXNPQQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Desabamento durante festa de Réveillon mata médica e deixa feridos em Salvador",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQjhucmVvODNNNVpBTnRGTUNWc3laNmNVbkJjNjVSUW5RVWVHbWRVZmt6WEdGdnl3NWJETkVDOE9Bdm84akNFa2phOHd1Qm8xNHFGTzN1bXk5Y2hla01oUzhlLUZFNzA3bTRreDhwOEFrWjFzWE9OSjVqWHJZSG5zdEdTdGMzc21VRlNVZlM5SGZjd0JCeGRGdmtHR003c1JhUWdTQVQtUGtXWjdlZW9rMWFoVUdOd1o3eThRNnhzNkdEcFFWVXhqLQ?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Entenda quais serão os desafios de Lula no quarto mandato",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1hPRl80UHd4a2pldjNOMXMtNTA0MFhXQTVsbWJyZlF3a3Ribi1CU2s1VWZieERiRklnNEhiOW5mTXpwOXdCYlJkTktvN2xpazNJdGZSNDFMVy0tZmx2MGVkRy1DRFhOTEhPYnVmTmJZYTJjcGU2RVFad3A4UVJ3SEJicmtYQllzbmhJYWZPX093NlpIeXAzOVRQZDg?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Posse de Lula 2027: horários, programação e quem são os ministros negros do novo mandato",
+      "fonte": "Alma Preta Jornalismo",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUklKYmpLcVRJaVpwZjdEYmdUMU1PaFRTQ0dlb295OVRvdzB6N1U0V2duUDNvMEZjSDFPOUlreld6QWNKVHJnWFZHVVJWbnRUZU9kSnVuNHVnTTNMektLQ3RVbFlDN25RZVZTTW5UMXZTWEtrcTlMZHpNamN2NzdHWDlXY05DZExiOWJXandpTjdJQQ?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Lula é reeleito e conquista quarto mandato na presidência",
+      "fonte": "Migalhas",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2NuSkluV2ZJbFFMSXQ1SzlrSzRMRXB1bzI2MFpCN0pFNXpCVkdVbXBGNDYxSFp3Rlh5bzFjYUthNFlXckJ5Q3FUVmRDU2lHY1NyQWtyQ0ZtNkpvYW5oNW14WlNIWVVOZXJ6djUwTTdGaFdObjJWZ0ozNTRYcVprWFE1cE5hMFlNXy04MFNUdko1WDZtWk5la0U0X3FSQktCRkE?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -365,15 +359,9 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Da virada de Lula à força de MS, eleição redesenhou tabuleiro político nacional",
-      "fonte": "Campo Grande News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnc3STJISTh6VURfOWtzZENmRTRpWnBBTS1vR0RGREZuLUVNUW9jSGFzbmQ1aE5QVEJkTngzSDVmZklCMEJVSmZjOE16aDVocC1rclplRDE1SGFWOFdLN1pvcG9QZXQwVDBvT21HY2lYUzVhd252RWRaZnZNdkJONG5ndGtPUE9IcVJHcVB4aVUyMFV1VjEycnRReVF2V1RqaEtsbUpMV1R2VUZRcFl4OXJHbS1ocEZ3UWFZbUgzWQ?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula confirma Pedro Lucas Fernandes como ministro da Integração e do Desenvolvimento Regional",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdGtzS09welpoblpibUF1MldUVHdDaWZjM3VnTTZPaXNrTk5xSDNNRFVka1p6MTZxRlR5RHU0ZHdjZ0ljcFRJOEFINmRralB6MjI1aDFmNXo4WjRXU0syd04tenhQUktTUVdoR25DLWN5TkZ3MWhxNVdwRVdVa2tXVXlRY2REVUlDWGJidmdnUnZ0aTRQamk0OGxydEI5RFZ2aVJyNlNNbkhqcnhlY3lzX1F6ZVV1U1NUTDRnRU90WGpwNm1nMHkxaENCVlJwci1qN0Qzb2k2aDlmY1NuendHRDRUeXFFaFJHbmJDMXlMVjFFTVh1ckJzWTlkVmE0MEVE0gGPAkFVX3lxTE5jVDFSTHF5VHFSY01vMXM1TXF3X0NXZkNnVXRMZU5XYktSb1FwNlRZVUN2WkNSMDF2TU9yZm9Ta2NHcEJFd2Ezc3lkWnV4ZDd0Rmpyd29yWGxYQjY1VXJqRTE5Vm5sNFI1RFBUWUUtZUxzbkEwV01nZlpfWllRNjNIY0ppTGwyc1RPYlJCTGlaODZmWXJSNkRFOFpKZGZ0R1FyOWRzOTNkRUt5ZEJzRUhmRThscWI5N0p2Rl9DQ2dVWjU4M0hJNUpEZlNNTVBFNll1MjZCdVlWVnNnbUlBREl1OC1DRjYxV3Zucm1tN0I1ZHVJZ2RENFRyUHJfdnF5OGJLNDFOaVZZVkFLNVJ2Qm8?oc=5"
+      "titulo": "Futuro ministro da Integração, Pedro Lucas apoiou Flávio Bolsonaro na eleição",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2s1ZVhRNFU4bUJlWkFHQjBuYWQwUFU5amNNUElGZ3VBWUdjS2RVSE9xSHZJZVZWVjZ3YjV2QkdrS0tidS01R1VtaFBhNmQtUFZaRV9nNFZScEdaY09oTTRKM0o0RFVoVjVqbXZOOWRnVGxrZC1Edk5kNDNIQ2tuZE1zaWJ6UUF0OXhzNE4yZDcwNTNiOUU2YTY0QUdYYTJybVVTeElicXkycVFxWG90Q3FRdlpJcHYxMzh2ZDNOelptcGI2TVp2ddIB1wFBVV95cUxOd2ZKaGxCcXd3NjQxaUVGYW9Ib3oxcUJGUVphclc5bzY5M0hCNnRWM3d0SEhBdWJrSGRFNmR6ZzMycXV3YVR4MTdONzB1aDFIaXZjaG5ldGNpd0pRVENGY296SGZqLW5ESlBsZmFRQk9YNThEUUFpazd3VGJCaHVidWJPX1d5aVVvMG1rcjNhemxlRGJlRGszMGlKSDcwLTltMjNvUWFITU5hN3JZQlhjMG1XMVRfS094QzcyRFVIUjd2c3hHbTJBaGF5T1hFSW95U3ZCMDR2WQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,21 +1524,21 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2027-01-01T05:26:53-03:00",
+    "atualizadoEm": "2027-01-01T14:29:45-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
-      "BC ipca12",
       "BC ipcam",
       "BC igpm",
+      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
       "8 de 8 ações",
-      "12 notícias"
+      "10 notícias"
     ],
     "falhas": [
-      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
+      "BC ipca12: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?fo…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
