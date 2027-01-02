@@ -167,8 +167,8 @@
       "anterior": 168224.94,
       "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "02/01 03h30",
-      "ts": 1798871442022
+      "hora": "02/01 11h34",
+      "ts": 1798900477491
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.01
       }
     ],
-    "acoesTs": 1798871442022,
-    "moedasTs": 1798871442022,
+    "acoesTs": 1798900477491,
+    "moedasTs": 1798900477491,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -311,57 +311,51 @@
     },
     {
       "cat": "economia",
+      "titulo": "Trabuco é peça-chave para valorização do real em 2027, dizem gigantes gestoras globais",
+      "fonte": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0IwRk9IeHh2czNHOGdHYmtvZGtjdVh3dnpDVFpxcHhidmRKVDBWNk9WbFAzM0pUa1R4T1VTdElpY0drQUhINFZFdHd5WXprSDFLTWpzazVXd2lSQlpYUUNUbWwwUk1MajNqQXI0WlRoUnF3bkk0NHB0eUlTdjFUWXJTMzBUTHZiek1CZlA0eUprTlRsV1RSczdUY1FKR09tLW95TzF3UEFDSG81RDI1THA4V1lLSF9YUEYyM3l3bVNyZURMcXlYNll3QkpiWVdvUExlV3JpWXkxMGozU0Mw0gHuAUFVX3lxTE1WWEFsTzFHUzhWLUlhdHVIMVlZQnVLQ2hyb2J4aUtzaV9nZk5GazVTd01DbmpfckI5Zk9UWDBLSDBoZFpEQVA3OEFjcUFQRTRDNVRsSU1mX21EZlRCcVpYeWdESmgwZ3VIRGFkUDVXZVRQMFdRS0FwNGYwY0xxVWlURzNlVzFVdElxVXlTQTFJeG9pdkI2azhxS0s5MnhKYkppR3I0S1dIc24tVnQyQnZKOXNpSmFseGtZM0tzSWdyTUFscHFmUWoxYkFvM1RvY01kRXo1LWFSVFp2SVdJWEhkMWp6SUJSVW82MER1UGc?oc=5"
+    },
+    {
+      "cat": "economia",
       "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
       "fonte": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV0pBVTBtTHlXQWtsMGJuYzd3d3huUDRfVnNnTjFsWWo5eUFxWnpaZFBSeE5PaDVyVnRRTEt0NEIxZUt6NFJOZzdMZVZ6eU9uOHREaHhhN1JHQVVnTC1iQzFCZG1SeGRYcEk1ZFBHaFJndkdoWW53SHhFUGVSa21TLXdCeGVoZnJiYzNubG5lRkMwRXpCMFRlRGFUd0FxbUYyckZLeHZpMEEzN0dFM2NfSlBhSnpBdHJ3TkFNeU5sUU5PMzg?oc=5"
     },
     {
-      "cat": "economia",
-      "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaXJmZTRSQkdFVzBoOGl2ZThDcHlKUmZ6d0REQU5MSHhPeUR5ZC1TNng1YkNwQVgzXzBiNHdUSmlLMUh1Rm5PU0RORGZsMUU3WmhKYTRBa1gwRkRFWDZHbU5xY3JnR2dhUFlzTXhTWFpiYUF3YVptREQ3ME44Nlo1a2pjbU96UXJZSDdQWkFib2s5YnRVUkQxbFliQ2JxcWV6N2hEcF9SV2g5UUFVT0llekZvbWxEWkNxakdzX2VZNzQ4QkxtdERUV2Vn?oc=5"
-    },
-    {
       "cat": "brasil",
-      "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXo2WnVGQ1lJc0hQRmZkSnY0ajRTbFo1aFRBb2NuWFlEcV83anJ4S0pxaXk1Z3hydlRZd0s4TXM3cUdNUkJ5S0RHU2hWdjJtYzc1U042QXlzejgxUHU1UGtMYlpjbVBWRkVFYWt4Q1c0a2xsbEJjYnJxbkpESUJvN0dlM0pxVEZtTVBEUmNGZnBlMk83dFR6VWhVZzlBQW1FS1p3ZnhrcThDaWdGTUpYVEpmYmV2TThkS2U4dlQxWmFEdw?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
-      "fonte": "Terra",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYnczdU9VYTVndDZjMXB6LTU2RWZqWVcxSkpJWndsYzBISFFBM3lUTXFkVFNXMXItbHBQVWVINVFCZEhUTHFwR2R0UllnRURFeEMwc0ZPV29qdjZBRVJMVGF4R0w0WXNDdVNhQTZHLXNkaEh2WlVFeTRqckxIMU1uOHZhSGRoNzlfc2ptajE5NElDbU9KRXRjT2doOHUzdnVSby1ZWUFGMDUxclhzZHdrX1Nlc1dobGtPcGdndTNJelJqOVViU1dvYkxmSzhmR1dzajZCSGsxeGtEcGI2VjVFSFdPQjExZUl5VGhWMnlBZThwQQ?oc=5"
-    },
-    {
-      "cat": "brasil",
-      "titulo": "Veja quem são os novos secretários regionais de Fortaleza",
-      "fonte": "O POVO",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVY0eGd4Q1NZNTRmRGoyWGUtbXk0RllXMFgzWEd2dExxZFRGV1IxZkE5UlVPNm9fUFc5dzRRMUZnRk5WVzRpNWZqc3Utbzdyb0lsWHAtSnJHaE9vb2tNMXR5S0hodWtQM0kxLVVuT2t0anI3eGZlQkV1SWo4aXYyNlZ3Nkh1cVp0V3FjTWE1eDF4aXRhN0FyWXQwQ3R6M3Fla21VVFlUR0FfcUNONjN0STY3V1JRRVU?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor é recorde",
+      "titulo": "'Ouvi barulho de algo quebrando', conta neurocirurgiã atingida durante desabamento em festa de réveillon em Salvador",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbDh2UnhkTXZrQ3AweW5hXzF0bGRWbEI3ZU1ZSkNRYW15S2o1a29TWGJUaXFpTUZnWlZtN2F4YzYzOHdKaUhpMnoyXzFRTWtnTnZxdGtTeVpuYzdNNjlZdzA1M0RRTUNiTldzN1FSTUlhMGVSbk83WHdnREl3ZnNLOTJKSk9sUk81YXM2TVoyYmNCTmYwRlNDMnlkUzN3NmFIRm9nMXdIZS1uc2NHY0c4SVZIa2lvZ0l6ZUVLbzNxZEEtZ1ZHYU9tUndn0gHYAUFVX3lxTE1zWEltbGtiLVdqTV9LVk9ENUxWdXY3VTFvbTJmR1MzOGlDcVQ1RHhieGFiajFXem1zd3V6c0c5Mms3aS1JV2U2Q0tEc2RvckFjUHdWYmJ5MWNlekpXMmxTd2liVzdyMmlnby0tOHJRSnRsak4xRmg5RXBmVVEzNy01cnhTSEVITUF5X1V4Vmo0YTlFel9uckZoYW5CWGFEc21FSVRLcW8xMlQxSUJ5SDlPNEl1VE45MkpaMGU2YU9zR2Q4V0dFQ0pzaC11MWVzNkN0d0NzMUViLQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYjl0RWVpYXhUR01HbS1CbDhxZFZPNnctZzhaTHlHSmd0OXNpVXJIYzkycEtoenh3bzRqUThORnJONVZ5SVRTTTVCWmdPS004N2tvME1CdHZSa2NJQjBMMHZ5VzUyMWF0TVBkc2lIeTVocEJjUnhyejlycEV1TEgtWkRqX0pYOWZQNE1XbWlKMUxDa0Z6SkxRS2FtWGphS3ptYkgxVk5HeldEZ1F0S0IyYlhsTzBPeHZtNERhREE4aGFPWWc2MGZkVTBqSWY4UHlwVEpNN25FRXFRS1hT0gHrAUFVX3lxTFBHS0xZQmFPRDhSdjhrWG0zN0ltZFZ1c29SVV9UZllTVnd1UUd5SEZUQml2MWhySVQ2Y1kzZWJxalUwNEF4RXp0c3Fua0trdzhlTWRrZWNZMlFnN0kySGNfUU5BN19nc05KeFQ1OGQteE9FSUxvWVJZVHAxUUhFZ3lMNmJTRU1BY3ZETTB6djZnVzRRUjlob3N5MGE4U3FBSjRFUG53TjhIQmlNWm8wbHBJUHRuVk5TRFBVbkVDbDZTeFZGVENVd0lkZHJoMkFRUmJRV2FMWWhrQzlPdzNEV0hfQ1lXZVlZYmQtcEE?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Apagão no Rio: cidade ainda tem mais de 30 mil imóveis sem luz; mais um bueiro explode em Copacabana",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORTdWQVZYYXVQZ213eHJPOUxkbE9pZ1NzTDRZWTFId2dQQ0RrcDdvVjhQSWJYMGdab2NpbWh3QUU0ekhKTXd6eDRqT1k5MW00bzQ4ZEt6cWpMb21GeGpIQTN5ZTc5TVBMWnJFSTIxYS1yZDVCZW9RbGN6eVJIcTJYZmVKTjJDTDhVSkx1YnVmYlkydkZTNGUyUmMwcDJzZW1fMkxkZHU3cENpc2dfRll0QVJZTzlGeU1tUXFGWHRtV0JqTXduQWpQeFdLRDNDSlNscl9idExFeXJXeUlPSkpkanN3SklhR3PSAfYBQVVfeXFMTjAwLVZrRTc5N2hJeEJITlVFWVU4eGpubmlYRjNhaGYyNEZEcFRVWlRhZW9QRnZ3LTZkWDhscVkwVEw1cWJsczEwZDVPTG5VQ0RDbE9RU2VqaGpVMDQ2d0tubGZBTHN3cEVfTTh0VU9xU3ZlY20wbmhJZGswMHVyOGZ5NElKVVNDb0lraUZrMjhLMzgxODJieTY3bTBNNWFoTVFrcXVLbGhkN3Q4clZ0UWM1V2VvTVpfYmxvVTJGUENabUVIcTlLS3k0UTVxcExCSWVGUEhPRThOTHlBaUwwOFpsQ05BaDhLMFdBZXhtazU0NWJ1UUdB?oc=5"
+    },
+    {
+      "cat": "brasil",
+      "titulo": "Três dias após tempestade com duas mortes, mais de 80 mil imóveis seguem sem luz no RS",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGw5dU43clFpZjNSREstODJhU3YzMkhHdG5ZWV9uX0JZVDd2clZPZnNnREdGLWZjcHRBS0paQURBWmxNUUM5UVBrSGhoQ1JWVFN3YTJ5QVNNVHpwXzJybWItelM5TF9aWXQ0ZU5OX2psNHNKS0kwY0l3MG53YW1vQ1NESDRTNTdEelppRDBGVGl0LXNJdFlxU2FlbUIya2FlTWlCMXJla1ZhSEZ5QjliVmdicll2UdIBxAFBVV95cUxNX0tfTTVyekNMWHZ3dVI2dGNUUTEzZ1lPUUl1RVA5MWdsN2tjSk05OWFFaGxJbnk3SW9wRWNyOXVjTnNSUGgxOW00dGdTWmdhWUt4b2oyM05WWGVMMUFvd0plYnpnUjJ1Zi0yNXgzam5YLS0wTUxHTXVpd3dVOVBIdTYxTmtxOVhmVkczUWx1QjljZnRzSUdZaTZVMlJGQ2sxSVRhdEtVY0w0eDZ2bDN3MDJDcWRUUHFscUtNNkFOdFlleFN4?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Governo paga recorde de R$ 46,1 bi em emendas parlamentares",
+      "titulo": "Lula mira apoio da maioria na Câmara e no Senado ao distribuir ministérios entre partidos",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVRsVndjVlJpdFlKQzZVd2dLak9tTF9raHhKWVY0bHVGMGF0TVVlZ2loX3VOcHY1azZha2pJOVp0S3ZOZDBET3J0NEV3V0NWVGdhZWx3U3dHMGhxUkFwNExHODRZaTFRWVRrdTYxSV9BTHh4bnJOb3Z4dW9kZHJ1ZFBVLXhxY2NrMTRfU2dweTg0TndwZkFYenpodnMzSi1WZ1BzMWZDRTQteFR4dUsyb3FOU0VNZU81NUtaX0RTT0dXV3RfaUNN?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Lula veta regra que poupava Congresso e Judiciário de cortes para cumprir meta fiscal; veja outras medidas",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRkJFeWVhSVFjRmd4d1BPMnhhb2RsNUUtQkVFNk9kaU5kRzhSUTNCQkpiWEljOHQwVjVFc1Jpa1lwM2FDanN0ZmJMak1LRElPMnlhbGEtVmFIOUVvLVBuRl9oUHNqNTBkdnJCS2RMOTVBb3o1R2I0OGJPSmloY3lzN3FLMnl2eTluY1BFMWRndFRfVE5Ib083allaVFlwc1U2ZUtzVElKTHllYy1WU0tfRVJXckNYRUlZSFdISHdXWWNQY3NpeWcwRkMwR3ZrN1Z3NlZwSTJCUG4wTHU0dk9JcmtOT21EcTVVNU1pUDlwQVgybkF5c05j0gGGAkFVX3lxTFBmREM5RldWY2VQSXpkRWFBRFdyMVphX1JhMS1HQUozcXFrRlVmYWpXajlOa1RrUTRhWjFBNTdCLXVQa0xFeTFOMG42LWZrenlyUlhWTW1scEo0bTZBQVJ5TlNOeHRNMEV0WUw3aDYwQTdadVRaLW1xY2JOc0V2cEdQekVmYldYNWMxbkVLeTR2SUlBMHN6WkhwcXhhLXBiVllDVW13TzFnQzlOWTFacmF1MnhTT3VGbkZ3R2VWWW90OTBDUzhPRjV2MWpPdDNZc2k4WU9kQUVaY2xCZG5ybkd1c2RYM2VqYU5xRnB1NEs4elJPbTZET3hiNm1zRlprUVJRekxFZUE?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Governo Lula negocia partido a partido para aprovar pauta no Congresso",
       "fonte": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzY2cDh0YnJIODRBMHdYakp4dDBidDJIZlNKY0JQejdpc3RtWUNkdlpkNUJGQURYLTFsb0ZEQVBNaUtPVE1iQUdEeEFfRFhQaVN3SUtKUWh3aHcweEdISU5FX0tmMnRJdVlxcEtHVlVZMUxKYm14dWU0NVFSSjhuWERqbFNPT1ZCNkhjOVFQdWg5TnVFRGhyOGY4SkM1LWtLWDFnYUpzQnl6UkRBNzFpYlZB?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula venceu, mas a direita cresceu: o que a política em 2026 deixou para Brasília",
-      "fonte": "ND Mais",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PUzgzVjNxWktQVDhhT2JrZlFrTEZVb2RFNk1nX3liM0lPRkFhelZ4TDFzQ3kwTzQyUk9kRkZROFNtWGZ6MnhTbEl0Q2NERzJ2cTE1ZHdaTjhMMlpiZ285WnlaOTAtR18tM0N1b2xyNUI3ZlJTczZTa0MwWmwxZw?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Relembre o momento provável em que Lula virou a eleição pra cima de Flávio Bolsonaro",
-      "fonte": "Revista Fórum",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVJQOWxMT1dGcDQwb0xOZFFSOUF0Nk14TFlSSHJRN192cmIxa2plR0JWT1JrYlpqdmpfZC1nTVBORzZXckwwMGdIMndBSGp3RWRZWGVfbkpGNWhPZUVCdlNDUkk0QzNfejlqNGI1emlSS0FaMVBYM2l3N1JmdEpUWnNTU1kxRmpaX2xScC1qTXVaQ09ZUVhELUZyNVVCQnRpc3NNdTAxQmhiZVB6ZU83bEhHRkxNVzdGeVB0QzAxZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYUl2dEt0b2Q5WERKMjhjeVg1VmIyZjFYV1NOWVJmODRDamJYcXRVeDFoNG9VVkZvcVVORjNPNkFNUVlvQzRXRXpaWGRyTHZVUDROSF93YmtzOUNvSmllZUtVdGNPX2xxZy1FX2ExZFVDd0h3anZHYzBveEN4d3pzMzJIdk55bFFlV0pYLVNqSlhOTUxPc2MwRDUwb0hOZ3dsMHMzWVR3WUpSUzhGMl9CS3dXQXJ6NGNxUjdrTVJVclg1SkExbnc?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Da virada de Lula à força de MS, eleição redesenhou tabuleiro político nacional",
-      "fonte": "Campo Grande News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnc3STJISTh6VURfOWtzZENmRTRpWnBBTS1vR0RGREZuLUVNUW9jSGFzbmQ1aE5QVEJkTngzSDVmZklCMEJVSmZjOE16aDVocC1rclplRDE1SGFWOFdLN1pvcG9QZXQwVDBvT21HY2lYUzVhd252RWRaZnZNdkJONG5ndGtPUE9IcVJHcVB4aVUyMFV1VjEycnRReVF2V1RqaEtsbUpMV1R2VUZRcFl4OXJHbS1ocEZ3UWFZbUgzWQ?oc=5"
+      "titulo": "Relembre o momento provável em que Lula virou a eleição pra cima de Flávio Bolsonaro",
+      "fonte": "Revista Fórum",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVJQOWxMT1dGcDQwb0xOZFFSOUF0Nk14TFlSSHJRN192cmIxa2plR0JWT1JrYlpqdmpfZC1nTVBORzZXckwwMGdIMndBSGp3RWRZWGVfbkpGNWhPZUVCdlNDUkk0QzNfejlqNGI1emlSS0FaMVBYM2l3N1JmdEpUWnNTU1kxRmpaX2xScC1qTXVaQ09ZUVhELUZyNVVCQnRpc3NNdTAxQmhiZVB6ZU83bEhHRkxNVzdGeVB0QzAxZw?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Governadores eleitos e reeleitos terão que enfrentar desafios nas finanças e na relação com Lula",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUE0Z1JEVnhrRzZyMVRTak9TWlRYNnpzSVZLZ2xkRTVOR2I2ZURHWEVNNVpub0dCd2lBOXl0R2U5OTIweWl4MTNmdkt1cUp1R2psTVBGZmMxOUdUUG4zbnVwaGhBbEk1b0Z4bFRrRnl4c0Y0NERHMWZ1RnJ0akFQNFFqTTNIRTJIUVdMMHZnckpUeUZoUy1yaE5Yb0p0aWVZQ2YzMXFncTIxb2tZNzJCVFZCaWtXNzhhYkQzREdkTGxUWEFLeTBYNDViNk5Dc2NzSnBmcXc5S2R3bFJkeG1z?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,14 +1536,13 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2027-01-02T03:30:43-03:00",
+    "atualizadoEm": "2027-01-02T11:34:39-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
       "BC ipca12",
       "BC ipcam",
       "BC igpm",
-      "BC poup",
       "BC desemp",
       "câmbio (Yahoo)",
       "Ibovespa",
@@ -1551,6 +1550,7 @@
       "12 notícias"
     ],
     "falhas": [
+      "BC poup: https://api.bcb.gov.br/dados/serie/bcdata.sgs.195/dados/ultimos/1?form…: HTTP Error 304: Not Modified",
       "câmbio AwesomeAPI: https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL…: HTTP Error 429: Too Many Requests"
     ]
   }
