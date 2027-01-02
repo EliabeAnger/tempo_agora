@@ -167,8 +167,8 @@
       "anterior": 168224.94,
       "minimo": 167790.22,
       "maximo": 168942.27,
-      "hora": "01/01 20h44",
-      "ts": 1798847078665
+      "hora": "02/01 03h30",
+      "ts": 1798871442022
     },
     "acoes": [
       {
@@ -253,8 +253,8 @@
         "var": -0.01
       }
     ],
-    "acoesTs": 1798847078665,
-    "moedasTs": 1798847078665,
+    "acoesTs": 1798871442022,
+    "moedasTs": 1798871442022,
     "moedasFonte": "Yahoo"
   },
   "combustiveis": {
@@ -305,9 +305,9 @@
   "noticias": [
     {
       "cat": "economia",
-      "titulo": "Empresário que venceu a Mega da Virada participou de 5.630 jogos e diz que tinha estratégia",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaW0zRmI4RHhkNnhrMWJ6WFl2c0NyR0RWSzVwRkFKWTc5NExiZ0pUMXhkN0UwNFVwZl8xbXdLQ1RYNUVQUVgwMDU0UUNsSWlIN25fOVNJOGg4LTFoMXM2bHktckcyS2ZfSGhrUWk4ODNNeVo2bkhyNms4OVVwc3VnbnVCbjdSQ05sNllnck9GM3JRcW91cS0yc09DWkVBdlI4ZzNWQTloVUZBS2gySjlMdjJxS1pDdHJPSXlsOExORW9YbUN4TTNkVlNOOVBmUVlyUEtiZVlMVThjZjdQWTlSUXpVc9IB8gFBVV95cUxNeDd3VHZsUzEtOHg0RW1oNXNYbVVMZ0h6blZRZzJWVEFQSjN6ZFZBUmlqYXlUQnVad1BvaFNLOE1mZkhHMzhxQzB1Y1ZId2syR01nQnZCYjBuSTVhOThHVVBLci1zeVlHckM2MzZuOWNVQ19DRGx0TkVsOGxrQ0ZYN3Rqa2dtUmRYQWJqYm9oMnBqWEdZMnNXMlE5UTBMdjNDRDJKUWxJRE9RWHR6dXg4YndlTWl5U3pBQ2o0aDU5cWVMNk9tVmJ4RDBhWExRNzRvakFZWk1MWEUxLVBDYU9OWktkTkJDRUZJTnlDQVRxTHEzQQ?oc=5"
+      "titulo": "Bolão que apostou R$ 11 milhões na Mega da Virada ganha R$ 294 mil",
+      "fonte": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0JOS1Exd2paalBKMnB1eFBlRjk4QllHNmV2clYweE5COGhEeUpFNmJhT1cyVEU4RFdvSmc4ckhaUTNmQS1hWUxxSVNDbVVLNzRaY3F5ekg5RkN2bG5BWTBoMW4xV2h5UXJydXNraHBoOUJfM3BtMUY2aTdCRVlZc3BVZFRCbmJFS3hveGdhQldHVXRYaXFCRFNuMUJjUVJ6N2JicdIBqgFBVV95cUxONUlxSzM0dEZkRVNid1ZhU0U2WmlPS1hUbk5QWGt5YzFUZGw4bUhkNExmM3dPeUF6THpVb24ydUlDWkJfaExwRnNpc2lqU1dabDBJQjY2NTJRM19DVTZWMzNnR0VLVUh5cUJHeERfcVR0cWxNc3VnOXJMMVNFZ1pjUjRZenNjWDhsd1F1QUczaWl6SDcwQ2tIcnRXd1RBOUZraUdLTG9Hem9vZw?oc=5"
     },
     {
       "cat": "economia",
@@ -317,51 +317,45 @@
     },
     {
       "cat": "economia",
-      "titulo": "China diz que retaliará EUA após proibição de carros chineses",
-      "fonte": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUhSWnFySmxibzRheDFXZWF4UFdXZEZwcTBwUnNRV0tUWUtMcVFVU3gwaEFzN25XY2FZYnBDZEFOcEpIdnFGWVRiNWtLb2VUY2pZOXpMbDRHNTdIT0c0OWIyUC1VT0VKVURGQzg2TGI3NTlidndBM3N0MkJTU3ZRWVFBcnRnOVI5Wi1Qd1l5aWh0N1FzWW5UT2ZWelpSRW95ZlZoNg?oc=5"
+      "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaXJmZTRSQkdFVzBoOGl2ZThDcHlKUmZ6d0REQU5MSHhPeUR5ZC1TNng1YkNwQVgzXzBiNHdUSmlLMUh1Rm5PU0RORGZsMUU3WmhKYTRBa1gwRkRFWDZHbU5xY3JnR2dhUFlzTXhTWFpiYUF3YVptREQ3ME44Nlo1a2pjbU96UXJZSDdQWkFib2s5YnRVUkQxbFliQ2JxcWV6N2hEcF9SV2g5UUFVT0llekZvbWxEWkNxakdzX2VZNzQ4QkxtdERUV2Vn?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Apostas do Amazonas são premiadas na Mega da Virada; veja cidades e valores",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVDdRNWtncFlxRW9fU0p6dDVUQV9pWUdKcl96bWFCSFAzazVXX1liT0I1UzhlYzFSSjBZLUFieElqMUpRdThNRnNETXJCQVRoT0lxNXNEMS1VQVRQOUNwSmJYWW1fYWZDSmRNSm9rNG5JVHQza0NBTkFsYkIxMXhpLUZRQ2dJVktaNWFReTBWT1N4NDBDZHJoZHJHMGpYN2RkU1RuVm9zYldSQno4eWZFVGszNVVYelRoSVAyemVCU2IyZDd0WGQxblAwMy3SAdsBQVVfeXFMT3Y2RHRJRWRJY2FFbEJqUlNNUklISnk4UXBBVXBLMVpPZW1iV1V3TVVyMVRqSTQyOXBIUE5MYVdVZEt1TGpRQTNPMkc5WVNPQVhvYW5JVDQzSVI1SjhfM3QzNmpFWExuNEJPcVlqUzZueFdtZ3hYOGtQNlVQSWo1MTY1a2dOTHAyMGVubFVHSzlRbzlzZW9ScnJ3aW1lREVTY1hTSWRvWmNSWkNpRGNhQXFPT3Y0cVA3ckV0RkNrVmpEQjJPdGtxeHJ0RzJnZDVvOXhzUUw1Q0hna2o0?oc=5"
+      "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXo2WnVGQ1lJc0hQRmZkSnY0ajRTbFo1aFRBb2NuWFlEcV83anJ4S0pxaXk1Z3hydlRZd0s4TXM3cUdNUkJ5S0RHU2hWdjJtYzc1U042QXlzejgxUHU1UGtMYlpjbVBWRkVFYWt4Q1c0a2xsbEJjYnJxbkpESUJvN0dlM0pxVEZtTVBEUmNGZnBlMk83dFR6VWhVZzlBQW1FS1p3ZnhrcThDaWdGTUpYVEpmYmV2TThkS2U4dlQxWmFEdw?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Sobe para 13 o número de feridos em desabamento que matou médica durante festa de Réveillon na Bahia",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSHVMTWMyLWJmbGlRcHNScWhvUlE1d0s4UXRzVnd5RlJORlg0UTFSLThFX1dGUVI1dlAwa2NlbFRDdDVHYnBnTko2Q0JrcHF0RG0yS0lQbE5iU0pvT3FGMzUwa3pjTS0zNGwwQjc4NUV1VkJvQ0xKaWVzV0ZrY1hrUG9WSGN1M28xVkpvemVibVJsd2lVUHpISEhodWpUWHZvcmVZTFNMamNoSEFWVjFlcXNkZkYtNG9CMjB1VkYtc0Jmd2oxdWQwWjlRbXJ5TGQzbUVfbld0a1NYU0tMekHSAewBQVVfeXFMTU1FeDBvTWVSOG9valJiTEpSaWVpc3BsUVR2ME1nZGtyWDlUZXk1dUExekR2Uk93cE5KUktydWJkWkF5OURYRC05SGIweld4Y3dlSWtZdnE1SXNSVVN1QkJudnZMY3ZnQWpYdFRHSkNOYlpacncxcXlMcXphUkhfdkwwSWVfbU5uOFRPRnpzbnd5YjdzQW0xRTQ4Ukc0Q2c1Z2txU2g2dFBMQVA0RjJub0JVZUVnZE9uX2tHSTc2QjZKWERYZ0NTX0ZvSV9PLVRMblRzZFktUlAxcGtHeUFrQ2swQWRvNWk4SWF1THA?oc=5"
+      "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
+      "fonte": "Terra",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYnczdU9VYTVndDZjMXB6LTU2RWZqWVcxSkpJWndsYzBISFFBM3lUTXFkVFNXMXItbHBQVWVINVFCZEhUTHFwR2R0UllnRURFeEMwc0ZPV29qdjZBRVJMVGF4R0w0WXNDdVNhQTZHLXNkaEh2WlVFeTRqckxIMU1uOHZhSGRoNzlfc2ptajE5NElDbU9KRXRjT2doOHUzdnVSby1ZWUFGMDUxclhzZHdrX1Nlc1dobGtPcGdndTNJelJqOVViU1dvYkxmSzhmR1dzajZCSGsxeGtEcGI2VjVFSFdPQjExZUl5VGhWMnlBZThwQQ?oc=5"
     },
     {
       "cat": "brasil",
-      "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
+      "titulo": "Veja quem são os novos secretários regionais de Fortaleza",
+      "fonte": "O POVO",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVY0eGd4Q1NZNTRmRGoyWGUtbXk0RllXMFgzWEd2dExxZFRGV1IxZkE5UlVPNm9fUFc5dzRRMUZnRk5WVzRpNWZqc3Utbzdyb0lsWHAtSnJHaE9vb2tNMXR5S0hodWtQM0kxLVVuT2t0anI3eGZlQkV1SWo4aXYyNlZ3Nkh1cVp0V3FjTWE1eDF4aXRhN0FyWXQwQ3R6M3Fla21VVFlUR0FfcUNONjN0STY3V1JRRVU?oc=5"
+    },
+    {
+      "cat": "politica",
+      "titulo": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor é recorde",
       "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdnJZd3plUm5acHh3eG0wajA2dXVMOW1xUHRibU82M3JOYk5TVjJMdEoydl9uYXRFTUU5MkxjTGhqbFo5a0FKQy1XX1VDdXBJZEVhN0R5NXFaTDhNQjlSWU1EMTNCN21oOHRKS3otVmdCWHgtaFdVZVZlVUJodWRxYnRlRG1Za3h4NEI3ckpBSnBpamZ3MTQwVWNIZTJ2THdTWE1kWUE2SVhBSEUyVFM5eGJuZXRHSXlUa1FJRjhXN1Z2aGRjRVZJYlRVY2dkSUttZTRyZFAyeWw2UdIB6AFBVV95cUxNd2R0R2xISzlfaUtPQ2JrSGRIRmE5TXNHQTJfUEFUX1RnT1NRODhfU3RULWhIbzdpMFMyOE1jbU5ldHhRNVN3dVI3UHlCNWNmcTV3bzZRbzllSzhrMnNkZ0lHVDV4enJQX2JnOGxhaGFtaDBHcTFSTUt0X09yZk5aTURDTW1hZjdFNktJb1VRN0pRTy0tb0NJU1hjb3ZDRklKX3l0ZEdtZ05SazcweGk5XzVOemxiOERVYkJwZ3pjZnZocDd1M3JMVWYzdmJGRFZLeWxBOE5fbFRDelhET1ZiNkNjcFlIS05r?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbDh2UnhkTXZrQ3AweW5hXzF0bGRWbEI3ZU1ZSkNRYW15S2o1a29TWGJUaXFpTUZnWlZtN2F4YzYzOHdKaUhpMnoyXzFRTWtnTnZxdGtTeVpuYzdNNjlZdzA1M0RRTUNiTldzN1FSTUlhMGVSbk83WHdnREl3ZnNLOTJKSk9sUk81YXM2TVoyYmNCTmYwRlNDMnlkUzN3NmFIRm9nMXdIZS1uc2NHY0c4SVZIa2lvZ0l6ZUVLbzNxZEEtZ1ZHYU9tUndn0gHYAUFVX3lxTE1zWEltbGtiLVdqTV9LVk9ENUxWdXY3VTFvbTJmR1MzOGlDcVQ1RHhieGFiajFXem1zd3V6c0c5Mms3aS1JV2U2Q0tEc2RvckFjUHdWYmJ5MWNlekpXMmxTd2liVzdyMmlnby0tOHJRSnRsak4xRmg5RXBmVVEzNy01cnhTSEVITUF5X1V4Vmo0YTlFel9uckZoYW5CWGFEc21FSVRLcW8xMlQxSUJ5SDlPNEl1VE45MkpaMGU2YU9zR2Q4V0dFQ0pzaC11MWVzNkN0d0NzMUViLQ?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw?oc=5"
+      "titulo": "Governo paga recorde de R$ 46,1 bi em emendas parlamentares",
+      "fonte": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzY2cDh0YnJIODRBMHdYakp4dDBidDJIZlNKY0JQejdpc3RtWUNkdlpkNUJGQURYLTFsb0ZEQVBNaUtPVE1iQUdEeEFfRFhQaVN3SUtKUWh3aHcweEdISU5FX0tmMnRJdVlxcEtHVlVZMUxKYm14dWU0NVFSSjhuWERqbFNPT1ZCNkhjOVFQdWg5TnVFRGhyOGY4SkM1LWtLWDFnYUpzQnl6UkRBNzFpYlZB?oc=5"
     },
     {
       "cat": "politica",
-      "titulo": "Análise: Vetos à LDO reacendem disputa pelo Orçamento de 2027",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajlzODNIeThkbkVSVU5HaEc4RU9DemJCMUotaHRzSDlqNEV5cG5nVlpLaEtOTlN5b004SWVvdGdjSXBzNUxFRzVObXBqLTJvOUwtdlVuOXZKY1RYSS1BUmM0MEpYUXd4aFZ5QklER0Jsd1AtekhmYTVSaUdFUDhGdnpjNEo2dGphMVNHUWRhWmllOGswNjBqYS00Ui1takFQVHJuWGU5R0tyTlFvb2ZHM0RmTTk2WkhyakI0SQ?oc=5"
-    },
-    {
-      "cat": "politica",
-      "titulo": "Lula sanciona LDO e veta poupar Judiciário e Congresso de ajuste extra",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDRDWUtleERtcDhIS1ZzVXhXX1lwUHFhRlBUS0JOWGhONFl0MXJfcjVCMkZfdlM2Z19OSkJQa05JM1lRN1JjWWZkcTVrUTdjVnIwNTZjY3BCdHROVS1TbzQ1OFE0bF82VjhWMy03bExPY2FwVUIzNUtoNnIxanA1SWk5NmJiSHdRdENfa0Q1RHpBT0ZNWGt6UHdrN0xwVUdFMWF2THVMQVZZSXZlNnMtQlFJRWh3QkdlUzNfZzBkZTZjUWo0UmZBMjNST1dYWk81SVhWeExYMA?oc=5"
-    },
-    {
-      "cat": "eleicoes",
-      "titulo": "Lula confirma ministro que apoiou Flávio Bolsonaro na eleição",
-      "fonte": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdU9renAtWjUwRVFKVEhCc3FFNDFGLTN2UWxOenVyVzAwRXl5Q243N1ptV3Bjd2VWZHpqYnBST0xSVjVsVEt2RUlVbmJSbk1BOUd6Ui1rWXQ2RlBnSlhMS0RlWmJiUVhNY3BQVUR0MXRpeE9TYjlmUVdqZmU5b0dPRkVvcWJnNkd5Y1UwX0txejFVUUpVcU5WMjMtR3RkWGVOX2hpVC1MclJNaTRUT0Q0THRLWk9kNjdUdFk3X1N6cUlneTJsVGhUUWIyTQ?oc=5"
+      "titulo": "Lula venceu, mas a direita cresceu: o que a política em 2026 deixou para Brasília",
+      "fonte": "ND Mais",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PUzgzVjNxWktQVDhhT2JrZlFrTEZVb2RFNk1nX3liM0lPRkFhelZ4TDFzQ3kwTzQyUk9kRkZROFNtWGZ6MnhTbEl0Q2NERzJ2cTE1ZHdaTjhMMlpiZ285WnlaOTAtR18tM0N1b2xyNUI3ZlJTczZTa0MwWmwxZw?oc=5"
     },
     {
       "cat": "eleicoes",
@@ -371,9 +365,15 @@
     },
     {
       "cat": "eleicoes",
-      "titulo": "Lula é reeleito e conquista quarto mandato na presidência",
-      "fonte": "Migalhas",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2NuSkluV2ZJbFFMSXQ1SzlrSzRMRXB1bzI2MFpCN0pFNXpCVkdVbXBGNDYxSFp3Rlh5bzFjYUthNFlXckJ5Q3FUVmRDU2lHY1NyQWtyQ0ZtNkpvYW5oNW14WlNIWVVOZXJ6djUwTTdGaFdObjJWZ0ozNTRYcVprWFE1cE5hMFlNXy04MFNUdko1WDZtWk5la0U0X3FSQktCRkE?oc=5"
+      "titulo": "Lula confirma Pedro Lucas Fernandes como ministro da Integração e do Desenvolvimento Regional",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdGtzS09welpoblpibUF1MldUVHdDaWZjM3VnTTZPaXNrTk5xSDNNRFVka1p6MTZxRlR5RHU0ZHdjZ0ljcFRJOEFINmRralB6MjI1aDFmNXo4WjRXU0syd04tenhQUktTUVdoR25DLWN5TkZ3MWhxNVdwRVdVa2tXVXlRY2REVUlDWGJidmdnUnZ0aTRQamk0OGxydEI5RFZ2aVJyNlNNbkhqcnhlY3lzX1F6ZVV1U1NUTDRnRU90WGpwNm1nMHkxaENCVlJwci1qN0Qzb2k2aDlmY1NuendHRDRUeXFFaFJHbmJDMXlMVjFFTVh1ckJzWTlkVmE0MEVE0gGPAkFVX3lxTE5jVDFSTHF5VHFSY01vMXM1TXF3X0NXZkNnVXRMZU5XYktSb1FwNlRZVUN2WkNSMDF2TU9yZm9Ta2NHcEJFd2Ezc3lkWnV4ZDd0Rmpyd29yWGxYQjY1VXJqRTE5Vm5sNFI1RFBUWUUtZUxzbkEwV01nZlpfWllRNjNIY0ppTGwyc1RPYlJCTGlaODZmWXJSNkRFOFpKZGZ0R1FyOWRzOTNkRUt5ZEJzRUhmRThscWI5N0p2Rl9DQ2dVWjU4M0hJNUpEZlNNTVBFNll1MjZCdVlWVnNnbUlBREl1OC1DRjYxV3Zucm1tN0I1ZHVJZ2RENFRyUHJfdnF5OGJLNDFOaVZZVkFLNVJ2Qm8?oc=5"
+    },
+    {
+      "cat": "eleicoes",
+      "titulo": "Da virada de Lula à força de MS, eleição redesenhou tabuleiro político nacional",
+      "fonte": "Campo Grande News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnc3STJISTh6VURfOWtzZENmRTRpWnBBTS1vR0RGREZuLUVNUW9jSGFzbmQ1aE5QVEJkTngzSDVmZklCMEJVSmZjOE16aDVocC1rclplRDE1SGFWOFdLN1pvcG9QZXQwVDBvT21HY2lYUzVhd252RWRaZnZNdkJONG5ndGtPUE9IcVJHcVB4aVUyMFV1VjEycnRReVF2V1RqaEtsbUpMV1R2VUZRcFl4OXJHbS1ocEZ3UWFZbUgzWQ?oc=5"
     }
   ],
   "indicadores": {
@@ -1536,7 +1536,7 @@
     }
   ],
   "robo": {
-    "atualizadoEm": "2027-01-01T20:44:40-03:00",
+    "atualizadoEm": "2027-01-02T03:30:43-03:00",
     "ok": [
       "BC selic",
       "BC cdi",
